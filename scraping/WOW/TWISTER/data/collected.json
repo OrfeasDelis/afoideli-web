@@ -1,0 +1,1350 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+  },
+  "collection": {
+    "name": "Twister",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Looking for a sophisticated and original outcome? Twister allows your personal pattern combination, opening a new dimention in your design plan. Decoration that becomes a piece of art, each wall a canvas and each piece a collector´s item. Twist your design until your plan comes true!",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Vapor",
+        "code": null,
+        "swatch": "images/colours/vapor.jpg",
+        "printed": "card colour «Vapor» in the groups «T»; the filter's swatch «vapor.jpg» (group «T»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "name": "Greige",
+        "code": null,
+        "swatch": "images/colours/greige.jpg",
+        "printed": "card colour «Greige» in the groups «T»; the filter's swatch «greige.jpg» (group «T»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "name": "Mint Grey",
+        "code": null,
+        "swatch": "images/colours/mint-grey.jpg",
+        "printed": "card colour «Mint Grey» in the groups «T»; the filter's swatch «mint-grey.jpg» (group «T»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "name": "Toffee",
+        "code": null,
+        "swatch": "images/colours/toffee.jpg",
+        "printed": "card colour «Toffee» in the groups «T»; the filter's swatch «toffee.jpg» (group «T»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "name": "Titanium Blue",
+        "code": null,
+        "swatch": "images/colours/titanium-blue.jpg",
+        "printed": "card colour «Titanium Blue» in the groups «T»; the filter's swatch «titanium-blue.jpg» (group «T»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": "T",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Vapor",
+          "Greige",
+          "Mint Grey",
+          "Toffee",
+          "Titanium Blue"
+        ],
+        "codes": {
+          "Vapor": "129143",
+          "Greige": "129145",
+          "Mint Grey": "129141",
+          "Toffee": "129142",
+          "Titanium Blue": "129144"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "group": "T",
+        "body": "WHITE BODY",
+        "printed": [
+          "T / Vapor | 12,5x12,5cm / 5\"x5\" | GLOSS | 129143 (W14) | group «T» (12,5x12,5cm 5\"x5\")",
+          "T / Greige | 12,5x12,5cm / 5\"x5\" | GLOSS | 129145 (W14) | group «T» (12,5x12,5cm 5\"x5\")",
+          "T / Mint Grey | 12,5x12,5cm / 5\"x5\" | GLOSS | 129141 (W14) | group «T» (12,5x12,5cm 5\"x5\")",
+          "T / Toffee | 12,5x12,5cm / 5\"x5\" | GLOSS | 129142 (W14) | group «T» (12,5x12,5cm 5\"x5\")",
+          "T / Titanium Blue | 12,5x12,5cm / 5\"x5\" | GLOSS | 129144 (W14) | group «T» (12,5x12,5cm 5\"x5\")"
+        ],
+        "packing": {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Twist Vapor Greige",
+        "family": "Twist",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129323",
+        "image": "images/products/129323.jpg",
+        "packingRef": "W21",
+        "group": "Twist",
+        "label": "Vapor Greige",
+        "printedWeb": "Twist / Vapor Greige | 12,5x12,5cm / 5\"x5\" | GLOSS | 129323 (W21) | group «Twist» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Twist Vapor Mint Grey",
+        "family": "Twist",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129324",
+        "image": "images/products/129324.jpg",
+        "packingRef": "W21",
+        "group": "Twist",
+        "label": "Vapor Mint Grey",
+        "printedWeb": "Twist / Vapor Mint Grey | 12,5x12,5cm / 5\"x5\" | GLOSS | 129324 (W21) | group «Twist» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Twist Vapor Toffee",
+        "family": "Twist",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129326",
+        "image": "images/products/129326.jpg",
+        "packingRef": "W21",
+        "group": "Twist",
+        "label": "Vapor Toffee",
+        "printedWeb": "Twist / Vapor Toffee | 12,5x12,5cm / 5\"x5\" | GLOSS | 129326 (W21) | group «Twist» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Twist Vapor Titanium Blue",
+        "family": "Twist",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129325",
+        "image": "images/products/129325.jpg",
+        "packingRef": "W21",
+        "group": "Twist",
+        "label": "Vapor Titanium Blue",
+        "printedWeb": "Twist / Vapor Titanium Blue | 12,5x12,5cm / 5\"x5\" | GLOSS | 129325 (W21) | group «Twist» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Er Vapor Greige",
+        "family": "Er",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129327",
+        "image": "images/products/129327.jpg",
+        "packingRef": "W21",
+        "group": "Er",
+        "label": "Vapor Greige",
+        "printedWeb": "Er / Vapor Greige | 12,5x12,5cm / 5\"x5\" | GLOSS | 129327 (W21) | group «Er» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Er Vapor Mint Grey",
+        "family": "Er",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129328",
+        "image": "images/products/129328.jpg",
+        "packingRef": "W21",
+        "group": "Er",
+        "label": "Vapor Mint Grey",
+        "printedWeb": "Er / Vapor Mint Grey | 12,5x12,5cm / 5\"x5\" | GLOSS | 129328 (W21) | group «Er» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Er Vapor Toffee",
+        "family": "Er",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129330",
+        "image": "images/products/129330.jpg",
+        "packingRef": "W21",
+        "group": "Er",
+        "label": "Vapor Toffee",
+        "printedWeb": "Er / Vapor Toffee | 12,5x12,5cm / 5\"x5\" | GLOSS | 129330 (W21) | group «Er» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Er Vapor Titanium Blue",
+        "family": "Er",
+        "kind": "variant",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129329",
+        "image": "images/products/129329.jpg",
+        "packingRef": "W21",
+        "group": "Er",
+        "label": "Vapor Titanium Blue",
+        "printedWeb": "Er / Vapor Titanium Blue | 12,5x12,5cm / 5\"x5\" | GLOSS | 129329 (W21) | group «Er» (12,5x12,5cm 5\"x5\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/vapor.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/vapor.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Vapor"
+      },
+      {
+        "file": "images/colours/greige.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/greige.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Greige"
+      },
+      {
+        "file": "images/colours/mint-grey.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/mint-grey.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Mint Grey"
+      },
+      {
+        "file": "images/colours/toffee.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/toffee.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Toffee"
+      },
+      {
+        "file": "images/colours/titanium-blue.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/titanium-blue.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Titanium Blue"
+      },
+      {
+        "file": "images/products/129143.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129143.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129143",
+        "group": "T",
+        "colour": "Vapor",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129145.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129145.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129145",
+        "group": "T",
+        "colour": "Greige",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129141.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129141.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129141",
+        "group": "T",
+        "colour": "Mint Grey",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129142.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129142.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129142",
+        "group": "T",
+        "colour": "Toffee",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129144.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129144.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129144",
+        "group": "T",
+        "colour": "Titanium Blue",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129323.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129323.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129323",
+        "group": "Twist",
+        "colour": "Vapor Greige",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129324.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129324.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129324",
+        "group": "Twist",
+        "colour": "Vapor Mint Grey",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129326.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129326.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129326",
+        "group": "Twist",
+        "colour": "Vapor Toffee",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129325.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129325.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129325",
+        "group": "Twist",
+        "colour": "Vapor Titanium Blue",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129327.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/129327.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129327",
+        "group": "Er",
+        "colour": "Vapor Greige",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129328.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129328.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129328",
+        "group": "Er",
+        "colour": "Vapor Mint Grey",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129330.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129330.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129330",
+        "group": "Er",
+        "colour": "Vapor Toffee",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129329.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/129329.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 570,
+        "height": 570,
+        "code": "129329",
+        "group": "Er",
+        "colour": "Vapor Titanium Blue",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/RebelsEdge-e1669287031721.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/11/RebelsEdge-e1669287031721.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "product",
+        "caption": null,
+        "width": 600,
+        "height": 600,
+        "group": "Speacial Pieces",
+        "colour": "All colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/Amb04.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb04.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb06.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb06.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb02.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb02.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb01.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb01.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb13.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb13.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb12.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb12.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/amb09.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/amb09.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb07.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Amb07.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/TWISTER_PANELES-WEB-2-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/TWISTER_PANELES-WEB-2-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1439,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/colours/vapor-greige.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/vapor-greige.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "colour": "Vapor Greige",
+        "note": "filter swatch of a label that is no colour of the collection"
+      },
+      {
+        "file": "images/colours/vapor-mint-grey.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/vapor-mint-grey.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "colour": "Vapor Mint Grey",
+        "note": "filter swatch of a label that is no colour of the collection"
+      },
+      {
+        "file": "images/colours/vapor-toffee.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/vapor-toffee.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "colour": "Vapor Toffee",
+        "note": "filter swatch of a label that is no colour of the collection"
+      },
+      {
+        "file": "images/colours/vapor-titanium-blue.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/vapor-titanium-blue.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "colour": "Vapor Titanium Blue",
+        "note": "filter swatch of a label that is no colour of the collection"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/TWIST.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 16,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "TWISTER",
+          "Looking for a sophisticated and original outcome?",
+          "Twister allows your personal pattern combination, opening a new",
+          "dimention in your design plan."
+        ],
+        "sha256": "00478bd035e4bb10764895be62e3cd7cd65e7df26a7a0f6917b313970e8cd975",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TWISTER_Packing.pdf",
+        "title": "TWISTER PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "TWISTER PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "a11176a4114e4f8aea22a61b993859e77b57b036ff0aa474135c65b649c4131f",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "5 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "12,5x12,5cm",
+          "inch": "5\"x5\"",
+          "shape": "square"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+    },
+    "tagline": "Twist your design until your plan comes true!",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "TWISTER PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "8,60 kg",
+          "m2PerBox": "0,603 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "61,506 m2",
+          "printed": "T                12,5x12,5 cm       39         8,60 kg     0,603 m2           102         61,506 m2"
+        },
+        {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,80 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "TWIST            12,5x12,5 cm       36         7,80 kg     0,556 m2           102         56,712 m2"
+        },
+        {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "ER               12,5x12,5 cm       36         7,95 kg     0,556 m   2 / 102         56,712 m2"
+        },
+        {
+          "model": "TWISTER EDGE",
+          "size": "0,8x12,5 cm",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,219 kg",
+          "m2PerBox": "1,24 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "248 m",
+          "printed": "TWISTER EDGE     0,8x12,5 cm        10        0,219 kg      1,24 m            200           248 m"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/TWISTER-INSTALLATION-1.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/TWISTER-PIECES-1.zip"
+      }
+    ],
+    "video": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/Video_Twister_6-1.mp4",
+    "articles": [
+      {
+        "group": "T",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "T",
+        "colour": "Vapor",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129143 (W14)",
+        "code": "129143",
+        "packingRef": "W14",
+        "productId": "24006",
+        "filter": [
+          "1364"
+        ],
+        "role": "tile",
+        "photo": "images/products/129143.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "8,60 kg",
+          "m2PerBox": "0,603 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "61,506 m2",
+          "printed": "T                12,5x12,5 cm       39         8,60 kg     0,603 m2           102         61,506 m2"
+        }
+      },
+      {
+        "group": "T",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "T",
+        "colour": "Greige",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129145 (W14)",
+        "code": "129145",
+        "packingRef": "W14",
+        "productId": "24007",
+        "filter": [
+          "138"
+        ],
+        "role": "tile",
+        "photo": "images/products/129145.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "8,60 kg",
+          "m2PerBox": "0,603 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "61,506 m2",
+          "printed": "T                12,5x12,5 cm       39         8,60 kg     0,603 m2           102         61,506 m2"
+        }
+      },
+      {
+        "group": "T",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "T",
+        "colour": "Mint Grey",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129141 (W14)",
+        "code": "129141",
+        "packingRef": "W14",
+        "productId": "24009",
+        "filter": [
+          "1367"
+        ],
+        "role": "tile",
+        "photo": "images/products/129141.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "8,60 kg",
+          "m2PerBox": "0,603 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "61,506 m2",
+          "printed": "T                12,5x12,5 cm       39         8,60 kg     0,603 m2           102         61,506 m2"
+        }
+      },
+      {
+        "group": "T",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "T",
+        "colour": "Toffee",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129142 (W14)",
+        "code": "129142",
+        "packingRef": "W14",
+        "productId": "24008",
+        "filter": [
+          "1365"
+        ],
+        "role": "tile",
+        "photo": "images/products/129142.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "8,60 kg",
+          "m2PerBox": "0,603 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "61,506 m2",
+          "printed": "T                12,5x12,5 cm       39         8,60 kg     0,603 m2           102         61,506 m2"
+        }
+      },
+      {
+        "group": "T",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "T",
+        "colour": "Titanium Blue",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129144 (W14)",
+        "code": "129144",
+        "packingRef": "W14",
+        "productId": "24011",
+        "filter": [
+          "1366"
+        ],
+        "role": "tile",
+        "photo": "images/products/129144.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "T",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "8,60 kg",
+          "m2PerBox": "0,603 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "61,506 m2",
+          "printed": "T                12,5x12,5 cm       39         8,60 kg     0,603 m2           102         61,506 m2"
+        }
+      },
+      {
+        "group": "Twist",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Twist",
+        "colour": "Vapor Greige",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129323 (W21)",
+        "code": "129323",
+        "packingRef": "W21",
+        "productId": "24015",
+        "filter": [
+          "1375"
+        ],
+        "role": "product",
+        "photo": "images/products/129323.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,80 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "TWIST            12,5x12,5 cm       36         7,80 kg     0,556 m2           102         56,712 m2"
+        }
+      },
+      {
+        "group": "Twist",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Twist",
+        "colour": "Vapor Mint Grey",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129324 (W21)",
+        "code": "129324",
+        "packingRef": "W21",
+        "productId": "24017",
+        "filter": [
+          "1377"
+        ],
+        "role": "product",
+        "photo": "images/products/129324.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,80 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "TWIST            12,5x12,5 cm       36         7,80 kg     0,556 m2           102         56,712 m2"
+        }
+      },
+      {
+        "group": "Twist",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Twist",
+        "colour": "Vapor Toffee",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129326 (W21)",
+        "code": "129326",
+        "packingRef": "W21",
+        "productId": "24016",
+        "filter": [
+          "1376"
+        ],
+        "role": "product",
+        "photo": "images/products/129326.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,80 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "TWIST            12,5x12,5 cm       36         7,80 kg     0,556 m2           102         56,712 m2"
+        }
+      },
+      {
+        "group": "Twist",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Twist",
+        "colour": "Vapor Titanium Blue",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129325 (W21)",
+        "code": "129325",
+        "packingRef": "W21",
+        "productId": "24018",
+        "filter": [
+          "1378"
+        ],
+        "role": "product",
+        "photo": "images/products/129325.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "TWIST",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,80 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "TWIST            12,5x12,5 cm       36         7,80 kg     0,556 m2           102         56,712 m2"
+        }
+      },
+      {
+        "group": "Er",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Er",
+        "colour": "Vapor Greige",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129327 (W21)",
+        "code": "129327",
+        "packingRef": "W21",
+        "productId": "33173",
+        "filter": [
+          "1375"
+        ],
+        "role": "product",
+        "photo": "images/products/129327.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "ER               12,5x12,5 cm       36         7,95 kg     0,556 m   2 / 102         56,712 m2"
+        }
+      },
+      {
+        "group": "Er",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Er",
+        "colour": "Vapor Mint Grey",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129328 (W21)",
+        "code": "129328",
+        "packingRef": "W21",
+        "productId": "24025",
+        "filter": [
+          "1377"
+        ],
+        "role": "product",
+        "photo": "images/products/129328.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "ER               12,5x12,5 cm       36         7,95 kg     0,556 m   2 / 102         56,712 m2"
+        }
+      },
+      {
+        "group": "Er",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Er",
+        "colour": "Vapor Toffee",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129330 (W21)",
+        "code": "129330",
+        "packingRef": "W21",
+        "productId": "24024",
+        "filter": [
+          "1376"
+        ],
+        "role": "product",
+        "photo": "images/products/129330.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "ER               12,5x12,5 cm       36         7,95 kg     0,556 m   2 / 102         56,712 m2"
+        }
+      },
+      {
+        "group": "Er",
+        "subtitle": "12,5x12,5cm 5\"x5\"",
+        "series": "Er",
+        "colour": "Vapor Titanium Blue",
+        "size": "12,5x12,5cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "129329 (W21)",
+        "code": "129329",
+        "packingRef": "W21",
+        "productId": "33168",
+        "filter": [
+          "1378"
+        ],
+        "role": "product",
+        "photo": "images/products/129329.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "ER",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "36",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,556 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "56,712 m2",
+          "printed": "ER               12,5x12,5 cm       36         7,95 kg     0,556 m   2 / 102         56,712 m2"
+        }
+      },
+      {
+        "group": "Speacial Pieces",
+        "subtitle": "0,8x12,5cm 0.31\"x5\"",
+        "series": "Edge",
+        "colour": "All colours",
+        "size": "0,8x12,5cm / 0.31\"x5\"",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "24030",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": "images/products/RebelsEdge-e1669287031721.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "TWISTER EDGE",
+          "size": "0,8x12,5 cm",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,219 kg",
+          "m2PerBox": "1,24 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "248 m",
+          "printed": "TWISTER EDGE     0,8x12,5 cm        10        0,219 kg      1,24 m            200           248 m"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+      "type": "Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "0,8x12,5cm / 0.31\"x5\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/RebelsEdge-e1669287031721.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/11/RebelsEdge-e1669287031721.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+          "kind": "product",
+          "caption": null,
+          "width": 600,
+          "height": 600,
+          "group": "Speacial Pieces",
+          "colour": "All colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Speacial Pieces",
+      "printedWeb": "Edge / All colours | 0,8x12,5cm / 0.31\"x5\" | GLOSS, MATT | (WS3) | group «Speacial Pieces» (0,8x12,5cm 0.31\"x5\")",
+      "packing": {
+        "model": "TWISTER EDGE",
+        "size": "0,8x12,5 cm",
+        "matched": "model and size"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-fb18-7514-adf5-cfc4cb5a3f98) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «T»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

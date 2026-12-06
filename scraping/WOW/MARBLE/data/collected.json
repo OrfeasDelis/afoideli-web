@@ -1,0 +1,818 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+  },
+  "collection": {
+    "name": "Marble",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Welcome to the seamless blend of serenity and design in the “Marble” collection, a series specially curated for wellness spaces and pools. This series is a poetic tribute to the serene elegance of marble, crafted to infuse tranquility into every aspect of your space.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "lang": "en",
+        "text": "Marble, is more than an aesthetic choice; it’s an invitation to a peaceful embrace. Here, water and design converge to create an atmosphere that soothes, reflects, and celebrates the quietude that is essential to wellbeing.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "lang": "en",
+        "text": "Because we believe true wellbeing is rooted in the environments we curate around us.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "lang": "en",
+        "text": "This collection has been created using a specially formulated matt enamel for use both indoors and outdoors. Soft-touch non-slip surface R11/Class 3/DCOF>0.60",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Sand",
+        "code": null,
+        "swatch": "images/colours/marble_0001_11x11__0012_MARBLE-SAND-.jpg",
+        "printed": "card colour «Sand» in the groups «Marble»; the filter's swatch «marble_0001_11x11__0012_MARBLE-SAND-.jpg» (group «Marble»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "name": "Green",
+        "code": null,
+        "swatch": "images/colours/marble_0002_11x11__0013_MARBLE-GREEN-.jpg",
+        "printed": "card colour «Green» in the groups «Marble», «Marble Pixel»; the filter's swatch «marble_0002_11x11__0013_MARBLE-GREEN-.jpg» (group «Marble»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "name": "Graphite",
+        "code": null,
+        "swatch": "images/colours/marble_0000_11x11__0014_MARBLE-GRAPHITE.jpg",
+        "printed": "card colour «Graphite» in the groups «Marble»; the filter's swatch «marble_0000_11x11__0014_MARBLE-GRAPHITE.jpg» (group «Marble»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt, R11 Non-Slip (Matt)",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT, R11 NON-SLIP (MATT)»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt, R11 Non-Slip (Matt)"
+        ],
+        "colours": [
+          "Sand",
+          "Green",
+          "Graphite"
+        ],
+        "codes": {
+          "Sand": "132924",
+          "Green": "132925",
+          "Graphite": "132926"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "group": "Marble",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "Marble / Sand | 11x11 cm / 4.3\"x4.3\" | MATT, R11 NON-SLIP (MATT) | 132924 (W14) | group «Marble» (11x11cm / 4.3\"x4.3\")",
+          "Marble / Green | 11x11 cm / 4.3\"x4.3\" | MATT, R11 NON-SLIP (MATT) | 132925 (W14) | group «Marble» (11x11cm / 4.3\"x4.3\")",
+          "Marble / Graphite | 11x11 cm / 4.3\"x4.3\" | MATT, R11 NON-SLIP (MATT) | 132926 (W14) | group «Marble» (11x11cm / 4.3\"x4.3\")"
+        ],
+        "packing": {
+          "model": "MARBLE",
+          "size": "11x11 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Marble Pixel Green",
+        "family": "Marble Pixel",
+        "kind": "mosaic",
+        "size": "15x15 cm / 6\"x6\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt, R11 Non-Slip (Matt)",
+        "code": "142012",
+        "image": "images/products/142012_MARBLE_GREEN.jpg",
+        "packingRef": "W18",
+        "group": "Marble Pixel",
+        "label": "Green",
+        "printedWeb": "Marble Pixel / Green | 15x15 cm / 6\"x6\" | MATT, R11 NON-SLIP (MATT) | 142012 (W18) | group «Marble Pixel» (15×15 cm / 6”×6” grid-cut format with 3.5×3.5 cm / 1.5”×1.5” mosaic tile)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "packing": {
+          "model": "MARBLE PIXEL",
+          "size": "15x15 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/marble_0001_11x11__0012_MARBLE-SAND-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/marble_0001_11x11__0012_MARBLE-SAND-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Marble",
+        "colour": "Sand"
+      },
+      {
+        "file": "images/colours/marble_0002_11x11__0013_MARBLE-GREEN-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/marble_0002_11x11__0013_MARBLE-GREEN-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Marble",
+        "colour": "Green"
+      },
+      {
+        "file": "images/colours/marble_0000_11x11__0014_MARBLE-GRAPHITE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/marble_0000_11x11__0014_MARBLE-GRAPHITE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Marble",
+        "colour": "Graphite"
+      },
+      {
+        "file": "images/products/132924_MARBLE-SAND.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132924_MARBLE-SAND.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 672,
+        "height": 672,
+        "code": "132924",
+        "group": "Marble",
+        "colour": "Sand",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0008_MARBLE_SAND_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0008_MARBLE_SAND_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "code": "132924",
+        "group": "Marble",
+        "colour": "Sand",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/132925_MARBLE-GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132925_MARBLE-GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 672,
+        "height": 672,
+        "code": "132925",
+        "group": "Marble",
+        "colour": "Green",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0007_MARBLE_GRAFITO_CMYK-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0007_MARBLE_GRAFITO_CMYK-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "code": "132925",
+        "group": "Marble",
+        "colour": "Green",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/132926_MARBLE-GRAPHITE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132926_MARBLE-GRAPHITE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 672,
+        "height": 672,
+        "code": "132926",
+        "group": "Marble",
+        "colour": "Graphite",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0007_MARBLE_GRAFITO_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0007_MARBLE_GRAFITO_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "code": "132926",
+        "group": "Marble",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142012_MARBLE_GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/05/142012_MARBLE_GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 561,
+        "height": 562,
+        "code": "142012",
+        "group": "Marble Pixel",
+        "colour": "Green",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/SIMULACION_AGUA_MARBLE_PIXEL_GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/05/SIMULACION_AGUA_MARBLE_PIXEL_GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "product",
+        "caption": null,
+        "width": 1854,
+        "height": 1854,
+        "code": "142012",
+        "group": "Marble Pixel",
+        "colour": "Green",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/settings/0000_Amb021_MARBLE-GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0000_Amb021_MARBLE-GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_MARBLE_SAND.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0000_MARBLE_SAND.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/10_marble-graphite.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/10_marble-graphite.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_Amb13_MARBLE-GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0002_Amb13_MARBLE-GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_CAUSTICAS_marble.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0001_CAUSTICAS_marble.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0005_Amb02_MARBLE-GRAPITE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0005_Amb02_MARBLE-GRAPITE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0006_Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0010_Amb25_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0006_Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0010_Amb25_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_MARBLE_GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0000_MARBLE_GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/3-marble-gtpahite.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/3-marble-gtpahite.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_Amb09_MARBLE-SAND.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0003_Amb09_MARBLE-SAND.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_Amb06_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0001_Amb06_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Marble_greenMarble_SandMarble_pixel_green-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Marble_greenMarble_SandMarble_pixel_green-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Marble_pixel_green-copia-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Marble_pixel_green-copia-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 1707,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Marble_greenMarble_pixel_green_2-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Marble_greenMarble_pixel_green_2-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Marble_greenMarble_pixel_green-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Marble_greenMarble_pixel_green-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/marble_0000_Amb2_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/marble_0000_Amb2_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1704,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/0000_f_marble.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/0000_f_marble.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "page",
+        "caption": null,
+        "width": 865,
+        "height": 431
+      },
+      {
+        "file": "images/page/Marble_pixel_green-copia-2048x1365.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Marble_pixel_green-copia-2048x1365.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/",
+        "kind": "page",
+        "caption": null,
+        "width": 2048,
+        "height": 1365
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/MARBLE-web-baja.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 17,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [],
+        "sha256": "8fd27dae14f58c81b85d5a39a42df997d7f91d66b6a20f16179ece98f09aa16c",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_MARBLE_Packing.pdf",
+        "title": "WELLNESS MARBLE PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "WELLNESS MARBLE PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "8c2628c60f4f922666acd2b3aa935e7054b744668350e44d7950671014c8b5e2",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "3 COLOURS"
+      ],
+      "finishes": [
+        "MATT",
+        "R11 NON-SLIP (MATT)"
+      ],
+      "sizes": [
+        {
+          "cm": "15x15 cm",
+          "inch": "6\"x6\"",
+          "shape": "pixel"
+        },
+        {
+          "cm": "11x11 cm",
+          "inch": "4.3\"x4.3\"",
+          "shape": "square"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/marble/"
+    },
+    "tagline": "This series is a poetic tribute to the serene elegance of marble, crafted to infuse tranquility into every aspect of your space.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                ">0.60 DCOF"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "2 Graphite",
+                "3 Green",
+                "4 Sand"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "WELLNESS MARBLE PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "MARBLE",
+          "size": "11x11 cm",
+          "piecesPerBox": "34",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,411 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "51,243 m2",
+          "printed": "MARBLE            11x11 cm         34         7,77 kg     0,411 m2          125         51,243 m2"
+        },
+        {
+          "model": "MARBLE PIXEL",
+          "size": "15x15 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,55 kg",
+          "m2PerBox": "0,563 m2",
+          "boxesPerPallet": "100",
+          "m2PerPallet": "56,300 m2",
+          "printed": "MARBLE PIXEL      15x15 cm         25        10,55 kg     0,563 m2          100         56,300 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/MARBLE_INSTALLATION-1.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/MARBLE_PIECES-1.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Marble",
+        "subtitle": "11x11cm / 4.3\"x4.3\"",
+        "series": "Marble",
+        "colour": "Sand",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT, R11 NON-SLIP (MATT)",
+        "codeText": "132924 (W14)",
+        "code": "132924",
+        "packingRef": "W14",
+        "productId": "25940",
+        "filter": [
+          "1454"
+        ],
+        "role": "tile",
+        "photo": "images/products/132924_MARBLE-SAND.jpg",
+        "carousel": [
+          "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0008_MARBLE_SAND_CMYK.jpg"
+        ],
+        "packing": {
+          "model": "MARBLE",
+          "size": "11x11 cm",
+          "piecesPerBox": "34",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,411 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "51,243 m2",
+          "printed": "MARBLE            11x11 cm         34         7,77 kg     0,411 m2          125         51,243 m2"
+        }
+      },
+      {
+        "group": "Marble",
+        "subtitle": "11x11cm / 4.3\"x4.3\"",
+        "series": "Marble",
+        "colour": "Green",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT, R11 NON-SLIP (MATT)",
+        "codeText": "132925 (W14)",
+        "code": "132925",
+        "packingRef": "W14",
+        "productId": "26582",
+        "filter": [
+          "1455"
+        ],
+        "role": "tile",
+        "photo": "images/products/132925_MARBLE-GREEN.jpg",
+        "carousel": [
+          "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0007_MARBLE_GRAFITO_CMYK-1.jpg"
+        ],
+        "packing": {
+          "model": "MARBLE",
+          "size": "11x11 cm",
+          "piecesPerBox": "34",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,411 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "51,243 m2",
+          "printed": "MARBLE            11x11 cm         34         7,77 kg     0,411 m2          125         51,243 m2"
+        }
+      },
+      {
+        "group": "Marble",
+        "subtitle": "11x11cm / 4.3\"x4.3\"",
+        "series": "Marble",
+        "colour": "Graphite",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT, R11 NON-SLIP (MATT)",
+        "codeText": "132926 (W14)",
+        "code": "132926",
+        "packingRef": "W14",
+        "productId": "26543",
+        "filter": [
+          "1456"
+        ],
+        "role": "tile",
+        "photo": "images/products/132926_MARBLE-GRAPHITE.jpg",
+        "carousel": [
+          "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0007_MARBLE_GRAFITO_CMYK.jpg"
+        ],
+        "packing": {
+          "model": "MARBLE",
+          "size": "11x11 cm",
+          "piecesPerBox": "34",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,411 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "51,243 m2",
+          "printed": "MARBLE            11x11 cm         34         7,77 kg     0,411 m2          125         51,243 m2"
+        }
+      },
+      {
+        "group": "Marble Pixel",
+        "subtitle": "15×15 cm / 6”×6” grid-cut format with 3.5×3.5 cm / 1.5”×1.5” mosaic tile",
+        "series": "Marble Pixel",
+        "colour": "Green",
+        "size": "15x15 cm / 6\"x6\"",
+        "finish": "MATT, R11 NON-SLIP (MATT)",
+        "codeText": "142012 (W18)",
+        "code": "142012",
+        "packingRef": "W18",
+        "productId": "31452",
+        "filter": [
+          "1455"
+        ],
+        "role": "product",
+        "photo": "images/products/142012_MARBLE_GREEN.jpg",
+        "carousel": [
+          "images/products/SIMULACION_AGUA_MARBLE_PIXEL_GREEN.jpg"
+        ],
+        "packing": {
+          "model": "MARBLE PIXEL",
+          "size": "15x15 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,55 kg",
+          "m2PerBox": "0,563 m2",
+          "boxesPerPallet": "100",
+          "m2PerPallet": "56,300 m2",
+          "printed": "MARBLE PIXEL      15x15 cm         25        10,55 kg     0,563 m2          100         56,300 m2"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-64b7-7721-9db0-54fb15695199) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Marble»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

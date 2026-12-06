@@ -1,0 +1,1578 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+  },
+  "collection": {
+    "name": "Crafted",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The beauty of hand crafted clay, the charm of timeless bricks and our passion on display.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "images/colours/WhiteGloss-2.jpg",
+        "printed": "card colour «White» in the groups «BRICK», «HANDMADE 15», «HANDMADE 30»; the filter's swatch «WhiteGloss-2.jpg» (group «HANDMADE 30»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "name": "Grey",
+        "code": null,
+        "swatch": "images/colours/Grey-6.jpg",
+        "printed": "card colour «Grey» in the groups «HANDMADE 30»; the filter's swatch «Grey-6.jpg» (group «HANDMADE 30»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "name": "Cream",
+        "code": null,
+        "swatch": "images/colours/Cream-1.jpg",
+        "printed": "card colour «Cream» in the groups «HANDMADE 30»; the filter's swatch «Cream-1.jpg» (group «HANDMADE 30»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "name": "Snow",
+        "code": null,
+        "swatch": "images/colours/Snow-1.jpg",
+        "printed": "card colour «Snow» in the groups «HANDMADE 25», «SPECIAL PIECES»; the filter's swatch «Snow-1.jpg» (group «HANDMADE 25»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "name": "Nude",
+        "code": null,
+        "swatch": "images/colours/Nude-1.jpg",
+        "printed": "card colour «Nude» in the groups «HANDMADE 25», «SPECIAL PIECES»; the filter's swatch «Nude-1.jpg» (group «HANDMADE 25»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "name": "Sage",
+        "code": null,
+        "swatch": "images/colours/Sage-1.jpg",
+        "printed": "card colour «Sage» in the groups «HANDMADE 25», «SPECIAL PIECES»; the filter's swatch «Sage-1.jpg» (group «HANDMADE 25»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": "Brick",
+        "size": "5x25 cm / 2\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White"
+        ],
+        "codes": {
+          "White": "104748"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "group": "BRICK",
+        "body": "White Body",
+        "printed": [
+          "Brick / White | 5x25 cm / 2\"x10\" | MATT | 104748 (W10) | group «BRICK» (White Body)"
+        ],
+        "packing": {
+          "model": "Brick",
+          "size": "5x25",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "HANDMADE 15",
+        "size": "7.5x15 cm / 3\"x6\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White"
+        ],
+        "codes": {
+          "White": "99288"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "group": "HANDMADE 15",
+        "body": "White Body",
+        "printed": [
+          "Handmade / White | 7.5x15 cm / 3\"x6\" | GLOSS | 99288 (W07) | group «HANDMADE 15» (White Body)"
+        ],
+        "packing": {
+          "model": "Handmade",
+          "size": "7,5x15",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "HANDMADE 30",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White",
+          "Grey",
+          "Cream"
+        ],
+        "codes": {
+          "White": "99296",
+          "Grey": "99300",
+          "Cream": "99302"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "group": "HANDMADE 30",
+        "body": "White Body",
+        "printed": [
+          "Handmade / White | 7.5x30 cm / 3\"x12\" | GLOSS | 99296 (W07) | group «HANDMADE 30» (White Body)",
+          "Handmade / Grey | 7.5x30 cm / 3\"x12\" | GLOSS | 99300 (W07) | group «HANDMADE 30» (White Body)",
+          "Handmade / Cream | 7.5x30 cm / 3\"x12\" | GLOSS | 99302 (W07) | group «HANDMADE 30» (White Body)"
+        ],
+        "packing": {
+          "model": "Handmade",
+          "size": "7,5x30",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "HANDMADE 25",
+        "size": "5x25 cm / 2\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Snow",
+          "Nude",
+          "Sage"
+        ],
+        "codes": {
+          "Snow": "104738",
+          "Nude": "104739",
+          "Sage": "104741"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "group": "HANDMADE 25",
+        "body": "White Body",
+        "printed": [
+          "Handmade / Snow | 5x25 cm / 2\"x10\" | GLOSS | 104738 (W10) | group «HANDMADE 25» (White Body)",
+          "Handmade / Nude | 5x25 cm / 2\"x10\" | GLOSS | 104739 (W10) | group «HANDMADE 25» (White Body)",
+          "Handmade / Sage | 5x25 cm / 2\"x10\" | GLOSS | 104741 (W10) | group «HANDMADE 25» (White Body)"
+        ],
+        "packing": {
+          "model": "Handmade",
+          "size": "5x25",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Rounded Edge Corner Nude",
+        "family": "Rounded Edge Corner",
+        "kind": "trim",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "104793",
+        "image": "images/products/104793.jpg",
+        "packingRef": "WS5",
+        "group": "SPECIAL PIECES",
+        "label": "Nude",
+        "printedWeb": "Rounded Edge Corner / Nude | 1,1x1,1 cm / 0.43\"x0.43\" | GLOSS | 104793 (WS5) | group «SPECIAL PIECES» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "packing": {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "matched": "model only: the sheet prints the size «1,1x1,1x1,1», the card «1,1x1,1 cm / 0.43\"x0.43\"»"
+        }
+      },
+      {
+        "name": "Rounded Edge Corner Snow",
+        "family": "Rounded Edge Corner",
+        "kind": "trim",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "104792",
+        "image": "images/products/104792.jpg",
+        "packingRef": "WS5",
+        "group": "SPECIAL PIECES",
+        "label": "Snow",
+        "printedWeb": "Rounded Edge Corner / Snow | 1,1x1,1 cm / 0.43\"x0.43\" | GLOSS | 104792 (WS5) | group «SPECIAL PIECES» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "packing": {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "matched": "model only: the sheet prints the size «1,1x1,1x1,1», the card «1,1x1,1 cm / 0.43\"x0.43\"»"
+        }
+      },
+      {
+        "name": "Rounded Edge Corner Sage",
+        "family": "Rounded Edge Corner",
+        "kind": "trim",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "104795",
+        "image": "images/products/104795.jpg",
+        "packingRef": "WS5",
+        "group": "SPECIAL PIECES",
+        "label": "Sage",
+        "printedWeb": "Rounded Edge Corner / Sage | 1,1x1,1 cm / 0.43\"x0.43\" | GLOSS | 104795 (WS5) | group «SPECIAL PIECES» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "packing": {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "matched": "model only: the sheet prints the size «1,1x1,1x1,1», the card «1,1x1,1 cm / 0.43\"x0.43\"»"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/WhiteGloss-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/WhiteGloss-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "HANDMADE 30",
+        "colour": "White"
+      },
+      {
+        "file": "images/colours/Grey-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Grey-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "HANDMADE 30",
+        "colour": "Grey"
+      },
+      {
+        "file": "images/colours/Cream-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Cream-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "HANDMADE 30",
+        "colour": "Cream"
+      },
+      {
+        "file": "images/colours/Snow-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Snow-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "HANDMADE 25",
+        "colour": "Snow"
+      },
+      {
+        "file": "images/colours/Nude-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Nude-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "HANDMADE 25",
+        "colour": "Nude"
+      },
+      {
+        "file": "images/colours/Sage-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Sage-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "HANDMADE 25",
+        "colour": "Sage"
+      },
+      {
+        "file": "images/products/104748.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/104748.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 180,
+        "code": "104748",
+        "group": "BRICK",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/99288.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/99288.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 451,
+        "height": 900,
+        "code": "99288",
+        "group": "HANDMADE 15",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/99296-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/99296-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "99296",
+        "group": "HANDMADE 30",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/99300-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/99300-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "99300",
+        "group": "HANDMADE 30",
+        "colour": "Grey",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/99302-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/99302-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "99302",
+        "group": "HANDMADE 30",
+        "colour": "Cream",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104738-92x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/104738-92x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 92,
+        "height": 450,
+        "code": "104738",
+        "group": "HANDMADE 25",
+        "colour": "Snow",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104739-92x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/104739-92x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 92,
+        "height": 450,
+        "code": "104739",
+        "group": "HANDMADE 25",
+        "colour": "Nude",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104741-92x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/104741-92x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 92,
+        "height": 450,
+        "code": "104741",
+        "group": "HANDMADE 25",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/page/RoundedEdge_15.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_15.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "SPECIAL PIECES",
+        "colour": "All handmade 3\"x6\" colours",
+        "note": "on the page as fetched in Chrome, not in the Firecrawl copy"
+      },
+      {
+        "file": "images/products/RoundedEdge_25.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_25.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "SPECIAL PIECES",
+        "colour": "All handmade 2″x10″ colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/RoundedEdge_30.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_30.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "SPECIAL PIECES",
+        "colour": "All handmade 3\"x12\" colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104793.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/104793.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "104793",
+        "group": "SPECIAL PIECES",
+        "colour": "Nude",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104792.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/104792.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "104792",
+        "group": "SPECIAL PIECES",
+        "colour": "Snow",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104795.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/104795.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "104795",
+        "group": "SPECIAL PIECES",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/12-46.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/12-46.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/13-50.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/13-50.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/14-43.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/14-43.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/15-51.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/15-51.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/16-35.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/16-35.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/17-43.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/17-43.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/18-39.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/18-39.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/19-39.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/19-39.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/20-41.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/20-41.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/21-33.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/21-33.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/22-30.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/22-30.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/01-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/01-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/03-10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/03-10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/04-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/04-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/05-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/05-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/06-10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/06-10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/07-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/07-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/08-10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/08-10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1128,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/10-55.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/10-55.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/11-52.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/11-52.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/CRAFTED_OK_v2-1-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CRAFTED_OK_v2-1-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/4-59.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/4-59.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+        "kind": "page",
+        "caption": null,
+        "width": 2000,
+        "height": 1125
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoCrafted.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 23,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "urban look, retro flavour",
+          "Emotional surfaces Emotional surfaces",
+          "Write the Untold story of your space... Escribe la historia jamas contada de tu propio",
+          "espacio..."
+        ],
+        "sha256": "da9f8754f872c15a55b6d2c2f288127b19e130e2a5de34da70bb861b1034c41f",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CRAFTED_Packing.pdf",
+        "title": "CRAFTED PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "CRAFTED PACKING",
+          "KG M2",
+          "Tamaño",
+          "Modelo Piezas/caja kg/caja m2/caja cajas/palet m2/palet"
+        ],
+        "sha256": "46beb73ab171ab4e45e771ed6e28a5cf53582e2bca6db9a7cbfdeced08b474b5",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "6 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "5x25 cm",
+          "inch": "2\"x10\"",
+          "shape": "rectangle"
+        },
+        {
+          "cm": "7.5x30 cm",
+          "inch": "3\"x12\"",
+          "shape": "rectangle"
+        },
+        {
+          "cm": "7.5x15 cm",
+          "inch": "3\"x6\"",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+    },
+    "tagline": "Urban look, retro flavour",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "CRAFTED PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Brick",
+          "size": "5x25",
+          "piecesPerBox": "48",
+          "kgPerBox": "9,79",
+          "m2PerBox": "0,573",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "55,008",
+          "printed": "Brick                      5x25              48          9,79             0,573               96          55,008"
+        },
+        {
+          "model": "Handmade",
+          "size": "5x25",
+          "piecesPerBox": "48",
+          "kgPerBox": "9,93",
+          "m2PerBox": "0,573",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "55,008",
+          "printed": "Handmade                   5x25              48          9,93             0,573               96          55,008"
+        },
+        {
+          "model": "Handmade",
+          "size": "7,5x15",
+          "piecesPerBox": "38",
+          "kgPerBox": "7,23",
+          "m2PerBox": "0,428",
+          "boxesPerPallet": "144",
+          "m2PerPallet": "61,632",
+          "printed": "Handmade                   7,5x15            38          7,23             0,428              144          61,632"
+        },
+        {
+          "model": "Handmade",
+          "size": "7,5x30",
+          "piecesPerBox": "19",
+          "kgPerBox": "6,98",
+          "m2PerBox": "0,428",
+          "boxesPerPallet": "144",
+          "m2PerPallet": "61,632",
+          "printed": "Handmade                   7,5x30            19          6,98             0,428              144          61,632"
+        },
+        {
+          "model": "Rounded Edge Handmade",
+          "size": "1,1x15",
+          "piecesPerBox": "32",
+          "kgPerBox": "0,59",
+          "m2PerBox": "4,784 m",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Handmade      1,1x15            32          0,59            4,784 m               -              -"
+        },
+        {
+          "model": "Rounded Edge Handmade",
+          "size": "1,1x25",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,35",
+          "m2PerBox": "2,500 m",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Handmade      1,1x25            10          0,35            2,500 m               -              -"
+        },
+        {
+          "model": "Rounded Edge Handmade",
+          "size": "1,1x30",
+          "piecesPerBox": "16",
+          "kgPerBox": "0,59",
+          "m2PerBox": "4,808 m",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Handmade      1,1x30            16          0,59            4,808 m               -              -"
+        },
+        {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "piecesPerBox": "-",
+          "kgPerBox": "-",
+          "m2PerBox": "-",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Corner     1,1x1,1x1,1           -            -                -                  -              -"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installations",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CRAFTED-INSTALLATION.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CRAFTED-PIECES-1.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "BRICK",
+        "subtitle": "White Body",
+        "series": "Brick",
+        "colour": "White",
+        "size": "5x25 cm / 2\"x10\"",
+        "finish": "MATT",
+        "codeText": "104748 (W10)",
+        "code": "104748",
+        "packingRef": "W10",
+        "productId": "3434",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/104748.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Brick",
+          "size": "5x25",
+          "piecesPerBox": "48",
+          "kgPerBox": "9,79",
+          "m2PerBox": "0,573",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "55,008",
+          "printed": "Brick                      5x25              48          9,79             0,573               96          55,008"
+        }
+      },
+      {
+        "group": "HANDMADE 15",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "White",
+        "size": "7.5x15 cm / 3\"x6\"",
+        "finish": "GLOSS",
+        "codeText": "99288 (W07)",
+        "code": "99288",
+        "packingRef": "W07",
+        "productId": "3440",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/99288.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "7,5x15",
+          "piecesPerBox": "38",
+          "kgPerBox": "7,23",
+          "m2PerBox": "0,428",
+          "boxesPerPallet": "144",
+          "m2PerPallet": "61,632",
+          "printed": "Handmade                   7,5x15            38          7,23             0,428              144          61,632"
+        }
+      },
+      {
+        "group": "HANDMADE 30",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "White",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "99296 (W07)",
+        "code": "99296",
+        "packingRef": "W07",
+        "productId": "3454",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/99296-113x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "7,5x30",
+          "piecesPerBox": "19",
+          "kgPerBox": "6,98",
+          "m2PerBox": "0,428",
+          "boxesPerPallet": "144",
+          "m2PerPallet": "61,632",
+          "printed": "Handmade                   7,5x30            19          6,98             0,428              144          61,632"
+        }
+      },
+      {
+        "group": "HANDMADE 30",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "Grey",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "99300 (W07)",
+        "code": "99300",
+        "packingRef": "W07",
+        "productId": "3456",
+        "filter": [
+          "154"
+        ],
+        "role": "tile",
+        "photo": "images/products/99300-113x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "7,5x30",
+          "piecesPerBox": "19",
+          "kgPerBox": "6,98",
+          "m2PerBox": "0,428",
+          "boxesPerPallet": "144",
+          "m2PerPallet": "61,632",
+          "printed": "Handmade                   7,5x30            19          6,98             0,428              144          61,632"
+        }
+      },
+      {
+        "group": "HANDMADE 30",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "Cream",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "99302 (W07)",
+        "code": "99302",
+        "packingRef": "W07",
+        "productId": "3462",
+        "filter": [
+          "325"
+        ],
+        "role": "tile",
+        "photo": "images/products/99302-113x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "7,5x30",
+          "piecesPerBox": "19",
+          "kgPerBox": "6,98",
+          "m2PerBox": "0,428",
+          "boxesPerPallet": "144",
+          "m2PerPallet": "61,632",
+          "printed": "Handmade                   7,5x30            19          6,98             0,428              144          61,632"
+        }
+      },
+      {
+        "group": "HANDMADE 25",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "Snow",
+        "size": "5x25 cm / 2\"x10\"",
+        "finish": "GLOSS",
+        "codeText": "104738 (W10)",
+        "code": "104738",
+        "packingRef": "W10",
+        "productId": "3468",
+        "filter": [
+          "327"
+        ],
+        "role": "tile",
+        "photo": "images/products/104738-92x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "5x25",
+          "piecesPerBox": "48",
+          "kgPerBox": "9,93",
+          "m2PerBox": "0,573",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "55,008",
+          "printed": "Handmade                   5x25              48          9,93             0,573               96          55,008"
+        }
+      },
+      {
+        "group": "HANDMADE 25",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "Nude",
+        "size": "5x25 cm / 2\"x10\"",
+        "finish": "GLOSS",
+        "codeText": "104739 (W10)",
+        "code": "104739",
+        "packingRef": "W10",
+        "productId": "3470",
+        "filter": [
+          "329"
+        ],
+        "role": "tile",
+        "photo": "images/products/104739-92x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "5x25",
+          "piecesPerBox": "48",
+          "kgPerBox": "9,93",
+          "m2PerBox": "0,573",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "55,008",
+          "printed": "Handmade                   5x25              48          9,93             0,573               96          55,008"
+        }
+      },
+      {
+        "group": "HANDMADE 25",
+        "subtitle": "White Body",
+        "series": "Handmade",
+        "colour": "Sage",
+        "size": "5x25 cm / 2\"x10\"",
+        "finish": "GLOSS",
+        "codeText": "104741 (W10)",
+        "code": "104741",
+        "packingRef": "W10",
+        "productId": "3474",
+        "filter": [
+          "27"
+        ],
+        "role": "tile",
+        "photo": "images/products/104741-92x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Handmade",
+          "size": "5x25",
+          "piecesPerBox": "48",
+          "kgPerBox": "9,93",
+          "m2PerBox": "0,573",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "55,008",
+          "printed": "Handmade                   5x25              48          9,93             0,573               96          55,008"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "",
+        "series": "Rounded Edge HM",
+        "colour": "All handmade 3\"x6\" colours",
+        "size": "1,1x15cm / 0.43\"x6\"",
+        "finish": "GLOSS",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "25682",
+        "filter": [
+          "1426"
+        ],
+        "role": "piece",
+        "photo": "images/page/RoundedEdge_15.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge Handmade",
+          "size": "1,1x15",
+          "piecesPerBox": "32",
+          "kgPerBox": "0,59",
+          "m2PerBox": "4,784 m",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Handmade      1,1x15            32          0,59            4,784 m               -              -"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "",
+        "series": "Rounded Edge HM",
+        "colour": "All handmade 2″x10″ colours",
+        "size": "1,1x25cm / 0.43\"x9.8\"",
+        "finish": "GLOSS",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "25876",
+        "filter": [
+          "1425"
+        ],
+        "role": "piece",
+        "photo": "images/products/RoundedEdge_25.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge Handmade",
+          "size": "1,1x25",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,35",
+          "m2PerBox": "2,500 m",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Handmade      1,1x25            10          0,35            2,500 m               -              -"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "",
+        "series": "Rounded Edge HM",
+        "colour": "All handmade 3\"x12\" colours",
+        "size": "1,1x30cm / 0.43\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "25880",
+        "filter": [
+          "1424"
+        ],
+        "role": "piece",
+        "photo": "images/products/RoundedEdge_30.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge Handmade",
+          "size": "1,1x30",
+          "piecesPerBox": "16",
+          "kgPerBox": "0,59",
+          "m2PerBox": "4,808 m",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Handmade      1,1x30            16          0,59            4,808 m               -              -"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "",
+        "series": "Rounded Edge Corner",
+        "colour": "Nude",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "finish": "GLOSS",
+        "codeText": "104793 (WS5)",
+        "code": "104793",
+        "packingRef": "WS5",
+        "productId": "14451",
+        "filter": [
+          "329"
+        ],
+        "role": "product",
+        "photo": "images/products/104793.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "piecesPerBox": "-",
+          "kgPerBox": "-",
+          "m2PerBox": "-",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Corner     1,1x1,1x1,1           -            -                -                  -              -"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "",
+        "series": "Rounded Edge Corner",
+        "colour": "Snow",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "finish": "GLOSS",
+        "codeText": "104792 (WS5)",
+        "code": "104792",
+        "packingRef": "WS5",
+        "productId": "14443",
+        "filter": [
+          "327"
+        ],
+        "role": "product",
+        "photo": "images/products/104792.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "piecesPerBox": "-",
+          "kgPerBox": "-",
+          "m2PerBox": "-",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Corner     1,1x1,1x1,1           -            -                -                  -              -"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "",
+        "series": "Rounded Edge Corner",
+        "colour": "Sage",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "finish": "GLOSS",
+        "codeText": "104795 (WS5)",
+        "code": "104795",
+        "packingRef": "WS5",
+        "productId": "14455",
+        "filter": [
+          "27"
+        ],
+        "role": "product",
+        "photo": "images/products/104795.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge Corner",
+          "size": "1,1x1,1x1,1",
+          "piecesPerBox": "-",
+          "kgPerBox": "-",
+          "m2PerBox": "-",
+          "boxesPerPallet": "-",
+          "m2PerPallet": "-",
+          "printed": "Rounded Edge Corner     1,1x1,1x1,1           -            -                -                  -              -"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Rounded Edge HM 1,1x15cm",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1,1x15cm / 0.43\"x6\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All handmade 3\"x6\" colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/page/RoundedEdge_15.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_15.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "SPECIAL PIECES",
+          "colour": "All handmade 3\"x6\" colours",
+          "note": "on the page as fetched in Chrome, not in the Firecrawl copy"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "SPECIAL PIECES",
+      "printedWeb": "Rounded Edge HM / All handmade 3\"x6\" colours | 1,1x15cm / 0.43\"x6\" | GLOSS | (WS3) | group «SPECIAL PIECES» (-)",
+      "packing": {
+        "model": "Rounded Edge Handmade",
+        "size": "1,1x15",
+        "matched": "size only (the one row of this size)"
+      }
+    },
+    {
+      "name": "Rounded Edge HM 1,1x25cm",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1,1x25cm / 0.43\"x9.8\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All handmade 2″x10″ colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/RoundedEdge_25.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_25.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "SPECIAL PIECES",
+          "colour": "All handmade 2″x10″ colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "SPECIAL PIECES",
+      "printedWeb": "Rounded Edge HM / All handmade 2″x10″ colours | 1,1x25cm / 0.43\"x9.8\" | GLOSS | (WS3) | group «SPECIAL PIECES» (-)",
+      "packing": {
+        "model": "Rounded Edge Handmade",
+        "size": "1,1x25",
+        "matched": "size only (the one row of this size)"
+      }
+    },
+    {
+      "name": "Rounded Edge HM 1,1x30cm",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1,1x30cm / 0.43\"x12\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All handmade 3\"x12\" colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/RoundedEdge_30.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_30.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/crafted/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "SPECIAL PIECES",
+          "colour": "All handmade 3\"x12\" colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "SPECIAL PIECES",
+      "printedWeb": "Rounded Edge HM / All handmade 3\"x12\" colours | 1,1x30cm / 0.43\"x12\" | GLOSS | (WS3) | group «SPECIAL PIECES» (-)",
+      "packing": {
+        "model": "Rounded Edge Handmade",
+        "size": "1,1x30",
+        "matched": "size only (the one row of this size)"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-1738-706c-865c-97b04cb851f7) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Brick», «Handmade»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

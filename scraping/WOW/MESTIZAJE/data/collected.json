@@ -1,0 +1,2610 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+  },
+  "collection": {
+    "name": "Mestizaje",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Mestizaje is our appreciation to the imperfect and the natural. Embracing ancestral “Zellige” art and the antique terracotta charms.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "images/colours/WhiteGloss-3.jpg",
+        "printed": "card colour «White» in the groups «Chateau», «Chateau Crayon», «Zellige»; the filter's swatch «WhiteGloss-3.jpg» (group «Zellige»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "name": "Graphite",
+        "code": null,
+        "swatch": "images/colours/Graphite-7.jpg",
+        "printed": "card colour «Graphite» in the groups «Chateau», «Chateau Crayon», «Zellige»; the filter's swatch «Graphite-7.jpg» (group «Zellige»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "name": "Aqua",
+        "code": null,
+        "swatch": "images/colours/Aqua-2.jpg",
+        "printed": "card colour «Aqua» in the groups «Zellige»; the filter's swatch «Aqua-2.jpg» (group «Zellige»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "name": "Turques",
+        "code": null,
+        "swatch": "images/colours/Turques-1.jpg",
+        "printed": "card colour «Turques» in the groups «Zellige»; the filter's swatch «Turques-1.jpg» (group «Zellige»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "name": "Cotto",
+        "code": null,
+        "swatch": "images/colours/Cotto.jpg",
+        "printed": "card colour «Cotto» in the groups «Chateau», «Chateau Crayon»; the filter's swatch «Cotto.jpg» (group «Chateau»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": "Zellige",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White"
+        ],
+        "codes": {
+          "White": "111338"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "group": "Zellige",
+        "body": "White Body",
+        "printed": [
+          "Zellige / White | 12.5x12.5 cm / 5\"x5\" | MATT | 111338 (W14) | group «Zellige» (White Body)"
+        ],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Zellige",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White",
+          "Graphite",
+          "Aqua",
+          "Turques"
+        ],
+        "codes": {
+          "White": "111339",
+          "Graphite": "111344",
+          "Aqua": "111346",
+          "Turques": "111345"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "group": "Zellige",
+        "body": "White Body",
+        "printed": [
+          "Zellige / White | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111339 (W14) | group «Zellige» (White Body)",
+          "Zellige / Graphite | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111344 (W14) | group «Zellige» (White Body)",
+          "Zellige / Aqua | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111346 (W14) | group «Zellige» (White Body)",
+          "Zellige / Turques | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111345 (W14) | group «Zellige» (White Body)"
+        ],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White"
+        ],
+        "codes": {
+          "White": "120455"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "group": "Chateau",
+        "body": "Porcelain Body",
+        "printed": [
+          "Chateau / White | 18.5x18.5 cm / 7\"x7\" | GLOSS | 120455 (W16) | group «Chateau» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Cotto",
+          "Graphite"
+        ],
+        "codes": {
+          "Cotto": "120440",
+          "Graphite": "120455"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "group": "Chateau",
+        "body": "Porcelain Body",
+        "printed": [
+          "Chateau / Cotto | 18.5x18.5 cm / 7\"x7\" | MATT | 120440 (W16) | group «Chateau» (Porcelain Body)",
+          "Chateau / Graphite | 18.5x18.5 cm / 7\"x7\" | MATT | 120455 (W16) | group «Chateau» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau Crayon",
+        "size": "4x22.6 cm / 1.5\"x9\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White"
+        ],
+        "codes": {
+          "White": "111376"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "group": "Chateau Crayon",
+        "body": "Porcelain Body",
+        "printed": [
+          "Chateau Crayon / White | 4x22.6 cm / 1.5\"x9\" | GLOSS | 111376 (W21) | group «Chateau Crayon» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Chateau Crayon",
+          "size": "4x22,6 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau Crayon",
+        "size": "4x22.6 cm / 1.5\"x9\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Cotto",
+          "Graphite"
+        ],
+        "codes": {
+          "Cotto": "111377",
+          "Graphite": "111378"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "group": "Chateau Crayon",
+        "body": "Porcelain Body",
+        "printed": [
+          "Chateau Crayon / Cotto | 4x22.6 cm / 1.5\"x9\" | MATT | 111377 (W21) | group «Chateau Crayon» (Porcelain Body)",
+          "Chateau Crayon / Graphite | 4x22.6 cm / 1.5\"x9\" | MATT | 111378 (W21) | group «Chateau Crayon» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Chateau Crayon",
+          "size": "4x22,6 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Zellige Decor White",
+        "family": "Zellige Decor",
+        "kind": "decor",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "111353",
+        "image": "images/products/111353-Animacion_0004_Fondo.jpg",
+        "packingRef": "W18",
+        "group": "Zellige",
+        "label": "White",
+        "printedWeb": "Zellige Decor / White | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111353 (W18) | group «Zellige» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Zellige Decor Graphite",
+        "family": "Zellige Decor",
+        "kind": "decor",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "111360",
+        "image": "images/products/111360-animacion_0004_Fondo.jpg",
+        "packingRef": "W18",
+        "group": "Zellige",
+        "label": "Graphite",
+        "printedWeb": "Zellige Decor / Graphite | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111360 (W18) | group «Zellige» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Zellige Decor Aqua",
+        "family": "Zellige Decor",
+        "kind": "decor",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "111363",
+        "image": "images/products/111363-animacion_0004_Fondo.jpg",
+        "packingRef": "W18",
+        "group": "Zellige",
+        "label": "Aqua",
+        "printedWeb": "Zellige Decor / Aqua | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111363 (W18) | group «Zellige» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Zellige Decor Turques",
+        "family": "Zellige Decor",
+        "kind": "decor",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "111361",
+        "image": "images/products/111361-animacion_0004_Fondo.jpg",
+        "packingRef": "W18",
+        "group": "Zellige",
+        "label": "Turques",
+        "printedWeb": "Zellige Decor / Turques | 12.5x12.5 cm / 5\"x5\" | GLOSS | 111361 (W18) | group «Zellige» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau Antique White",
+        "family": "Chateau Antique",
+        "kind": "variant",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "120437",
+        "image": "images/products/111385-animacion_0009_Fondo.jpg",
+        "packingRef": "W20",
+        "group": "Chateau",
+        "label": "White",
+        "printedWeb": "Chateau Antique / White | 18.5x18.5 cm / 7\"x7\" | GLOSS | 120437 (W20) | group «Chateau» (Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau Antique Cotto",
+        "family": "Chateau Antique",
+        "kind": "variant",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "120428",
+        "image": "images/products/111386-animacion_0009_Fondo.jpg",
+        "packingRef": "W20",
+        "group": "Chateau",
+        "label": "Cotto",
+        "printedWeb": "Chateau Antique / Cotto | 18.5x18.5 cm / 7\"x7\" | MATT | 120428 (W20) | group «Chateau» (Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Chateau Antique Graphite",
+        "family": "Chateau Antique",
+        "kind": "variant",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "120431",
+        "image": "images/products/111387-animacion_0000_Capa-9.jpg",
+        "packingRef": "W20",
+        "group": "Chateau",
+        "label": "Graphite",
+        "printedWeb": "Chateau Antique / Graphite | 18.5x18.5 cm / 7\"x7\" | MATT | 120431 (W20) | group «Chateau» (Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/WhiteGloss-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/WhiteGloss-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Zellige",
+        "colour": "White"
+      },
+      {
+        "file": "images/colours/Graphite-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Graphite-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Zellige",
+        "colour": "Graphite"
+      },
+      {
+        "file": "images/colours/Aqua-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Aqua-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Zellige",
+        "colour": "Aqua"
+      },
+      {
+        "file": "images/colours/Turques-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Turques-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Zellige",
+        "colour": "Turques"
+      },
+      {
+        "file": "images/colours/Cotto.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Cotto.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Chateau",
+        "colour": "Cotto"
+      },
+      {
+        "file": "images/products/111338.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111338.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111338",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111339.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111339.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111339",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111344.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111344.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111344",
+        "group": "Zellige",
+        "colour": "Graphite",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111346.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111346.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111346",
+        "group": "Zellige",
+        "colour": "Aqua",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111345.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111345.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111345",
+        "group": "Zellige",
+        "colour": "Turques",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111353-Animacion_0004_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111353-Animacion_0004_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111353",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111353-Animacion_0000_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111353-Animacion_0000_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111353",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111353-Animacion_0001_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111353-Animacion_0001_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111353",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111353-Animacion_0002_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111353-Animacion_0002_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111353",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111353-Animacion_0003_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111353-Animacion_0003_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111353",
+        "group": "Zellige",
+        "colour": "White",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/111360-animacion_0004_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111360-animacion_0004_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111360",
+        "group": "Zellige",
+        "colour": "Graphite",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111360-animacion_0000_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111360-animacion_0000_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111360",
+        "group": "Zellige",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111360-animacion_0001_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111360-animacion_0001_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111360",
+        "group": "Zellige",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111360-animacion_0002_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111360-animacion_0002_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111360",
+        "group": "Zellige",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111360-animacion_0003_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111360-animacion_0003_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111360",
+        "group": "Zellige",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/111363-animacion_0004_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111363-animacion_0004_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111363",
+        "group": "Zellige",
+        "colour": "Aqua",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111363-animacion_0000_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111363-animacion_0000_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111363",
+        "group": "Zellige",
+        "colour": "Aqua",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111363-animacion_0001_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111363-animacion_0001_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111363",
+        "group": "Zellige",
+        "colour": "Aqua",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111363-animacion_0002_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111363-animacion_0002_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111363",
+        "group": "Zellige",
+        "colour": "Aqua",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111363-animacion_0003_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111363-animacion_0003_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111363",
+        "group": "Zellige",
+        "colour": "Aqua",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/111361-animacion_0004_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111361-animacion_0004_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111361",
+        "group": "Zellige",
+        "colour": "Turques",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111361-animacion_0000_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111361-animacion_0000_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111361",
+        "group": "Zellige",
+        "colour": "Turques",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111361-animacion_0001_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111361-animacion_0001_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111361",
+        "group": "Zellige",
+        "colour": "Turques",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111361-animacion_0002_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111361-animacion_0002_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111361",
+        "group": "Zellige",
+        "colour": "Turques",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111361-animacion_0003_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111361-animacion_0003_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "111361",
+        "group": "Zellige",
+        "colour": "Turques",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/page/RoundedEdge_15.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_15.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "SPECIAL PIECES",
+        "colour": "All colours",
+        "note": "on the page as fetched in Chrome, not in the Firecrawl copy"
+      },
+      {
+        "file": "images/products/111379.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111379.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120455",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111380.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111380.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120440",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111381.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/111381.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120455",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111385-animacion_0009_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0009_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111385-animacion_0000_Capa-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0000_Capa-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111385-animacion_0001_Capa-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0001_Capa-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111385-animacion_0002_Capa-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0002_Capa-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111385-animacion_0003_Capa-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0003_Capa-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/111385-animacion_0004_Capa-5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0004_Capa-5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/111385-animacion_0005_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0005_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/111385-animacion_0006_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0006_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/111385-animacion_0007_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0007_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/111385-animacion_0008_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111385-animacion_0008_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120437",
+        "group": "Chateau",
+        "colour": "White",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/products/111386-animacion_0009_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0009_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111386-animacion_0000_Capa-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0000_Capa-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111386-animacion_0001_Capa-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0001_Capa-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111386-animacion_0002_Capa-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0002_Capa-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111386-animacion_0003_Capa-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0003_Capa-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/111386-animacion_0004_Capa-5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0004_Capa-5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/111386-animacion_0005_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0005_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/111386-animacion_0006_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0006_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/111386-animacion_0007_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0007_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/111386-animacion_0008_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111386-animacion_0008_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120428",
+        "group": "Chateau",
+        "colour": "Cotto",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/products/111387-animacion_0000_Capa-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0000_Capa-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111387-animacion_0001_Capa-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0001_Capa-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/111387-animacion_0002_Capa-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0002_Capa-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/111387-animacion_0003_Capa-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0003_Capa-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/111387-animacion_0004_Capa-5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0004_Capa-5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/111387-animacion_0005_Capa-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0005_Capa-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/111387-animacion_0006_Capa-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0006_Capa-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/111387-animacion_0007_Capa-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0007_Capa-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/111387-animacion_0008_Capa-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0008_Capa-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/111387-animacion_0009_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111387-animacion_0009_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "120431",
+        "group": "Chateau",
+        "colour": "Graphite",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/products/111376.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111376.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 157,
+        "code": "111376",
+        "group": "Chateau Crayon",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111377.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111377.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 159,
+        "code": "111377",
+        "group": "Chateau Crayon",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/111378.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/111378.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 157,
+        "code": "111378",
+        "group": "Chateau Crayon",
+        "colour": "Graphite",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/01-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/01-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/02-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/02-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/white-gloss-y-white-decor-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/white-gloss-y-white-decor-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1672,
+        "height": 941,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/03-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/03-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/04-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/04-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/05-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/05-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/06-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/06-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/09-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/09-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/10-45.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/10-45.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/12-35.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/12-35.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/13-40.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/13-40.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/14-34.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/14-34.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/15-41.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/15-41.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/16-29.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/16-29.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/17-32.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/17-32.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/18-31.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/18-31.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/white-gloss-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/white-gloss-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1672,
+        "height": 941,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/19-32.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/19-32.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/21-24.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/21-24.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/23-19.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/23-19.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/25-16.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/25-16.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/26-16.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/26-16.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/27-14.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/27-14.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/28-10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/28-10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/29-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/29-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1448,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/30-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/30-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/white-gloss_-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/white-gloss_-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1672,
+        "height": 941,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/MESTIZAJE-2026-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/MESTIZAJE-2026-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/colours/White-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/White-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "colour": "White",
+        "note": "filter swatch of a label that is no colour of the collection"
+      },
+      {
+        "file": "images/colours/ChateauGraphite.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/ChateauGraphite.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "colour": "Graphite",
+        "note": "filter swatch of a label that is no colour of the collection"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoMestizaje-1.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 27,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "MESTI Z AJE"
+        ],
+        "sha256": "4b280de46ad34bbf34aa2935206cd36a0125ecea2982654e49f87bc7350f4772",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MESTIZAJE_Packing.pdf",
+        "title": "MESTIZAJE PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "MESTIZAJE PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "83527fefbc828150b3beea8b203983b5410bbde19002aebc15f33a20e47c96af",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY",
+        "WHITE BODY"
+      ],
+      "colours": [
+        "7 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "18.5x18.5 cm",
+          "inch": "7\"x7\"",
+          "shape": "square"
+        },
+        {
+          "cm": "4x22.6 cm",
+          "inch": "1.5\"x9\"",
+          "shape": "crayon"
+        },
+        {
+          "cm": "12.5x12.5 cm",
+          "inch": "5\"x5\"",
+          "shape": "square"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+    },
+    "tagline": "Mix of cultures.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        },
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant."
+              ]
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant."
+              ]
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                ">0.42 Graphite Matt",
+                ">0.48 Cotto Matt"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "4 White Gloss",
+                "3 Cotto",
+                "2 Graphite"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "MESTIZAJE PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        },
+        {
+          "model": "Zellige Rounded Edge",
+          "size": "1,1x12,5 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "0,60 kg",
+          "m2PerBox": "4,96 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "992 m",
+          "printed": "Zellige Rounded Edge   1,1x12,5 cm        40        0,60 kg   4,96 m       200         992 m"
+        },
+        {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        },
+        {
+          "model": "Chateau Crayon",
+          "size": "4x22,6 cm",
+          "piecesPerBox": "46",
+          "kgPerBox": "8,18 kg",
+          "m2PerBox": "0,38 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "34,47 m2",
+          "printed": "Chateau Crayon          4x22,6 cm         46        8,18 kg   0,38 m2       90        34,47 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installations",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/MESTIZAJE-INSTALLATION-1.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/MESTIZAJE-PIECES-1.zip"
+      }
+    ],
+    "video": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/videoMestizaje.mp4",
+    "articles": [
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige",
+        "colour": "White",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "MATT",
+        "codeText": "111338 (W14)",
+        "code": "111338",
+        "packingRef": "W14",
+        "productId": "4262",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/111338.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige",
+        "colour": "White",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111339 (W14)",
+        "code": "111339",
+        "packingRef": "W14",
+        "productId": "4264",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/111339.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige",
+        "colour": "Graphite",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111344 (W14)",
+        "code": "111344",
+        "packingRef": "W14",
+        "productId": "4268",
+        "filter": [
+          "234"
+        ],
+        "role": "tile",
+        "photo": "images/products/111344.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige",
+        "colour": "Aqua",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111346 (W14)",
+        "code": "111346",
+        "packingRef": "W14",
+        "productId": "4270",
+        "filter": [
+          "228"
+        ],
+        "role": "tile",
+        "photo": "images/products/111346.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige",
+        "colour": "Turques",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111345 (W14)",
+        "code": "111345",
+        "packingRef": "W14",
+        "productId": "4272",
+        "filter": [
+          "399"
+        ],
+        "role": "tile",
+        "photo": "images/products/111345.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige Decor",
+        "colour": "White",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111353 (W18)",
+        "code": "111353",
+        "packingRef": "W18",
+        "productId": "4274",
+        "filter": [
+          "190"
+        ],
+        "role": "product",
+        "photo": "images/products/111353-Animacion_0004_Fondo.jpg",
+        "carousel": [
+          "images/products/111353-Animacion_0000_Capa-4.jpg",
+          "images/products/111353-Animacion_0001_Capa-3.jpg",
+          "images/products/111353-Animacion_0002_Capa-2.jpg",
+          "images/products/111353-Animacion_0003_Capa-1.jpg"
+        ],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige Decor",
+        "colour": "Graphite",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111360 (W18)",
+        "code": "111360",
+        "packingRef": "W18",
+        "productId": "4278",
+        "filter": [
+          "234"
+        ],
+        "role": "product",
+        "photo": "images/products/111360-animacion_0004_Fondo.jpg",
+        "carousel": [
+          "images/products/111360-animacion_0000_Capa-4.jpg",
+          "images/products/111360-animacion_0001_Capa-3.jpg",
+          "images/products/111360-animacion_0002_Capa-2.jpg",
+          "images/products/111360-animacion_0003_Capa-1.jpg"
+        ],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige Decor",
+        "colour": "Aqua",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111363 (W18)",
+        "code": "111363",
+        "packingRef": "W18",
+        "productId": "4280",
+        "filter": [
+          "228"
+        ],
+        "role": "product",
+        "photo": "images/products/111363-animacion_0004_Fondo.jpg",
+        "carousel": [
+          "images/products/111363-animacion_0000_Capa-4.jpg",
+          "images/products/111363-animacion_0001_Capa-3.jpg",
+          "images/products/111363-animacion_0002_Capa-2.jpg",
+          "images/products/111363-animacion_0003_Capa-1.jpg"
+        ],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "Zellige",
+        "subtitle": "White Body",
+        "series": "Zellige Decor",
+        "colour": "Turques",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "GLOSS",
+        "codeText": "111361 (W18)",
+        "code": "111361",
+        "packingRef": "W18",
+        "productId": "4282",
+        "filter": [
+          "399"
+        ],
+        "role": "product",
+        "photo": "images/products/111361-animacion_0004_Fondo.jpg",
+        "carousel": [
+          "images/products/111361-animacion_0000_Capa-4.jpg",
+          "images/products/111361-animacion_0001_Capa-3.jpg",
+          "images/products/111361-animacion_0002_Capa-2.jpg",
+          "images/products/111361-animacion_0003_Capa-1.jpg"
+        ],
+        "packing": {
+          "model": "Zellige / Zellige Decor",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "27",
+          "kgPerBox": "7,89 kg",
+          "m2PerBox": "0,42 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "42,84 m2",
+          "printed": "12,5x12,5 cm       27        7,89 kg   0,42 m2      102        42,84 m2 / Zellige Decor"
+        }
+      },
+      {
+        "group": "SPECIAL PIECES",
+        "subtitle": "White Body",
+        "series": "Rounded Edge",
+        "colour": "All colours",
+        "size": "1,1x12,5cm / 0.43\"x5\"",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "25884",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": "images/page/RoundedEdge_15.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Zellige Rounded Edge",
+          "size": "1,1x12,5 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "0,60 kg",
+          "m2PerBox": "4,96 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "992 m",
+          "printed": "Zellige Rounded Edge   1,1x12,5 cm        40        0,60 kg   4,96 m       200         992 m"
+        }
+      },
+      {
+        "group": "Chateau",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau",
+        "colour": "White",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "finish": "GLOSS",
+        "codeText": "120455 (W16)",
+        "code": "120455",
+        "packingRef": "W16",
+        "productId": "4286",
+        "filter": [
+          "1272"
+        ],
+        "role": "tile",
+        "photo": "images/products/111379.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        }
+      },
+      {
+        "group": "Chateau",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau",
+        "colour": "Cotto",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "finish": "MATT",
+        "codeText": "120440 (W16)",
+        "code": "120440",
+        "packingRef": "W16",
+        "productId": "4284",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/111380.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        }
+      },
+      {
+        "group": "Chateau",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau",
+        "colour": "Graphite",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "finish": "MATT",
+        "codeText": "120455 (W16)",
+        "code": "120455",
+        "packingRef": "W16",
+        "productId": "33086",
+        "filter": [
+          "1273"
+        ],
+        "role": "tile",
+        "photo": "images/products/111381.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        }
+      },
+      {
+        "group": "Chateau",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau Antique",
+        "colour": "White",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "finish": "GLOSS",
+        "codeText": "120437 (W20)",
+        "code": "120437",
+        "packingRef": "W20",
+        "productId": "4298",
+        "filter": [
+          "1272"
+        ],
+        "role": "product",
+        "photo": "images/products/111385-animacion_0009_Fondo.jpg",
+        "carousel": [
+          "images/products/111385-animacion_0000_Capa-9.jpg",
+          "images/products/111385-animacion_0001_Capa-8.jpg",
+          "images/products/111385-animacion_0002_Capa-7.jpg",
+          "images/products/111385-animacion_0003_Capa-6.jpg",
+          "images/products/111385-animacion_0004_Capa-5.jpg",
+          "images/products/111385-animacion_0005_Capa-4.jpg",
+          "images/products/111385-animacion_0006_Capa-3.jpg",
+          "images/products/111385-animacion_0007_Capa-2.jpg",
+          "images/products/111385-animacion_0008_Capa-1.jpg"
+        ],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        }
+      },
+      {
+        "group": "Chateau",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau Antique",
+        "colour": "Cotto",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "finish": "MATT",
+        "codeText": "120428 (W20)",
+        "code": "120428",
+        "packingRef": "W20",
+        "productId": "4296",
+        "filter": [
+          "178"
+        ],
+        "role": "product",
+        "photo": "images/products/111386-animacion_0009_Fondo.jpg",
+        "carousel": [
+          "images/products/111386-animacion_0000_Capa-9.jpg",
+          "images/products/111386-animacion_0001_Capa-8.jpg",
+          "images/products/111386-animacion_0002_Capa-7.jpg",
+          "images/products/111386-animacion_0003_Capa-6.jpg",
+          "images/products/111386-animacion_0004_Capa-5.jpg",
+          "images/products/111386-animacion_0005_Capa-4.jpg",
+          "images/products/111386-animacion_0006_Capa-3.jpg",
+          "images/products/111386-animacion_0007_Capa-2.jpg",
+          "images/products/111386-animacion_0008_Capa-1.jpg"
+        ],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        }
+      },
+      {
+        "group": "Chateau",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau Antique",
+        "colour": "Graphite",
+        "size": "18.5x18.5 cm / 7\"x7\"",
+        "finish": "MATT",
+        "codeText": "120431 (W20)",
+        "code": "120431",
+        "packingRef": "W20",
+        "productId": "4300",
+        "filter": [
+          "1273"
+        ],
+        "role": "product",
+        "photo": "images/products/111387-animacion_0000_Capa-9.jpg",
+        "carousel": [
+          "images/products/111387-animacion_0001_Capa-8.jpg",
+          "images/products/111387-animacion_0002_Capa-7.jpg",
+          "images/products/111387-animacion_0003_Capa-6.jpg",
+          "images/products/111387-animacion_0004_Capa-5.jpg",
+          "images/products/111387-animacion_0005_Capa-4.jpg",
+          "images/products/111387-animacion_0006_Capa-3.jpg",
+          "images/products/111387-animacion_0007_Capa-2.jpg",
+          "images/products/111387-animacion_0008_Capa-1.jpg",
+          "images/products/111387-animacion_0009_Fondo.jpg"
+        ],
+        "packing": {
+          "model": "Chateau / Chateau Antique",
+          "size": "18,5x18,5 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "8,92 kg",
+          "m2PerBox": "0,41 m2",
+          "boxesPerPallet": "108",
+          "m2PerPallet": "44,28 m2",
+          "printed": "18,5x18,5 cm       12        8,92 kg   0,41 m2      108        44,28 m2 / Chateau Antique"
+        }
+      },
+      {
+        "group": "Chateau Crayon",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau Crayon",
+        "colour": "White",
+        "size": "4x22.6 cm / 1.5\"x9\"",
+        "finish": "GLOSS",
+        "codeText": "111376 (W21)",
+        "code": "111376",
+        "packingRef": "W21",
+        "productId": "4304",
+        "filter": [
+          "1272"
+        ],
+        "role": "tile",
+        "photo": "images/products/111376.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Chateau Crayon",
+          "size": "4x22,6 cm",
+          "piecesPerBox": "46",
+          "kgPerBox": "8,18 kg",
+          "m2PerBox": "0,38 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "34,47 m2",
+          "printed": "Chateau Crayon          4x22,6 cm         46        8,18 kg   0,38 m2       90        34,47 m2"
+        }
+      },
+      {
+        "group": "Chateau Crayon",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau Crayon",
+        "colour": "Cotto",
+        "size": "4x22.6 cm / 1.5\"x9\"",
+        "finish": "MATT",
+        "codeText": "111377 (W21)",
+        "code": "111377",
+        "packingRef": "W21",
+        "productId": "4302",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/111377.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Chateau Crayon",
+          "size": "4x22,6 cm",
+          "piecesPerBox": "46",
+          "kgPerBox": "8,18 kg",
+          "m2PerBox": "0,38 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "34,47 m2",
+          "printed": "Chateau Crayon          4x22,6 cm         46        8,18 kg   0,38 m2       90        34,47 m2"
+        }
+      },
+      {
+        "group": "Chateau Crayon",
+        "subtitle": "Porcelain Body",
+        "series": "Chateau Crayon",
+        "colour": "Graphite",
+        "size": "4x22.6 cm / 1.5\"x9\"",
+        "finish": "MATT",
+        "codeText": "111378 (W21)",
+        "code": "111378",
+        "packingRef": "W21",
+        "productId": "4306",
+        "filter": [
+          "1273"
+        ],
+        "role": "tile",
+        "photo": "images/products/111378.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Chateau Crayon",
+          "size": "4x22,6 cm",
+          "piecesPerBox": "46",
+          "kgPerBox": "8,18 kg",
+          "m2PerBox": "0,38 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "34,47 m2",
+          "printed": "Chateau Crayon          4x22,6 cm         46        8,18 kg   0,38 m2       90        34,47 m2"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Rounded Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1,1x12,5cm / 0.43\"x5\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/page/RoundedEdge_15.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/10/RoundedEdge_15.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "SPECIAL PIECES",
+          "colour": "All colours",
+          "note": "on the page as fetched in Chrome, not in the Firecrawl copy"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "SPECIAL PIECES",
+      "printedWeb": "Rounded Edge / All colours | 1,1x12,5cm / 0.43\"x5\" | GLOSS, MATT | (WS3) | group «SPECIAL PIECES» (White Body)",
+      "packing": {
+        "model": "Zellige Rounded Edge",
+        "size": "1,1x12,5 cm",
+        "matched": "size only (the one row of this size)"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-647a-73bc-bd6d-75c7e11a4bde) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Zellige», «Chateau», «Chateau Crayon»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

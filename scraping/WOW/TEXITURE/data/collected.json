@@ -1,0 +1,1176 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+  },
+  "collection": {
+    "name": "Texiture",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Elegant simplicity.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "lang": "en",
+        "text": "Texiture ties into a larger vision between patterns and fashion, storytelling apt for endless revisions depending on who it represents.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "lang": "en",
+        "text": "It is an interesting conversation between design, texture, colour and metallic hues.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "lang": "en",
+        "text": "A route into design from a ceramic perspective.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Dove",
+        "code": null,
+        "swatch": "images/colours/dove.jpg",
+        "printed": "card colour «Dove» in the groups «Texiture», «Texiture Pattern Mix»; the filter's swatch «dove.jpg» (group «Texiture Pattern Mix»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "name": "Sage",
+        "code": null,
+        "swatch": "images/colours/sage.jpg",
+        "printed": "card colour «Sage» in the groups «Texiture», «Texiture Pattern Mix»; the filter's swatch «sage.jpg» (group «Texiture Pattern Mix»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "name": "Pearl",
+        "code": null,
+        "swatch": "images/colours/pearl.jpg",
+        "printed": "card colour «Pearl» in the groups «Texiture», «Texiture Pattern Mix»; the filter's swatch «pearl.jpg» (group «Texiture Pattern Mix»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Dove",
+          "Sage"
+        ],
+        "codes": {
+          "Dove": "127109",
+          "Sage": "127121"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "group": "Texiture",
+        "body": "White Body",
+        "printed": [
+          "Texiture / Dove | 6,2x25 cm / 2.5\"x10\" | MATT | 127109 (W07) | group «Texiture» (White Body)",
+          "Texiture / Sage | 6,2x25 cm / 2.5\"x10\" | MATT | 127121 (W07) | group «Texiture» (White Body)"
+        ],
+        "packing": {
+          "model": "Texiture",
+          "size": "6,2x25 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": null,
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Pearl"
+        ],
+        "codes": {
+          "Pearl": "127119"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "group": "Texiture",
+        "body": "White Body",
+        "printed": [
+          "Texiture / Pearl | 6,2x25 cm / 2.5\"x10\" | GLOSS | 127119 (W10) | group «Texiture» (White Body)"
+        ],
+        "packing": {
+          "model": "Texiture",
+          "size": "6,2x25 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Texiture Pattern Mix Dove",
+        "family": "Texiture Pattern Mix",
+        "kind": "variant",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "127126",
+        "image": "images/products/32.jpg",
+        "packingRef": "W12",
+        "group": "Texiture Pattern Mix",
+        "label": "Dove",
+        "printedWeb": "Texiture Pattern Mix / Dove | 6,2x25 cm / 2.5\"x10\" | MATT | 127126 (W12) | group «Texiture Pattern Mix» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "packing": {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Texiture Pattern Mix Sage",
+        "family": "Texiture Pattern Mix",
+        "kind": "variant",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "127137",
+        "image": "images/products/6.jpg",
+        "packingRef": "W12",
+        "group": "Texiture Pattern Mix",
+        "label": "Sage",
+        "printedWeb": "Texiture Pattern Mix / Sage | 6,2x25 cm / 2.5\"x10\" | MATT | 127137 (W12) | group «Texiture Pattern Mix» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "packing": {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Texiture Pattern Mix Pearl",
+        "family": "Texiture Pattern Mix",
+        "kind": "variant",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "127135",
+        "image": "images/products/a2.jpg",
+        "packingRef": "W21",
+        "group": "Texiture Pattern Mix",
+        "label": "Pearl",
+        "printedWeb": "Texiture Pattern Mix / Pearl | 6,2x25 cm / 2.5\"x10\" | GLOSS | 127135 (W21) | group «Texiture Pattern Mix» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "packing": {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/dove.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/dove.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove"
+      },
+      {
+        "file": "images/colours/sage.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/sage.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage"
+      },
+      {
+        "file": "images/colours/pearl.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/pearl.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl"
+      },
+      {
+        "file": "images/products/32.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/32.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127126",
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/26.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/26.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127126",
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/20-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/20-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127126",
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/14-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/14-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127126",
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127126",
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127126",
+        "group": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127137",
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/DECOR_4-sage.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/DECOR_4-sage.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127137",
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/DECOR_3-sage.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/DECOR_3-sage.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127137",
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/DECOR_2-sage.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/DECOR_2-sage.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127137",
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/DECOR_1-sage.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/DECOR_1-sage.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127137",
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/54-112x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/54-112x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 112,
+        "height": 450,
+        "code": "127137",
+        "group": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/a2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/a2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127135",
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/a1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/a1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127135",
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/a6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/a6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127135",
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/a4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/a4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127135",
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/a5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/a5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127135",
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/a3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/a3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 907,
+        "code": "127135",
+        "group": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/127109-e1651140621217-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/127109-e1651140621217-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "127109",
+        "group": "Texiture",
+        "colour": "Dove",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/127121-e1651140582259.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/127121-e1651140582259.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 228,
+        "height": 900,
+        "code": "127121",
+        "group": "Texiture",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/127119-e1651140529466.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/127119-e1651140529466.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 228,
+        "height": 900,
+        "code": "127119",
+        "group": "Texiture",
+        "colour": "Pearl",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/TexitureEdge-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/TexitureEdge-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "Special Pieces",
+        "colour": "All Colous (No metallics)",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/20-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/20-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/2-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/2-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/3-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/3-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/4-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/4-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/5-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/5-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/7-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/7-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/9-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/9-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/12-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/12-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/14-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/14-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/15-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/15-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/16-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/16-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/18-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/18-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/19-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/19-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/TEXITURE_PANELES-WEB-2-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/TEXITURE_PANELES-WEB-2-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/FOTO_CMYK-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/FOTO_CMYK-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+        "kind": "page",
+        "caption": null,
+        "width": 1500,
+        "height": 1000
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/CATALOGO-TEXITURE-1.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 15,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "T E XIT UR E",
+          "Elegant simplicity.",
+          "Texiture ties into a larger vision between patterns and fashion, storytelling apt for",
+          "endless revisions depending on who it represents. It is an interesting conversation"
+        ],
+        "sha256": "2ca8ffbdc7beada88db02b40f265acd93388deb877519fddb6702f1799dc8232",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TEXITURE_Packing.pdf",
+        "title": "TEXITURE PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "TEXITURE PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "16e0d68e795deaea99ac9d874e72342de31a6452ed6ea82e52be14b5b761b4c3",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "3 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "6,2x25 cm",
+          "inch": "2.5\"x10\"",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+    },
+    "tagline": "Elegant simplicity",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "TEXITURE PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Texiture",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture                6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        },
+        {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture Pattern Mix    6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        },
+        {
+          "model": "Edge",
+          "size": "0,8x25 cm",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,390 kg",
+          "m2PerBox": "2,495 m",
+          "boxesPerPallet": "230",
+          "m2PerPallet": "573,85 m",
+          "printed": "Edge                    0,8x25 cm        10        0,390 kg     2,495 m          230          573,85 m"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installations",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/TEXITURE-INSTALLATION-2.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/TEXITURE-PIECES-1.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Texiture Pattern Mix",
+        "subtitle": "White Body",
+        "series": "Texiture Pattern Mix",
+        "colour": "Dove",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "finish": "MATT",
+        "codeText": "127126 (W12)",
+        "code": "127126",
+        "packingRef": "W12",
+        "productId": "7759",
+        "filter": [
+          "437"
+        ],
+        "role": "product",
+        "photo": "images/products/32.jpg",
+        "carousel": [
+          "images/products/26.jpg",
+          "images/products/20-1.jpg",
+          "images/products/14-1.jpg",
+          "images/products/8.jpg",
+          "images/products/2.jpg"
+        ],
+        "packing": {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture Pattern Mix    6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        }
+      },
+      {
+        "group": "Texiture Pattern Mix",
+        "subtitle": "White Body",
+        "series": "Texiture Pattern Mix",
+        "colour": "Sage",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "finish": "MATT",
+        "codeText": "127137 (W12)",
+        "code": "127137",
+        "packingRef": "W12",
+        "productId": "7786",
+        "filter": [
+          "27"
+        ],
+        "role": "product",
+        "photo": "images/products/6.jpg",
+        "carousel": [
+          "images/products/DECOR_4-sage.jpg",
+          "images/products/DECOR_3-sage.jpg",
+          "images/products/DECOR_2-sage.jpg",
+          "images/products/DECOR_1-sage.jpg",
+          "images/products/54-112x450.jpg"
+        ],
+        "packing": {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture Pattern Mix    6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        }
+      },
+      {
+        "group": "Texiture Pattern Mix",
+        "subtitle": "White Body",
+        "series": "Texiture Pattern Mix",
+        "colour": "Pearl",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "finish": "GLOSS",
+        "codeText": "127135 (W21)",
+        "code": "127135",
+        "packingRef": "W21",
+        "productId": "7852",
+        "filter": [
+          "337"
+        ],
+        "role": "product",
+        "photo": "images/products/a2.jpg",
+        "carousel": [
+          "images/products/a1.jpg",
+          "images/products/a6.jpg",
+          "images/products/a4.jpg",
+          "images/products/a5.jpg",
+          "images/products/a3.jpg"
+        ],
+        "packing": {
+          "model": "Texiture Pattern Mix",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture Pattern Mix    6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        }
+      },
+      {
+        "group": "Texiture",
+        "subtitle": "White Body",
+        "series": "Texiture",
+        "colour": "Dove",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "finish": "MATT",
+        "codeText": "127109 (W07)",
+        "code": "127109",
+        "packingRef": "W07",
+        "productId": "7730",
+        "filter": [
+          "437"
+        ],
+        "role": "tile",
+        "photo": "images/products/127109-e1651140621217-113x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Texiture",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture                6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        }
+      },
+      {
+        "group": "Texiture",
+        "subtitle": "White Body",
+        "series": "Texiture",
+        "colour": "Sage",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "finish": "MATT",
+        "codeText": "127121 (W07)",
+        "code": "127121",
+        "packingRef": "W07",
+        "productId": "7754",
+        "filter": [
+          "27"
+        ],
+        "role": "tile",
+        "photo": "images/products/127121-e1651140582259.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Texiture",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture                6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        }
+      },
+      {
+        "group": "Texiture",
+        "subtitle": "White Body",
+        "series": "Texiture",
+        "colour": "Pearl",
+        "size": "6,2x25 cm / 2.5\"x10\"",
+        "finish": "GLOSS",
+        "codeText": "127119 (W10)",
+        "code": "127119",
+        "packingRef": "W10",
+        "productId": "7758",
+        "filter": [
+          "337"
+        ],
+        "role": "tile",
+        "photo": "images/products/127119-e1651140529466.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Texiture",
+          "size": "6,2x25 cm",
+          "piecesPerBox": "29",
+          "kgPerBox": "7,07 kg",
+          "m2PerBox": "0,453 m2",
+          "boxesPerPallet": "120",
+          "m2PerPallet": "54,360 m2",
+          "printed": "Texiture                6,2x25 cm        29         7,07 kg     0,453 m2         120         54,360 m2"
+        }
+      },
+      {
+        "group": "Special Pieces",
+        "subtitle": "White Body",
+        "series": "Texiture Edge",
+        "colour": "All Colous (No metallics)",
+        "size": "0,8x25cm / 0.31\"X9.8\"",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "8135",
+        "filter": [
+          "1372"
+        ],
+        "role": "piece",
+        "photo": "images/products/TexitureEdge-1.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Edge",
+          "size": "0,8x25 cm",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,390 kg",
+          "m2PerBox": "2,495 m",
+          "boxesPerPallet": "230",
+          "m2PerPallet": "573,85 m",
+          "printed": "Edge                    0,8x25 cm        10        0,390 kg     2,495 m          230          573,85 m"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Texiture Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+      "type": "Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "0,8x25cm / 0.31\"X9.8\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All Colous (No metallics)",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/TexitureEdge-1.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/TexitureEdge-1.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/texiture/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "Special Pieces",
+          "colour": "All Colous (No metallics)",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Special Pieces",
+      "printedWeb": "Texiture Edge / All Colous (No metallics) | 0,8x25cm / 0.31\"X9.8\" | GLOSS, MATT | (WS3) | group «Special Pieces» (White Body)",
+      "packing": {
+        "model": "Edge",
+        "size": "0,8x25 cm",
+        "matched": "size, and the model the family's name ends with"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-fb19-73ac-9b26-708eaaddf7a3) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Texiture»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

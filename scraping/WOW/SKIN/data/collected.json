@@ -1,0 +1,1388 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+  },
+  "collection": {
+    "name": "Skin",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Inspired by the textures of the skin and aiming to achieve those natural microreliefs, this collection is born with innovative manufacturing techniques. We offer two different finishes, gloss and matt, which work both individually and combined, allowing for the creation of patterns of light and shadow.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "lang": "en",
+        "text": "The design blends with the skin.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "images/colours/0004_blanco_mate_cmyk-copia.jpg",
+        "printed": "card colour «White» in the groups «Skin»; the filter's swatch «0004_blanco_mate_cmyk-copia.jpg» (group «Skin»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "name": "Sabbia",
+        "code": null,
+        "swatch": "images/colours/0002_CREMA-MATE_cmyk.jpg",
+        "printed": "card colour «Sabbia» in the groups «Skin»; the filter's swatch «0002_CREMA-MATE_cmyk.jpg» (group «Skin»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "name": "Biscuit",
+        "code": null,
+        "swatch": "images/colours/0003_COTTO-MATE_cmyk.jpg",
+        "printed": "card colour «Biscuit» in the groups «Skin»; the filter's swatch «0003_COTTO-MATE_cmyk.jpg» (group «Skin»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "name": "Moss",
+        "code": null,
+        "swatch": "images/colours/0006_verde_mate_cmyk.jpg",
+        "printed": "card colour «Moss» in the groups «Skin»; the filter's swatch «0006_verde_mate_cmyk.jpg» (group «Skin»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "name": "Marea Blue",
+        "code": null,
+        "swatch": "images/colours/0005_azul_mate_cmyk-copia.jpg",
+        "printed": "card colour «Marea Blue» in the groups «Skin»; the filter's swatch «0005_azul_mate_cmyk-copia.jpg» (group «Skin»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "4x12,5 / 1.6”x5”",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White",
+          "Sabbia",
+          "Biscuit",
+          "Moss",
+          "Marea Blue"
+        ],
+        "codes": {
+          "White": "135290",
+          "Sabbia": "135295",
+          "Biscuit": "135296",
+          "Moss": "135292",
+          "Marea Blue": "135291"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "group": "Skin",
+        "body": "WHITE BODY",
+        "printed": [
+          "Skin / White | 4x12,5 / 1.6”x5” | MATT | 135290 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Sabbia | 4x12,5 / 1.6”x5” | MATT | 135295 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Biscuit | 4x12,5 / 1.6”x5” | MATT | 135296 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Moss | 4x12,5 / 1.6”x5” | MATT | 135292 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Marea Blue | 4x12,5 / 1.6”x5” | MATT | 135291 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": null,
+        "size": "4x12,5 / 1.6”x5”",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White",
+          "Sabbia",
+          "Biscuit",
+          "Moss",
+          "Marea Blue"
+        ],
+        "codes": {
+          "White": "135297",
+          "Sabbia": "135304",
+          "Biscuit": "135303",
+          "Moss": "135299",
+          "Marea Blue": "135298"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "group": "Skin",
+        "body": "WHITE BODY",
+        "printed": [
+          "Skin / White | 4x12,5 / 1.6”x5” | GLOSS | 135297 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Sabbia | 4x12,5 / 1.6”x5” | GLOSS | 135304 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Biscuit | 4x12,5 / 1.6”x5” | GLOSS | 135303 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Moss | 4x12,5 / 1.6”x5” | GLOSS | 135299 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)",
+          "Skin / Marea Blue | 4x12,5 / 1.6”x5” | GLOSS | 135298 (W23) | group «Skin» (4x12,5 cm / 1.6”x5”)"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/0004_blanco_mate_cmyk-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0004_blanco_mate_cmyk-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Skin",
+        "colour": "White"
+      },
+      {
+        "file": "images/colours/0002_CREMA-MATE_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0002_CREMA-MATE_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Skin",
+        "colour": "Sabbia"
+      },
+      {
+        "file": "images/colours/0003_COTTO-MATE_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0003_COTTO-MATE_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Skin",
+        "colour": "Biscuit"
+      },
+      {
+        "file": "images/colours/0006_verde_mate_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0006_verde_mate_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Skin",
+        "colour": "Moss"
+      },
+      {
+        "file": "images/colours/0005_azul_mate_cmyk-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0005_azul_mate_cmyk-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Skin",
+        "colour": "Marea Blue"
+      },
+      {
+        "file": "images/products/135290_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135290_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135290",
+        "group": "Skin",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135290_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135290_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135290",
+        "group": "Skin",
+        "colour": "White",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135290.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135290.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135290",
+        "group": "Skin",
+        "colour": "White",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135297_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135297_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135297",
+        "group": "Skin",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135297_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135297_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135297",
+        "group": "Skin",
+        "colour": "White",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135297.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135297.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135297",
+        "group": "Skin",
+        "colour": "White",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135295_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135295_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135295",
+        "group": "Skin",
+        "colour": "Sabbia",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135295_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135295_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135295",
+        "group": "Skin",
+        "colour": "Sabbia",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135295.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135295.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135295",
+        "group": "Skin",
+        "colour": "Sabbia",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135304_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135304_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135304",
+        "group": "Skin",
+        "colour": "Sabbia",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135304.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135304.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135304",
+        "group": "Skin",
+        "colour": "Sabbia",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135296_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135296_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135296",
+        "group": "Skin",
+        "colour": "Biscuit",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135296_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135296_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135296",
+        "group": "Skin",
+        "colour": "Biscuit",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135296.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135296.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135296",
+        "group": "Skin",
+        "colour": "Biscuit",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135303_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135303_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135303",
+        "group": "Skin",
+        "colour": "Biscuit",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135303_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135303_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135303",
+        "group": "Skin",
+        "colour": "Biscuit",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135303.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135303.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135303",
+        "group": "Skin",
+        "colour": "Biscuit",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135299_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135299_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135299",
+        "group": "Skin",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135299_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135299_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135299",
+        "group": "Skin",
+        "colour": "Moss",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135299.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135299.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135299",
+        "group": "Skin",
+        "colour": "Moss",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135292_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135292_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135292",
+        "group": "Skin",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135292_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135292_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135292",
+        "group": "Skin",
+        "colour": "Moss",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135292.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135292.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135292",
+        "group": "Skin",
+        "colour": "Moss",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135291_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135291_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135291",
+        "group": "Skin",
+        "colour": "Marea Blue",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135291_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135291_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135291",
+        "group": "Skin",
+        "colour": "Marea Blue",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135291.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135291.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135291",
+        "group": "Skin",
+        "colour": "Marea Blue",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/135298_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135298_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135298",
+        "group": "Skin",
+        "colour": "Marea Blue",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/135298_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135298_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135298",
+        "group": "Skin",
+        "colour": "Marea Blue",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/135298.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/135298.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 199,
+        "height": 627,
+        "code": "135298",
+        "group": "Skin",
+        "colour": "Marea Blue",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/edgeAntique.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/edgeAntique.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "Skin Edge",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/0012_Amb2_Moss-Gloss-Matt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0012_Amb2_Moss-Gloss-Matt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_IMG_5341.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0002_IMG_5341.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0005_IMG_5224-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0005_IMG_5224-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0010_AMB04_White-Matt-Gloss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0010_AMB04_White-Matt-Gloss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_IMG_5342.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0001_IMG_5342.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0007_amb07_Moss-Matt-Gloss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0007_amb07_Moss-Matt-Gloss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0006_Amb08_Marea-Blue-Gloss-Matt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0006_Amb08_Marea-Blue-Gloss-Matt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0008_IMG_5400.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0008_IMG_5400.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0004_Amb10_White-Matt-Gloss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0004_Amb10_White-Matt-Gloss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_AMB11_Sabbia-Matt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0003_AMB11_Sabbia-Matt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_amb12_Sabia-Gloss-Biscuit-Matt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0002_amb12_Sabia-Gloss-Biscuit-Matt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_Amb13_Biscuit-Gloss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0001_Amb13_Biscuit-Gloss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_Amb14_Biscuit-Matt-Marea-Blue-Glos-Matt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0000_Amb14_Biscuit-Matt-Marea-Blue-Glos-Matt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0014_Amb15_Biscuit-Matt-Gloss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0014_Amb15_Biscuit-Matt-Gloss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/SKIN-2026-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/SKIN-2026-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/0000_f_SKIN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0000_f_SKIN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+        "kind": "page",
+        "caption": null,
+        "width": 865,
+        "height": 431
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/SKIN-CAT_web.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 14,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "SKIN",
+          "Inspired by the textures of the skin and aiming to achieve those natural",
+          "microreliefs, this collection is born with innovative manufacturing techniques.",
+          "We offer two different finishes, gloss and matt, which work both individually and"
+        ],
+        "sha256": "dbca4199eb5bcc355574905661a6fbbfe063c0e78f0c2686e8ec5c2dda062349",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SKIN_Packing.pdf",
+        "title": "SKIN PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "SKIN PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "f7ffb6f9d3898bf8e15aa4c71d32aaf136b7a13b0f71b8c61eecdee6369cddb5",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "5 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "4x12,5",
+          "inch": "1.6”x5”",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+    },
+    "tagline": "The design blends with the skin.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "SKIN PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        },
+        {
+          "model": "Skin Edge",
+          "size": "0,8x12,5",
+          "piecesPerBox": "20",
+          "kgPerBox": "0,40 kg",
+          "m2PerBox": "2,48 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "496 m",
+          "printed": "Skin Edge         0,8x12,5        20        0,40 kg      2,48 m          200            496 m"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/INSTALLATION_SKIN-1.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/PIECES_SKIN-1.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "White",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "MATT",
+        "codeText": "135290 (W23)",
+        "code": "135290",
+        "packingRef": "W23",
+        "productId": "28156",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/135290_3.jpg",
+        "carousel": [
+          "images/products/135290_2.jpg",
+          "images/products/135290.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "White",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "GLOSS",
+        "codeText": "135297 (W23)",
+        "code": "135297",
+        "packingRef": "W23",
+        "productId": "28157",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/135297_3.jpg",
+        "carousel": [
+          "images/products/135297_2.jpg",
+          "images/products/135297.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Sabbia",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "MATT",
+        "codeText": "135295 (W23)",
+        "code": "135295",
+        "packingRef": "W23",
+        "productId": "28158",
+        "filter": [
+          "1520"
+        ],
+        "role": "tile",
+        "photo": "images/products/135295_3.jpg",
+        "carousel": [
+          "images/products/135295_2.jpg",
+          "images/products/135295.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Sabbia",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "GLOSS",
+        "codeText": "135304 (W23)",
+        "code": "135304",
+        "packingRef": "W23",
+        "productId": "28159",
+        "filter": [
+          "1520"
+        ],
+        "role": "tile",
+        "photo": "images/products/135304_2.jpg",
+        "carousel": [
+          "images/products/135304.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Biscuit",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "MATT",
+        "codeText": "135296 (W23)",
+        "code": "135296",
+        "packingRef": "W23",
+        "productId": "28161",
+        "filter": [
+          "186"
+        ],
+        "role": "tile",
+        "photo": "images/products/135296_3.jpg",
+        "carousel": [
+          "images/products/135296_2.jpg",
+          "images/products/135296.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Biscuit",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "GLOSS",
+        "codeText": "135303 (W23)",
+        "code": "135303",
+        "packingRef": "W23",
+        "productId": "28160",
+        "filter": [
+          "186"
+        ],
+        "role": "tile",
+        "photo": "images/products/135303_3.jpg",
+        "carousel": [
+          "images/products/135303_2.jpg",
+          "images/products/135303.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Moss",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "GLOSS",
+        "codeText": "135299 (W23)",
+        "code": "135299",
+        "packingRef": "W23",
+        "productId": "28166",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/135299_3.jpg",
+        "carousel": [
+          "images/products/135299_2.jpg",
+          "images/products/135299.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Moss",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "MATT",
+        "codeText": "135292 (W23)",
+        "code": "135292",
+        "packingRef": "W23",
+        "productId": "28167",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/135292_3.jpg",
+        "carousel": [
+          "images/products/135292_2.jpg",
+          "images/products/135292.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Marea Blue",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "MATT",
+        "codeText": "135291 (W23)",
+        "code": "135291",
+        "packingRef": "W23",
+        "productId": "28164",
+        "filter": [
+          "1522"
+        ],
+        "role": "tile",
+        "photo": "images/products/135291_3.jpg",
+        "carousel": [
+          "images/products/135291_2.jpg",
+          "images/products/135291.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin",
+        "subtitle": "4x12,5 cm / 1.6”x5”",
+        "series": "Skin",
+        "colour": "Marea Blue",
+        "size": "4x12,5 / 1.6”x5”",
+        "finish": "GLOSS",
+        "codeText": "135298 (W23)",
+        "code": "135298",
+        "packingRef": "W23",
+        "productId": "28165",
+        "filter": [
+          "1522"
+        ],
+        "role": "tile",
+        "photo": "images/products/135298_3.jpg",
+        "carousel": [
+          "images/products/135298_2.jpg",
+          "images/products/135298.jpg"
+        ],
+        "packing": {
+          "model": "Skin",
+          "size": "4x12,5",
+          "piecesPerBox": "114",
+          "kgPerBox": "7,92 kg",
+          "m2PerBox": "0,57 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "58,14 m2",
+          "printed": "Skin              4x12,5         114        7,92 kg      0,57 m2         102           58,14 m2"
+        }
+      },
+      {
+        "group": "Skin Edge",
+        "subtitle": "0,8x12,5 cm / 0.31”x5”",
+        "series": "Skin",
+        "colour": null,
+        "size": "0,8x12,5 / 0.31”x5”",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "28170",
+        "filter": [],
+        "role": "piece",
+        "photo": "images/products/edgeAntique.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Skin Edge",
+          "size": "0,8x12,5",
+          "piecesPerBox": "20",
+          "kgPerBox": "0,40 kg",
+          "m2PerBox": "2,48 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "496 m",
+          "printed": "Skin Edge         0,8x12,5        20        0,40 kg      2,48 m          200            496 m"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Skin Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+      "type": "Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "0,8x12,5 / 0.31”x5”",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/skin/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/edgeAntique.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/edgeAntique.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/skin/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/skin/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "Skin Edge",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Skin Edge",
+      "printedWeb": "Skin / None | 0,8x12,5 / 0.31”x5” | GLOSS, MATT | (WS3) | group «Skin Edge» (0,8x12,5 cm / 0.31”x5”)",
+      "packing": {
+        "model": "Skin Edge",
+        "size": "0,8x12,5",
+        "matched": "model and size"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-b698-753c-b602-d64614465a25) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Skin»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

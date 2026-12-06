@@ -1,0 +1,820 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+  },
+  "collection": {
+    "name": "Gradient",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+    "designer": null,
+    "intro": [],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White Gloss",
+        "code": null,
+        "swatch": "images/colours/White.jpg",
+        "printed": "card colour «White Gloss» in the groups «Crayon», «Gradient»; the filter's swatch «White.jpg» (group «Gradient»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      },
+      {
+        "name": "White Matt",
+        "code": null,
+        "swatch": "images/colours/White.jpg",
+        "printed": "card colour «White Matt» in the groups «Gradient»; the filter's swatch «White.jpg» (group «Gradient»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      },
+      {
+        "name": "Greige",
+        "code": null,
+        "swatch": "images/colours/Greige.jpg",
+        "printed": "card colour «Greige» in the groups «Crayon», «Gradient»; the filter's swatch «Greige.jpg» (group «Gradient»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      },
+      {
+        "name": "Indigo",
+        "code": null,
+        "swatch": "images/colours/Indigo.jpg",
+        "printed": "card colour «Indigo» in the groups «Crayon», «Gradient»; the filter's swatch «Indigo.jpg» (group «Gradient»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      },
+      {
+        "name": "White",
+        "code": null,
+        "swatch": null,
+        "printed": "card colour «White» in the groups «Crayon»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      },
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "7,5x30cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White Gloss",
+          "Greige",
+          "Indigo"
+        ],
+        "codes": {
+          "White Gloss": "109155",
+          "Greige": "109160",
+          "Indigo": "109324"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "group": "Gradient",
+        "body": "WHITE BODY",
+        "printed": [
+          "Gradient / White Gloss | 7,5x30cm / 3\"x12\" | GLOSS | 109155 (W07) | group «Gradient» (7,5x30cm / 3\"x12\")",
+          "Gradient / Greige | 7,5x30cm / 3\"x12\" | GLOSS | 109160 (W07) | group «Gradient» (7,5x30cm / 3\"x12\")",
+          "Gradient / Indigo | 7,5x30cm / 3\"x12\" | GLOSS | 109324 (W07) | group «Gradient» (7,5x30cm / 3\"x12\")"
+        ],
+        "packing": null
+      },
+      {
+        "name": null,
+        "size": "7,5x30cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White Matt"
+        ],
+        "codes": {
+          "White Matt": "109159"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "group": "Gradient",
+        "body": "WHITE BODY",
+        "printed": [
+          "Gradient / White Matt | 7,5x30cm / 3\"x12\" | MATT | 109159 (W07) | group «Gradient» (7,5x30cm / 3\"x12\")"
+        ],
+        "packing": null
+      },
+      {
+        "name": "Gradient Crayon",
+        "size": "4.3x24.3 cm / 1.7\"x9.5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White Gloss",
+          "Greige",
+          "Indigo"
+        ],
+        "codes": {
+          "White Gloss": "109248",
+          "Greige": "109249",
+          "Indigo": "109249"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "group": "Crayon",
+        "body": "WHITE BODY",
+        "printed": [
+          "Gradient Crayon / White Gloss | 4.3x24.3 cm / 1.7\"x9.5\" | GLOSS | 109248 (W21) | group «Crayon» (4,3x24,5cm / 1.7\"x9.5\")",
+          "Gradient Crayon / Greige | 4.3x24.3 cm / 1.7\"x9.5\" | GLOSS | 109249 (W21) | group «Crayon» (4,3x24,5cm / 1.7\"x9.5\")",
+          "Gradient Crayon / Indigo | 4.3x24.3 cm / 1.7\"x9.5\" | GLOSS | 109249 (W21) | group «Crayon» (4,3x24,5cm / 1.7\"x9.5\")"
+        ],
+        "packing": null
+      },
+      {
+        "name": "Gradient Crayon",
+        "size": "4.3x24.3 cm / 1.7\"x9.5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White"
+        ],
+        "codes": {
+          "White": "109245"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "group": "Crayon",
+        "body": "WHITE BODY",
+        "printed": [
+          "Gradient Crayon / White | 4.3x24.3 cm / 1.7\"x9.5\" | MATT | 109245 (W21) | group «Crayon» (4,3x24,5cm / 1.7\"x9.5\")"
+        ],
+        "packing": null
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/colours/White.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/White.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Gradient",
+        "colour": "White Gloss"
+      },
+      {
+        "file": "images/colours/Greige.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Greige.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Gradient",
+        "colour": "Greige"
+      },
+      {
+        "file": "images/colours/Indigo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Indigo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Gradient",
+        "colour": "Indigo"
+      },
+      {
+        "file": "images/products/109155-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109155-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109155",
+        "group": "Gradient",
+        "colour": "White Gloss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109159-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109159-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109159",
+        "group": "Gradient",
+        "colour": "White Matt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109160-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109160-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109160",
+        "group": "Gradient",
+        "colour": "Greige",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109324-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109324-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109324",
+        "group": "Gradient",
+        "colour": "Indigo",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109248-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109248-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109248",
+        "group": "Crayon",
+        "colour": "White Gloss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109245-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109245-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109245",
+        "group": "Crayon",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109249-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109249-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109249",
+        "group": "Crayon",
+        "colour": "Greige",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/109325-113x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/109325-113x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 113,
+        "height": 450,
+        "code": "109249",
+        "group": "Crayon",
+        "colour": "Indigo",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/GraceRounded.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GraceRounded.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "Rounded Edge",
+        "colour": "All colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/104795.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/104795.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "Rounded Edge Corner",
+        "colour": "All colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/4-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/4-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/5-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/5-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/11-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/11-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/13-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/13-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/12-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/12-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/14-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/14-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/17-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/17-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1548,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/25-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/25-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/GRADIENT_PANELES_WEB-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRADIENT_PANELES_WEB-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRADIENT_2025-web.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 14,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "GRADIENT"
+        ],
+        "sha256": "0caae2f830823794991fdc14aba147330dae6a43e3c3c78baa11db9b2f82b0fe",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "4 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "4.3x24.3 cm",
+          "inch": "1.7\"x9.5\"",
+          "shape": "crayon"
+        },
+        {
+          "cm": "7,5x30cm",
+          "inch": "3\"x12\"",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+    },
+    "tagline": "",
+    "uses": {
+      "headers": [],
+      "tables": []
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRADIENT-INSTALLATIONS.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRADIENT-PIECES.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Gradient",
+        "subtitle": "7,5x30cm / 3\"x12\"",
+        "series": "Gradient",
+        "colour": "White Gloss",
+        "size": "7,5x30cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "109155 (W07)",
+        "code": "109155",
+        "packingRef": "W07",
+        "productId": "33221",
+        "filter": [
+          "381"
+        ],
+        "role": "tile",
+        "photo": "images/products/109155-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Gradient",
+        "subtitle": "7,5x30cm / 3\"x12\"",
+        "series": "Gradient",
+        "colour": "White Matt",
+        "size": "7,5x30cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "109159 (W07)",
+        "code": "109159",
+        "packingRef": "W07",
+        "productId": "33225",
+        "filter": [
+          "319"
+        ],
+        "role": "tile",
+        "photo": "images/products/109159-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Gradient",
+        "subtitle": "7,5x30cm / 3\"x12\"",
+        "series": "Gradient",
+        "colour": "Greige",
+        "size": "7,5x30cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "109160 (W07)",
+        "code": "109160",
+        "packingRef": "W07",
+        "productId": "33228",
+        "filter": [
+          "138"
+        ],
+        "role": "tile",
+        "photo": "images/products/109160-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Gradient",
+        "subtitle": "7,5x30cm / 3\"x12\"",
+        "series": "Gradient",
+        "colour": "Indigo",
+        "size": "7,5x30cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "109324 (W07)",
+        "code": "109324",
+        "packingRef": "W07",
+        "productId": "33231",
+        "filter": [
+          "242"
+        ],
+        "role": "tile",
+        "photo": "images/products/109324-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Crayon",
+        "subtitle": "4,3x24,5cm / 1.7\"x9.5\"",
+        "series": "Gradient Crayon",
+        "colour": "White Gloss",
+        "size": "4.3x24.3 cm / 1.7\"x9.5\"",
+        "finish": "GLOSS",
+        "codeText": "109248 (W21)",
+        "code": "109248",
+        "packingRef": "W21",
+        "productId": "33235",
+        "filter": [
+          "381"
+        ],
+        "role": "tile",
+        "photo": "images/products/109248-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Crayon",
+        "subtitle": "4,3x24,5cm / 1.7\"x9.5\"",
+        "series": "Gradient Crayon",
+        "colour": "White",
+        "size": "4.3x24.3 cm / 1.7\"x9.5\"",
+        "finish": "MATT",
+        "codeText": "109245 (W21)",
+        "code": "109245",
+        "packingRef": "W21",
+        "productId": "33237",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/109245-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Crayon",
+        "subtitle": "4,3x24,5cm / 1.7\"x9.5\"",
+        "series": "Gradient Crayon",
+        "colour": "Greige",
+        "size": "4.3x24.3 cm / 1.7\"x9.5\"",
+        "finish": "GLOSS",
+        "codeText": "109249 (W21)",
+        "code": "109249",
+        "packingRef": "W21",
+        "productId": "33240",
+        "filter": [
+          "138"
+        ],
+        "role": "tile",
+        "photo": "images/products/109249-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Crayon",
+        "subtitle": "4,3x24,5cm / 1.7\"x9.5\"",
+        "series": "Gradient Crayon",
+        "colour": "Indigo",
+        "size": "4.3x24.3 cm / 1.7\"x9.5\"",
+        "finish": "GLOSS",
+        "codeText": "109249 (W21)",
+        "code": "109249",
+        "packingRef": "W21",
+        "productId": "33243",
+        "filter": [
+          "242"
+        ],
+        "role": "tile",
+        "photo": "images/products/109325-113x450.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Rounded Edge",
+        "subtitle": "1,1x30 cm / 0.43”x12”",
+        "series": "Rounded Edge",
+        "colour": "All colours",
+        "size": "1,1x30cm / 0.43\"x12\"",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "33261",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": "images/products/GraceRounded.jpg",
+        "carousel": [],
+        "packing": null
+      },
+      {
+        "group": "Rounded Edge Corner",
+        "subtitle": "1,1x1,1 cm / 0.43”x0.43”",
+        "series": "Rounded Edge Corner",
+        "colour": "All colours",
+        "size": "1,1x1,1 cm / 0.43\"x0.43\"",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS5)",
+        "code": null,
+        "packingRef": "WS5",
+        "productId": "33262",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": "images/products/104795.jpg",
+        "carousel": [],
+        "packing": null
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Rounded Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1,1x30cm / 0.43\"x12\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/GraceRounded.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GraceRounded.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "Rounded Edge",
+          "colour": "All colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Rounded Edge",
+      "printedWeb": "Rounded Edge / All colours | 1,1x30cm / 0.43\"x12\" | GLOSS, MATT | (WS3) | group «Rounded Edge» (1,1x30 cm / 0.43”x12”)",
+      "packing": null
+    },
+    {
+      "name": "Rounded Edge Corner",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+      "type": "Rounded Edge Corner",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1,1x1,1 cm / 0.43\"x0.43\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/104795.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/104795.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/gradient/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "Rounded Edge Corner",
+          "colour": "All colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS5",
+      "group": "Rounded Edge Corner",
+      "printedWeb": "Rounded Edge Corner / All colours | 1,1x1,1 cm / 0.43\"x0.43\" | GLOSS, MATT | (WS5) | group «Rounded Edge Corner» (1,1x1,1 cm / 0.43”x0.43”)",
+      "packing": null
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15b6-75ef-a79b-1bc1e04247ab) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Gradient», «Gradient Crayon»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

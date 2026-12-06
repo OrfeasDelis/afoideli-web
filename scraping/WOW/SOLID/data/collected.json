@@ -1,0 +1,1837 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+  },
+  "collection": {
+    "name": "Solid",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Important: SOLID collection presents slight tone variations due to its nature (sealed through body). Therefore we do not recommend the installation of a single colour unless a contrast grout is used.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "lang": "en",
+        "text": "A tool to allow freedom of design through an elegant range of colours in 5 modular sizes. Innovative and combinable in an infinite number of ways.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Chalk",
+        "code": null,
+        "swatch": "images/colours/Chalk.jpg",
+        "printed": "card colour «Chalk» in the groups «Solid L», «Solid M», «Solid S», «Solid XL», «Solid XS»; the filter's swatch «Chalk.jpg» (group «Solid XL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "name": "Sky",
+        "code": null,
+        "swatch": "images/colours/Sky.jpg",
+        "printed": "card colour «Sky» in the groups «Solid L», «Solid M», «Solid S», «Solid XL», «Solid XS»; the filter's swatch «Sky.jpg» (group «Solid XL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "name": "Cotto",
+        "code": null,
+        "swatch": "images/colours/Cotto-2.jpg",
+        "printed": "card colour «Cotto» in the groups «Solid L», «Solid M», «Solid S», «Solid XL», «Solid XS»; the filter's swatch «Cotto-2.jpg» (group «Solid XL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "name": "Moss",
+        "code": null,
+        "swatch": "images/colours/Moss.jpg",
+        "printed": "card colour «Moss» in the groups «Solid L», «Solid M», «Solid S», «Solid XL», «Solid XS»; the filter's swatch «Moss.jpg» (group «Solid XL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "name": "Basalt",
+        "code": null,
+        "swatch": "images/colours/Basalt.jpg",
+        "printed": "card colour «Basalt» in the groups «Solid L», «Solid M», «Solid S», «Solid XL», «Solid XS»; the filter's swatch «Basalt.jpg» (group «Solid XL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": "Solid XL",
+        "size": "25x25 cm / 10\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Chalk",
+          "Sky",
+          "Cotto",
+          "Moss",
+          "Basalt"
+        ],
+        "codes": {
+          "Chalk": "121897",
+          "Sky": "121900",
+          "Cotto": "121898",
+          "Moss": "121901",
+          "Basalt": "121902"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "group": "Solid XL",
+        "body": "Porcelain Body",
+        "printed": [
+          "Solid XL / Chalk | 25x25 cm / 10\"x10\" | MATT | 121897 (W37) | group «Solid XL» (Porcelain Body)",
+          "Solid XL / Sky | 25x25 cm / 10\"x10\" | MATT | 121900 (W37) | group «Solid XL» (Porcelain Body)",
+          "Solid XL / Cotto | 25x25 cm / 10\"x10\" | MATT | 121898 (W37) | group «Solid XL» (Porcelain Body)",
+          "Solid XL / Moss | 25x25 cm / 10\"x10\" | MATT | 121901 (W37) | group «Solid XL» (Porcelain Body)",
+          "Solid XL / Basalt | 25x25 cm / 10\"x10\" | MATT | 121902 (W37) | group «Solid XL» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Solid L",
+        "size": "12.5x25 cm / 5\"x10\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Chalk",
+          "Sky",
+          "Cotto",
+          "Moss",
+          "Basalt"
+        ],
+        "codes": {
+          "Chalk": "121903",
+          "Sky": "121906",
+          "Cotto": "121904",
+          "Moss": "121907",
+          "Basalt": "121908"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "group": "Solid L",
+        "body": "Porcelain Body",
+        "printed": [
+          "Solid L / Chalk | 12.5x25 cm / 5\"x10\" | MATT | 121903 (W38) | group «Solid L» (Porcelain Body)",
+          "Solid L / Sky | 12.5x25 cm / 5\"x10\" | MATT | 121906 (W38) | group «Solid L» (Porcelain Body)",
+          "Solid L / Cotto | 12.5x25 cm / 5\"x10\" | MATT | 121904 (W38) | group «Solid L» (Porcelain Body)",
+          "Solid L / Moss | 12.5x25 cm / 5\"x10\" | MATT | 121907 (W38) | group «Solid L» (Porcelain Body)",
+          "Solid L / Basalt | 12.5x25 cm / 5\"x10\" | MATT | 121908 (W38) | group «Solid L» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Solid M",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Chalk",
+          "Sky",
+          "Cotto",
+          "Moss",
+          "Basalt"
+        ],
+        "codes": {
+          "Chalk": "121913",
+          "Sky": "121918",
+          "Cotto": "121916",
+          "Moss": "121919",
+          "Basalt": "121920"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "group": "Solid M",
+        "body": "Porcelain Body",
+        "printed": [
+          "Solid M / Chalk | 12.5x12.5 cm / 5\"x5\" | MATT | 121913 (W41) | group «Solid M» (Porcelain Body)",
+          "Solid M / Sky | 12.5x12.5 cm / 5\"x5\" | MATT | 121918 (W41) | group «Solid M» (Porcelain Body)",
+          "Solid M / Cotto | 12.5x12.5 cm / 5\"x5\" | MATT | 121916 (W41) | group «Solid M» (Porcelain Body)",
+          "Solid M / Moss | 12.5x12.5 cm / 5\"x5\" | MATT | 121919 (W41) | group «Solid M» (Porcelain Body)",
+          "Solid M / Basalt | 12.5x12.5 cm / 5\"x5\" | MATT | 121920 (W41) | group «Solid M» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Solid S",
+        "size": "6.2x12.5 cm / 2.5\"x5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Chalk",
+          "Sky",
+          "Cotto",
+          "Moss",
+          "Basalt"
+        ],
+        "codes": {
+          "Chalk": "121921",
+          "Sky": "121924",
+          "Cotto": "121922",
+          "Moss": "121925",
+          "Basalt": "121926"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "group": "Solid S",
+        "body": "Porcelain Body",
+        "printed": [
+          "Solid S / Chalk | 6.2x12.5 cm / 2.5\"x5\" | MATT | 121921 (W43) | group «Solid S» (Porcelain Body)",
+          "Solid S / Sky | 6.2x12.5 cm / 2.5\"x5\" | MATT | 121924 (W43) | group «Solid S» (Porcelain Body)",
+          "Solid S / Cotto | 6.2x12.5 cm / 2.5\"x5\" | MATT | 121922 (W43) | group «Solid S» (Porcelain Body)",
+          "Solid S / Moss | 6.2x12.5 cm / 2.5\"x5\" | MATT | 121925 (W43) | group «Solid S» (Porcelain Body)",
+          "Solid S / Basalt | 6.2x12.5 cm / 2.5\"x5\" | MATT | 121926 (W43) | group «Solid S» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Solid XS",
+        "size": "6.2x6.2 cm / 2.5\"x2.5\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Chalk",
+          "Sky",
+          "Cotto",
+          "Moss",
+          "Basalt"
+        ],
+        "codes": {
+          "Chalk": "121927",
+          "Sky": "121930",
+          "Cotto": "121928",
+          "Moss": "121931",
+          "Basalt": "121932"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "group": "Solid XS",
+        "body": "Porcelain Body",
+        "printed": [
+          "Solid XS / Chalk | 6.2x6.2 cm / 2.5\"x2.5\" | MATT | 121927 (W45) | group «Solid XS» (Porcelain Body)",
+          "Solid XS / Sky | 6.2x6.2 cm / 2.5\"x2.5\" | MATT | 121930 (W45) | group «Solid XS» (Porcelain Body)",
+          "Solid XS / Cotto | 6.2x6.2 cm / 2.5\"x2.5\" | MATT | 121928 (W45) | group «Solid XS» (Porcelain Body)",
+          "Solid XS / Moss | 6.2x6.2 cm / 2.5\"x2.5\" | MATT | 121931 (W45) | group «Solid XS» (Porcelain Body)",
+          "Solid XS / Basalt | 6.2x6.2 cm / 2.5\"x2.5\" | MATT | 121932 (W45) | group «Solid XS» (Porcelain Body)"
+        ],
+        "packing": {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/Chalk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Chalk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Solid XL",
+        "colour": "Chalk"
+      },
+      {
+        "file": "images/colours/Sky.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Sky.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Solid XL",
+        "colour": "Sky"
+      },
+      {
+        "file": "images/colours/Cotto-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Cotto-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Solid XL",
+        "colour": "Cotto"
+      },
+      {
+        "file": "images/colours/Moss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Moss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Solid XL",
+        "colour": "Moss"
+      },
+      {
+        "file": "images/colours/Basalt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Basalt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Solid XL",
+        "colour": "Basalt"
+      },
+      {
+        "file": "images/products/121897.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121897.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121897",
+        "group": "Solid XL",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121900.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121900.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121900",
+        "group": "Solid XL",
+        "colour": "Sky",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121898.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121898.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121898",
+        "group": "Solid XL",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121901.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121901.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121901",
+        "group": "Solid XL",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121902.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121902.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121902",
+        "group": "Solid XL",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121903.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121903.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121903",
+        "group": "Solid L",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121906.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121906.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121906",
+        "group": "Solid L",
+        "colour": "Sky",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121904.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121904.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121904",
+        "group": "Solid L",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121907.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121907.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121907",
+        "group": "Solid L",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121908.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121908.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121908",
+        "group": "Solid L",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121913.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121913.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121913",
+        "group": "Solid M",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121918.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121918.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121918",
+        "group": "Solid M",
+        "colour": "Sky",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121916.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121916.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121916",
+        "group": "Solid M",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121919.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121919.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121919",
+        "group": "Solid M",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121920.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121920.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121920",
+        "group": "Solid M",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121921.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121921.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121921",
+        "group": "Solid S",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121924.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121924.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121924",
+        "group": "Solid S",
+        "colour": "Sky",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121922.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121922.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121922",
+        "group": "Solid S",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121925.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121925.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121925",
+        "group": "Solid S",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121926.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121926.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "121926",
+        "group": "Solid S",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121927.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121927.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121927",
+        "group": "Solid XS",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121930.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121930.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121930",
+        "group": "Solid XS",
+        "colour": "Sky",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121928.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121928.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121928",
+        "group": "Solid XS",
+        "colour": "Cotto",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121931.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121931.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121931",
+        "group": "Solid XS",
+        "colour": "Moss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/121932.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/121932.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "121932",
+        "group": "Solid XS",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/SOLID_-12.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-12.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-13.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-13.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-14.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-14.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-15.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-15.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/SOLID_-11.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID_-11.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/solid-2-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/solid-2-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/0001_f_solid.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/0001_f_solid.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/",
+        "kind": "page",
+        "caption": null,
+        "width": 865,
+        "height": 431
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogo_solid_baja-1.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 22,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "SOLID",
+          "A new geometry in perfect balance.",
+          "A tool to allow freedom of design through an elegant range of",
+          "colours in 5 modular sizes."
+        ],
+        "sha256": "a45add4e0d4ba6c730e2765f0495416a4c43daf460be50c4eeeeef587dc86c58",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SOLID_Packing.pdf",
+        "title": "SOLID PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "SOLID PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "dced7f57f7270041b84edecb7592605bc42e5cf4eb205e6c6e5deaa8e69c47de",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "5 COLOURS"
+      ],
+      "finishes": [
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "6.2x6.2 cm",
+          "inch": "2.5\"x2.5\"",
+          "shape": "square"
+        },
+        {
+          "cm": "6.2x12.5 cm",
+          "inch": "2.5\"x5\"",
+          "shape": "rectangle"
+        },
+        {
+          "cm": "12.5x12.5 cm",
+          "inch": "5\"x5\"",
+          "shape": "square"
+        },
+        {
+          "cm": "12.5x25 cm",
+          "inch": "5\"x10\"",
+          "shape": "rectangle"
+        },
+        {
+          "cm": "25x25 cm",
+          "inch": "10\"x10\"",
+          "shape": "square"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/solid/"
+    },
+    "tagline": "A new geometry in perfect balance",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                ">0.67 DECOF"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "N/A PEI"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "SOLID PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "piecesPerBox": "112",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,428 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,520 m2",
+          "printed": "Solid XS            6,2x6,2 cm       112         7,95 kg     0,428 m2            90           38,520 m2"
+        },
+        {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "piecesPerBox": "56",
+          "kgPerBox": "8,17 kg",
+          "m2PerBox": "0,433 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,970 m2",
+          "printed": "Solid S            6,2x12,5 cm        56         8,17 kg     0,433 m2            90           38,970 m2"
+        },
+        {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "11,47 kg",
+          "m2PerBox": "0,609 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "54,810 m2",
+          "printed": "Solid M            12,5x12,5 cm       39        11,47 kg     0,609 m    2 / 90           54,810 m2"
+        },
+        {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "23,45 kg",
+          "m2PerBox": "1,258 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,384 m2",
+          "printed": "Solid L            12,5x25 cm         40        23,45 kg     1,258 m2            48           60,384 m2"
+        },
+        {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "23,97 kg",
+          "m2PerBox": "1,265 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,720 m2",
+          "printed": "Solid XL            25x25 cm          20        23,97 kg     1,265 m2            48           60,720 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installations",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID-INSTALLATION-1.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/SOLID-PIECES-1.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Solid XL",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XL",
+        "colour": "Chalk",
+        "size": "25x25 cm / 10\"x10\"",
+        "finish": "MATT",
+        "codeText": "121897 (W37)",
+        "code": "121897",
+        "packingRef": "W37",
+        "productId": "4430",
+        "filter": [
+          "429"
+        ],
+        "role": "tile",
+        "photo": "images/products/121897.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "23,97 kg",
+          "m2PerBox": "1,265 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,720 m2",
+          "printed": "Solid XL            25x25 cm          20        23,97 kg     1,265 m2            48           60,720 m2"
+        }
+      },
+      {
+        "group": "Solid XL",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XL",
+        "colour": "Sky",
+        "size": "25x25 cm / 10\"x10\"",
+        "finish": "MATT",
+        "codeText": "121900 (W37)",
+        "code": "121900",
+        "packingRef": "W37",
+        "productId": "4440",
+        "filter": [
+          "435"
+        ],
+        "role": "tile",
+        "photo": "images/products/121900.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "23,97 kg",
+          "m2PerBox": "1,265 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,720 m2",
+          "printed": "Solid XL            25x25 cm          20        23,97 kg     1,265 m2            48           60,720 m2"
+        }
+      },
+      {
+        "group": "Solid XL",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XL",
+        "colour": "Cotto",
+        "size": "25x25 cm / 10\"x10\"",
+        "finish": "MATT",
+        "codeText": "121898 (W37)",
+        "code": "121898",
+        "packingRef": "W37",
+        "productId": "4438",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/121898.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "23,97 kg",
+          "m2PerBox": "1,265 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,720 m2",
+          "printed": "Solid XL            25x25 cm          20        23,97 kg     1,265 m2            48           60,720 m2"
+        }
+      },
+      {
+        "group": "Solid XL",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XL",
+        "colour": "Moss",
+        "size": "25x25 cm / 10\"x10\"",
+        "finish": "MATT",
+        "codeText": "121901 (W37)",
+        "code": "121901",
+        "packingRef": "W37",
+        "productId": "4436",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/121901.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "23,97 kg",
+          "m2PerBox": "1,265 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,720 m2",
+          "printed": "Solid XL            25x25 cm          20        23,97 kg     1,265 m2            48           60,720 m2"
+        }
+      },
+      {
+        "group": "Solid XL",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XL",
+        "colour": "Basalt",
+        "size": "25x25 cm / 10\"x10\"",
+        "finish": "MATT",
+        "codeText": "121902 (W37)",
+        "code": "121902",
+        "packingRef": "W37",
+        "productId": "4434",
+        "filter": [
+          "431"
+        ],
+        "role": "tile",
+        "photo": "images/products/121902.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XL",
+          "size": "25x25 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "23,97 kg",
+          "m2PerBox": "1,265 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,720 m2",
+          "printed": "Solid XL            25x25 cm          20        23,97 kg     1,265 m2            48           60,720 m2"
+        }
+      },
+      {
+        "group": "Solid L",
+        "subtitle": "Porcelain Body",
+        "series": "Solid L",
+        "colour": "Chalk",
+        "size": "12.5x25 cm / 5\"x10\"",
+        "finish": "MATT",
+        "codeText": "121903 (W38)",
+        "code": "121903",
+        "packingRef": "W38",
+        "productId": "4442",
+        "filter": [
+          "429"
+        ],
+        "role": "tile",
+        "photo": "images/products/121903.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "23,45 kg",
+          "m2PerBox": "1,258 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,384 m2",
+          "printed": "Solid L            12,5x25 cm         40        23,45 kg     1,258 m2            48           60,384 m2"
+        }
+      },
+      {
+        "group": "Solid L",
+        "subtitle": "Porcelain Body",
+        "series": "Solid L",
+        "colour": "Sky",
+        "size": "12.5x25 cm / 5\"x10\"",
+        "finish": "MATT",
+        "codeText": "121906 (W38)",
+        "code": "121906",
+        "packingRef": "W38",
+        "productId": "4452",
+        "filter": [
+          "435"
+        ],
+        "role": "tile",
+        "photo": "images/products/121906.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "23,45 kg",
+          "m2PerBox": "1,258 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,384 m2",
+          "printed": "Solid L            12,5x25 cm         40        23,45 kg     1,258 m2            48           60,384 m2"
+        }
+      },
+      {
+        "group": "Solid L",
+        "subtitle": "Porcelain Body",
+        "series": "Solid L",
+        "colour": "Cotto",
+        "size": "12.5x25 cm / 5\"x10\"",
+        "finish": "MATT",
+        "codeText": "121904 (W38)",
+        "code": "121904",
+        "packingRef": "W38",
+        "productId": "4450",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/121904.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "23,45 kg",
+          "m2PerBox": "1,258 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,384 m2",
+          "printed": "Solid L            12,5x25 cm         40        23,45 kg     1,258 m2            48           60,384 m2"
+        }
+      },
+      {
+        "group": "Solid L",
+        "subtitle": "Porcelain Body",
+        "series": "Solid L",
+        "colour": "Moss",
+        "size": "12.5x25 cm / 5\"x10\"",
+        "finish": "MATT",
+        "codeText": "121907 (W38)",
+        "code": "121907",
+        "packingRef": "W38",
+        "productId": "4448",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/121907.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "23,45 kg",
+          "m2PerBox": "1,258 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,384 m2",
+          "printed": "Solid L            12,5x25 cm         40        23,45 kg     1,258 m2            48           60,384 m2"
+        }
+      },
+      {
+        "group": "Solid L",
+        "subtitle": "Porcelain Body",
+        "series": "Solid L",
+        "colour": "Basalt",
+        "size": "12.5x25 cm / 5\"x10\"",
+        "finish": "MATT",
+        "codeText": "121908 (W38)",
+        "code": "121908",
+        "packingRef": "W38",
+        "productId": "4446",
+        "filter": [
+          "431"
+        ],
+        "role": "tile",
+        "photo": "images/products/121908.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid L",
+          "size": "12,5x25 cm",
+          "piecesPerBox": "40",
+          "kgPerBox": "23,45 kg",
+          "m2PerBox": "1,258 m2",
+          "boxesPerPallet": "48",
+          "m2PerPallet": "60,384 m2",
+          "printed": "Solid L            12,5x25 cm         40        23,45 kg     1,258 m2            48           60,384 m2"
+        }
+      },
+      {
+        "group": "Solid M",
+        "subtitle": "Porcelain Body",
+        "series": "Solid M",
+        "colour": "Chalk",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121913 (W41)",
+        "code": "121913",
+        "packingRef": "W41",
+        "productId": "4454",
+        "filter": [
+          "429"
+        ],
+        "role": "tile",
+        "photo": "images/products/121913.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "11,47 kg",
+          "m2PerBox": "0,609 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "54,810 m2",
+          "printed": "Solid M            12,5x12,5 cm       39        11,47 kg     0,609 m    2 / 90           54,810 m2"
+        }
+      },
+      {
+        "group": "Solid M",
+        "subtitle": "Porcelain Body",
+        "series": "Solid M",
+        "colour": "Sky",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121918 (W41)",
+        "code": "121918",
+        "packingRef": "W41",
+        "productId": "4464",
+        "filter": [
+          "435"
+        ],
+        "role": "tile",
+        "photo": "images/products/121918.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "11,47 kg",
+          "m2PerBox": "0,609 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "54,810 m2",
+          "printed": "Solid M            12,5x12,5 cm       39        11,47 kg     0,609 m    2 / 90           54,810 m2"
+        }
+      },
+      {
+        "group": "Solid M",
+        "subtitle": "Porcelain Body",
+        "series": "Solid M",
+        "colour": "Cotto",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121916 (W41)",
+        "code": "121916",
+        "packingRef": "W41",
+        "productId": "4462",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/121916.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "11,47 kg",
+          "m2PerBox": "0,609 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "54,810 m2",
+          "printed": "Solid M            12,5x12,5 cm       39        11,47 kg     0,609 m    2 / 90           54,810 m2"
+        }
+      },
+      {
+        "group": "Solid M",
+        "subtitle": "Porcelain Body",
+        "series": "Solid M",
+        "colour": "Moss",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121919 (W41)",
+        "code": "121919",
+        "packingRef": "W41",
+        "productId": "4460",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/121919.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "11,47 kg",
+          "m2PerBox": "0,609 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "54,810 m2",
+          "printed": "Solid M            12,5x12,5 cm       39        11,47 kg     0,609 m    2 / 90           54,810 m2"
+        }
+      },
+      {
+        "group": "Solid M",
+        "subtitle": "Porcelain Body",
+        "series": "Solid M",
+        "colour": "Basalt",
+        "size": "12.5x12.5 cm / 5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121920 (W41)",
+        "code": "121920",
+        "packingRef": "W41",
+        "productId": "4458",
+        "filter": [
+          "431"
+        ],
+        "role": "tile",
+        "photo": "images/products/121920.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid M",
+          "size": "12,5x12,5 cm",
+          "piecesPerBox": "39",
+          "kgPerBox": "11,47 kg",
+          "m2PerBox": "0,609 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "54,810 m2",
+          "printed": "Solid M            12,5x12,5 cm       39        11,47 kg     0,609 m    2 / 90           54,810 m2"
+        }
+      },
+      {
+        "group": "Solid S",
+        "subtitle": "Porcelain Body",
+        "series": "Solid S",
+        "colour": "Chalk",
+        "size": "6.2x12.5 cm / 2.5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121921 (W43)",
+        "code": "121921",
+        "packingRef": "W43",
+        "productId": "4466",
+        "filter": [
+          "429"
+        ],
+        "role": "tile",
+        "photo": "images/products/121921.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "piecesPerBox": "56",
+          "kgPerBox": "8,17 kg",
+          "m2PerBox": "0,433 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,970 m2",
+          "printed": "Solid S            6,2x12,5 cm        56         8,17 kg     0,433 m2            90           38,970 m2"
+        }
+      },
+      {
+        "group": "Solid S",
+        "subtitle": "Porcelain Body",
+        "series": "Solid S",
+        "colour": "Sky",
+        "size": "6.2x12.5 cm / 2.5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121924 (W43)",
+        "code": "121924",
+        "packingRef": "W43",
+        "productId": "4476",
+        "filter": [
+          "435"
+        ],
+        "role": "tile",
+        "photo": "images/products/121924.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "piecesPerBox": "56",
+          "kgPerBox": "8,17 kg",
+          "m2PerBox": "0,433 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,970 m2",
+          "printed": "Solid S            6,2x12,5 cm        56         8,17 kg     0,433 m2            90           38,970 m2"
+        }
+      },
+      {
+        "group": "Solid S",
+        "subtitle": "Porcelain Body",
+        "series": "Solid S",
+        "colour": "Cotto",
+        "size": "6.2x12.5 cm / 2.5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121922 (W43)",
+        "code": "121922",
+        "packingRef": "W43",
+        "productId": "4474",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/121922.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "piecesPerBox": "56",
+          "kgPerBox": "8,17 kg",
+          "m2PerBox": "0,433 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,970 m2",
+          "printed": "Solid S            6,2x12,5 cm        56         8,17 kg     0,433 m2            90           38,970 m2"
+        }
+      },
+      {
+        "group": "Solid S",
+        "subtitle": "Porcelain Body",
+        "series": "Solid S",
+        "colour": "Moss",
+        "size": "6.2x12.5 cm / 2.5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121925 (W43)",
+        "code": "121925",
+        "packingRef": "W43",
+        "productId": "4472",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/121925.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "piecesPerBox": "56",
+          "kgPerBox": "8,17 kg",
+          "m2PerBox": "0,433 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,970 m2",
+          "printed": "Solid S            6,2x12,5 cm        56         8,17 kg     0,433 m2            90           38,970 m2"
+        }
+      },
+      {
+        "group": "Solid S",
+        "subtitle": "Porcelain Body",
+        "series": "Solid S",
+        "colour": "Basalt",
+        "size": "6.2x12.5 cm / 2.5\"x5\"",
+        "finish": "MATT",
+        "codeText": "121926 (W43)",
+        "code": "121926",
+        "packingRef": "W43",
+        "productId": "4470",
+        "filter": [
+          "431"
+        ],
+        "role": "tile",
+        "photo": "images/products/121926.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid S",
+          "size": "6,2x12,5 cm",
+          "piecesPerBox": "56",
+          "kgPerBox": "8,17 kg",
+          "m2PerBox": "0,433 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,970 m2",
+          "printed": "Solid S            6,2x12,5 cm        56         8,17 kg     0,433 m2            90           38,970 m2"
+        }
+      },
+      {
+        "group": "Solid XS",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XS",
+        "colour": "Chalk",
+        "size": "6.2x6.2 cm / 2.5\"x2.5\"",
+        "finish": "MATT",
+        "codeText": "121927 (W45)",
+        "code": "121927",
+        "packingRef": "W45",
+        "productId": "4478",
+        "filter": [
+          "429"
+        ],
+        "role": "tile",
+        "photo": "images/products/121927.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "piecesPerBox": "112",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,428 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,520 m2",
+          "printed": "Solid XS            6,2x6,2 cm       112         7,95 kg     0,428 m2            90           38,520 m2"
+        }
+      },
+      {
+        "group": "Solid XS",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XS",
+        "colour": "Sky",
+        "size": "6.2x6.2 cm / 2.5\"x2.5\"",
+        "finish": "MATT",
+        "codeText": "121930 (W45)",
+        "code": "121930",
+        "packingRef": "W45",
+        "productId": "4488",
+        "filter": [
+          "435"
+        ],
+        "role": "tile",
+        "photo": "images/products/121930.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "piecesPerBox": "112",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,428 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,520 m2",
+          "printed": "Solid XS            6,2x6,2 cm       112         7,95 kg     0,428 m2            90           38,520 m2"
+        }
+      },
+      {
+        "group": "Solid XS",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XS",
+        "colour": "Cotto",
+        "size": "6.2x6.2 cm / 2.5\"x2.5\"",
+        "finish": "MATT",
+        "codeText": "121928 (W45)",
+        "code": "121928",
+        "packingRef": "W45",
+        "productId": "4486",
+        "filter": [
+          "178"
+        ],
+        "role": "tile",
+        "photo": "images/products/121928.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "piecesPerBox": "112",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,428 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,520 m2",
+          "printed": "Solid XS            6,2x6,2 cm       112         7,95 kg     0,428 m2            90           38,520 m2"
+        }
+      },
+      {
+        "group": "Solid XS",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XS",
+        "colour": "Moss",
+        "size": "6.2x6.2 cm / 2.5\"x2.5\"",
+        "finish": "MATT",
+        "codeText": "121931 (W45)",
+        "code": "121931",
+        "packingRef": "W45",
+        "productId": "4484",
+        "filter": [
+          "433"
+        ],
+        "role": "tile",
+        "photo": "images/products/121931.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "piecesPerBox": "112",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,428 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,520 m2",
+          "printed": "Solid XS            6,2x6,2 cm       112         7,95 kg     0,428 m2            90           38,520 m2"
+        }
+      },
+      {
+        "group": "Solid XS",
+        "subtitle": "Porcelain Body",
+        "series": "Solid XS",
+        "colour": "Basalt",
+        "size": "6.2x6.2 cm / 2.5\"x2.5\"",
+        "finish": "MATT",
+        "codeText": "121932 (W45)",
+        "code": "121932",
+        "packingRef": "W45",
+        "productId": "4482",
+        "filter": [
+          "431"
+        ],
+        "role": "tile",
+        "photo": "images/products/121932.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Solid XS",
+          "size": "6,2x6,2 cm",
+          "piecesPerBox": "112",
+          "kgPerBox": "7,95 kg",
+          "m2PerBox": "0,428 m2",
+          "boxesPerPallet": "90",
+          "m2PerPallet": "38,520 m2",
+          "printed": "Solid XS            6,2x6,2 cm       112         7,95 kg     0,428 m2            90           38,520 m2"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-b6a2-7579-9518-136286e11a1b) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Solid XL», «Solid L», «Solid M», «Solid S», «Solid XS»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

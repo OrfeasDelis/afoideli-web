@@ -1,0 +1,1626 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+  },
+  "collection": {
+    "name": "Grace",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Grace collection is diversity in colour Is Oval and Rectangular Is the chance to shape your view. As the main characters, translucent crystalline deep glazes and the smoothest mats which do not reflect any light",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "images/colours/White-7.jpg",
+        "printed": "card colour «White» in the groups «Grace», «Grace O»; the filter's swatch «White-7.jpg» (group «Grace O»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "name": "Blush",
+        "code": null,
+        "swatch": "images/colours/Blush.jpg",
+        "printed": "card colour «Blush» in the groups «Grace», «Grace O»; the filter's swatch «Blush.jpg» (group «Grace O»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "name": "Sage",
+        "code": null,
+        "swatch": "images/colours/Sage-2.jpg",
+        "printed": "card colour «Sage» in the groups «Grace», «Grace O»; the filter's swatch «Sage-2.jpg» (group «Grace O»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "name": "Teal",
+        "code": null,
+        "swatch": "images/colours/Teal-4.jpg",
+        "printed": "card colour «Teal» in the groups «Grace», «Grace O»; the filter's swatch «Teal-4.jpg» (group «Grace O»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White",
+          "Blush",
+          "Sage",
+          "Teal"
+        ],
+        "codes": {
+          "White": "124908",
+          "Blush": "124911",
+          "Sage": "124913",
+          "Teal": "124914"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "group": "Grace",
+        "body": "White Body",
+        "printed": [
+          "Grace / White | 7.5x30 cm / 3\"x12\" | MATT | 124908 (W07) | group «Grace» (White Body)",
+          "Grace / Blush | 7.5x30 cm / 3\"x12\" | MATT | 124911 (W07) | group «Grace» (White Body)",
+          "Grace / Sage | 7.5x30 cm / 3\"x12\" | MATT | 124913 (W07) | group «Grace» (White Body)",
+          "Grace / Teal | 7.5x30 cm / 3\"x12\" | MATT | 124914 (W07) | group «Grace» (White Body)"
+        ],
+        "packing": {
+          "model": "Grace Matt",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": null,
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "White",
+          "Blush",
+          "Sage",
+          "Teal"
+        ],
+        "codes": {
+          "White": "124922",
+          "Blush": "124925",
+          "Sage": "124927",
+          "Teal": "124928"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "group": "Grace",
+        "body": "White Body",
+        "printed": [
+          "Grace / White | 7.5x30 cm / 3\"x12\" | GLOSS | 124922 (W07) | group «Grace» (White Body)",
+          "Grace / Blush | 7.5x30 cm / 3\"x12\" | GLOSS | 124925 (W07) | group «Grace» (White Body)",
+          "Grace / Sage | 7.5x30 cm / 3\"x12\" | GLOSS | 124927 (W07) | group «Grace» (White Body)",
+          "Grace / Teal | 7.5x30 cm / 3\"x12\" | GLOSS | 124928 (W07) | group «Grace» (White Body)"
+        ],
+        "packing": {
+          "model": "Grace Gloss",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Grace O White",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "124915",
+        "image": "images/products/124915-1-112x450.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "White",
+        "printedWeb": "Grace O / White | 7.5x30 cm / 3\"x12\" | MATT | 124915 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O Blush",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "124918",
+        "image": "images/products/124918-1.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "Blush",
+        "printedWeb": "Grace O / Blush | 7.5x30 cm / 3\"x12\" | MATT | 124918 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O Sage",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "124920",
+        "image": "images/products/124920-1.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "Sage",
+        "printedWeb": "Grace O / Sage | 7.5x30 cm / 3\"x12\" | MATT | 124920 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O Teal",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "124921",
+        "image": "images/products/124921-1.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "Teal",
+        "printedWeb": "Grace O / Teal | 7.5x30 cm / 3\"x12\" | MATT | 124921 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O White",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "124929",
+        "image": "images/products/124929-1-112x450.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "White",
+        "printedWeb": "Grace O / White | 7.5x30 cm / 3\"x12\" | GLOSS | 124929 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O Blush",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "124932",
+        "image": "images/products/124932-1-112x450.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "Blush",
+        "printedWeb": "Grace O / Blush | 7.5x30 cm / 3\"x12\" | GLOSS | 124932 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O Sage",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "124934",
+        "image": "images/products/124934-1-111x450.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "Sage",
+        "printedWeb": "Grace O / Sage | 7.5x30 cm / 3\"x12\" | GLOSS | 124934 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Grace O Teal",
+        "family": "Grace O",
+        "kind": "variant",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "124935",
+        "image": "images/products/124935-1-111x450.jpg",
+        "packingRef": "W14",
+        "group": "Grace O",
+        "label": "Teal",
+        "printedWeb": "Grace O / Teal | 7.5x30 cm / 3\"x12\" | GLOSS | 124935 (W14) | group «Grace O» (White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/White-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/White-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Grace O",
+        "colour": "White"
+      },
+      {
+        "file": "images/colours/Blush.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Blush.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Grace O",
+        "colour": "Blush"
+      },
+      {
+        "file": "images/colours/Sage-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Sage-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Grace O",
+        "colour": "Sage"
+      },
+      {
+        "file": "images/colours/Teal-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Teal-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Grace O",
+        "colour": "Teal"
+      },
+      {
+        "file": "images/products/124915-1-112x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124915-1-112x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 112,
+        "height": 450,
+        "code": "124915",
+        "group": "Grace O",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124918-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124918-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 222,
+        "height": 900,
+        "code": "124918",
+        "group": "Grace O",
+        "colour": "Blush",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124920-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124920-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 222,
+        "height": 900,
+        "code": "124920",
+        "group": "Grace O",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124921-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124921-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 222,
+        "height": 900,
+        "code": "124921",
+        "group": "Grace O",
+        "colour": "Teal",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124929-1-112x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124929-1-112x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 112,
+        "height": 450,
+        "code": "124929",
+        "group": "Grace O",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124932-1-112x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124932-1-112x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 112,
+        "height": 450,
+        "code": "124932",
+        "group": "Grace O",
+        "colour": "Blush",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124934-1-111x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124934-1-111x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 111,
+        "height": 450,
+        "code": "124934",
+        "group": "Grace O",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124935-1-111x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124935-1-111x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 111,
+        "height": 450,
+        "code": "124935",
+        "group": "Grace O",
+        "colour": "Teal",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124908.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124908.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 900,
+        "code": "124908",
+        "group": "Grace",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124911.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124911.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 222,
+        "height": 900,
+        "code": "124911",
+        "group": "Grace",
+        "colour": "Blush",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124913.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124913.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 900,
+        "code": "124913",
+        "group": "Grace",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124914-111x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124914-111x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 111,
+        "height": 450,
+        "code": "124914",
+        "group": "Grace",
+        "colour": "Teal",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124922-118x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124922-118x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 118,
+        "height": 450,
+        "code": "124922",
+        "group": "Grace",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124925.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124925.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 222,
+        "height": 900,
+        "code": "124925",
+        "group": "Grace",
+        "colour": "Blush",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124927-111x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124927-111x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 111,
+        "height": 450,
+        "code": "124927",
+        "group": "Grace",
+        "colour": "Sage",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/124928-112x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124928-112x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 112,
+        "height": 450,
+        "code": "124928",
+        "group": "Grace",
+        "colour": "Teal",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/GraceRounded.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GraceRounded.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "Special Pieces",
+        "colour": "All colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/01-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/01-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/02-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/02-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/03-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/03-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/04-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/04-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/05-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/05-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/06-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/06-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/07-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/07-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/08-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/08-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/09-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/09-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/10-41.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/10-41.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/12-45.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/12-45.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/13-36.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/13-36.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/14-30.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/14-30.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/15-38.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/15-38.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/16-26.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/16-26.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/17-30.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/17-30.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/18-38.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/18-38.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/19-30.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/19-30.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/20-40.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/20-40.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/23-25.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/23-25.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/24-17.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/24-17.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/25-21.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/25-21.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/27-16.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/27-16.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/GRACE_2026-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GRACE_2026-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/v_Grace1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/v_Grace1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "page",
+        "caption": null,
+        "width": 865,
+        "height": 431
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-GRACE_BAJA.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 19,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [],
+        "sha256": "8acd413251772bffbd95506b4a5acb2efc028c3cfaffdcc0ac32a114d2f5dd22",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRACE_Packing.pdf",
+        "title": "GRACE PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "GRACE PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "32d8e38ea9bcd83765823ea77e2425401a9b666e3b1508a5daf6a7ebc8ea02aa",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "3 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "7.5x30 cm",
+          "inch": "3\"x12\"",
+          "shape": "rounded-rect"
+        },
+        {
+          "cm": "7.5x30 cm",
+          "inch": "3\"x12\"",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+    },
+    "tagline": "Look at things from a different perspective.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "GRACE PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Grace Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,951 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace Gloss       7,5x30 cm        20        6,951 kg    0,444 m2          132         58,608 m2"
+        },
+        {
+          "model": "Grace Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "7,116 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace Matt        7,5x30 cm        22        7,116 kg    0,488 m    2 / 132         64,416 m2"
+        },
+        {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,697 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace O Gloss     7,5x30 cm        20        6,697 kg    0,444 m2          132         58,608 m2"
+        },
+        {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "6,727 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace O Matt      7,5x30 cm        22        6,727 kg    0,488 m2          132         64,416 m2"
+        },
+        {
+          "model": "Rounded Edge",
+          "size": "1,1x30 cm",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,394 kg",
+          "m2PerBox": "3,005 m2",
+          "boxesPerPallet": "230",
+          "m2PerPallet": "691,15 m2",
+          "printed": "Rounded Edge      1,1x30 cm        10        0,394 kg    3,005 m2          230         691,15 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation Guide",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/graceInstallationGuide.mp4"
+      },
+      {
+        "text": "Installations",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GRACE-INSTALLATION.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GRACE-PIECES.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "White",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124915 (W14)",
+        "code": "124915",
+        "packingRef": "W14",
+        "productId": "3940",
+        "filter": [
+          "190"
+        ],
+        "role": "product",
+        "photo": "images/products/124915-1-112x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "6,727 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace O Matt      7,5x30 cm        22        6,727 kg    0,488 m2          132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "Blush",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124918 (W14)",
+        "code": "124918",
+        "packingRef": "W14",
+        "productId": "3946",
+        "filter": [
+          "373"
+        ],
+        "role": "product",
+        "photo": "images/products/124918-1.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "6,727 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace O Matt      7,5x30 cm        22        6,727 kg    0,488 m2          132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "Sage",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124920 (W14)",
+        "code": "124920",
+        "packingRef": "W14",
+        "productId": "3950",
+        "filter": [
+          "27"
+        ],
+        "role": "product",
+        "photo": "images/products/124920-1.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "6,727 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace O Matt      7,5x30 cm        22        6,727 kg    0,488 m2          132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "Teal",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124921 (W14)",
+        "code": "124921",
+        "packingRef": "W14",
+        "productId": "3952",
+        "filter": [
+          "182"
+        ],
+        "role": "product",
+        "photo": "images/products/124921-1.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "6,727 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace O Matt      7,5x30 cm        22        6,727 kg    0,488 m2          132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "White",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124929 (W14)",
+        "code": "124929",
+        "packingRef": "W14",
+        "productId": "3954",
+        "filter": [
+          "190"
+        ],
+        "role": "product",
+        "photo": "images/products/124929-1-112x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,697 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace O Gloss     7,5x30 cm        20        6,697 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "Blush",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124932 (W14)",
+        "code": "124932",
+        "packingRef": "W14",
+        "productId": "3960",
+        "filter": [
+          "373"
+        ],
+        "role": "product",
+        "photo": "images/products/124932-1-112x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,697 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace O Gloss     7,5x30 cm        20        6,697 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "Sage",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124934 (W14)",
+        "code": "124934",
+        "packingRef": "W14",
+        "productId": "3964",
+        "filter": [
+          "27"
+        ],
+        "role": "product",
+        "photo": "images/products/124934-1-111x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,697 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace O Gloss     7,5x30 cm        20        6,697 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace O",
+        "subtitle": "White Body",
+        "series": "Grace O",
+        "colour": "Teal",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124935 (W14)",
+        "code": "124935",
+        "packingRef": "W14",
+        "productId": "3966",
+        "filter": [
+          "182"
+        ],
+        "role": "product",
+        "photo": "images/products/124935-1-111x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace O Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,697 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace O Gloss     7,5x30 cm        20        6,697 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "White",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124908 (W07)",
+        "code": "124908",
+        "packingRef": "W07",
+        "productId": "3912",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/124908.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "7,116 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace Matt        7,5x30 cm        22        7,116 kg    0,488 m    2 / 132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "Blush",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124911 (W07)",
+        "code": "124911",
+        "packingRef": "W07",
+        "productId": "3918",
+        "filter": [
+          "373"
+        ],
+        "role": "tile",
+        "photo": "images/products/124911.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "7,116 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace Matt        7,5x30 cm        22        7,116 kg    0,488 m    2 / 132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "Sage",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124913 (W07)",
+        "code": "124913",
+        "packingRef": "W07",
+        "productId": "3922",
+        "filter": [
+          "27"
+        ],
+        "role": "tile",
+        "photo": "images/products/124913.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "7,116 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace Matt        7,5x30 cm        22        7,116 kg    0,488 m    2 / 132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "Teal",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "MATT",
+        "codeText": "124914 (W07)",
+        "code": "124914",
+        "packingRef": "W07",
+        "productId": "3924",
+        "filter": [
+          "182"
+        ],
+        "role": "tile",
+        "photo": "images/products/124914-111x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Matt",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "22",
+          "kgPerBox": "7,116 kg",
+          "m2PerBox": "0,488 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "64,416 m2",
+          "printed": "Grace Matt        7,5x30 cm        22        7,116 kg    0,488 m    2 / 132         64,416 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "White",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124922 (W07)",
+        "code": "124922",
+        "packingRef": "W07",
+        "productId": "3926",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/124922-118x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,951 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace Gloss       7,5x30 cm        20        6,951 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "Blush",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124925 (W07)",
+        "code": "124925",
+        "packingRef": "W07",
+        "productId": "3932",
+        "filter": [
+          "373"
+        ],
+        "role": "tile",
+        "photo": "images/products/124925.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,951 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace Gloss       7,5x30 cm        20        6,951 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "Sage",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124927 (W07)",
+        "code": "124927",
+        "packingRef": "W07",
+        "productId": "3936",
+        "filter": [
+          "27"
+        ],
+        "role": "tile",
+        "photo": "images/products/124927-111x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,951 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace Gloss       7,5x30 cm        20        6,951 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Grace",
+        "subtitle": "White Body",
+        "series": "Grace",
+        "colour": "Teal",
+        "size": "7.5x30 cm / 3\"x12\"",
+        "finish": "GLOSS",
+        "codeText": "124928 (W07)",
+        "code": "124928",
+        "packingRef": "W07",
+        "productId": "3938",
+        "filter": [
+          "182"
+        ],
+        "role": "tile",
+        "photo": "images/products/124928-112x450.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Grace Gloss",
+          "size": "7,5x30 cm",
+          "piecesPerBox": "20",
+          "kgPerBox": "6,951 kg",
+          "m2PerBox": "0,444 m2",
+          "boxesPerPallet": "132",
+          "m2PerPallet": "58,608 m2",
+          "printed": "Grace Gloss       7,5x30 cm        20        6,951 kg    0,444 m2          132         58,608 m2"
+        }
+      },
+      {
+        "group": "Special Pieces",
+        "subtitle": "White Body",
+        "series": "Grace Rounded Edge",
+        "colour": "All colours",
+        "size": "1.1x30 cm / 0.4\"x12\"",
+        "finish": "GLOSS, MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "6505",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": "images/products/GraceRounded.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Rounded Edge",
+          "size": "1,1x30 cm",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,394 kg",
+          "m2PerBox": "3,005 m2",
+          "boxesPerPallet": "230",
+          "m2PerPallet": "691,15 m2",
+          "printed": "Rounded Edge      1,1x30 cm        10        0,394 kg    3,005 m2          230         691,15 m2"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Grace Rounded Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1.1x30 cm / 0.4\"x12\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS, MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/GraceRounded.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GraceRounded.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "Special Pieces",
+          "colour": "All colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Special Pieces",
+      "printedWeb": "Grace Rounded Edge / All colours | 1.1x30 cm / 0.4\"x12\" | GLOSS, MATT | (WS3) | group «Special Pieces» (White Body)",
+      "packing": {
+        "model": "Rounded Edge",
+        "size": "1,1x30 cm",
+        "matched": "size, and the model the family's name ends with"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15c1-71ab-b2d7-656b47230baf) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Grace»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

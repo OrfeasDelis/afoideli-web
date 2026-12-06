@@ -1,0 +1,1534 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+  },
+  "collection": {
+    "name": "Nagare",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Available in the USA in February 2027",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "lang": "en",
+        "text": "Japanese inspiration runs through Nagare, reflecting an understanding of beauty deeply connected to matter, the passage of time, and everything that is never exactly the same.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "lang": "en",
+        "text": "The collection is built around four shades: three deep, dark, almost mineral tones that evoke sumi ink, wet stone, and lacquered surfaces, contrasted with a luminous white that introduces light and stillness. The interplay between these two extremes creates a palette that is serene, intense, and deliberately restrained.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Kaolin",
+        "code": null,
+        "swatch": "images/colours/Kaolin.jpg",
+        "printed": "card colour «Kaolin» in the groups «Nagare», «Suji»; the filter's swatch «Kaolin.jpg» (group «Nagare»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "name": "Russet",
+        "code": null,
+        "swatch": "images/colours/Russet.jpg",
+        "printed": "card colour «Russet» in the groups «Nagare», «Suji»; the filter's swatch «Russet.jpg» (group «Nagare»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "name": "Abyss",
+        "code": null,
+        "swatch": "images/colours/Abyss.jpg",
+        "printed": "card colour «Abyss» in the groups «Nagare», «Suji»; the filter's swatch «Abyss.jpg» (group «Nagare»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "name": "Verdant",
+        "code": null,
+        "swatch": "images/colours/Verdant.jpg",
+        "printed": "card colour «Verdant» in the groups «Nagare», «Suji»; the filter's swatch «Verdant.jpg» (group «Nagare»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Kaolin",
+          "Russet",
+          "Abyss",
+          "Verdant"
+        ],
+        "codes": {
+          "Kaolin": "142567",
+          "Russet": "142569",
+          "Abyss": "142568",
+          "Verdant": "142570"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "group": "Nagare",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "Nagare / Kaolin | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142567 (W28) | group «Nagare» (-)",
+          "Nagare / Russet | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142569 (W28) | group «Nagare» (-)",
+          "Nagare / Abyss | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142568 (W28) | group «Nagare» (-)",
+          "Nagare / Verdant | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142570 (W28) | group «Nagare» (-)"
+        ],
+        "packing": {
+          "model": "Nagare",
+          "size": "5,8x11,6 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Suji Kaolin",
+        "family": "Suji",
+        "kind": "variant",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "142571",
+        "image": "images/products/142571-4-.jpg",
+        "packingRef": "W32",
+        "group": "Suji",
+        "label": "Kaolin",
+        "printedWeb": "Suji / Kaolin | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142571 (W32) | group «Suji» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Suji Russet",
+        "family": "Suji",
+        "kind": "variant",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "142573",
+        "image": "images/products/142573-2-.jpg",
+        "packingRef": "W32",
+        "group": "Suji",
+        "label": "Russet",
+        "printedWeb": "Suji / Russet | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142573 (W32) | group «Suji» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Suji Abyss",
+        "family": "Suji",
+        "kind": "variant",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "142572",
+        "image": "images/products/142572-4-.jpg",
+        "packingRef": "W32",
+        "group": "Suji",
+        "label": "Abyss",
+        "printedWeb": "Suji / Abyss | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142572 (W32) | group «Suji» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Suji Verdant",
+        "family": "Suji",
+        "kind": "variant",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "142574",
+        "image": "images/products/142574-8-.jpg",
+        "packingRef": "W32",
+        "group": "Suji",
+        "label": "Verdant",
+        "printedWeb": "Suji / Verdant | 5,8x11,6cm / 2.2”x4.5” | GLOSS | 142574 (W32) | group «Suji» (-)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/Kaolin.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Kaolin.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Nagare",
+        "colour": "Kaolin"
+      },
+      {
+        "file": "images/colours/Russet.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Russet.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Nagare",
+        "colour": "Russet"
+      },
+      {
+        "file": "images/colours/Abyss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Abyss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Nagare",
+        "colour": "Abyss"
+      },
+      {
+        "file": "images/colours/Verdant.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Verdant.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Nagare",
+        "colour": "Verdant"
+      },
+      {
+        "file": "images/products/142567-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142567-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142567",
+        "group": "Nagare",
+        "colour": "Kaolin",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142567-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142567-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142567",
+        "group": "Nagare",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142567-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142567-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142567",
+        "group": "Nagare",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142567-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142567-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142567",
+        "group": "Nagare",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142569-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142569-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142569",
+        "group": "Nagare",
+        "colour": "Russet",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142569-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142569-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142569",
+        "group": "Nagare",
+        "colour": "Russet",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142569-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142569-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142569",
+        "group": "Nagare",
+        "colour": "Russet",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142569-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142569-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142569",
+        "group": "Nagare",
+        "colour": "Russet",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142568-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142568-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142568",
+        "group": "Nagare",
+        "colour": "Abyss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142568-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142568-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142568",
+        "group": "Nagare",
+        "colour": "Abyss",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142568-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142568-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142568",
+        "group": "Nagare",
+        "colour": "Abyss",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142568-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142568-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 247,
+        "height": 492,
+        "code": "142568",
+        "group": "Nagare",
+        "colour": "Abyss",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142570-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142570-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142570",
+        "group": "Nagare",
+        "colour": "Verdant",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142570-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142570-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142570",
+        "group": "Nagare",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142570-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142570-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142570",
+        "group": "Nagare",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142570-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142570-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142570",
+        "group": "Nagare",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142571-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142571-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142571",
+        "group": "Suji",
+        "colour": "Kaolin",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142571-6-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142571-6-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142571",
+        "group": "Suji",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142571-5-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142571-5-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142571",
+        "group": "Suji",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142571-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142571-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142571",
+        "group": "Suji",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142571-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142571-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142571",
+        "group": "Suji",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/142571-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142571-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142571",
+        "group": "Suji",
+        "colour": "Kaolin",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/142573-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142573-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142573-8-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-8-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142573-7-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-7-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142573-6-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-6-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/142573-5-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-5-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/142573-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142573-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142573",
+        "group": "Suji",
+        "colour": "Russet",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/142572-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142572-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142572",
+        "group": "Suji",
+        "colour": "Abyss",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142572-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142572-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142572",
+        "group": "Suji",
+        "colour": "Abyss",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142572-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142572-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142572",
+        "group": "Suji",
+        "colour": "Abyss",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142572-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142572-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 247,
+        "height": 492,
+        "code": "142572",
+        "group": "Suji",
+        "colour": "Abyss",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142574-8-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-8-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/142574-7-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-7-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/142574-6-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-6-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/142574-5-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-5-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/142574-4-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-4-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/142574-3-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-3-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/142574-2-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-2-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/142574-1-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/142574-1-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "product",
+        "caption": null,
+        "width": 246,
+        "height": 492,
+        "code": "142574",
+        "group": "Suji",
+        "colour": "Verdant",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/settings/Amb06_verdant-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb06_verdant-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb06_detalle_verdant-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb06_detalle_verdant-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb05_kaolin-russet-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb05_kaolin-russet-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb05_detalle_kaolin-russet-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb05_detalle_kaolin-russet-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb04_russet-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb04_russet-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb04_detalle_russet-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb04_detalle_russet-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb02_verdant-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb02_verdant-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb01_detalle_abyss-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb01_detalle_abyss-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb01_detalle-1_abyss-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb01_detalle-1_abyss-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb01_abyss-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb01_abyss-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb10_abyss-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb10_abyss-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb03_kaolin-russet-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb03_kaolin-russet-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb03_detalle_kaolin-russet-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb03_detalle_kaolin-russet-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb09_kaolin-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb09_kaolin-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb08_verdant-kaolin-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb08_verdant-kaolin-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb08_detalle_verdant-kaolin-1-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/Amb08_detalle_verdant-kaolin-1-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/amb12_ok_cmyk-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/amb12_ok_cmyk-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 1041,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb11_cmyk-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Amb11_cmyk-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb07_abyss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Amb07_abyss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb07_detalle_abyss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Amb07_detalle_abyss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 960,
+        "height": 960,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/PANELES_NAGARE_WEB-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/09/PANELES_NAGARE_WEB-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/IMG_6225-copia.png",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/IMG_6225-copia.png",
+        "pageUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/",
+        "kind": "page",
+        "caption": null,
+        "width": 480,
+        "height": 322
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Nagare-baja.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 27,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [],
+        "sha256": "a18430b2608dc7a317e9d5cbab9894358de618e9619c82318f3037fafa8c86ff",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/NAGARE_PACKING.pdf",
+        "title": "NAGARE PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "NAGARE PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "a71cfd695735ff025da14d92e831650112f46cde2d45588b99a95982e3da670c",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "4 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS"
+      ],
+      "sizes": [
+        {
+          "cm": "5,8x11,6cm",
+          "inch": "2.2”x4.5”",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+    },
+    "tagline": "An exploration of matter and flow",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                "N/A"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "N/A"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "NAGARE PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Nagare",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Nagare            5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        },
+        {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Suji              5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Installation_Nagare.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Pieces_Nagare.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Nagare",
+        "subtitle": "",
+        "series": "Nagare",
+        "colour": "Kaolin",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142567 (W28)",
+        "code": "142567",
+        "packingRef": "W28",
+        "productId": "32380",
+        "filter": [
+          "1627"
+        ],
+        "role": "tile",
+        "photo": "images/products/142567-4-.jpg",
+        "carousel": [
+          "images/products/142567-3-.jpg",
+          "images/products/142567-2-.jpg",
+          "images/products/142567-1-.jpg"
+        ],
+        "packing": {
+          "model": "Nagare",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Nagare            5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Nagare",
+        "subtitle": "",
+        "series": "Nagare",
+        "colour": "Russet",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142569 (W28)",
+        "code": "142569",
+        "packingRef": "W28",
+        "productId": "32440",
+        "filter": [
+          "1629"
+        ],
+        "role": "tile",
+        "photo": "images/products/142569-4-.jpg",
+        "carousel": [
+          "images/products/142569-3-.jpg",
+          "images/products/142569-2-.jpg",
+          "images/products/142569-1-.jpg"
+        ],
+        "packing": {
+          "model": "Nagare",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Nagare            5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Nagare",
+        "subtitle": "",
+        "series": "Nagare",
+        "colour": "Abyss",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142568 (W28)",
+        "code": "142568",
+        "packingRef": "W28",
+        "productId": "32439",
+        "filter": [
+          "1628"
+        ],
+        "role": "tile",
+        "photo": "images/products/142568-4-.jpg",
+        "carousel": [
+          "images/products/142568-3-.jpg",
+          "images/products/142568-2-.jpg",
+          "images/products/142568-1-.jpg"
+        ],
+        "packing": {
+          "model": "Nagare",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Nagare            5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Nagare",
+        "subtitle": "",
+        "series": "Nagare",
+        "colour": "Verdant",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142570 (W28)",
+        "code": "142570",
+        "packingRef": "W28",
+        "productId": "32441",
+        "filter": [
+          "1630"
+        ],
+        "role": "tile",
+        "photo": "images/products/142570-4-.jpg",
+        "carousel": [
+          "images/products/142570-3-.jpg",
+          "images/products/142570-2-.jpg",
+          "images/products/142570-1-.jpg"
+        ],
+        "packing": {
+          "model": "Nagare",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Nagare            5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Suji",
+        "subtitle": "",
+        "series": "Suji",
+        "colour": "Kaolin",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142571 (W32)",
+        "code": "142571",
+        "packingRef": "W32",
+        "productId": "32442",
+        "filter": [
+          "1627"
+        ],
+        "role": "product",
+        "photo": "images/products/142571-4-.jpg",
+        "carousel": [
+          "images/products/142571-6-.jpg",
+          "images/products/142571-5-.jpg",
+          "images/products/142571-3-.jpg",
+          "images/products/142571-2-.jpg",
+          "images/products/142571-1-.jpg"
+        ],
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Suji              5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Suji",
+        "subtitle": "",
+        "series": "Suji",
+        "colour": "Russet",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142573 (W32)",
+        "code": "142573",
+        "packingRef": "W32",
+        "productId": "32444",
+        "filter": [
+          "1629"
+        ],
+        "role": "product",
+        "photo": "images/products/142573-2-.jpg",
+        "carousel": [
+          "images/products/142573-1-.jpg",
+          "images/products/142573-8-.jpg",
+          "images/products/142573-7-.jpg",
+          "images/products/142573-6-.jpg",
+          "images/products/142573-5-.jpg",
+          "images/products/142573-4-.jpg"
+        ],
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Suji              5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Suji",
+        "subtitle": "",
+        "series": "Suji",
+        "colour": "Abyss",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142572 (W32)",
+        "code": "142572",
+        "packingRef": "W32",
+        "productId": "32443",
+        "filter": [
+          "1628"
+        ],
+        "role": "product",
+        "photo": "images/products/142572-4-.jpg",
+        "carousel": [
+          "images/products/142572-3-.jpg",
+          "images/products/142572-2-.jpg",
+          "images/products/142572-1-.jpg"
+        ],
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Suji              5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      },
+      {
+        "group": "Suji",
+        "subtitle": "",
+        "series": "Suji",
+        "colour": "Verdant",
+        "size": "5,8x11,6cm / 2.2”x4.5”",
+        "finish": "GLOSS",
+        "codeText": "142574 (W32)",
+        "code": "142574",
+        "packingRef": "W32",
+        "productId": "32445",
+        "filter": [
+          "1630"
+        ],
+        "role": "product",
+        "photo": "images/products/142574-8-.jpg",
+        "carousel": [
+          "images/products/142574-7-.jpg",
+          "images/products/142574-6-.jpg",
+          "images/products/142574-5-.jpg",
+          "images/products/142574-4-.jpg",
+          "images/products/142574-3-.jpg",
+          "images/products/142574-2-.jpg",
+          "images/products/142574-1-.jpg"
+        ],
+        "packing": {
+          "model": "Suji",
+          "size": "5,8x11,6 cm",
+          "piecesPerBox": "60",
+          "kgPerBox": "9,00 kg",
+          "m2PerBox": "0,404 m2",
+          "boxesPerPallet": "85",
+          "m2PerPallet": "34,340 m2",
+          "printed": "Suji              5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-6481-7596-9b4d-f92622cb8c84) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Nagare»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+  },
+  "collection": {
+    "name": "Reef",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Available in the USA - Summer 2025",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      },
+      {
+        "lang": "en",
+        "text": "Each piece in this collection speaks to that artisanal heritage, but in a reinterpreted way with a modern approach, making them the centerpiece of any space.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "STONEWARE",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Sand",
+        "code": null,
+        "swatch": null,
+        "printed": "card colour «Sand» in the groups «Narrow Reef», «Reef»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [],
+    "decors": [
+      {
+        "name": "Reef Sand",
+        "family": "Reef",
+        "kind": "variant",
+        "size": "11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "136497",
+        "image": "images/products/136497.jpg",
+        "packingRef": "W4.2",
+        "group": "Reef",
+        "label": "Sand",
+        "printedWeb": "Reef / Sand | 11,2x11,2x11,2 cm / 4.3”x4.3”x4.3” | MATT | 136497 (W4.2) | group «Reef» (11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "packing": {
+          "model": "Reef",
+          "size": "11,2x11,2x11,2 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Reef Narrow Sand",
+        "family": "Reef Narrow",
+        "kind": "variant",
+        "size": "11,2x11,2x4,5 cm / 4.3”x4.3”x1.8”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "136498",
+        "image": "images/products/136498.jpg",
+        "packingRef": "W4.1",
+        "group": "Narrow Reef",
+        "label": "Sand",
+        "printedWeb": "Reef Narrow / Sand | 11,2x11,2x4,5 cm / 4.3”x4.3”x1.8” | MATT | 136498 (W4.1) | group «Narrow Reef» (11,2x11,2x4,5 cm / 4.3”x4.3”x1.8”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "packing": {
+          "model": "Narrow Reef",
+          "size": "11,2x11,2x4,5 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/136497.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/136497.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "product",
+        "caption": null,
+        "width": 737,
+        "height": 708,
+        "code": "136497",
+        "group": "Reef",
+        "colour": "Sand",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/136498.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/136498.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "product",
+        "caption": null,
+        "width": 737,
+        "height": 708,
+        "code": "136498",
+        "group": "Narrow Reef",
+        "colour": "Sand",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/0002_amb12_Reef-.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0002_amb12_Reef-.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0024__DSC0079_Reef-Reef-Narrow_Abbey-Stone-Rila.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0024__DSC0079_Reef-Reef-Narrow_Abbey-Stone-Rila.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0025_Amb1_CMYK-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0025_Amb1_CMYK-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0013_IMG_7383_Reef-Reeef-Narrow_-Roots-Honey.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0013_IMG_7383_Reef-Reeef-Narrow_-Roots-Honey.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0026_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0026_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0012_IMG_7974_Reef-Narrow_Halo-S-Dawn.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0012_IMG_7974_Reef-Narrow_Halo-S-Dawn.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0023_Amb07_Reef-Reef-Narrow.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0023_Amb07_Reef-Reef-Narrow.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0010_IMG_7407-Reef.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0010_IMG_7407-Reef.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0022_Amb06_Reef-Reef-Narrow_Roots-Teal.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0022_Amb06_Reef-Reef-Narrow_Roots-Teal.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0007_IMG_7403_Reef-Reef-Narrow.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0007_IMG_7403_Reef-Reef-Narrow.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0021_Amb10_Reef-Reef-Narrow_Abbey-Stone-Rila.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0021_Amb10_Reef-Reef-Narrow_Abbey-Stone-Rila.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0011_IMG_Reef-Narrow.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0011_IMG_Reef-Narrow.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0014_Amb1_Reef.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0014_Amb1_Reef.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_FOTO_reef-Reef-Narrow_Roots-Teal.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0000_FOTO_reef-Reef-Narrow_Roots-Teal.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0015_AMB08_CMYK_Reef-Reef-Narrow.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0015_AMB08_CMYK_Reef-Reef-Narrow.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_IMG_Reef-Reef-Narrow.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0003_IMG_Reef-Reef-Narrow.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0016_AMB08_Reef-Reef-Narrow.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0016_AMB08_Reef-Reef-Narrow.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0004_IMG_Reef.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0004_IMG_Reef.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0005_AMB13_Reef-Reff-Narrow_Roots-S-Olive.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0005_AMB13_Reef-Reff-Narrow_Roots-S-Olive.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0017_Amb2_Reef-Reef-Narrow_Abbey-Stone-Rila.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0017_Amb2_Reef-Reef-Narrow_Abbey-Stone-Rila.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0018_Amb03_Reef-Reef-Narrow_Halo-Dawn.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0018_Amb03_Reef-Reef-Narrow_Halo-Dawn.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0019_Amb09_Reef-Reef-Narrow_Sukabumi-Graphite.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0019_Amb09_Reef-Reef-Narrow_Sukabumi-Graphite.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_Amb14_Reef-Reef-Narrow_Roots-S-White-Gloss.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0001_Amb14_Reef-Reef-Narrow_Roots-S-White-Gloss.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0020_Amb11_Reef.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0020_Amb11_Reef.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/REEF-copia-1-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/REEF-copia-1-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1442,
+        "note": "the head's background photograph"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/catalogo-REEF-baja.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 27,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [],
+        "sha256": "fd20183144ccbbe6255619a1081e4ec50e118feaa7f85afb5a1f12d987497f6a",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/REEF_Packing.pdf",
+        "title": "REEF PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "REEF PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "6d9398bcddc846c6cc20817b3d9300ea652240ad8ee1549105bd54ae3c86916d",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "STONEWARE"
+      ],
+      "colours": [
+        "1 COLOURS"
+      ],
+      "finishes": [
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "11,2x11,2x11,2 cm",
+          "inch": "4.3”x4.3”x4.3”",
+          "shape": "reef"
+        },
+        {
+          "cm": "11,2x11,2x4,5 cm",
+          "inch": "4.3”x4.3”x1.8”",
+          "shape": "reef"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+    },
+    "tagline": "Designed to play with light and create inspirating spaces.",
+    "uses": {
+      "headers": [],
+      "tables": []
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "REEF PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Reef",
+          "size": "11,2x11,2x11,2 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "17,80 kg",
+          "m2PerBox": "1,344 m",
+          "boxesPerPallet": "30",
+          "m2PerPallet": "40,32 m",
+          "printed": "Reef            11,2x11,2x11,2 cm       12        17,80 kg    1,344 m           30         40,32 m"
+        },
+        {
+          "model": "Narrow Reef",
+          "size": "11,2x11,2x4,5 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "18,28 kg",
+          "m2PerBox": "3,366 m",
+          "boxesPerPallet": "30",
+          "m2PerPallet": "100,98 m",
+          "printed": "Narrow Reef     11,2x11,2x4,5 cm        30        18,28 kg    3,366 m           30        100,98 m"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Pieces_reef.zip"
+      },
+      {
+        "text": "Installation Guide",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/REEF-INSTALLATION-GUIDE-WEB.mp4"
+      },
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Installation_reef.zip"
+      }
+    ],
+    "video": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Tecnico-web.mp4",
+    "articles": [
+      {
+        "group": "Reef",
+        "subtitle": "11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”",
+        "series": "Reef",
+        "colour": "Sand",
+        "size": "11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”",
+        "finish": "MATT",
+        "codeText": "136497 (W4.2)",
+        "code": "136497",
+        "packingRef": "W4.2",
+        "productId": "28560",
+        "filter": [
+          "339"
+        ],
+        "role": "product",
+        "photo": "images/products/136497.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Reef",
+          "size": "11,2x11,2x11,2 cm",
+          "piecesPerBox": "12",
+          "kgPerBox": "17,80 kg",
+          "m2PerBox": "1,344 m",
+          "boxesPerPallet": "30",
+          "m2PerPallet": "40,32 m",
+          "printed": "Reef            11,2x11,2x11,2 cm       12        17,80 kg    1,344 m           30         40,32 m"
+        }
+      },
+      {
+        "group": "Narrow Reef",
+        "subtitle": "11,2x11,2x4,5 cm / 4.3”x4.3”x1.8”",
+        "series": "Reef Narrow",
+        "colour": "Sand",
+        "size": "11,2x11,2x4,5 cm / 4.3”x4.3”x1.8”",
+        "finish": "MATT",
+        "codeText": "136498 (W4.1)",
+        "code": "136498",
+        "packingRef": "W4.1",
+        "productId": "28562",
+        "filter": [
+          "339"
+        ],
+        "role": "product",
+        "photo": "images/products/136498.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Narrow Reef",
+          "size": "11,2x11,2x4,5 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "18,28 kg",
+          "m2PerBox": "3,366 m",
+          "boxesPerPallet": "30",
+          "m2PerPallet": "100,98 m",
+          "printed": "Narrow Reef     11,2x11,2x4,5 cm        30        18,28 kg    3,366 m           30        100,98 m"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-b697-708e-ba07-2e73c350ae42) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series none; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters (this collection prints no plain tile: every single-colour label of its cards); each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

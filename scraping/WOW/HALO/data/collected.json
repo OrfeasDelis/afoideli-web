@@ -1,0 +1,1192 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+  },
+  "collection": {
+    "name": "Halo",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "From the purest and most vibrant forms of stone, Halo is a collection that merges the strength of nature with design innovation.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "lang": "en",
+        "text": "The colored material embedded in each tile, highlights the unparalleled richness of the natural palette, reminiscent of the changing hues of the sky from dawn to nightfall. Each piece tells a unique story, enhanced by its modular flexibility, allowing for limitless and personalized surfaces.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "lang": "en",
+        "text": "Exalt your space with the union of nature and innovation",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Midday Sand",
+        "code": null,
+        "swatch": "images/colours/0003_132949_11x11_Sand.jpg",
+        "printed": "card colour «Midday Sand» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0003_132949_11x11_Sand.jpg» (group «Halo XXL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "name": "Dawn",
+        "code": null,
+        "swatch": "images/colours/0002_132945_11x11_Dawn.jpg",
+        "printed": "card colour «Dawn» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0002_132945_11x11_Dawn.jpg» (group «Halo XXL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "name": "Noon",
+        "code": null,
+        "swatch": "images/colours/0001_132946_11x11_Noon.jpg",
+        "printed": "card colour «Noon» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0001_132946_11x11_Noon.jpg» (group «Halo XXL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "name": "Night",
+        "code": null,
+        "swatch": "images/colours/0000_132947_11xx11_Night.jpg",
+        "printed": "card colour «Night» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0000_132947_11xx11_Night.jpg» (group «Halo XXL»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": "Halo XXL",
+        "size": "44x44 cm / 17.2\"x17.2\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Midday Sand",
+          "Dawn",
+          "Noon",
+          "Night"
+        ],
+        "codes": {
+          "Midday Sand": "132944",
+          "Dawn": "132940",
+          "Noon": "132941",
+          "Night": "132942"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "group": "Halo XXL",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "Halo XXL / Midday Sand | 44x44 cm / 17.2\"x17.2\" | MATT | 132944 (W25) | group «Halo XXL» (44X44 cm / 17.2\"X17.2\")",
+          "Halo XXL / Dawn | 44x44 cm / 17.2\"x17.2\" | MATT | 132940 (W25) | group «Halo XXL» (44X44 cm / 17.2\"X17.2\")",
+          "Halo XXL / Noon | 44x44 cm / 17.2\"x17.2\" | MATT | 132941 (W25) | group «Halo XXL» (44X44 cm / 17.2\"X17.2\")",
+          "Halo XXL / Night | 44x44 cm / 17.2\"x17.2\" | MATT | 132942 (W25) | group «Halo XXL» (44X44 cm / 17.2\"X17.2\")"
+        ],
+        "packing": {
+          "model": "Halo XXL",
+          "size": "44x44 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Halo M",
+        "size": "11x22 cm / 4.3\"x8.6\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Midday Sand",
+          "Dawn",
+          "Noon",
+          "Night"
+        ],
+        "codes": {
+          "Midday Sand": "132954",
+          "Dawn": "132950",
+          "Noon": "132951",
+          "Night": "132952"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "group": "Halo M",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "Halo M / Midday Sand | 11x22 cm / 4.3\"x8.6\" | MATT | 132954 (W25) | group «Halo M» (11X22 cm / 4.3\"X8.6\")",
+          "Halo M / Dawn | 11x22 cm / 4.3\"x8.6\" | MATT | 132950 (W25) | group «Halo M» (11X22 cm / 4.3\"X8.6\")",
+          "Halo M / Noon | 11x22 cm / 4.3\"x8.6\" | MATT | 132951 (W25) | group «Halo M» (11X22 cm / 4.3\"X8.6\")",
+          "Halo M / Night | 11x22 cm / 4.3\"x8.6\" | MATT | 132952 (W25) | group «Halo M» (11X22 cm / 4.3\"X8.6\")"
+        ],
+        "packing": {
+          "model": "Halo M",
+          "size": "11x22 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Halo S",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Midday Sand",
+          "Dawn",
+          "Noon",
+          "Night"
+        ],
+        "codes": {
+          "Midday Sand": "132949",
+          "Dawn": "132945",
+          "Noon": "132946",
+          "Night": "132947"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "group": "Halo S",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "Halo S / Midday Sand | 11x11 cm / 4.3\"x4.3\" | MATT | 132949 (W25) | group «Halo S» (11x11 cm / 4.3\"X8.6\")",
+          "Halo S / Dawn | 11x11 cm / 4.3\"x4.3\" | MATT | 132945 (W25) | group «Halo S» (11x11 cm / 4.3\"X8.6\")",
+          "Halo S / Noon | 11x11 cm / 4.3\"x4.3\" | MATT | 132946 (W25) | group «Halo S» (11x11 cm / 4.3\"X8.6\")",
+          "Halo S / Night | 11x11 cm / 4.3\"x4.3\" | MATT | 132947 (W25) | group «Halo S» (11x11 cm / 4.3\"X8.6\")"
+        ],
+        "packing": {
+          "model": "Halo S",
+          "size": "11x11 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/0003_132949_11x11_Sand.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0003_132949_11x11_Sand.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Halo XXL",
+        "colour": "Midday Sand"
+      },
+      {
+        "file": "images/colours/0002_132945_11x11_Dawn.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0002_132945_11x11_Dawn.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Halo XXL",
+        "colour": "Dawn"
+      },
+      {
+        "file": "images/colours/0001_132946_11x11_Noon.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0001_132946_11x11_Noon.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Halo XXL",
+        "colour": "Noon"
+      },
+      {
+        "file": "images/colours/0000_132947_11xx11_Night.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0000_132947_11xx11_Night.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Halo XXL",
+        "colour": "Night"
+      },
+      {
+        "file": "images/products/132944_44x44_Sand.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132944_44x44_Sand.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1000,
+        "height": 1000,
+        "code": "132944",
+        "group": "Halo XXL",
+        "colour": "Midday Sand",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132940_44x44_Dwan.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132940_44x44_Dwan.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1000,
+        "height": 1000,
+        "code": "132940",
+        "group": "Halo XXL",
+        "colour": "Dawn",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132941_44x44_Noon.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132941_44x44_Noon.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1000,
+        "height": 1000,
+        "code": "132941",
+        "group": "Halo XXL",
+        "colour": "Noon",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132942_44x44_Night.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132942_44x44_Night.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1000,
+        "height": 1000,
+        "code": "132942",
+        "group": "Halo XXL",
+        "colour": "Night",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132954_11x22_Sand-2048x1030.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132954_11x22_Sand-2048x1030.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 2048,
+        "height": 1030,
+        "code": "132954",
+        "group": "Halo M",
+        "colour": "Midday Sand",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132950_11x22_Dawn-2048x1030.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132950_11x22_Dawn-2048x1030.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 2048,
+        "height": 1030,
+        "code": "132950",
+        "group": "Halo M",
+        "colour": "Dawn",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132951_11x22_Noon-2048x1030.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132951_11x22_Noon-2048x1030.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 2048,
+        "height": 1030,
+        "code": "132951",
+        "group": "Halo M",
+        "colour": "Noon",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132952_11x22_Night-2048x1030.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132952_11x22_Night-2048x1030.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 2048,
+        "height": 1030,
+        "code": "132952",
+        "group": "Halo M",
+        "colour": "Night",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132949_11x11_Sand.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132949_11x11_Sand.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132949",
+        "group": "Halo S",
+        "colour": "Midday Sand",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132945_11x11_Dawn.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132945_11x11_Dawn.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132945",
+        "group": "Halo S",
+        "colour": "Dawn",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132946_11x11_Noon.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132946_11x11_Noon.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132946",
+        "group": "Halo S",
+        "colour": "Noon",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/132947_11xx11_Night.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132947_11xx11_Night.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132947",
+        "group": "Halo S",
+        "colour": "Night",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/0011_Amb11_Sand-11x11-Sand-11x22-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0011_Amb11_Sand-11x11-Sand-11x22-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0005_HALO-M-NOON.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0005_HALO-M-NOON.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0010_Amb12_Night-44x44-Night-11x11-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0010_Amb12_Night-44x44-Night-11x11-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0006_ROOTS-S-WHITE-GLOSS-HALO-S-M-MIDDAY-SAND.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0006_ROOTS-S-WHITE-GLOSS-HALO-S-M-MIDDAY-SAND.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0007_Amb14_Noon-44x44_Dawn-11x11-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0007_Amb14_Noon-44x44_Dawn-11x11-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_HALO-S-NIGHT.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0001_HALO-S-NIGHT.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0009_Amb13_Sand-11x11_Sand-44x44-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0009_Amb13_Sand-11x11_Sand-44x44-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_HALO-S-NIGHT-NOON-MIDDAY-SAND-M-DAWN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0002_HALO-S-NIGHT-NOON-MIDDAY-SAND-M-DAWN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0006_Amb14_ZOOM_Noon-44x44_Dawn-11x11-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0006_Amb14_ZOOM_Noon-44x44_Dawn-11x11-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_HALO-S-MIDDDAY-SAND-DAWN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0003_HALO-S-MIDDDAY-SAND-DAWN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0005_Amb15_Dawn-11x22-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0005_Amb15_Dawn-11x22-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0004_HALO-S-DAWN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0004_HALO-S-DAWN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0004_Amb15_zoom_Dawn-11x22-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0004_Amb15_zoom_Dawn-11x22-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_HALO-S-NOON-MIDDAY-SAND-M-NIGHT-XXL-DAWN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0000_HALO-S-NOON-MIDDAY-SAND-M-NIGHT-XXL-DAWN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_Amb16_Night-11x22-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0003_Amb16_Night-11x22-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0008_Amb13_zoom_Sand-11x11_Sand-44x44-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0008_Amb13_zoom_Sand-11x11_Sand-44x44-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_Amb16_detalle-Night-11X22-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0002_Amb16_detalle-Night-11X22-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_Amb17_Sand-44x44-Roots-White-Gloss-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0001_Amb17_Sand-44x44-Roots-White-Gloss-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_Amb18_noon-11x11-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/0000_Amb18_noon-11x11-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/HALO_PANELES-WEB-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/HALO_PANELES-WEB-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/HALO-CAT.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 19,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [],
+        "sha256": "16bb19fb7b5116d6b312b4e03f9c73fdf2d2d0f11f2ad56ba2d3366b58157f04",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/HALO_Packing.pdf",
+        "title": "HALO PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "HALO PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "abdf3fc993e1f8972b19a5351d4895abf8849884d320ff9703c1bb0236f101de",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "4 COLOURS"
+      ],
+      "finishes": [
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "11x11 cm",
+          "inch": "4.3\"x4.3\"",
+          "shape": "square"
+        },
+        {
+          "cm": "44x44 cm",
+          "inch": "17.2\"x17.2\"",
+          "shape": "square"
+        },
+        {
+          "cm": "11x22 cm",
+          "inch": "4.3\"x8.6\"",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+    },
+    "tagline": "Exalt your space with the union of nature and innovation.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                ">0.42 DCOF"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "3 Dawn, Noon, Midday Sand",
+                "2 Night"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "HALO PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Halo S",
+          "size": "11x11 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,363 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "45,375 m2",
+          "printed": "Halo S             11x11 cm         30        7,77 kg     0,363 m2         125           45,375 m2"
+        },
+        {
+          "model": "Halo M",
+          "size": "11x22 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "15,70 kg",
+          "m2PerBox": "0,726 m2",
+          "boxesPerPallet": "50",
+          "m2PerPallet": "36,300 m2",
+          "printed": "Halo M             11x22 cm         30        15,70 kg    0,726 m2          50           36,300 m2"
+        },
+        {
+          "model": "Halo XXL",
+          "size": "44x44 cm",
+          "piecesPerBox": "4",
+          "kgPerBox": "18kg",
+          "m2PerBox": "0,774 m2",
+          "boxesPerPallet": "36",
+          "m2PerPallet": "27,864 m2",
+          "printed": "Halo XXL           44x44 cm         4           18kg      0,774 m2          36           27,864 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/INSTALLATION_Halo.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/Pieces_Halo.zip"
+      }
+    ],
+    "video": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/halo-_-web.mp4",
+    "articles": [
+      {
+        "group": "Halo XXL",
+        "subtitle": "44X44 cm / 17.2\"X17.2\"",
+        "series": "Halo XXL",
+        "colour": "Midday Sand",
+        "size": "44x44 cm / 17.2\"x17.2\"",
+        "finish": "MATT",
+        "codeText": "132944 (W25)",
+        "code": "132944",
+        "packingRef": "W25",
+        "productId": "27341",
+        "filter": [
+          "1505"
+        ],
+        "role": "tile",
+        "photo": "images/products/132944_44x44_Sand.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo XXL",
+          "size": "44x44 cm",
+          "piecesPerBox": "4",
+          "kgPerBox": "18kg",
+          "m2PerBox": "0,774 m2",
+          "boxesPerPallet": "36",
+          "m2PerPallet": "27,864 m2",
+          "printed": "Halo XXL           44x44 cm         4           18kg      0,774 m2          36           27,864 m2"
+        }
+      },
+      {
+        "group": "Halo XXL",
+        "subtitle": "44X44 cm / 17.2\"X17.2\"",
+        "series": "Halo XXL",
+        "colour": "Dawn",
+        "size": "44x44 cm / 17.2\"x17.2\"",
+        "finish": "MATT",
+        "codeText": "132940 (W25)",
+        "code": "132940",
+        "packingRef": "W25",
+        "productId": "27368",
+        "filter": [
+          "1504"
+        ],
+        "role": "tile",
+        "photo": "images/products/132940_44x44_Dwan.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo XXL",
+          "size": "44x44 cm",
+          "piecesPerBox": "4",
+          "kgPerBox": "18kg",
+          "m2PerBox": "0,774 m2",
+          "boxesPerPallet": "36",
+          "m2PerPallet": "27,864 m2",
+          "printed": "Halo XXL           44x44 cm         4           18kg      0,774 m2          36           27,864 m2"
+        }
+      },
+      {
+        "group": "Halo XXL",
+        "subtitle": "44X44 cm / 17.2\"X17.2\"",
+        "series": "Halo XXL",
+        "colour": "Noon",
+        "size": "44x44 cm / 17.2\"x17.2\"",
+        "finish": "MATT",
+        "codeText": "132941 (W25)",
+        "code": "132941",
+        "packingRef": "W25",
+        "productId": "27379",
+        "filter": [
+          "1506"
+        ],
+        "role": "tile",
+        "photo": "images/products/132941_44x44_Noon.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo XXL",
+          "size": "44x44 cm",
+          "piecesPerBox": "4",
+          "kgPerBox": "18kg",
+          "m2PerBox": "0,774 m2",
+          "boxesPerPallet": "36",
+          "m2PerPallet": "27,864 m2",
+          "printed": "Halo XXL           44x44 cm         4           18kg      0,774 m2          36           27,864 m2"
+        }
+      },
+      {
+        "group": "Halo XXL",
+        "subtitle": "44X44 cm / 17.2\"X17.2\"",
+        "series": "Halo XXL",
+        "colour": "Night",
+        "size": "44x44 cm / 17.2\"x17.2\"",
+        "finish": "MATT",
+        "codeText": "132942 (W25)",
+        "code": "132942",
+        "packingRef": "W25",
+        "productId": "27380",
+        "filter": [
+          "1507"
+        ],
+        "role": "tile",
+        "photo": "images/products/132942_44x44_Night.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo XXL",
+          "size": "44x44 cm",
+          "piecesPerBox": "4",
+          "kgPerBox": "18kg",
+          "m2PerBox": "0,774 m2",
+          "boxesPerPallet": "36",
+          "m2PerPallet": "27,864 m2",
+          "printed": "Halo XXL           44x44 cm         4           18kg      0,774 m2          36           27,864 m2"
+        }
+      },
+      {
+        "group": "Halo M",
+        "subtitle": "11X22 cm / 4.3\"X8.6\"",
+        "series": "Halo M",
+        "colour": "Midday Sand",
+        "size": "11x22 cm / 4.3\"x8.6\"",
+        "finish": "MATT",
+        "codeText": "132954 (W25)",
+        "code": "132954",
+        "packingRef": "W25",
+        "productId": "27381",
+        "filter": [
+          "1505"
+        ],
+        "role": "tile",
+        "photo": "images/products/132954_11x22_Sand-2048x1030.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo M",
+          "size": "11x22 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "15,70 kg",
+          "m2PerBox": "0,726 m2",
+          "boxesPerPallet": "50",
+          "m2PerPallet": "36,300 m2",
+          "printed": "Halo M             11x22 cm         30        15,70 kg    0,726 m2          50           36,300 m2"
+        }
+      },
+      {
+        "group": "Halo M",
+        "subtitle": "11X22 cm / 4.3\"X8.6\"",
+        "series": "Halo M",
+        "colour": "Dawn",
+        "size": "11x22 cm / 4.3\"x8.6\"",
+        "finish": "MATT",
+        "codeText": "132950 (W25)",
+        "code": "132950",
+        "packingRef": "W25",
+        "productId": "27382",
+        "filter": [
+          "1504"
+        ],
+        "role": "tile",
+        "photo": "images/products/132950_11x22_Dawn-2048x1030.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo M",
+          "size": "11x22 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "15,70 kg",
+          "m2PerBox": "0,726 m2",
+          "boxesPerPallet": "50",
+          "m2PerPallet": "36,300 m2",
+          "printed": "Halo M             11x22 cm         30        15,70 kg    0,726 m2          50           36,300 m2"
+        }
+      },
+      {
+        "group": "Halo M",
+        "subtitle": "11X22 cm / 4.3\"X8.6\"",
+        "series": "Halo M",
+        "colour": "Noon",
+        "size": "11x22 cm / 4.3\"x8.6\"",
+        "finish": "MATT",
+        "codeText": "132951 (W25)",
+        "code": "132951",
+        "packingRef": "W25",
+        "productId": "27383",
+        "filter": [
+          "1506"
+        ],
+        "role": "tile",
+        "photo": "images/products/132951_11x22_Noon-2048x1030.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo M",
+          "size": "11x22 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "15,70 kg",
+          "m2PerBox": "0,726 m2",
+          "boxesPerPallet": "50",
+          "m2PerPallet": "36,300 m2",
+          "printed": "Halo M             11x22 cm         30        15,70 kg    0,726 m2          50           36,300 m2"
+        }
+      },
+      {
+        "group": "Halo M",
+        "subtitle": "11X22 cm / 4.3\"X8.6\"",
+        "series": "Halo M",
+        "colour": "Night",
+        "size": "11x22 cm / 4.3\"x8.6\"",
+        "finish": "MATT",
+        "codeText": "132952 (W25)",
+        "code": "132952",
+        "packingRef": "W25",
+        "productId": "27384",
+        "filter": [
+          "1507"
+        ],
+        "role": "tile",
+        "photo": "images/products/132952_11x22_Night-2048x1030.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo M",
+          "size": "11x22 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "15,70 kg",
+          "m2PerBox": "0,726 m2",
+          "boxesPerPallet": "50",
+          "m2PerPallet": "36,300 m2",
+          "printed": "Halo M             11x22 cm         30        15,70 kg    0,726 m2          50           36,300 m2"
+        }
+      },
+      {
+        "group": "Halo S",
+        "subtitle": "11x11 cm / 4.3\"X8.6\"",
+        "series": "Halo S",
+        "colour": "Midday Sand",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT",
+        "codeText": "132949 (W25)",
+        "code": "132949",
+        "packingRef": "W25",
+        "productId": "27385",
+        "filter": [
+          "1505"
+        ],
+        "role": "tile",
+        "photo": "images/products/132949_11x11_Sand.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo S",
+          "size": "11x11 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,363 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "45,375 m2",
+          "printed": "Halo S             11x11 cm         30        7,77 kg     0,363 m2         125           45,375 m2"
+        }
+      },
+      {
+        "group": "Halo S",
+        "subtitle": "11x11 cm / 4.3\"X8.6\"",
+        "series": "Halo S",
+        "colour": "Dawn",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT",
+        "codeText": "132945 (W25)",
+        "code": "132945",
+        "packingRef": "W25",
+        "productId": "27386",
+        "filter": [
+          "1504"
+        ],
+        "role": "tile",
+        "photo": "images/products/132945_11x11_Dawn.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo S",
+          "size": "11x11 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,363 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "45,375 m2",
+          "printed": "Halo S             11x11 cm         30        7,77 kg     0,363 m2         125           45,375 m2"
+        }
+      },
+      {
+        "group": "Halo S",
+        "subtitle": "11x11 cm / 4.3\"X8.6\"",
+        "series": "Halo S",
+        "colour": "Noon",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT",
+        "codeText": "132946 (W25)",
+        "code": "132946",
+        "packingRef": "W25",
+        "productId": "27387",
+        "filter": [
+          "1506"
+        ],
+        "role": "tile",
+        "photo": "images/products/132946_11x11_Noon.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo S",
+          "size": "11x11 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,363 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "45,375 m2",
+          "printed": "Halo S             11x11 cm         30        7,77 kg     0,363 m2         125           45,375 m2"
+        }
+      },
+      {
+        "group": "Halo S",
+        "subtitle": "11x11 cm / 4.3\"X8.6\"",
+        "series": "Halo S",
+        "colour": "Night",
+        "size": "11x11 cm / 4.3\"x4.3\"",
+        "finish": "MATT",
+        "codeText": "132947 (W25)",
+        "code": "132947",
+        "packingRef": "W25",
+        "productId": "27388",
+        "filter": [
+          "1507"
+        ],
+        "role": "tile",
+        "photo": "images/products/132947_11xx11_Night.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Halo S",
+          "size": "11x11 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "7,77 kg",
+          "m2PerBox": "0,363 m2",
+          "boxesPerPallet": "125",
+          "m2PerPallet": "45,375 m2",
+          "printed": "Halo S             11x11 cm         30        7,77 kg     0,363 m2         125           45,375 m2"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-6469-702a-aaba-0c6a8694b736) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Halo XXL», «Halo M», «Halo S»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

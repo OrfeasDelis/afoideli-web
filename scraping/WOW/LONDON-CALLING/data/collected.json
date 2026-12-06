@@ -1,0 +1,1052 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+  },
+  "collection": {
+    "name": "London Calling",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Available in the USA - Summer 2025",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "lang": "en",
+        "text": "This collection captures the elegance and the bold, austere character of London’s historic building architecture. The unique black of wrought iron, combined with metallic tones, evokes the city’s iconic facades.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "lang": "en",
+        "text": "London’s architectural legacy.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "images/colours/0000_Blanca_cmyk.jpg",
+        "printed": "card colour «White» in the groups «LC»; the filter's swatch «0000_Blanca_cmyk.jpg» (group «LC»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "name": "Bone",
+        "code": null,
+        "swatch": "images/colours/0004_Bone_cmyk.jpg",
+        "printed": "card colour «Bone» in the groups «LC»; the filter's swatch «0004_Bone_cmyk.jpg» (group «LC»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "name": "Black",
+        "code": null,
+        "swatch": "images/colours/0002_Pieza-negra_CMYK.jpg",
+        "printed": "card colour «Black» in the groups «LC»; the filter's swatch «0002_Pieza-negra_CMYK.jpg» (group «LC»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "name": "Silver",
+        "code": null,
+        "swatch": "images/colours/0001_plata_CMYK.jpg",
+        "printed": "card colour «Silver» in the groups «LC», «LC Bars»; the filter's swatch «0001_plata_CMYK.jpg» (group «LC»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "name": "Golden",
+        "code": null,
+        "swatch": "images/colours/0003_oro_CMYK.jpg",
+        "printed": "card colour «Golden» in the groups «LC», «LC Bars»; the filter's swatch «0003_oro_CMYK.jpg» (group «LC»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": "LC",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "White",
+          "Bone",
+          "Black"
+        ],
+        "codes": {
+          "White": "134900",
+          "Bone": "134899",
+          "Black": "134901"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "group": "LC",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "LC / White | 3,7x11,6 / 1.5”x4.6” | MATT | 134900 (W26) | group «LC» (3,7x11,6 cm / 1.5”x4.6”)",
+          "LC / Bone | 3,7x11,6 / 1.5”x4.6” | MATT | 134899 (W26) | group «LC» (3,7x11,6 cm / 1.5”x4.6”)",
+          "LC / Black | 3,7x11,6 / 1.5”x4.6” | MATT | 134901 (W26) | group «LC» (3,7x11,6 cm / 1.5”x4.6”)"
+        ],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "LC",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Silver",
+          "Golden"
+        ],
+        "codes": {
+          "Silver": "134902",
+          "Golden": "134903"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "group": "LC",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "LC / Silver | 3,7x11,6 / 1.5”x4.6” | GLOSS | 134902 (W30) | group «LC» (3,7x11,6 cm / 1.5”x4.6”)",
+          "LC / Golden | 3,7x11,6 / 1.5”x4.6” | GLOSS | 134903 (W30) | group «LC» (3,7x11,6 cm / 1.5”x4.6”)"
+        ],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "LC Bars",
+        "size": "11,6x11,6 / 4.6”x4.6”",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Silver",
+          "Golden"
+        ],
+        "codes": {
+          "Silver": "134904",
+          "Golden": "134905"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "group": "LC Bars",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "LC Bars / Silver | 11,6x11,6 / 4.6”x4.6” | GLOSS | 134904 (W41) | group «LC Bars» (11,6x11,6 cm / 4.6”x4.6”)",
+          "LC Bars / Golden | 11,6x11,6 / 4.6”x4.6” | GLOSS | 134905 (W41) | group «LC Bars» (11,6x11,6 cm / 4.6”x4.6”)"
+        ],
+        "packing": {
+          "model": "LC BARS",
+          "size": "11,6x11,6 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/0000_Blanca_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0000_Blanca_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "LC",
+        "colour": "White"
+      },
+      {
+        "file": "images/colours/0004_Bone_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0004_Bone_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "LC",
+        "colour": "Bone"
+      },
+      {
+        "file": "images/colours/0002_Pieza-negra_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0002_Pieza-negra_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "LC",
+        "colour": "Black"
+      },
+      {
+        "file": "images/colours/0001_plata_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0001_plata_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "LC",
+        "colour": "Silver"
+      },
+      {
+        "file": "images/colours/0003_oro_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0003_oro_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "LC",
+        "colour": "Golden"
+      },
+      {
+        "file": "images/products/134900_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134900_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134900",
+        "group": "LC",
+        "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/134899_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134899_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134899",
+        "group": "LC",
+        "colour": "Bone",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/134901_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134901_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134901",
+        "group": "LC",
+        "colour": "Black",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/134902_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134902_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134902",
+        "group": "LC",
+        "colour": "Silver",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/134902_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134902_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134902",
+        "group": "LC",
+        "colour": "Silver",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/134902.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134902.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134902",
+        "group": "LC",
+        "colour": "Silver",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/134903_3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134903_3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134903",
+        "group": "LC",
+        "colour": "Golden",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/134903_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134903_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134903",
+        "group": "LC",
+        "colour": "Golden",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/134903.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134903.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 206,
+        "height": 605,
+        "code": "134903",
+        "group": "LC",
+        "colour": "Golden",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/134904.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134904.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 596,
+        "height": 605,
+        "code": "134904",
+        "group": "LC Bars",
+        "colour": "Silver",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/134905_2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/134905_2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "product",
+        "caption": null,
+        "width": 596,
+        "height": 605,
+        "code": "134905",
+        "group": "LC Bars",
+        "colour": "Golden",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/0008_london-calling-7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0008_london-calling-7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb6_WHITE-BARS-GOLDEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Amb6_WHITE-BARS-GOLDEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0005_london-calling-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0005_london-calling-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb05_BONE-GOLDEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Amb05_BONE-GOLDEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_london-calling-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0002_london-calling-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb04_BLACK-SILVER.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Amb04_BLACK-SILVER.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_london-calling-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0003_london-calling-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb03_BARS-SILVER-WHITE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Amb03_BARS-SILVER-WHITE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0004_london-calling-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0004_london-calling-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb2_BLACK-GOLDEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Amb2_BLACK-GOLDEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_london-calling-5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0001_london-calling-5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0003_Amb11_CMYK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0003_Amb11_CMYK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_london-calling-6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0000_london-calling-6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0002_Amb08_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0002_Amb08_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0007_IMG_7736.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0007_IMG_7736.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0001_Amb10_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0001_Amb10_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/0000_Amb9_cmyk.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0000_Amb9_cmyk.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb07_BARS-GOLDEN-GOLDEN-AND-BLACK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Amb07_BARS-GOLDEN-GOLDEN-AND-BLACK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1280,
+        "height": 1280,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/lc-3-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/lc-3-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1441,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/0000_LC.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/0000_LC.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/",
+        "kind": "page",
+        "caption": null,
+        "width": 865,
+        "height": 431
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/LONDON-CALLING.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 16,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [],
+        "sha256": "52eb2b013c0922b6e214e2f70153bd9515f6760a0b77a8557a5aa6cd0411a856",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/LONDON_CALLING_Packing.pdf",
+        "title": "LONDON CALLING PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "LONDON CALLING PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "6dae0f34a0a01938f5b78b86ca5635d79755d44e045f1426fa106d0deb146a45",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "5 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS",
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "3,7x11,6",
+          "inch": "1.5”x4.6”",
+          "shape": "rectangle"
+        },
+        {
+          "cm": "11,6x11,6",
+          "inch": "4.6”x4.6”",
+          "shape": "square"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+    },
+    "tagline": "London’s architectural legacy.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "Caution: Prolonged contact with acidic conditions may damage Golden and Silver finishes"
+              ]
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "(Except Golden and Silver finishes)"
+              ]
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "(Except Golden and Silver finishes)"
+              ]
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "Caution: Prolonged contact with acidic products may damage Golden and Silver finishes"
+              ]
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "(Except Golden and Silver finishes)"
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                "DCOF <0,42"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "0 Black",
+                "4 Bone",
+                "4 White",
+                "N/A Golden & Silver"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "LONDON CALLING PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "piecesPerBox": "114",
+          "kgPerBox": "9,66 kg",
+          "m2PerBox": "0,489 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "49,878 m2",
+          "printed": "LC                 3,7x11,6 cm       114        9,66 kg     0,489 m2          102         49,878 m2"
+        },
+        {
+          "model": "LC BARS",
+          "size": "11,6x11,6 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "8,10 kg",
+          "m2PerBox": "0,400 m2",
+          "boxesPerPallet": "95",
+          "m2PerPallet": "38 m2",
+          "printed": "LC BARS            11,6x11,6 cm       30        8,10 kg     0,400 m    2 / 95           38 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/installation-lc.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/pieces-lc.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "LC",
+        "subtitle": "3,7x11,6 cm / 1.5”x4.6”",
+        "series": "LC",
+        "colour": "White",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "finish": "MATT",
+        "codeText": "134900 (W26)",
+        "code": "134900",
+        "packingRef": "W26",
+        "productId": "28371",
+        "filter": [
+          "190"
+        ],
+        "role": "tile",
+        "photo": "images/products/134900_2.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "piecesPerBox": "114",
+          "kgPerBox": "9,66 kg",
+          "m2PerBox": "0,489 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "49,878 m2",
+          "printed": "LC                 3,7x11,6 cm       114        9,66 kg     0,489 m2          102         49,878 m2"
+        }
+      },
+      {
+        "group": "LC",
+        "subtitle": "3,7x11,6 cm / 1.5”x4.6”",
+        "series": "LC",
+        "colour": "Bone",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "finish": "MATT",
+        "codeText": "134899 (W26)",
+        "code": "134899",
+        "packingRef": "W26",
+        "productId": "28372",
+        "filter": [
+          "1431"
+        ],
+        "role": "tile",
+        "photo": "images/products/134899_3.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "piecesPerBox": "114",
+          "kgPerBox": "9,66 kg",
+          "m2PerBox": "0,489 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "49,878 m2",
+          "printed": "LC                 3,7x11,6 cm       114        9,66 kg     0,489 m2          102         49,878 m2"
+        }
+      },
+      {
+        "group": "LC",
+        "subtitle": "3,7x11,6 cm / 1.5”x4.6”",
+        "series": "LC",
+        "colour": "Black",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "finish": "MATT",
+        "codeText": "134901 (W26)",
+        "code": "134901",
+        "packingRef": "W26",
+        "productId": "28373",
+        "filter": [
+          "246"
+        ],
+        "role": "tile",
+        "photo": "images/products/134901_2.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "piecesPerBox": "114",
+          "kgPerBox": "9,66 kg",
+          "m2PerBox": "0,489 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "49,878 m2",
+          "printed": "LC                 3,7x11,6 cm       114        9,66 kg     0,489 m2          102         49,878 m2"
+        }
+      },
+      {
+        "group": "LC",
+        "subtitle": "3,7x11,6 cm / 1.5”x4.6”",
+        "series": "LC",
+        "colour": "Silver",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "finish": "GLOSS",
+        "codeText": "134902 (W30)",
+        "code": "134902",
+        "packingRef": "W30",
+        "productId": "28374",
+        "filter": [
+          "30"
+        ],
+        "role": "tile",
+        "photo": "images/products/134902_3.jpg",
+        "carousel": [
+          "images/products/134902_2.jpg",
+          "images/products/134902.jpg"
+        ],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "piecesPerBox": "114",
+          "kgPerBox": "9,66 kg",
+          "m2PerBox": "0,489 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "49,878 m2",
+          "printed": "LC                 3,7x11,6 cm       114        9,66 kg     0,489 m2          102         49,878 m2"
+        }
+      },
+      {
+        "group": "LC",
+        "subtitle": "3,7x11,6 cm / 1.5”x4.6”",
+        "series": "LC",
+        "colour": "Golden",
+        "size": "3,7x11,6 / 1.5”x4.6”",
+        "finish": "GLOSS",
+        "codeText": "134903 (W30)",
+        "code": "134903",
+        "packingRef": "W30",
+        "productId": "28375",
+        "filter": [
+          "1529"
+        ],
+        "role": "tile",
+        "photo": "images/products/134903_3.jpg",
+        "carousel": [
+          "images/products/134903_2.jpg",
+          "images/products/134903.jpg"
+        ],
+        "packing": {
+          "model": "LC",
+          "size": "3,7x11,6 cm",
+          "piecesPerBox": "114",
+          "kgPerBox": "9,66 kg",
+          "m2PerBox": "0,489 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "49,878 m2",
+          "printed": "LC                 3,7x11,6 cm       114        9,66 kg     0,489 m2          102         49,878 m2"
+        }
+      },
+      {
+        "group": "LC Bars",
+        "subtitle": "11,6x11,6 cm / 4.6”x4.6”",
+        "series": "LC Bars",
+        "colour": "Silver",
+        "size": "11,6x11,6 / 4.6”x4.6”",
+        "finish": "GLOSS",
+        "codeText": "134904 (W41)",
+        "code": "134904",
+        "packingRef": "W41",
+        "productId": "28377",
+        "filter": [
+          "30"
+        ],
+        "role": "tile",
+        "photo": "images/products/134904.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "LC BARS",
+          "size": "11,6x11,6 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "8,10 kg",
+          "m2PerBox": "0,400 m2",
+          "boxesPerPallet": "95",
+          "m2PerPallet": "38 m2",
+          "printed": "LC BARS            11,6x11,6 cm       30        8,10 kg     0,400 m    2 / 95           38 m2"
+        }
+      },
+      {
+        "group": "LC Bars",
+        "subtitle": "11,6x11,6 cm / 4.6”x4.6”",
+        "series": "LC Bars",
+        "colour": "Golden",
+        "size": "11,6x11,6 / 4.6”x4.6”",
+        "finish": "GLOSS",
+        "codeText": "134905 (W41)",
+        "code": "134905",
+        "packingRef": "W41",
+        "productId": "28376",
+        "filter": [
+          "1529"
+        ],
+        "role": "tile",
+        "photo": "images/products/134905_2.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "LC BARS",
+          "size": "11,6x11,6 cm",
+          "piecesPerBox": "30",
+          "kgPerBox": "8,10 kg",
+          "m2PerBox": "0,400 m2",
+          "boxesPerPallet": "95",
+          "m2PerPallet": "38 m2",
+          "printed": "LC BARS            11,6x11,6 cm       30        8,10 kg     0,400 m    2 / 95           38 m2"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-6469-752f-b919-dc9f90cf8c0e) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «LC», «LC Bars»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

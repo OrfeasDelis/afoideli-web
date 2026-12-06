@@ -1,0 +1,974 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+  },
+  "collection": {
+    "name": "Trencadis",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Available in the USA - Summer 2025",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "lang": "en",
+        "text": "Unique constructive technique developed by Gaudí in Barcelona. It is characterized by the use of irregular fragments of various materials to create abstract mosaics inspired by Mediterranean tradition.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "lang": "en",
+        "text": "This technique stands out in famous works such as Park Güell, where Gaudí used it to create a visually striking and unique environment.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "lang": "en",
+        "text": "Fragments of modernism, reflections of Gaudí.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Chalk",
+        "code": null,
+        "swatch": "images/colours/0004__0006_GAUDI-CHALK.jpg",
+        "printed": "card colour «Chalk» in the groups «GAUDI», «GUELL»; the filter's swatch «0004__0006_GAUDI-CHALK.jpg» (group «GAUDI»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "name": "Basalt",
+        "code": null,
+        "swatch": "images/colours/0005__0007_GAUDI-BASALT.jpg",
+        "printed": "card colour «Basalt» in the groups «GAUDI», «GUELL»; the filter's swatch «0005__0007_GAUDI-BASALT.jpg» (group «GAUDI»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "name": "Artic",
+        "code": null,
+        "swatch": "images/colours/0007__0001_Gaudi-White.jpg",
+        "printed": "card colour «Artic» in the groups «GAUDI», «GUELL»; the filter's swatch «0007__0001_Gaudi-White.jpg» (group «GAUDI»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "name": "Rila",
+        "code": null,
+        "swatch": "images/colours/0001__0003_GAUDI-RILA.jpg",
+        "printed": "card colour «Rila» in the groups «GAUDI», «GUELL»; the filter's swatch «0001__0003_GAUDI-RILA.jpg» (group «GAUDI»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [],
+    "decors": [
+      {
+        "name": "Gaudi Chalk",
+        "family": "Gaudi",
+        "kind": "variant",
+        "size": "25,5x25,5 / 10”x10”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137006",
+        "image": "images/products/0006_134260.jpg",
+        "packingRef": "W27",
+        "group": "GAUDI",
+        "label": "Chalk",
+        "printedWeb": "Gaudi / Chalk | 25,5x25,5 / 10”x10” | MATT | 137006 (W27) | group «GAUDI» (25,5x25,5 cm / 10”x10”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Gaudi Basalt",
+        "family": "Gaudi",
+        "kind": "variant",
+        "size": "25,5x25,5 / 10”x10”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137012",
+        "image": "images/products/0003_134263.jpg",
+        "packingRef": "W27",
+        "group": "GAUDI",
+        "label": "Basalt",
+        "printedWeb": "Gaudi / Basalt | 25,5x25,5 / 10”x10” | MATT | 137012 (W27) | group «GAUDI» (25,5x25,5 cm / 10”x10”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Gaudi Artic",
+        "family": "Gaudi",
+        "kind": "variant",
+        "size": "25,5x25,5 / 10”x10”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137503",
+        "image": "images/products/0007_Fondo.jpg",
+        "packingRef": "W27",
+        "group": "GAUDI",
+        "label": "Artic",
+        "printedWeb": "Gaudi / Artic | 25,5x25,5 / 10”x10” | MATT | 137503 (W27) | group «GAUDI» (25,5x25,5 cm / 10”x10”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Gaudi Rila",
+        "family": "Gaudi",
+        "kind": "variant",
+        "size": "25,5x25,5 / 10”x10”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "134266",
+        "image": "images/products/0002_134266.jpg",
+        "packingRef": "W27",
+        "group": "GAUDI",
+        "label": "Rila",
+        "printedWeb": "Gaudi / Rila | 25,5x25,5 / 10”x10” | MATT | 134266 (W27) | group «GAUDI» (25,5x25,5 cm / 10”x10”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Guell Chalk",
+        "family": "Guell",
+        "kind": "variant",
+        "size": "7x28 / 2.5”x11”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137023",
+        "image": "images/products/137023.jpg",
+        "packingRef": "W20",
+        "group": "GUELL",
+        "label": "Chalk",
+        "printedWeb": "Guell / Chalk | 7x28 / 2.5”x11” | MATT | 137023 (W20) | group «GUELL» (7x28 cm / 2.5”x11”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Guell Basalt",
+        "family": "Guell",
+        "kind": "variant",
+        "size": "7x28 / 2.5”x11”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137022",
+        "image": "images/products/137022.jpg",
+        "packingRef": "W20",
+        "group": "GUELL",
+        "label": "Basalt",
+        "printedWeb": "Guell / Basalt | 7x28 / 2.5”x11” | MATT | 137022 (W20) | group «GUELL» (7x28 cm / 2.5”x11”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Guell Artic",
+        "family": "Guell",
+        "kind": "variant",
+        "size": "7x28 / 2.5”x11”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137020",
+        "image": "images/products/137020.jpg",
+        "packingRef": "W20",
+        "group": "GUELL",
+        "label": "Artic",
+        "printedWeb": "Guell / Artic | 7x28 / 2.5”x11” | MATT | 137020 (W20) | group «GUELL» (7x28 cm / 2.5”x11”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Guell Rila",
+        "family": "Guell",
+        "kind": "variant",
+        "size": "7x28 / 2.5”x11”",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "137016",
+        "image": "images/products/137016.jpg",
+        "packingRef": "W20",
+        "group": "GUELL",
+        "label": "Rila",
+        "printedWeb": "Guell / Rila | 7x28 / 2.5”x11” | MATT | 137016 (W20) | group «GUELL» (7x28 cm / 2.5”x11”)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/0004__0006_GAUDI-CHALK.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0004__0006_GAUDI-CHALK.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GAUDI",
+        "colour": "Chalk"
+      },
+      {
+        "file": "images/colours/0005__0007_GAUDI-BASALT.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0005__0007_GAUDI-BASALT.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GAUDI",
+        "colour": "Basalt"
+      },
+      {
+        "file": "images/colours/0007__0001_Gaudi-White.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0007__0001_Gaudi-White.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GAUDI",
+        "colour": "Artic"
+      },
+      {
+        "file": "images/colours/0001__0003_GAUDI-RILA.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0001__0003_GAUDI-RILA.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GAUDI",
+        "colour": "Rila"
+      },
+      {
+        "file": "images/products/0006_134260.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0006_134260.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 1491,
+        "height": 1487,
+        "code": "137006",
+        "group": "GAUDI",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/0003_134263.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0003_134263.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 1491,
+        "height": 1487,
+        "code": "137012",
+        "group": "GAUDI",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/0007_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0007_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 1491,
+        "height": 1487,
+        "code": "137503",
+        "group": "GAUDI",
+        "colour": "Artic",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/0002_134266.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/0002_134266.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 1491,
+        "height": 1487,
+        "code": "134266",
+        "group": "GAUDI",
+        "colour": "Rila",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/137023.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/137023.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 512,
+        "code": "137023",
+        "group": "GUELL",
+        "colour": "Chalk",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/137022.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/137022.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 500,
+        "code": "137022",
+        "group": "GUELL",
+        "colour": "Basalt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/137020.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/137020.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 503,
+        "code": "137020",
+        "group": "GUELL",
+        "colour": "Artic",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/137016.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/137016.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 503,
+        "code": "137016",
+        "group": "GUELL",
+        "colour": "Rila",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/Guell-Rila-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Guell-Rila-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb3_Gaudi-Artic-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Amb3_Gaudi-Artic-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb08_Gaudi-Artic-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Amb08_Gaudi-Artic-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb15_Gaudi-Chalk-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Amb15_Gaudi-Chalk-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/AMB16_Gaudi-Rila-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/AMB16_Gaudi-Rila-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb18_Gaudi-Basalt-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Amb18_Gaudi-Basalt-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Guell-Basalt-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Guell-Basalt-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Guell-Chalk-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Guell-Chalk-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Guell-Rila-2-copia-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Guell-Rila-2-copia-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/TRENCADIS-2-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/TRENCADIS-2-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/TRENCADIS_web-1.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 14,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "TRENCADIS",
+          "Unique constructive technique developed by Gaudí in Barcelona. It is",
+          "characterized by the use of irregular fragments of various materials to create",
+          "abstract mosaics inspired by Mediterranean tradition."
+        ],
+        "sha256": "57b876b0e248f9ece11ece61b417fe4f3fcf7f1dc4afd62b703d14b371cb5cef",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TRENCADIS_Packing.pdf",
+        "title": "TRENCADIS PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "TRENCADIS PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "d67a0fe13283c83ab7e431742248c4ee3eaad2e151954c46cc3b5a1cf7671cf0",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "4 COLOURS"
+      ],
+      "finishes": [
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "7x28",
+          "inch": "2.5”x11”",
+          "shape": "guell"
+        },
+        {
+          "cm": "25,5x25,5",
+          "inch": "10”x10”",
+          "shape": "gaudi"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+    },
+    "tagline": "Fragments of modernism, reflections of Gaudí.",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "(Only with epoxy grout)"
+              ]
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": [
+                "(Only with epoxy grout)"
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                "DCOF >0,60"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "2 Mud, Coal & Basalt",
+                "3 Rila, Ash & Sand",
+                "4 Artic",
+                "5 Chalk"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "TRENCADIS PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "piecesPerBox": "17",
+          "kgPerBox": "15,60 kg",
+          "m2PerBox": "0,746 m2",
+          "boxesPerPallet": "57",
+          "m2PerPallet": "42,522 m2",
+          "printed": "Gaudi            25,5x25,5 cm       17        15,60 kg    0,746 m2          57         42,522 m2"
+        },
+        {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,82 kg",
+          "m2PerBox": "0,490 m2",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "47,040 m2",
+          "printed": "Guell              7x28 cm          25        10,82 kg    0,490 m2          96         47,040 m2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation Video",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/07/Raster-tesserae-trencadis-installation-ENGLISH.mp4"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Pieces_Trencadis-1.zip"
+      },
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/Intallation_Trencadis-1.zip"
+      }
+    ],
+    "video": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/trencadis_web.mp4",
+    "articles": [
+      {
+        "group": "GAUDI",
+        "subtitle": "25,5x25,5 cm / 10”x10”",
+        "series": "Gaudi",
+        "colour": "Chalk",
+        "size": "25,5x25,5 / 10”x10”",
+        "finish": "MATT",
+        "codeText": "137006 (W27)",
+        "code": "137006",
+        "packingRef": "W27",
+        "productId": "28505",
+        "filter": [
+          "429"
+        ],
+        "role": "product",
+        "photo": "images/products/0006_134260.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "piecesPerBox": "17",
+          "kgPerBox": "15,60 kg",
+          "m2PerBox": "0,746 m2",
+          "boxesPerPallet": "57",
+          "m2PerPallet": "42,522 m2",
+          "printed": "Gaudi            25,5x25,5 cm       17        15,60 kg    0,746 m2          57         42,522 m2"
+        }
+      },
+      {
+        "group": "GAUDI",
+        "subtitle": "25,5x25,5 cm / 10”x10”",
+        "series": "Gaudi",
+        "colour": "Basalt",
+        "size": "25,5x25,5 / 10”x10”",
+        "finish": "MATT",
+        "codeText": "137012 (W27)",
+        "code": "137012",
+        "packingRef": "W27",
+        "productId": "28501",
+        "filter": [
+          "431"
+        ],
+        "role": "product",
+        "photo": "images/products/0003_134263.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "piecesPerBox": "17",
+          "kgPerBox": "15,60 kg",
+          "m2PerBox": "0,746 m2",
+          "boxesPerPallet": "57",
+          "m2PerPallet": "42,522 m2",
+          "printed": "Gaudi            25,5x25,5 cm       17        15,60 kg    0,746 m2          57         42,522 m2"
+        }
+      },
+      {
+        "group": "GAUDI",
+        "subtitle": "25,5x25,5 cm / 10”x10”",
+        "series": "Gaudi",
+        "colour": "Artic",
+        "size": "25,5x25,5 / 10”x10”",
+        "finish": "MATT",
+        "codeText": "137503 (W27)",
+        "code": "137503",
+        "packingRef": "W27",
+        "productId": "28503",
+        "filter": [
+          "1532"
+        ],
+        "role": "product",
+        "photo": "images/products/0007_Fondo.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "piecesPerBox": "17",
+          "kgPerBox": "15,60 kg",
+          "m2PerBox": "0,746 m2",
+          "boxesPerPallet": "57",
+          "m2PerPallet": "42,522 m2",
+          "printed": "Gaudi            25,5x25,5 cm       17        15,60 kg    0,746 m2          57         42,522 m2"
+        }
+      },
+      {
+        "group": "GAUDI",
+        "subtitle": "25,5x25,5 cm / 10”x10”",
+        "series": "Gaudi",
+        "colour": "Rila",
+        "size": "25,5x25,5 / 10”x10”",
+        "finish": "MATT",
+        "codeText": "134266 (W27)",
+        "code": "134266",
+        "packingRef": "W27",
+        "productId": "28500",
+        "filter": [
+          "1370"
+        ],
+        "role": "product",
+        "photo": "images/products/0002_134266.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gaudi",
+          "size": "25,5x25,5 cm",
+          "piecesPerBox": "17",
+          "kgPerBox": "15,60 kg",
+          "m2PerBox": "0,746 m2",
+          "boxesPerPallet": "57",
+          "m2PerPallet": "42,522 m2",
+          "printed": "Gaudi            25,5x25,5 cm       17        15,60 kg    0,746 m2          57         42,522 m2"
+        }
+      },
+      {
+        "group": "GUELL",
+        "subtitle": "7x28 cm / 2.5”x11”",
+        "series": "Guell",
+        "colour": "Chalk",
+        "size": "7x28 / 2.5”x11”",
+        "finish": "MATT",
+        "codeText": "137023 (W20)",
+        "code": "137023",
+        "packingRef": "W20",
+        "productId": "28513",
+        "filter": [
+          "429"
+        ],
+        "role": "product",
+        "photo": "images/products/137023.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,82 kg",
+          "m2PerBox": "0,490 m2",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "47,040 m2",
+          "printed": "Guell              7x28 cm          25        10,82 kg    0,490 m2          96         47,040 m2"
+        }
+      },
+      {
+        "group": "GUELL",
+        "subtitle": "7x28 cm / 2.5”x11”",
+        "series": "Guell",
+        "colour": "Basalt",
+        "size": "7x28 / 2.5”x11”",
+        "finish": "MATT",
+        "codeText": "137022 (W20)",
+        "code": "137022",
+        "packingRef": "W20",
+        "productId": "28510",
+        "filter": [
+          "431"
+        ],
+        "role": "product",
+        "photo": "images/products/137022.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,82 kg",
+          "m2PerBox": "0,490 m2",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "47,040 m2",
+          "printed": "Guell              7x28 cm          25        10,82 kg    0,490 m2          96         47,040 m2"
+        }
+      },
+      {
+        "group": "GUELL",
+        "subtitle": "7x28 cm / 2.5”x11”",
+        "series": "Guell",
+        "colour": "Artic",
+        "size": "7x28 / 2.5”x11”",
+        "finish": "MATT",
+        "codeText": "137020 (W20)",
+        "code": "137020",
+        "packingRef": "W20",
+        "productId": "28509",
+        "filter": [
+          "1532"
+        ],
+        "role": "product",
+        "photo": "images/products/137020.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,82 kg",
+          "m2PerBox": "0,490 m2",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "47,040 m2",
+          "printed": "Guell              7x28 cm          25        10,82 kg    0,490 m2          96         47,040 m2"
+        }
+      },
+      {
+        "group": "GUELL",
+        "subtitle": "7x28 cm / 2.5”x11”",
+        "series": "Guell",
+        "colour": "Rila",
+        "size": "7x28 / 2.5”x11”",
+        "finish": "MATT",
+        "codeText": "137016 (W20)",
+        "code": "137016",
+        "packingRef": "W20",
+        "productId": "28506",
+        "filter": [
+          "1370"
+        ],
+        "role": "product",
+        "photo": "images/products/137016.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Guell",
+          "size": "7x28 cm",
+          "piecesPerBox": "25",
+          "kgPerBox": "10,82 kg",
+          "m2PerBox": "0,490 m2",
+          "boxesPerPallet": "96",
+          "m2PerPallet": "47,040 m2",
+          "printed": "Guell              7x28 cm          25        10,82 kg    0,490 m2          96         47,040 m2"
+        }
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-fb1e-73eb-b5fd-5ace278f539c) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series none; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters (this collection prints no plain tile: every single-colour label of its cards); each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

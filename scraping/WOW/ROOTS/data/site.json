@@ -1,0 +1,207 @@
+{
+  "slug": "wow-design-roots",
+  "category": "tiles",
+  "sub": "TODO",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "TODO",
+      "en": "TODO"
+    },
+    "intro": {
+      "el": "TODO",
+      "en": "TODO"
+    },
+    "source": "TODO",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    }
+  ],
+  "glossary": {},
+  "surfaces": [
+    {
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "id": "matt-r11-non-slip-matt",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Gloss",
+      "id": "gloss",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Sand",
+      "image": "images/colours/sand-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots XXL» prints this file («sand-roots.jpg») as the background of the swatch whose tooltip reads «Sand»."
+    },
+    {
+      "option": "Cotto",
+      "image": "images/colours/cotto-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots XXL» prints this file («cotto-roots.jpg») as the background of the swatch whose tooltip reads «Cotto»."
+    },
+    {
+      "option": "Rust",
+      "image": "images/colours/rust-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots XXL» prints this file («rust-roots.jpg») as the background of the swatch whose tooltip reads «Rust»."
+    },
+    {
+      "option": "White",
+      "image": "images/colours/white-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots S» prints this file («white-roots.jpg») as the background of the swatch whose tooltip reads «White»."
+    },
+    {
+      "option": "Turques",
+      "image": "images/colours/turques-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots S» prints this file («turques-roots.jpg») as the background of the swatch whose tooltip reads «Turques»."
+    },
+    {
+      "option": "Honey",
+      "image": "images/colours/honey-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots S» prints this file («honey-roots.jpg») as the background of the swatch whose tooltip reads «Honey»."
+    },
+    {
+      "option": "Indigo",
+      "image": "images/colours/indigo-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots S» prints this file («indigo-roots.jpg») as the background of the swatch whose tooltip reads «Indigo»."
+    },
+    {
+      "option": "Olive",
+      "image": "images/colours/olive-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots S» prints this file («olive-roots.jpg») as the background of the swatch whose tooltip reads «Olive»."
+    },
+    {
+      "option": "Teal",
+      "image": "images/colours/teal-roots.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the colour filter of the group «Roots S» prints this file («teal-roots.jpg») as the background of the swatch whose tooltip reads «Teal»."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Indoor Wall (uses table, Porcelain Body)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Outdoor Wall (uses table, Porcelain Body)",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Indoor Floor (uses table, Porcelain Body)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Outdoor Floor (uses table, Porcelain Body)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Showers & Steam S. (uses table, Porcelain Body)",
+      "as": []
+    },
+    {
+      "from": "Pool (uses table, Porcelain Body)",
+      "as": [
+        "pool"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "TODO",
+      "alt": {
+        "el": "TODO",
+        "en": "TODO"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "TODO",
+      "alt": {
+        "el": "TODO",
+        "en": "TODO"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "TODO",
+        "en": "TODO"
+      }
+    },
+    {
+      "document": "documents/packing.pdf",
+      "label": {
+        "el": "TODO",
+        "en": "TODO"
+      }
+    }
+  ],
+  "leftOut": {
+    "collection.heading": "The page's characteristics block as printed (PRODUCT, COLOURS, FINISHES, SIZES): the record states the sizes and finishes from the cards, the body and counts in its facts.",
+    "collection.tagline": "The slogan under the page's name; the copy is selected from the page's paragraphs.",
+    "collection.uses": "The uses table as printed (every use, marked or not, its caveats, and the DCOF and PEI rows): the marked uses are the applications; the rest is kept for checking.",
+    "collection.packing": "The packing sheet's metric table as printed (pieces, kg and m² per box, boxes and m² per pallet): the record has no field for it yet (MAPPING.md proposes one).",
+    "collection.links": "The page's other download buttons (Installations and Pieces ZIP files), not downloaded.",
+    "collection.video": "The page's looping video, not downloaded.",
+    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and packing reference, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
+    "collection.colours[].printed": "Where the page prints the colour: its cards' groups and the filter's swatch.",
+    "collection.sizes[].body": "The body the page prints for the size row's group (PORCELAIN BODY, WHITE BODY); the record states it in its facts.",
+    "collection.sizes[].group": "The page group a size row comes from, kept for checking.",
+    "collection.sizes[].packing": "The packing sheet's row for the size row (model, size, how it was matched): no record field yet.",
+    "collection.sizes[].printed": "Each card behind the size row, as printed, kept for checking.",
+    "collection.images[].code": "The article code of the card a photograph belongs to; the decor rows tie their own.",
+    "collection.images[].colour": "The colour a filter's swatch or a card's photograph is printed under; option images are tied in optionImages.",
+    "collection.images[].group": "The page group a photograph belongs to (a filter's swatch or a card's photograph).",
+    "collection.images[].note": "Where on the page the photograph is (installation gallery, card carousel, the head's background).",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The button's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
+    "TODO"
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'small']; confirm in phase 2.",
+    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
+  ]
+}

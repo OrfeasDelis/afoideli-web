@@ -1,0 +1,1145 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+  },
+  "collection": {
+    "name": "Gea",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Brings an edge to the formal yet actual homes. Inspired in natural stones Piasentina and Calacatta, highly valued for their aesthetics, refined veins and versatility to combine with any other looking finish.",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "PORCELAIN BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Calacatta",
+        "code": null,
+        "swatch": "images/colours/Calacatta.jpg",
+        "printed": "card colour «Calacatta» in the groups «GEA», «Gea Carved»; the filter's swatch «Calacatta.jpg» (group «GEA»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "name": "Linen",
+        "code": null,
+        "swatch": "images/colours/Linen.jpg",
+        "printed": "card colour «Linen» in the groups «GEA», «Gea Carved»; the filter's swatch «Linen.jpg» (group «GEA»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "name": "Grey",
+        "code": null,
+        "swatch": "images/colours/Grey-9.jpg",
+        "printed": "card colour «Grey» in the groups «GEA», «Gea Carved»; the filter's swatch «Grey-9.jpg» (group «GEA»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "name": "Charcoal",
+        "code": null,
+        "swatch": "images/colours/Charcoal.jpg",
+        "printed": "card colour «Charcoal» in the groups «GEA», «Gea Carved»; the filter's swatch «Charcoal.jpg» (group «GEA»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matt",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «MATT»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Matt"
+        ],
+        "colours": [
+          "Calacatta",
+          "Linen",
+          "Grey",
+          "Charcoal"
+        ],
+        "codes": {
+          "Calacatta": "120284",
+          "Linen": "120285",
+          "Grey": "120286",
+          "Charcoal": "120287"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "group": "GEA",
+        "body": "PORCELAIN BODY",
+        "printed": [
+          "Gea / Calacatta | 12x12 cm / 4.7\"x4.7\" | MATT | 120284 (W12) | group «GEA» (PORCELAIN BODY)",
+          "Gea / Linen | 12x12 cm / 4.7\"x4.7\" | MATT | 120285 (W12) | group «GEA» (PORCELAIN BODY)",
+          "Gea / Grey | 12x12 cm / 4.7\"x4.7\" | MATT | 120286 (W12) | group «GEA» (PORCELAIN BODY)",
+          "Gea / Charcoal | 12x12 cm / 4.7\"x4.7\" | MATT | 120287 (W12) | group «GEA» (PORCELAIN BODY)"
+        ],
+        "packing": {
+          "model": "Gea",
+          "size": "12x12",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Gea Carved Calacatta",
+        "family": "Gea Carved",
+        "kind": "variant",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "120288",
+        "image": "images/products/120288.jpg",
+        "packingRef": "W16",
+        "group": "Gea Carved",
+        "label": "Calacatta",
+        "printedWeb": "Gea Carved / Calacatta | 12x12 cm / 4.7\"x4.7\" | MATT | 120288 (W16) | group «Gea Carved» (PORCELAIN BODY)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Gea Carved Linen",
+        "family": "Gea Carved",
+        "kind": "variant",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "120289",
+        "image": "images/products/120289.jpg",
+        "packingRef": "W16",
+        "group": "Gea Carved",
+        "label": "Linen",
+        "printedWeb": "Gea Carved / Linen | 12x12 cm / 4.7\"x4.7\" | MATT | 120289 (W16) | group «Gea Carved» (PORCELAIN BODY)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Gea Carved Grey",
+        "family": "Gea Carved",
+        "kind": "variant",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "120290",
+        "image": "images/products/120290.jpg",
+        "packingRef": "W16",
+        "group": "Gea Carved",
+        "label": "Grey",
+        "printedWeb": "Gea Carved / Grey | 12x12 cm / 4.7\"x4.7\" | MATT | 120290 (W16) | group «Gea Carved» (PORCELAIN BODY)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Gea Carved Charcoal",
+        "family": "Gea Carved",
+        "kind": "variant",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Matt",
+        "code": "120291",
+        "image": "images/products/120291.jpg",
+        "packingRef": "W16",
+        "group": "Gea Carved",
+        "label": "Charcoal",
+        "printedWeb": "Gea Carved / Charcoal | 12x12 cm / 4.7\"x4.7\" | MATT | 120291 (W16) | group «Gea Carved» (PORCELAIN BODY)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "text": "Outdoor Wall (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "text": "Indoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "text": "Outdoor Floor (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "text": "Pool (uses table, Porcelain Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/Calacatta.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Calacatta.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GEA",
+        "colour": "Calacatta"
+      },
+      {
+        "file": "images/colours/Linen.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Linen.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GEA",
+        "colour": "Linen"
+      },
+      {
+        "file": "images/colours/Grey-9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Grey-9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GEA",
+        "colour": "Grey"
+      },
+      {
+        "file": "images/colours/Charcoal.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Charcoal.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "GEA",
+        "colour": "Charcoal"
+      },
+      {
+        "file": "images/products/120284.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120284.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120284",
+        "group": "GEA",
+        "colour": "Calacatta",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120285.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120285.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120285",
+        "group": "GEA",
+        "colour": "Linen",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120286.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120286.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120286",
+        "group": "GEA",
+        "colour": "Grey",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120287.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120287.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120287",
+        "group": "GEA",
+        "colour": "Charcoal",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120288.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120288.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120288",
+        "group": "Gea Carved",
+        "colour": "Calacatta",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120289.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120289.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120289",
+        "group": "Gea Carved",
+        "colour": "Linen",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120290.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120290.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120290",
+        "group": "Gea Carved",
+        "colour": "Grey",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/120291.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/120291.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 902,
+        "code": "120291",
+        "group": "Gea Carved",
+        "colour": "Charcoal",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/geaRoundedEdge.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/geaRoundedEdge.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "Special Pieces",
+        "colour": "All colours",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/settings/1-40.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/1-40.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/10-40.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/10-40.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/11-34.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/11-34.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/12-30.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/12-30.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/13-35.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/13-35.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/14-29.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/14-29.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/15-37.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/15-37.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/16-25.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/16-25.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1448,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/17-29.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/17-29.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1448,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/18-28.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/18-28.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/19-28.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/19-28.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/2-43.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/2-43.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/20-27.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/20-27.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/21-21.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/21-21.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/3-34.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/3-34.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/4-34.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/4-34.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1500,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/5-36.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/5-36.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1125,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/6-40.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/6-40.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/7-35.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/7-35.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/8-31.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/8-31.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 2000,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/9-40.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/9-40.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2000,
+        "height": 1333,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/GEA_PANELES_WEB-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GEA_PANELES_WEB-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/0007_f_gea.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/0007_f_gea.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+        "kind": "page",
+        "caption": null,
+        "width": 865,
+        "height": 431
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoGea.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 19,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "GEA"
+        ],
+        "sha256": "e25f9fce7cc8d25c3d5c03d541e8a8ef32c782925d359829725a70f91037d2a5",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GEA_Packing.pdf",
+        "title": "GEA PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "GEA PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "766cf384f156f80c13f70f42370ffe44bc4950ae929b3b5bb96135baa28e5234",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "PORCELAIN BODY"
+      ],
+      "colours": [
+        "4 COLOURS"
+      ],
+      "finishes": [
+        "MATT"
+      ],
+      "sizes": [
+        {
+          "cm": "12x12 cm",
+          "inch": "4.7\"x4.7\"",
+          "shape": "square"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+    },
+    "tagline": "Lasting in time",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "Porcelain Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": [
+            {
+              "label": "Anti-Slip (DCOF)",
+              "values": [
+                ">0.49 DCOF"
+              ]
+            },
+            {
+              "label": "PEI",
+              "values": [
+                "2 Charcoal",
+                "3 Linen, Grey",
+                "4 Calacatta"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "GEA PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Gea",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "9,502 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea               12x12          37        9,502 kg    0,542 m2           102          55,284 m2"
+        },
+        {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "10,353 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea Carved        12x12          37        10,353 kg   0,542 m     2 / 102          55,284 m2"
+        },
+        {
+          "model": "Gea Rounded Edge",
+          "size": "1,1x12",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,235 kg",
+          "m2PerBox": "1,21 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "242 m",
+          "printed": "1,1x12          10        0,235 kg     1,21 m            200            242 m / Rounded Edge"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installations",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GEA-INSTALLATIONS.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/GEA-PIECES.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "GEA",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea",
+        "colour": "Calacatta",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120284 (W12)",
+        "code": "120284",
+        "packingRef": "W12",
+        "productId": "3896",
+        "filter": [
+          "121"
+        ],
+        "role": "tile",
+        "photo": "images/products/120284.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "9,502 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea               12x12          37        9,502 kg    0,542 m2           102          55,284 m2"
+        }
+      },
+      {
+        "group": "GEA",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea",
+        "colour": "Linen",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120285 (W12)",
+        "code": "120285",
+        "packingRef": "W12",
+        "productId": "3898",
+        "filter": [
+          "26"
+        ],
+        "role": "tile",
+        "photo": "images/products/120285.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "9,502 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea               12x12          37        9,502 kg    0,542 m2           102          55,284 m2"
+        }
+      },
+      {
+        "group": "GEA",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea",
+        "colour": "Grey",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120286 (W12)",
+        "code": "120286",
+        "packingRef": "W12",
+        "productId": "3900",
+        "filter": [
+          "154"
+        ],
+        "role": "tile",
+        "photo": "images/products/120286.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "9,502 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea               12x12          37        9,502 kg    0,542 m2           102          55,284 m2"
+        }
+      },
+      {
+        "group": "GEA",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea",
+        "colour": "Charcoal",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120287 (W12)",
+        "code": "120287",
+        "packingRef": "W12",
+        "productId": "3902",
+        "filter": [
+          "367"
+        ],
+        "role": "tile",
+        "photo": "images/products/120287.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "9,502 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea               12x12          37        9,502 kg    0,542 m2           102          55,284 m2"
+        }
+      },
+      {
+        "group": "Gea Carved",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea Carved",
+        "colour": "Calacatta",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120288 (W16)",
+        "code": "120288",
+        "packingRef": "W16",
+        "productId": "3904",
+        "filter": [
+          "121"
+        ],
+        "role": "product",
+        "photo": "images/products/120288.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "10,353 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea Carved        12x12          37        10,353 kg   0,542 m     2 / 102          55,284 m2"
+        }
+      },
+      {
+        "group": "Gea Carved",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea Carved",
+        "colour": "Linen",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120289 (W16)",
+        "code": "120289",
+        "packingRef": "W16",
+        "productId": "3906",
+        "filter": [
+          "26"
+        ],
+        "role": "product",
+        "photo": "images/products/120289.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "10,353 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea Carved        12x12          37        10,353 kg   0,542 m     2 / 102          55,284 m2"
+        }
+      },
+      {
+        "group": "Gea Carved",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea Carved",
+        "colour": "Grey",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120290 (W16)",
+        "code": "120290",
+        "packingRef": "W16",
+        "productId": "3908",
+        "filter": [
+          "154"
+        ],
+        "role": "product",
+        "photo": "images/products/120290.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "10,353 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea Carved        12x12          37        10,353 kg   0,542 m     2 / 102          55,284 m2"
+        }
+      },
+      {
+        "group": "Gea Carved",
+        "subtitle": "PORCELAIN BODY",
+        "series": "Gea Carved",
+        "colour": "Charcoal",
+        "size": "12x12 cm / 4.7\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "120291 (W16)",
+        "code": "120291",
+        "packingRef": "W16",
+        "productId": "3910",
+        "filter": [
+          "367"
+        ],
+        "role": "product",
+        "photo": "images/products/120291.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea Carved",
+          "size": "12x12",
+          "piecesPerBox": "37",
+          "kgPerBox": "10,353 kg",
+          "m2PerBox": "0,542 m2",
+          "boxesPerPallet": "102",
+          "m2PerPallet": "55,284 m2",
+          "printed": "Gea Carved        12x12          37        10,353 kg   0,542 m     2 / 102          55,284 m2"
+        }
+      },
+      {
+        "group": "Special Pieces",
+        "subtitle": "WHITE BODY",
+        "series": "Gea Rounded Edge",
+        "colour": "All colours",
+        "size": "1.1x12 cm / 0.43\"x4.7\"",
+        "finish": "MATT",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "6503",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": "images/products/geaRoundedEdge.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Gea Rounded Edge",
+          "size": "1,1x12",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,235 kg",
+          "m2PerBox": "1,21 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "242 m",
+          "printed": "1,1x12          10        0,235 kg     1,21 m            200            242 m / Rounded Edge"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Gea Rounded Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+      "type": "Rounded Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "1.1x12 cm / 0.43\"x4.7\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "MATT",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+        }
+      ],
+      "finishes": [],
+      "images": [
+        {
+          "file": "images/products/geaRoundedEdge.jpg",
+          "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/geaRoundedEdge.jpg",
+          "pageUrl": "https://www.wowdesigneu.com/collection/gea/",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/gea/",
+          "kind": "product",
+          "caption": null,
+          "width": 900,
+          "height": 900,
+          "group": "Special Pieces",
+          "colour": "All colours",
+          "note": "product card photo"
+        }
+      ],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Special Pieces",
+      "printedWeb": "Gea Rounded Edge / All colours | 1.1x12 cm / 0.43\"x4.7\" | MATT | (WS3) | group «Special Pieces» (WHITE BODY)",
+      "packing": {
+        "model": "Gea Rounded Edge",
+        "size": "1,1x12",
+        "matched": "model and size"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15a8-7132-99bd-5806f10de429) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Gea»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}

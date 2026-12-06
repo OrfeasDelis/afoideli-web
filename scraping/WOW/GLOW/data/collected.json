@@ -1,0 +1,1628 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "WOW",
+    "site": "https://www.wowdesigneu.com",
+    "about": "«WOW» in the catalogues («WOW, registered trademark of Tendencias Cerámicas, S.L.») and the page's text; «WoW» in the page title; «© 2026 WOW Tiles S.L.» in the footer",
+    "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+  },
+  "collection": {
+    "name": "Glow",
+    "category": "tiles",
+    "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Getting the best version of yourself is possible, in the same way you can transform the spaces around you. We propose a trendy and attractive colour palette, with translucent shine and extreme luminosity to dazzle you. Anything else? Also contemporary decors with subtle geometries tone on tone to dress with. Be bold and glow up!",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "WHITE BODY",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Salt",
+        "code": null,
+        "swatch": "images/colours/glow_0005_salt.jpg",
+        "printed": "card colour «Salt» in the groups «Glow», «Glow Decor»; the filter's swatch «glow_0005_salt.jpg» (group «Glow»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      },
+      {
+        "name": "Taupe",
+        "code": null,
+        "swatch": "images/colours/glow_0003_taupe.jpg",
+        "printed": "card colour «Taupe» in the groups «Glow», «Glow Decor»; the filter's swatch «glow_0003_taupe.jpg» (group «Glow»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      },
+      {
+        "name": "Mint",
+        "code": null,
+        "swatch": "images/colours/glow_0004_mint.jpg",
+        "printed": "card colour «Mint» in the groups «Glow», «Glow Decor»; the filter's swatch «glow_0004_mint.jpg» (group «Glow»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      },
+      {
+        "name": "Caramel",
+        "code": null,
+        "swatch": "images/colours/glow_0000_caramel.jpg",
+        "printed": "card colour «Caramel» in the groups «Glow», «Glow Decor»; the filter's swatch «glow_0000_caramel.jpg» (group «Glow»)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Gloss",
+        "description": null,
+        "swatch": null,
+        "printed": "card finish «GLOSS»; the page's finish filter prints «Gloss», «Matt», «R11 Non-Slip (Matt)»",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surfaces": [
+          "Gloss"
+        ],
+        "colours": [
+          "Salt",
+          "Taupe",
+          "Mint",
+          "Caramel"
+        ],
+        "codes": {
+          "Salt": "129181",
+          "Taupe": "129183",
+          "Mint": "129182",
+          "Caramel": "129186"
+        },
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "group": "Glow",
+        "body": "WHITE BODY",
+        "printed": [
+          "Glow / Salt | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129181 (W14) | group «Glow» (5,2x16cm / 2\"x6.3\")",
+          "Glow / Taupe | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129183 (W14) | group «Glow» (5,2x16cm / 2\"x6.3\")",
+          "Glow / Mint | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129182 (W14) | group «Glow» (5,2x16cm / 2\"x6.3\")",
+          "Glow / Caramel | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129186 (W14) | group «Glow» (5,2x16cm / 2\"x6.3\")"
+        ],
+        "packing": {
+          "model": "Glow",
+          "size": "5,2x16",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "decors": [
+      {
+        "name": "Glow Decor Salt",
+        "family": "Glow Decor",
+        "kind": "decor",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129187",
+        "image": "images/products/WHITE-DECOR4.jpg",
+        "packingRef": "W18",
+        "group": "Glow Decor",
+        "label": "Salt",
+        "printedWeb": "Glow Decor / Salt | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129187 (W18) | group «Glow Decor» (5,2x16cm / 2\"x6.3\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Glow Decor Taupe",
+        "family": "Glow Decor",
+        "kind": "decor",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129189",
+        "image": "images/products/TAUPE-DECOR4.jpg",
+        "packingRef": "W18",
+        "group": "Glow Decor",
+        "label": "Taupe",
+        "printedWeb": "Glow Decor / Taupe | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129189 (W18) | group «Glow Decor» (5,2x16cm / 2\"x6.3\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Glow Decor Mint",
+        "family": "Glow Decor",
+        "kind": "decor",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129188",
+        "image": "images/products/MINT-DECOR5.jpg",
+        "packingRef": "W18",
+        "group": "Glow Decor",
+        "label": "Mint",
+        "printedWeb": "Glow Decor / Mint | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129188 (W18) | group «Glow Decor» (5,2x16cm / 2\"x6.3\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "matched": "model and size"
+        }
+      },
+      {
+        "name": "Glow Decor Caramel",
+        "family": "Glow Decor",
+        "kind": "decor",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "thickness": null,
+        "realSize": null,
+        "surface": "Gloss",
+        "code": "129192",
+        "image": "images/products/CARAMEL-DECOR8.jpg",
+        "packingRef": "W18",
+        "group": "Glow Decor",
+        "label": "Caramel",
+        "printedWeb": "Glow Decor / Caramel | 5,2x16 cm / 2\"x6.3\" | GLOSS | 129192 (W18) | group «Glow Decor» (5,2x16cm / 2\"x6.3\")",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "matched": "model and size"
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [
+      {
+        "text": "Indoor Wall (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      },
+      {
+        "text": "Showers & Steam S. (uses table, White Body)",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/colours/glow_0005_salt.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/glow_0005_salt.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Glow",
+        "colour": "Salt"
+      },
+      {
+        "file": "images/colours/glow_0003_taupe.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/glow_0003_taupe.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Glow",
+        "colour": "Taupe"
+      },
+      {
+        "file": "images/colours/glow_0004_mint.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/glow_0004_mint.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Glow",
+        "colour": "Mint"
+      },
+      {
+        "file": "images/colours/glow_0000_caramel.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/glow_0000_caramel.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Glow",
+        "colour": "Caramel"
+      },
+      {
+        "file": "images/products/129181.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129181.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129181",
+        "group": "Glow",
+        "colour": "Salt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129183.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129183.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129183",
+        "group": "Glow",
+        "colour": "Taupe",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129182.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129182.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129182",
+        "group": "Glow",
+        "colour": "Mint",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129186.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129186.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129186",
+        "group": "Glow",
+        "colour": "Caramel",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/WHITE-DECOR4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/WHITE-DECOR3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/WHITE-DECOR6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/WHITE-DECOR9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/WHITE-DECOR.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/129187.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129187.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/WHITE-DECOR8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/WHITE-DECOR5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/WHITE-DECOR2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/WHITE-DECOR10-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/WHITE-DECOR10-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129187",
+        "group": "Glow Decor",
+        "colour": "Salt",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/129189.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129189.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/TAUPE-DECOR9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/TAUPE-DECOR9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129189",
+        "group": "Glow Decor",
+        "colour": "Taupe",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/products/MINT-DECOR5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/129188.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129188.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/MINT-DECOR2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/MINT-DECOR.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/MINT-DECOR10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/MINT-DECOR3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/MINT-DECOR6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/MINT-DECOR7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/MINT-DECOR8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/MINT-DECOR9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/MINT-DECOR9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129188",
+        "group": "Glow Decor",
+        "colour": "Mint",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR8.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR8.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR5.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR5.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 2"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR7.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR7.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 3"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR9.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR9.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 4"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 5"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR6.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR6.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 6"
+      },
+      {
+        "file": "images/products/129192.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/129192.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 7"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 8"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR10.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR10.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 9"
+      },
+      {
+        "file": "images/products/CARAMEL-DECOR4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/CARAMEL-DECOR4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "product",
+        "caption": null,
+        "width": 683,
+        "height": 257,
+        "code": "129192",
+        "group": "Glow Decor",
+        "colour": "Caramel",
+        "note": "product card, carousel photo 10"
+      },
+      {
+        "file": "images/settings/Amb06-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb06-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1792,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb05-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb05-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/foto_1_caramel-copia-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/foto_1_caramel-copia-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb07_zoom-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb07_zoom-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Glow-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Glow-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1099,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/amb03-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/amb03-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/amb02-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/amb02-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Glow_10-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Glow_10-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Amb07-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb07-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/amb12_-Glow-Caramel-Mint-Glow-Decor-Caramel-Mint-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/amb12_-Glow-Caramel-Mint-Glow-Decor-Caramel-Mint-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Glow_1_caramel-copia-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Glow_1_caramel-copia-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 800,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/AMB10-1-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/AMB10-1-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Glow_5-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Glow_5-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 934,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/amb11-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/amb11-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 2560,
+        "height": 2560,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/settings/Glow_2c-copia.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Glow_2c-copia.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 981,
+        "height": 1200,
+        "note": "installation gallery"
+      },
+      {
+        "file": "images/page/GLOW__2026-scaled.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/GLOW__2026-scaled.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 2560,
+        "height": 1440,
+        "note": "the head's background photograph"
+      },
+      {
+        "file": "images/page/Glow_1_caramel-copia-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Glow_1_caramel-copia-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/page/Amb06.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb06.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 3500,
+        "height": 5000
+      },
+      {
+        "file": "images/page/Amb05-2048x2048.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb05-2048x2048.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "file": "images/page/Amb07_zoom-2048x2048.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/Amb07_zoom-2048x2048.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "file": "images/page/amb03-2048x2048.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/amb03-2048x2048.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "file": "images/page/AMB10-1-2048x2048.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/AMB10-1-2048x2048.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "file": "images/page/amb11-2048x2048.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/amb11-2048x2048.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/",
+        "kind": "page",
+        "caption": null,
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/GLOW_web-1.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 13,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Catalog",
+        "firstLines": [
+          "GLOW",
+          "Getting the best version of yourself is possible, in the same way",
+          "you can transform the spaces around you.",
+          "We propose a trendy and attractive colour palette, with"
+        ],
+        "sha256": "08d3b58325860a4e67705554e6754fac22baad4e6374b1cac116bcd3b7ea27d0",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      },
+      {
+        "file": "documents/packing.pdf",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GLOW_Packing.pdf",
+        "title": "GLOW PACKING",
+        "kind": "packing list",
+        "pages": 1,
+        "textFile": "documents/text/packing.txt",
+        "label": "Packing",
+        "firstLines": [
+          "GLOW PACKING",
+          "KG M2",
+          "Modelo Tamaño (cm) Piezas/caja Kg/caja m2/caja Cajas/palet m2/palet",
+          "Model Size (cm) Pieces/box kg/box m2/box Box/pallet m2/pallet"
+        ],
+        "sha256": "cf711210ba313449723c73fc968b16c4a395f510577eb932e9ebe860bbb5ea8c",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      }
+    ],
+    "heading": {
+      "product": [
+        "WHITE BODY"
+      ],
+      "colours": [
+        "4 COLOURS"
+      ],
+      "finishes": [
+        "GLOSS"
+      ],
+      "sizes": [
+        {
+          "cm": "5,2x16 cm",
+          "inch": "2\"x6.3\"",
+          "shape": "rectangle"
+        }
+      ],
+      "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+    },
+    "tagline": "Be bold and glow up!",
+    "uses": {
+      "headers": [
+        "Material",
+        "Indoor Wall",
+        "Outdoor Wall",
+        "Indoor Floor",
+        "Outdoor Floor",
+        "Showers & Steam S.",
+        "Pool"
+      ],
+      "tables": [
+        {
+          "material": "White Body",
+          "cells": [
+            {
+              "use": "Indoor Wall",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Wall",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Indoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Outdoor Floor",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Showers & Steam S.",
+              "icons": [
+                "icon-punto"
+              ],
+              "notes": []
+            },
+            {
+              "use": "Pool",
+              "icons": [
+                "icon-nopunto"
+              ],
+              "notes": []
+            }
+          ],
+          "rows": []
+        }
+      ]
+    },
+    "packing": {
+      "document": "packing.pdf#page=1",
+      "title": "GLOW PACKING",
+      "columns": [
+        "piecesPerBox",
+        "kgPerBox",
+        "m2PerBox",
+        "boxesPerPallet",
+        "m2PerPallet"
+      ],
+      "rows": [
+        {
+          "model": "Glow",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow             5,2x16          60        6,935 kg    0,502 m2           133           66,766 m2"
+        },
+        {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow Decor       5,2x16          60        6,935 kg    0,502 m     2 / 133           66,766 m2"
+        },
+        {
+          "model": "Glow Edge",
+          "size": "0,8x16",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,240 kg",
+          "m2PerBox": "1,60 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "320 m",
+          "printed": "Glow Edge        0,8x16          10        0,240 kg     1,60 m            200             320 m"
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Installation",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/INSTALLATION-GLOW-1.zip"
+      },
+      {
+        "text": "Pieces",
+        "href": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/PIECES-GLOW-1.zip"
+      }
+    ],
+    "video": null,
+    "articles": [
+      {
+        "group": "Glow",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow",
+        "colour": "Salt",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129181 (W14)",
+        "code": "129181",
+        "packingRef": "W14",
+        "productId": "24276",
+        "filter": [
+          "1386"
+        ],
+        "role": "tile",
+        "photo": "images/products/129181.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Glow",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow             5,2x16          60        6,935 kg    0,502 m2           133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow",
+        "colour": "Taupe",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129183 (W14)",
+        "code": "129183",
+        "packingRef": "W14",
+        "productId": "24312",
+        "filter": [
+          "244"
+        ],
+        "role": "tile",
+        "photo": "images/products/129183.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Glow",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow             5,2x16          60        6,935 kg    0,502 m2           133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow",
+        "colour": "Mint",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129182 (W14)",
+        "code": "129182",
+        "packingRef": "W14",
+        "productId": "24310",
+        "filter": [
+          "224"
+        ],
+        "role": "tile",
+        "photo": "images/products/129182.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Glow",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow             5,2x16          60        6,935 kg    0,502 m2           133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow",
+        "colour": "Caramel",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129186 (W14)",
+        "code": "129186",
+        "packingRef": "W14",
+        "productId": "24315",
+        "filter": [
+          "1387"
+        ],
+        "role": "tile",
+        "photo": "images/products/129186.jpg",
+        "carousel": [],
+        "packing": {
+          "model": "Glow",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow             5,2x16          60        6,935 kg    0,502 m2           133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow Decor",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow Decor",
+        "colour": "Salt",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129187 (W18)",
+        "code": "129187",
+        "packingRef": "W18",
+        "productId": "24316",
+        "filter": [
+          "1386"
+        ],
+        "role": "product",
+        "photo": "images/products/WHITE-DECOR4.jpg",
+        "carousel": [
+          "images/products/WHITE-DECOR3.jpg",
+          "images/products/WHITE-DECOR6.jpg",
+          "images/products/WHITE-DECOR9.jpg",
+          "images/products/WHITE-DECOR.jpg",
+          "images/products/129187.jpg",
+          "images/products/WHITE-DECOR8.jpg",
+          "images/products/WHITE-DECOR5.jpg",
+          "images/products/WHITE-DECOR2.jpg",
+          "images/products/WHITE-DECOR10-1.jpg"
+        ],
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow Decor       5,2x16          60        6,935 kg    0,502 m     2 / 133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow Decor",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow Decor",
+        "colour": "Taupe",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129189 (W18)",
+        "code": "129189",
+        "packingRef": "W18",
+        "productId": "24342",
+        "filter": [
+          "244"
+        ],
+        "role": "product",
+        "photo": "images/products/TAUPE-DECOR4.jpg",
+        "carousel": [
+          "images/products/TAUPE-DECOR.jpg",
+          "images/products/TAUPE-DECOR2.jpg",
+          "images/products/TAUPE-DECOR3.jpg",
+          "images/products/TAUPE-DECOR6.jpg",
+          "images/products/TAUPE-DECOR8.jpg",
+          "images/products/TAUPE-DECOR7.jpg",
+          "images/products/TAUPE-DECOR10.jpg",
+          "images/products/129189.jpg",
+          "images/products/TAUPE-DECOR9.jpg"
+        ],
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow Decor       5,2x16          60        6,935 kg    0,502 m     2 / 133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow Decor",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow Decor",
+        "colour": "Mint",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129188 (W18)",
+        "code": "129188",
+        "packingRef": "W18",
+        "productId": "24332",
+        "filter": [
+          "224"
+        ],
+        "role": "product",
+        "photo": "images/products/MINT-DECOR5.jpg",
+        "carousel": [
+          "images/products/129188.jpg",
+          "images/products/MINT-DECOR2.jpg",
+          "images/products/MINT-DECOR.jpg",
+          "images/products/MINT-DECOR10.jpg",
+          "images/products/MINT-DECOR3.jpg",
+          "images/products/MINT-DECOR6.jpg",
+          "images/products/MINT-DECOR7.jpg",
+          "images/products/MINT-DECOR8.jpg",
+          "images/products/MINT-DECOR9.jpg"
+        ],
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow Decor       5,2x16          60        6,935 kg    0,502 m     2 / 133           66,766 m2"
+        }
+      },
+      {
+        "group": "Glow Decor",
+        "subtitle": "5,2x16cm / 2\"x6.3\"",
+        "series": "Glow Decor",
+        "colour": "Caramel",
+        "size": "5,2x16 cm / 2\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "129192 (W18)",
+        "code": "129192",
+        "packingRef": "W18",
+        "productId": "24364",
+        "filter": [
+          "1387"
+        ],
+        "role": "product",
+        "photo": "images/products/CARAMEL-DECOR8.jpg",
+        "carousel": [
+          "images/products/CARAMEL-DECOR5.jpg",
+          "images/products/CARAMEL-DECOR7.jpg",
+          "images/products/CARAMEL-DECOR9.jpg",
+          "images/products/CARAMEL-DECOR3.jpg",
+          "images/products/CARAMEL-DECOR6.jpg",
+          "images/products/129192.jpg",
+          "images/products/CARAMEL-DECOR.jpg",
+          "images/products/CARAMEL-DECOR10.jpg",
+          "images/products/CARAMEL-DECOR4.jpg"
+        ],
+        "packing": {
+          "model": "Glow Decor",
+          "size": "5,2x16",
+          "piecesPerBox": "60",
+          "kgPerBox": "6,935 kg",
+          "m2PerBox": "0,502 m2",
+          "boxesPerPallet": "133",
+          "m2PerPallet": "66,766 m2",
+          "printed": "Glow Decor       5,2x16          60        6,935 kg    0,502 m     2 / 133           66,766 m2"
+        }
+      },
+      {
+        "group": "Special Pieces",
+        "subtitle": "0,8x16cm / 0.31\"x6.3\"",
+        "series": "Glow Edge",
+        "colour": "All colours",
+        "size": "0,8x16 cm / 0.31\"x6.3\"",
+        "finish": "GLOSS",
+        "codeText": "(WS3)",
+        "code": null,
+        "packingRef": "WS3",
+        "productId": "24365",
+        "filter": [
+          "1257"
+        ],
+        "role": "piece",
+        "photo": null,
+        "carousel": [],
+        "packing": {
+          "model": "Glow Edge",
+          "size": "0,8x16",
+          "piecesPerBox": "10",
+          "kgPerBox": "0,240 kg",
+          "m2PerBox": "1,60 m",
+          "boxesPerPallet": "200",
+          "m2PerPallet": "320 m",
+          "printed": "Glow Edge        0,8x16          10        0,240 kg     1,60 m            200             320 m"
+        }
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Glow Edge",
+      "code": null,
+      "pageUrl": "https://www.wowdesigneu.com/collection/glow/",
+      "type": "Edge",
+      "description": null,
+      "specs": [
+        {
+          "label": "SIZES",
+          "value": "0,8x16 cm / 0.31\"x6.3\"",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+        },
+        {
+          "label": "FINISHES",
+          "value": "GLOSS",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+        },
+        {
+          "label": "COLOURS",
+          "value": "All colours",
+          "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+        }
+      ],
+      "finishes": [],
+      "images": [],
+      "documents": [],
+      "packingRef": "WS3",
+      "group": "Special Pieces",
+      "printedWeb": "Glow Edge / All colours | 0,8x16 cm / 0.31\"x6.3\" | GLOSS | (WS3) | group «Special Pieces» (0,8x16cm / 0.31\"x6.3\")",
+      "packing": {
+        "model": "Glow Edge",
+        "size": "0,8x16",
+        "matched": "model and size"
+      }
+    }
+  ],
+  "notes": [
+    "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15ba-75da-aa1f-303f6bb3c638) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
+    "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
+    "Plain tiles (size rows): the cards of the series «Glow»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
+    "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
+    "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
+    "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
+    "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
+    "robots.txt was not saved with this scrape."
+  ]
+}
