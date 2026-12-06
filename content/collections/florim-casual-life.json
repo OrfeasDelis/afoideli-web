@@ -1,0 +1,741 @@
+{
+  "id": "florim-casual-life",
+  "slug": "florim-casual-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Casual Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Cat_CASUAL LIFE .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/23a4be59-86fe-4043-a06b-ca28100ef184/pdf/Cat_CASUAL%20LIFE%20.pdf",
+      "page": "PDF pages 11, 13, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, CASUAL LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7354f1c4-9cbc-4b41-97d1-670efea68f99/pdf/2478%20-%20CASUAL%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Casual Life (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Casual Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc411bb3-3bb9-48b3-b757-fcd049e86c23/pdf/Casual%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Casual Life (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Casual Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/942b1cc0-8e44-4367-a8fa-684595fc5716/pdf/Casual%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/casual-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Casual Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's shower Dove Grey 120x120 cm (784395) and Dove Grey Canneté (784442); the head's room Talc 120x120 cm (784392).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «CASUAL LIFE OUTDOOR» page (PDF page 43), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The Grip tiles' surface (60x120 and 60x60 cm at 9 and 20 mm) is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles and the technical sheet print «Grip».",
+    "The technical table is the sheet's (CASUAL LIFE - Technical Features), in four columns: 9 mm MATTE, GRIP and CANNETÉ, 20 mm GRIP.  The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Casual Life collection page (en): the summary from the fourth paragraph («Its 4 warm and essential colors, inspired by Beaumanière limestone …»), the third («… distinctive monochrome look, and subtle veining …») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph without «captivates with its freshness» and «that makes it versatile and adaptable to a variety of design styles. It takes center stage across different design languages», and the fourth's first sentence to «embraces the space») and awaits the owner's review."
+  ],
+  "name": "Casual Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο εμπνευσμένο από τον ασβεστόλιθο Beaumanière, με μονόχρωμη όψη και διακριτικά νερά, σε τέσσερα ζεστά, βασικά χρώματα.",
+    "en": "Porcelain stoneware inspired by Beaumanière limestone, with a monochrome look and subtle veining, in four warm, essential colors."
+  },
+  "intro": {
+    "el": "Αυθεντική και απτή, η συλλογή Casual Life έχει χαρακτηριστική μονόχρωμη όψη και διακριτικά νερά, σε σταθερή ισορροπία ανάμεσα σε τόνους της άμμου και φυσικές αποχρώσεις. Τα 4 ζεστά, βασικά χρώματά της, εμπνευσμένα από τον ασβεστόλιθο Beaumanière, σχηματίζουν ένα διακριτικό μοτίβο που αγκαλιάζει τον χώρο.",
+    "en": "Authentic and tactile, the Casual Life collection has a distinctive monochrome look and subtle veining, maintaining a constant balance between sandy tones and natural shades. Its 4 warm and essential colors, inspired by Beaumanière limestone, create a subtle pattern that embraces the space."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 80x80 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "talc",
+      "name": "Talc",
+      "swatch": "/media/florim/casual-life/784392.webp",
+      "status": "documented"
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "swatch": "/media/florim/casual-life/784393.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dove-grey",
+      "name": "Dove Grey",
+      "swatch": "/media/florim/casual-life/784395.webp",
+      "status": "documented"
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "swatch": "/media/florim/casual-life/784397.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784392",
+          "champagne": "784393",
+          "dove-grey": "784395",
+          "iron": "784397"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784433",
+          "champagne": "784434",
+          "dove-grey": "784436",
+          "iron": "784438"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784398",
+          "champagne": "784399",
+          "dove-grey": "784401",
+          "iron": "784404"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784405",
+          "champagne": "784408",
+          "dove-grey": "784410",
+          "iron": "784412"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784413",
+          "champagne": "784414",
+          "dove-grey": "784416",
+          "iron": "784418"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784425",
+          "champagne": "784426",
+          "dove-grey": "784428",
+          "iron": "784430"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "talc": "784419",
+          "champagne": "784420",
+          "dove-grey": "784422",
+          "iron": "784424"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "talc": "784446",
+          "champagne": "784447",
+          "dove-grey": "784449",
+          "iron": "784451"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "talc": "785222",
+          "champagne": "785223",
+          "dove-grey": "785224",
+          "iron": "785225"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "talc": {
+      "matte-r10": {
+        "src": "/media/florim/casual-life/784392.webp",
+        "swatch": "/media/florim/casual-life/784392.webp"
+      }
+    },
+    "champagne": {
+      "matte-r10": {
+        "src": "/media/florim/casual-life/784393.webp",
+        "swatch": "/media/florim/casual-life/784393.webp"
+      }
+    },
+    "dove-grey": {
+      "matte-r10": {
+        "src": "/media/florim/casual-life/784395.webp",
+        "swatch": "/media/florim/casual-life/784395.webp"
+      }
+    },
+    "iron": {
+      "matte-r10": {
+        "src": "/media/florim/casual-life/784397.webp",
+        "swatch": "/media/florim/casual-life/784397.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/casual-life/b1-dove-grey-120x120-canettato-dove-grey-60x120.webp",
+      "width": 1064,
+      "height": 1600,
+      "alt": {
+        "el": "Ντουζιέρα με ντους οροφής και φωτισμένη κόγχη, σε Casual Life Dove Grey 120x120 cm Matte, με το ραβδωτό Dove Grey Canneté στον πλαϊνό τοίχο",
+        "en": "A walk-in shower with a ceiling shower head and a lit niche, in Casual Life Dove Grey 120x120 cm Matte, with the fluted Dove Grey Canneté on the side wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/casual-life/a4-talc-120x120.webp",
+      "width": 1600,
+      "height": 1064,
+      "alt": {
+        "el": "Καθιστικό με δύο λευκούς δερμάτινους καναπέδες, μαύρο χαμηλό τραπέζι και τσιμεντένια σκάλα, με δάπεδο Casual Life Talc 120x120 cm Matte",
+        "en": "A living room with two white leather sofas, a black low table and a concrete staircase, the floor in Casual Life Talc 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "9 mm CANNETÉ",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, CASUAL LIFE - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP, CANNETÉ)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, CASUAL LIFE - Technical Features: page 1, 9 mm (MATTE, GRIP, CANNETÉ); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "-",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Casual Life",
+        "en": "Casual Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Casual Life (αγγλικά)",
+        "en": "Casual Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "florim-casual-life-skirting-board",
+  "slug": "florim-casual-life-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Casual Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Cat_CASUAL LIFE .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/23a4be59-86fe-4043-a06b-ca28100ef184/pdf/Cat_CASUAL%20LIFE%20.pdf",
+      "page": "PDF pages 11, 13, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, CASUAL LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7354f1c4-9cbc-4b41-97d1-670efea68f99/pdf/2478%20-%20CASUAL%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Casual Life (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Casual Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc411bb3-3bb9-48b3-b757-fcd049e86c23/pdf/Casual%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Casual Life (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Casual Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/942b1cc0-8e44-4367-a8fa-684595fc5716/pdf/Casual%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/casual-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-casual-life",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "champagne": "785659",
+        "dove-grey": "785658",
+        "iron": "785660",
+        "talc": "785657"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "swatch": "/media/florim/casual-life/784393.webp",
+      "status": "documented",
+      "note": {
+        "el": "785659",
+        "en": "785659"
+      }
+    },
+    {
+      "id": "dove-grey",
+      "name": "Dove Grey",
+      "swatch": "/media/florim/casual-life/784395.webp",
+      "status": "documented",
+      "note": {
+        "el": "785658",
+        "en": "785658"
+      }
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "swatch": "/media/florim/casual-life/784397.webp",
+      "status": "documented",
+      "note": {
+        "el": "785660",
+        "en": "785660"
+      }
+    },
+    {
+      "id": "talc",
+      "name": "Talc",
+      "swatch": "/media/florim/casual-life/784392.webp",
+      "status": "documented",
+      "note": {
+        "el": "785657",
+        "en": "785657"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-casual-life-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-casual-life-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
