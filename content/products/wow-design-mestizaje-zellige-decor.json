@@ -1,0 +1,184 @@
+{
+  "id": "wow-design-mestizaje-zellige-decor",
+  "slug": "wow-design-mestizaje-zellige-decor",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MESTIZAJE, catalogue (PDF)",
+      "file": "scraping/WOW/MESTIZAJE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoMestizaje-1.pdf",
+      "page": "PDF pages 2, 3, 6, 16, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, MESTIZAJE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MESTIZAJE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MESTIZAJE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/mestizaje/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Zellige Decor",
+  "brand": "wow-design",
+  "collection": "wow-design-mestizaje",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12.5x12.5 cm / 5\"x5\"",
+      "thickness": 11,
+      "codes": {
+        "white": "111353",
+        "graphite": "111360",
+        "aqua": "111363",
+        "turques": "111361"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/mestizaje/111338.webp",
+      "status": "documented",
+      "note": {
+        "el": "111353",
+        "en": "111353"
+      },
+      "image": 0
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/mestizaje/111344.webp",
+      "status": "documented",
+      "note": {
+        "el": "111360",
+        "en": "111360"
+      },
+      "image": 1
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua",
+      "swatch": "/media/wow-design/mestizaje/111346.webp",
+      "status": "documented",
+      "note": {
+        "el": "111363",
+        "en": "111363"
+      },
+      "image": 2
+    },
+    {
+      "id": "turques",
+      "name": "Turques",
+      "swatch": "/media/wow-design/mestizaje/111345.webp",
+      "status": "documented",
+      "note": {
+        "el": "111361",
+        "en": "111361"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12.5x12.5 cm / 5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-zellige-decor/111353-animacion-0004-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Zellige Decor White, διακοσμητικό",
+        "en": "Zellige Decor White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-zellige-decor/111360-animacion-0004-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Zellige Decor Graphite, διακοσμητικό",
+        "en": "Zellige Decor Graphite, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-zellige-decor/111363-animacion-0004-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Zellige Decor Aqua, διακοσμητικό",
+        "en": "Zellige Decor Aqua, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-zellige-decor/111361-animacion-0004-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Zellige Decor Turques, διακοσμητικό",
+        "en": "Zellige Decor Turques, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-mestizaje-zellige-decor/111353-animacion-0004-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Zellige Decor White, διακοσμητικό",
+        "en": "Zellige Decor White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

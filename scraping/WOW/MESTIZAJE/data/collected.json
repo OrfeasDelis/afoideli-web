@@ -28,6 +28,26 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/mestizaje/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "lang": "en",
+        "text": "Zellige Decor: 24 Different patterns randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=3"
+      },
+      {
+        "lang": "en",
+        "text": "Chateau Antique: 28 Different patterns randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=3"
       }
     ],
     "colours": [
@@ -87,7 +107,7 @@
       {
         "name": "Zellige",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -113,7 +133,7 @@
       {
         "name": "Zellige",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -148,7 +168,7 @@
       {
         "name": "Chateau",
         "size": "18.5x18.5 cm / 7\"x7\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -174,7 +194,7 @@
       {
         "name": "Chateau",
         "size": "18.5x18.5 cm / 7\"x7\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -203,7 +223,7 @@
       {
         "name": "Chateau Crayon",
         "size": "4x22.6 cm / 1.5\"x9\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -229,7 +249,7 @@
       {
         "name": "Chateau Crayon",
         "size": "4x22.6 cm / 1.5\"x9\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -262,7 +282,7 @@
         "family": "Zellige Decor",
         "kind": "decor",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "111353",
@@ -283,7 +303,7 @@
         "family": "Zellige Decor",
         "kind": "decor",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "111360",
@@ -304,7 +324,7 @@
         "family": "Zellige Decor",
         "kind": "decor",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "111363",
@@ -325,7 +345,7 @@
         "family": "Zellige Decor",
         "kind": "decor",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "111361",
@@ -346,7 +366,7 @@
         "family": "Chateau Antique",
         "kind": "variant",
         "size": "18.5x18.5 cm / 7\"x7\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "120437",
@@ -367,7 +387,7 @@
         "family": "Chateau Antique",
         "kind": "variant",
         "size": "18.5x18.5 cm / 7\"x7\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "120428",
@@ -388,7 +408,7 @@
         "family": "Chateau Antique",
         "kind": "variant",
         "size": "18.5x18.5 cm / 7\"x7\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "120431",
@@ -405,7 +425,141 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "186 mm +/- 0,6 % x 186 mm +/- 0,6 %; 40,3 mm +/- 0,6 % x 226,7 mm +/- 0,6 %",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "White Gloss: PEI 4; Cotto: PEI 3; Graphite: PEI 2",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "Cotto & Graphite: GHA; White Gloss: GLB",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": ">3",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R10 / CLASS 1; DCOF >0,46; (Except Chateau White Gloss)",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sheet": "CHATEAU",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "125,7 mm +/- 0,75 mm x 125,7 mm +/- 0,75 mm",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb>10%",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm²; Thickness < 7,5 mm mínimo 15 N/mm²",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "Class 5",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "White body",
+        "norm": "-",
+        "value": "-",
+        "sheet": "ZELLIGE",
+        "sourceUrl": "catalogue.pdf#page=24"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1710,7 +1864,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoMestizaje-1.pdf",
-        "title": null,
+        "title": "MESTIZAJE",
         "kind": "catalogue",
         "pages": 27,
         "textFile": "documents/text/catalogue.txt",
@@ -2547,6 +2701,13 @@
           "printed": "Chateau Crayon          4x22,6 cm         46        8,18 kg   0,38 m2       90        34,47 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=16",
+      "catalogue.pdf#page=25"
     ]
   },
   "products": [
@@ -2610,6 +2771,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «MESTIZAJE» (PDF page 1) and the packing sheet's «MESTIZAJE PACKING»; the thickness on PDF page 25 (catalogue page 49, the drawings «CHATEAU» 10 mm, «CHATEAU CRAYON» 10 mm, «ZELLIGE» 11 mm and «ZELLIGE ROUNDED EDGE» 11 mm), since the technical tables' Dimensional Features print length and width only; the technical tables, PDF page 24 (catalogue pages 46 and 47), «MESTIZAJE Technical Features / Información Técnica»: two tables headed «CHATEAU» (the porcelain body, under «Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.») and «ZELLIGE» (the white body, under «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)»), each row with its table in «sheet»; labels, norms and specifications as printed (read at 200 dpi): «Modulus of rupture and breaking strength» wrapped over two lines read as one, two or three lines of one cell joined by «; », CHATEAU's modulus in plain «N/mm2», ZELLIGE's with the superscript «N/mm²»; the non-slip cell's third line, «(Except Chateau White Gloss)», in italics; the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the frost row's norm printed «10545-11:1997», as the crazing row's; the last rows («Porcelain body», «White body») print «-» in both cells. ZELLIGE prints no abrasion, frost or non-slip row.",
+    "The bold lines above the two tables (PDF page 24) and the two decors' pattern counts on the product introduction (PDF page 3: «(24 Different patterns randomly mixed within the box …)» under Zellige Decor, «(28 Different patterns …)» under Chateau Antique, as PDF pages 11 and 18 also print them) are collected among the features, each count with its series' name before it.",
+    "The product introduction (PDF page 3, catalogue pages 4 and 5) prints Zellige 5”x5” / 12,5x12,5 cm W14 (White Matt, White, Graphite, Aqua, Turques), Zellige Decor W18 (White, Graphite, Aqua, Turques), Rounded Edge Zellige 0.43”x5” / 1,1x12,5 cm WS3 «(available in all colours …)», Chateau 7”x7” / 18,5x18,5 cm W16 (White Gloss, Cotto, Graphite), Chateau Antique W20 (White Gloss, Cotto, Graphite) and Chateau Crayon 1.5”x9” / 4x22,6 cm W21 (White Gloss, Cotto, Graphite); PDF page 24 prints the same references as the «Price Code / Código de tarifa» (W14 Zellige, W16 Chateau, W18 Zellige Decor, W20 Chateau Antique, W21 Chateau Crayon, WS3 Rounded Edge). Not collected: the record shows no price data.",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraph), page 3 (series, sizes, colours, pattern counts and the rounded edge), page 6 (the bathroom the record's card shows, captioned «Zellige Aqua / Chateau White Gloss»), page 16 (the dining room the record's hero shows, captioned «Chateau Cotto») and page 25 (the drawings' thickness)."
   ]
 }

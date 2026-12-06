@@ -1,0 +1,163 @@
+{
+  "id": "wow-design-mestizaje-chateau-antique",
+  "slug": "wow-design-mestizaje-chateau-antique",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MESTIZAJE, catalogue (PDF)",
+      "file": "scraping/WOW/MESTIZAJE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoMestizaje-1.pdf",
+      "page": "PDF pages 2, 3, 6, 16, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, MESTIZAJE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MESTIZAJE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MESTIZAJE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/mestizaje/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Chateau Antique",
+  "brand": "wow-design",
+  "collection": "wow-design-mestizaje",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "18.5x18.5 cm / 7\"x7\"",
+      "thickness": 10,
+      "codes": {
+        "white-gloss": "120437",
+        "cotto-matt": "120428",
+        "graphite-matt": "120431"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-gloss",
+      "name": "White",
+      "swatch": "/media/wow-design/mestizaje/111338.webp",
+      "status": "documented",
+      "note": {
+        "el": "120437",
+        "en": "120437"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 0
+    },
+    {
+      "id": "cotto-matt",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/mestizaje/111380.webp",
+      "status": "documented",
+      "note": {
+        "el": "120428",
+        "en": "120428"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 1
+    },
+    {
+      "id": "graphite-matt",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/mestizaje/111344.webp",
+      "status": "documented",
+      "note": {
+        "el": "120431",
+        "en": "120431"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "18.5x18.5 cm / 7\"x7\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-chateau-antique/111385-animacion-0009-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Chateau Antique White Gloss, διακοσμητικό",
+        "en": "Chateau Antique White Gloss, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-chateau-antique/111386-animacion-0009-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Chateau Antique Cotto Matt, διακοσμητικό",
+        "en": "Chateau Antique Cotto Matt, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-mestizaje-chateau-antique/111387-animacion-0000-capa-9.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Chateau Antique Graphite Matt, διακοσμητικό",
+        "en": "Chateau Antique Graphite Matt, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-mestizaje-chateau-antique/111385-animacion-0009-fondo.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Chateau Antique White Gloss, διακοσμητικό",
+        "en": "Chateau Antique White Gloss, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
