@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-aqua",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με ειδικά διαμορφωμένο ματ σμάλτο και αντιολισθητική επιφάνεια απαλή στην αφή, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles with a specially formulated matt enamel and a soft-touch non-slip surface, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή έχει δημιουργηθεί με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση σε εσωτερικούς και εξωτερικούς χώρους. Κάθε χρώμα συνοδεύεται από ένα διακοσμητικό που θυμίζει σιλουέτες φύλλων που επιπλέουν στο νερό, σε διαφορετικούς τόνους και εντάσεις.",
+      "en": "This collection has been created using a specially formulated matt enamel for use both indoors and outdoors. Each color is enhanced with a decor that evokes the silhouettes of leaves floating on water, reflecting different tones and intensities."
     },
-    "source": "TODO",
+    "source": "WOW, Aqua collection page (en) and catalogue AQUA | WELLNESS: the summary from the page's last paragraph («a specially formulated matt enamel», «Soft-touch non-slip surface») and the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls.»); the intro's first sentence is the page's last paragraph, printed the same in the catalogue (PDF page 4, «NO LIMITS!»), its second the catalogue's introduction (PDF page 3); no spelling corrected.",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,21 @@
       "en": "3 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Matt, R11 Non-Slip (Matt)": "Ματ, αντιολισθητικό R11 (ματ)",
+    "PEI: 3 (Grey, Green & Decor) - PEI: 4 (Sand)": "PEI: 3 (Grey, Green και διακοσμητικά) - PEI: 4 (Sand)"
+  },
   "surfaces": [
     {
       "name": "Matt, R11 Non-Slip (Matt)",
@@ -94,18 +108,18 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/0000_Amb07_cmyk.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Εσωτερική πισίνα με ξύλινο σκαμπό και μπουρνούζι, με το δάπεδο και το σοβατεπί σε πλακάκια Aqua S Sand και Aqua M Sand και την πισίνα επενδυμένη με πλακάκια Aqua S Green, σε ευθεία τοποθέτηση",
+        "en": "An indoor pool with a wooden stool and a bathrobe, its floor and skirting in Aqua S Sand and Aqua M Sand tiles and the pool lined in Aqua S Green tiles, laid straight"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/page/marble_bien_0002_Amb05_verde_cmyk.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τα σκαλιά και το χείλος μιας εξωτερικής πισίνας κάτω από το νερό και, πίσω τους, ένα ντους εξωτερικού χώρου, σε πλακάκια Aqua S Green, Aqua M Green και Aqua Decor Green, σε ευθεία τοποθέτηση",
+        "en": "The steps and edge of an outdoor pool under water and, behind them, an outdoor shower, in Aqua S Green, Aqua M Green and Aqua Decor Green tiles, laid straight"
       },
       "caption": "none"
     }
@@ -114,15 +128,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Aqua",
+        "en": "Aqua catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Aqua",
+        "en": "Aqua packing"
       }
     }
   ],
@@ -130,8 +144,8 @@
     "by": "family",
     "types": {
       "Aqua Decor": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -168,15 +182,51 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2024 Tendencias Cerámicas).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of every size and decor row is the catalogue's (PDF page 12, Dimensional Features, a line for each size, «S:» and «M:»; PDF page 13, the drawings «S» and «M», 8,5 mm / 0.33″).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 6) prints every colour and size the cards print («AQUA S 11X11 cm», «AQUA DECOR 11X11 cm», «AQUA M 11X22 cm», each in Sand, Grey and Green), and no other, with «R11/ CLASS 3», «DCOF >0,60» and no finish word.",
+    "The catalogue's technical table prints no water-absorption row; the line above it states «water absorption B Ia ≤ 0,5%» (PDF page 12).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's indoor pool is printed in the catalogue (PDF page 8) with the caption «Aqua M Sand / Aqua S Sand / Aqua S Green», and the hero, the page's opening photograph (filed «marble_bien_…», though it shows a pool, not marble), is a wider view of the outdoor shower and pool the catalogue prints on PDF page 11 with «Aqua S Green / Aqua M Green / Aqua Decor Green»: their alt texts follow those captions.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 13); the record has no field for them. The cards' reference «W14» is printed on no packing sheet: the catalogue prints it as the collection's one price code («08. PRICE CODE / CÒDICO DE TARIFA», PDF page 13); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
-    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'small']; confirm in phase 2.",
-    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'small']; confirmed in phase 2 (11x11, 11x22).",
+    "Phase 2 (2026-12-06), builder d: sub null, as Bejmat's: the page and the catalogue describe water, sand, grey and green and «a ‘Wellness by WOW’ collection», and name none of the site's looks; the head's file name «marble_bien_…» proves nothing (it shows a pool).",
+    "Facts: 3 colours (the page's «3 COLOURS»; the catalogue's Sand, Grey, Green, PDF page 6). The uses table prints no caveat; its DCOF «>0.60 DCOF» and PEI («3 Grey, Green, Decor», «4 Sand») agree with the catalogue's.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»). Surface «Matt, R11 Non-Slip (Matt)» as collected (the card's «MATT, R11 NON-SLIP (MATT)»), one surface; its Greek is glossary-c.md's (Sukabumi).",
+    "Media seen 2026-12-06 in a contact sheet of the 12 settings and the two page photographs, matched with the catalogue's captioned pages (PDF pages 7 to 11), then each choice at 900 px: hero marble_bien_0002_Amb05_verde_cmyk.jpg (the page's opening photograph, 2560×1704: the tile page opens it across its width; a wider view of the scene the catalogue captions on PDF page 11), card 0000_Amb07_cmyk.jpg (an indoor pool, square; PDF page 8). No wide: the head's photograph is 1.50 to 1, and the only photograph 1.75 to 1 or wider, 0000_f_aqua.jpg, is 865×431, too small for the band.",
+    "The Aqua M Sand card (132909) shows 0002_Fondo.jpg, seen: three pale 11x22 tiles, as the Aqua M Grey and Green cards show theirs; the record shows no size row's photograph, and Sand's picture is the Aqua S Sand card's.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title «AQUA | WELLNESS», as builder c's Sukabumi; labels in GLOSSARY.md's Greek and glossary-b.md's for the two-line modulus label; «Pass» in GLOSSARY.md's Greek; the PEI cell's «Decor» in Greek («διακοσμητικά»), the colour names as printed (glossary-d.md). No row is left out: the table prints no body row.",
+    "Cross-check (per/AQUA/crosscheck.json): 9 of 9 codes' colour, size and series printed together on the catalogue's PDF page 6; no code is printed in the catalogue, and no finish word.",
+    "Option images: each colour's picture is its own Aqua S card photograph (132899_AQUA-S-SAND-, 132901_AQUA-S-GREY, 132900_AQUA-S-GREEN), seen: four tiles of the colour, its tones varying as the catalogue's «high chromatic variation» says (PDF page 12). The decor rows' photographs each show four decor tiles of leaves in the row's colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος AQUA | WELLNESS, σελίδα PDF 12 (σελίδα 21 του καταλόγου)",
+      "en": "WOW, catalogue AQUA | WELLNESS, PDF page 12 (catalogue page 21)"
+    },
+    "columns": [
+      {
+        "heading": "AQUA | WELLNESS",
+        "value": "value"
+      }
+    ]
+  }
 }

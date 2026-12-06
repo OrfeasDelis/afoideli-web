@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-aqua-aqua-decor",
+  "slug": "wow-design-aqua-aqua-decor",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, AQUA | WELLNESS, catalogue (PDF)",
+      "file": "scraping/WOW/AQUA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/AQUA_web_low-1.pdf",
+      "page": "PDF pages 3, 4, 6, 8, 11, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, WELLNESS AQUA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/AQUA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_AQUA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/aqua/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Aqua Decor",
+  "brand": "wow-design",
+  "collection": "wow-design-aqua",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "11x11 cm / 4.3\"x4.3\"",
+      "thickness": 8.5,
+      "codes": {
+        "sand": "132904",
+        "grey": "132906",
+        "green": "132905"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/aqua/132899-aqua-s-sand.webp",
+      "status": "documented",
+      "note": {
+        "el": "132904",
+        "en": "132904"
+      },
+      "image": 0
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/aqua/132901-aqua-s-grey.webp",
+      "status": "documented",
+      "note": {
+        "el": "132906",
+        "en": "132906"
+      },
+      "image": 1
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/aqua/132900-aqua-s-green.webp",
+      "status": "documented",
+      "note": {
+        "el": "132905",
+        "en": "132905"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11x11 cm / 4.3\"x4.3\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ, αντιολισθητικό R11 (ματ)",
+        "en": "Matt, R11 Non-Slip (Matt)"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-aqua-aqua-decor/132904-aqua-decor-sand.webp",
+      "width": 672,
+      "height": 672,
+      "alt": {
+        "el": "Aqua Decor Sand, διακοσμητικό",
+        "en": "Aqua Decor Sand, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-aqua-aqua-decor/132906-aqua-decor-grey.webp",
+      "width": 672,
+      "height": 672,
+      "alt": {
+        "el": "Aqua Decor Grey, διακοσμητικό",
+        "en": "Aqua Decor Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-aqua-aqua-decor/132905-aqua-decor-green.webp",
+      "width": 672,
+      "height": 672,
+      "alt": {
+        "el": "Aqua Decor Green, διακοσμητικό",
+        "en": "Aqua Decor Green, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-aqua-aqua-decor/132904-aqua-decor-sand.webp",
+      "width": 672,
+      "height": 672,
+      "alt": {
+        "el": "Aqua Decor Sand, διακοσμητικό",
+        "en": "Aqua Decor Sand, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
