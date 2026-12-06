@@ -1,0 +1,3210 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+  },
+  "collection": {
+    "name": "Stone Life",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "A free, informal touch",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "lang": "en",
+        "text": "The Contemporary Design Stone Life collection encapsulates the essence of a simple lifestyle with an informal touch.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "lang": "en",
+        "text": "Loosely inspired by Burgundy limestone, its versatile surface forms the perfect backdrop for free, contemporary settings. Freedom is the urge to explore enchanting rural landscapes with rolling green hills and mustard fields; freedom is getting lost in open spaces, cycling through vineyards or walking along cobbled streets and discovering a slower, more authentic way of life.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "lang": "en",
+        "text": "There is a distinctively clean-cut and modern look to Florim’s new collection, whose warm, neutral colours are ideal for versatile, understated spaces free from superfluous features.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "lang": "en",
+        "text": "The colours and textures encourage interplay between different elements inspired by nature and can play a part in countless interior design styles.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Cotton",
+        "code": null,
+        "swatch": "raw/images/products/Cotton/778962.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/stone-life/cotton",
+        "previewTitle": "Stone Life Cotton 120X120 Matte 6mm - 778962",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Shell",
+        "code": null,
+        "swatch": "raw/images/products/Shell/778713.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/stone-life/shell",
+        "previewTitle": "Stone Life Shell 120X120 Matte 6mm - 778713",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Haze",
+        "code": null,
+        "swatch": "raw/images/products/Haze/778715.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/stone-life/haze",
+        "previewTitle": "Stone Life Hazelnut 120X120 Matte 6mm - 778715",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Graphit",
+        "code": null,
+        "swatch": "raw/images/products/Graphit/778714.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/stone-life/graphit",
+        "previewTitle": "Stone Life Graphite 120X120 Matte 6mm - 778714",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R10",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "120x280 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "778961",
+          "Shell": "778707",
+          "Haze": "778709",
+          "Graphit": "778708"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x110¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "120x240 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "779201",
+          "Shell": "778710",
+          "Haze": "778712",
+          "Graphit": "778711"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x94¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "120x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "778962",
+          "Shell": "778713",
+          "Haze": "778715",
+          "Graphit": "778714"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "779273",
+          "Shell": "779270",
+          "Haze": "779272",
+          "Graphit": "779271"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "779248",
+          "Shell": "779245",
+          "Haze": "779247",
+          "Graphit": "779246"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "778957",
+          "Shell": "778701",
+          "Haze": "778705",
+          "Graphit": "778703"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "778956",
+          "Shell": "778698",
+          "Haze": "778704",
+          "Graphit": "778702"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": null,
+        "size": "80x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Cotton",
+          "Shell",
+          "Haze",
+          "Graphit"
+        ],
+        "codes": {
+          "Cotton": "782615",
+          "Shell": "782616",
+          "Haze": "782617",
+          "Graphit": "782618"
+        },
+        "sizeInch": [
+          "31¹⁄₂″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Blocks Cotton - Matte",
+        "title": "Blocks Cotton - Matte",
+        "family": "Blocks",
+        "kind": "decor",
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Cotton",
+        "code": "779344",
+        "image": "raw/images/decors/779344.jpg",
+        "articleName": "Blocks Cotton",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Blocks Graphit - Matte",
+        "title": "Blocks Graphit - Matte",
+        "family": "Blocks",
+        "kind": "decor",
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Graphit",
+        "code": "779347",
+        "image": "raw/images/decors/779347.jpg",
+        "articleName": "Blocks Graphit",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Blocks Haze - Matte",
+        "title": "Blocks Haze - Matte",
+        "family": "Blocks",
+        "kind": "decor",
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Haze",
+        "code": "779346",
+        "image": "raw/images/decors/779346.jpg",
+        "articleName": "Blocks Haze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Blocks Shell - Matte",
+        "title": "Blocks Shell - Matte",
+        "family": "Blocks",
+        "kind": "decor",
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Shell",
+        "code": "779345",
+        "image": "raw/images/decors/779345.jpg",
+        "articleName": "Blocks Shell",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Cubes Cotton - Matte",
+        "title": "Cubes Cotton - Matte",
+        "family": "Cubes",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Cotton",
+        "code": "779339",
+        "image": "raw/images/decors/779339.jpg",
+        "articleName": "Cubes Cotton",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Cubes Graphit - Matte",
+        "title": "Cubes Graphit - Matte",
+        "family": "Cubes",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Graphit",
+        "code": "779342",
+        "image": "raw/images/decors/779342.jpg",
+        "articleName": "Cubes Graphit",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Cubes Haze - Matte",
+        "title": "Cubes Haze - Matte",
+        "family": "Cubes",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Haze",
+        "code": "779341",
+        "image": "raw/images/decors/779341.jpg",
+        "articleName": "Cubes Haze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Cubes Shell - Matte",
+        "title": "Cubes Shell - Matte",
+        "family": "Cubes",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Shell",
+        "code": "779340",
+        "image": "raw/images/decors/779340.jpg",
+        "articleName": "Cubes Shell",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Sketch Cotton - Matte",
+        "title": "Sketch Cotton - Matte",
+        "family": "Sketch",
+        "kind": "decor",
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Cotton",
+        "code": "779348",
+        "image": "raw/images/decors/779348.jpg",
+        "articleName": "Sketch Cotton",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Sketch Graphit - Matte",
+        "title": "Sketch Graphit - Matte",
+        "family": "Sketch",
+        "kind": "decor",
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Graphit",
+        "code": "779351",
+        "image": "raw/images/decors/779351.jpg",
+        "articleName": "Sketch Graphit",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Sketch Haze - Matte",
+        "title": "Sketch Haze - Matte",
+        "family": "Sketch",
+        "kind": "decor",
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Haze",
+        "code": "779350",
+        "image": "raw/images/decors/779350.jpg",
+        "articleName": "Sketch Haze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Sketch Shell - Matte",
+        "title": "Sketch Shell - Matte",
+        "family": "Sketch",
+        "kind": "decor",
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Shell",
+        "code": "779349",
+        "image": "raw/images/decors/779349.jpg",
+        "articleName": "Sketch Shell",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Skirting Cotton - Matte Naturale",
+        "title": "Skirting Cotton - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Cotton",
+        "code": "779595",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "STONE LIFE COTTON MAT BS 4,6X120",
+        "description": "Battiscopa Cotton Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Skirting Graphit - Matte Naturale",
+        "title": "Skirting Graphit - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Graphit",
+        "code": "779596",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "STONE LIFE GRAPHITE MAT BS 4,6X120",
+        "description": "Battiscopa Graphit Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Skirting Haze - Matte Naturale",
+        "title": "Skirting Haze - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Haze",
+        "code": "779597",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "STONE LIFE HAZELNUT MAT BS 4,6X120",
+        "description": "Battiscopa Haze Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Skirting Shell - Matte Naturale",
+        "title": "Skirting Shell - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Shell",
+        "code": "779598",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "STONE LIFE SHELL MAT BS 4,6X120",
+        "description": "Battiscopa Shell Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Step Cotton - Matte Naturale",
+        "title": "Step Cotton - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Cotton",
+        "code": "779090",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "STONE LIFE COTTON MAT GR 33X120",
+        "description": "Gradino Cotton Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Step Graphit - Matte Naturale",
+        "title": "Step Graphit - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Graphit",
+        "code": "779087",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "STONE LIFE GRAPHITE MAT GR 33X120",
+        "description": "Gradino Graphit Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Step Haze - Matte Naturale",
+        "title": "Step Haze - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Haze",
+        "code": "779088",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "STONE LIFE HAZELNUT MAT GR 33X120",
+        "description": "Gradino Haze Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "name": "Step Shell - Matte Naturale",
+        "title": "Step Shell - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Shell",
+        "code": "779089",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "STONE LIFE SHELL MAT GR 33X120",
+        "description": "Gradino Shell Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 700",
+        "requirementMm": null,
+        "value": "Average value 1350 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to surface abrasion",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Shell Class 4 | Cotton Class 4 | Haze Class 4 | Graphit Class 2",
+        "norm": "ISO 10545-7",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Crazing resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-11",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Release of hazardous substances",
+        "class": null,
+        "requirement": "Declared value for GL surfaces intended for countertop applications",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to surface abrasion",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Shell Class 4 | Cotton Class 4 | Haze Class 4 | Graphit Class 2",
+        "norm": "ISO 10545-7",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Crazing resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-11",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2403 - STONE LIFE - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [],
+    "images": [
+      {
+        "file": "raw/images/products/Cotton/778962.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a14a846-4b2e-4033-a731-513f51158bfe/image/778962.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 120X120 Matte 6mm - 778962"
+      },
+      {
+        "file": "raw/images/products/Shell/778713.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e8266ad2-fb9b-4f2f-981f-46d85c32185e/image/778713.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 120X120 Matte 6mm - 778713",
+        "codes": [
+          "778713"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/778715.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6eae7da4-ae38-4ad0-a089-f564124d1604/image/778715.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Hazelnut 120X120 Matte 6mm - 778715",
+        "codes": [
+          "778715"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/778714.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ff038f5-e939-406b-8b15-913cf247299b/image/778714.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphite 120X120 Matte 6mm - 778714"
+      },
+      {
+        "file": "raw/images/products/Cotton/779248.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb145e81-789a-4c12-9d5e-8dfd77ea9fe0/image/779248.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 60X120 Grip 9mm - 779248",
+        "codes": [
+          "779248"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cotton/778956.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c67b878-0c09-45b1-b33d-d735bc38ea80/image/778956.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 60X60 Matte 9mm - 778956",
+        "codes": [
+          "778956"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cotton/778957.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7350022d-1649-4346-a2e3-e20320f31ce7/image/778957.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 60X120 Matte 9mm - 778957",
+        "codes": [
+          "778957"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cotton/779273_16.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d60ae8f-5a80-40ad-b02f-d46272d57205/image/779273_16.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 60X120 Matte 6mm - 779273 faccia 16",
+        "codes": [
+          "779273"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cotton/779201_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/28c13c30-2df1-4012-ab6b-caf0519a5ec3/image/779201_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 120X240 Matte 6mm - 779201 faccia 04",
+        "codes": [
+          "779201"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cotton/778961_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cf8a8af-10bc-4b60-b50e-ee43f16dd327/image/778961_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 120X280 Matte 6mm - 778961 faccia 04",
+        "codes": [
+          "778961"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cotton/778962_08.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da66d8d3-651a-4944-baa4-1681e048dee8/image/778962_08.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton 120X120 Matte 6mm - 778962 faccia 08",
+        "codes": [
+          "778962"
+        ]
+      },
+      {
+        "file": "raw/images/products/Shell/778701.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/db469aa2-5bbd-413f-b33e-235f15e5018d/image/778701.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 60X120 Matte 9mm - 778701",
+        "codes": [
+          "778701"
+        ]
+      },
+      {
+        "file": "raw/images/products/Shell/778698.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/025a5eb4-5b34-4d1d-982f-2e3ea3868219/image/778698.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 60X60 Matte 9mm - 778698",
+        "codes": [
+          "778698"
+        ]
+      },
+      {
+        "file": "raw/images/products/Shell/779245.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/098f5aba-80e4-403a-92bb-0d0215af62f3/image/779245.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 60X120 Grip 9mm - 779245",
+        "codes": [
+          "779245"
+        ]
+      },
+      {
+        "file": "raw/images/products/Shell/779270.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb47ebc3-7b48-4a13-86db-d98ec6b65370/image/779270.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 60X120 Matte 6mm - 779270",
+        "codes": [
+          "779270"
+        ]
+      },
+      {
+        "file": "raw/images/products/Shell/778707_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f809fc2e-811a-466e-bbdb-9d1f4f5e9e70/image/778707_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 120X280 Matte 6mm - 778707 faccia 04",
+        "codes": [
+          "778707"
+        ]
+      },
+      {
+        "file": "raw/images/products/Shell/778710.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f86fed6-d65a-4dc0-ab92-7bf374ca7f5a/image/778710.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell 120X240 Matte 6mm - 778710",
+        "codes": [
+          "778710"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/778709_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6ae454cd-0fbe-495b-be20-1f1b3198725c/image/778709_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Hazelnut 120X280 Matte 6mm - 778709 faccia 04",
+        "codes": [
+          "778709"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/779247.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35cd7f07-cc53-4c85-8c76-50540d3af1ae/image/779247.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Haze 60X120 Grip 9mm - 779247",
+        "codes": [
+          "779247"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/778712.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3dab9114-f816-4364-988e-b05007dd000d/image/778712.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Hazelnut 120X240 Matte 6mm - 778712",
+        "codes": [
+          "778712"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/779272.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/68bc0589-c2bc-4aad-abd5-73e69b957f3a/image/779272.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Hazelnut 60X120 Matte 6mm - 779272",
+        "codes": [
+          "779272"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/778704.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7968f4ce-c3b9-4b49-8aff-624a1477d364/image/778704.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Haze 60X60 Matte 9mm - 778704",
+        "codes": [
+          "778704"
+        ]
+      },
+      {
+        "file": "raw/images/products/Haze/778705.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/15cf54cc-d55e-41ba-be6f-f243fef613d7/image/778705.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Haze 60X120 Matte 9mm - 778705",
+        "codes": [
+          "778705"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/779246.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c5723a16-50da-4be2-9e6b-7e25097b7a0c/image/779246.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphit 60X120 Grip 9mm - 779246",
+        "codes": [
+          "779246"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/778711_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d44fac2-2a9a-4cfc-bf37-af36a09d4ab0/image/778711_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphite 120X240 Matte 6mm - 778711 faccia 04",
+        "codes": [
+          "778711"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/778702.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/08069620-5522-4e7f-8035-2e93297837b3/image/778702.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphit 60X60 Matte 9mm - 778702",
+        "codes": [
+          "778702"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/778708_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c0ceb58-5aa8-4f01-8607-b138312f1ce5/image/778708_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphite 120X280 Matte 6mm - 778708 faccia 04",
+        "codes": [
+          "778708"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/778703.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c9af04b4-697f-4e77-94f0-9322eaa156f3/image/778703.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphit 60X120 Matte 9mm - 778703",
+        "codes": [
+          "778703"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/778714_08.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c96da5ca-545a-4c15-8124-0617e43d61bf/image/778714_08.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphite 120X120 Matte 6mm - 778714 faccia 08",
+        "codes": [
+          "778714"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphit/779271_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/800d5bdd-341e-4a3b-828c-f95823e06764/image/779271_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphite 60X120 Matte 6mm - 779271 faccia 06",
+        "codes": [
+          "779271"
+        ]
+      },
+      {
+        "file": "raw/images/decors/779344.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8041bcda-89da-43be-b6d8-d069c12001df/image/779344.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton Blocks 33,5X37 Matte 6mm - 779344",
+        "codes": [
+          "779344"
+        ],
+        "family": "Blocks"
+      },
+      {
+        "file": "raw/images/decors/779347.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/673bfaeb-2411-491b-a589-2c03b8328eee/image/779347.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphit Blocks 33,5X37 Matte 6mm - 779347",
+        "codes": [
+          "779347"
+        ],
+        "family": "Blocks"
+      },
+      {
+        "file": "raw/images/decors/779346.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af6e6e66-dc9b-4558-9414-2ecd33cf18ed/image/779346.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Haze Blocks 33,5X37 Matte 6mm - 779346",
+        "codes": [
+          "779346"
+        ],
+        "family": "Blocks"
+      },
+      {
+        "file": "raw/images/decors/779345.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a791ca90-6c3c-4592-8dbc-ae61035b14a8/image/779345.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell Blocks 33,5X37 Matte 6mm - 779345",
+        "codes": [
+          "779345"
+        ],
+        "family": "Blocks"
+      },
+      {
+        "file": "raw/images/decors/779339.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a72f627f-0efb-4a1f-8608-d5fdc747c8b0/image/779339.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton Cubes 60X120 Matte 6mm - 779339",
+        "codes": [
+          "779339"
+        ],
+        "family": "Cubes"
+      },
+      {
+        "file": "raw/images/decors/779342.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b280f2a6-fd2d-4829-bc21-1b438c0af4ab/image/779342.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphit Cubes 60X120 Matte 6mm - 779342",
+        "codes": [
+          "779342"
+        ],
+        "family": "Cubes"
+      },
+      {
+        "file": "raw/images/decors/779341.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/03621e74-5f7c-4b7d-9f8d-114a40ada54c/image/779341.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Haze Cubes 60X120 Matte 6mm - 779341",
+        "codes": [
+          "779341"
+        ],
+        "family": "Cubes"
+      },
+      {
+        "file": "raw/images/decors/779340.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/110be943-5af1-4ec7-a5f8-45710ac19f5f/image/779340.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell Cubes 60X120 Matte 6mm - 779340",
+        "codes": [
+          "779340"
+        ],
+        "family": "Cubes"
+      },
+      {
+        "file": "raw/images/decors/779348.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c392d19a-ccc9-427a-9d13-e9c77a78b5b7/image/779348.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Cotton Sketch 30X32 Matte 6mm - 779348",
+        "codes": [
+          "779348"
+        ],
+        "family": "Sketch"
+      },
+      {
+        "file": "raw/images/decors/779351.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/360d97a8-98ba-4938-b295-9fd9f874890e/image/779351.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Graphit Sketch 30X32 Matte 6mm - 779351",
+        "codes": [
+          "779351"
+        ],
+        "family": "Sketch"
+      },
+      {
+        "file": "raw/images/decors/779350.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2b11fb69-131b-4146-add1-c13c0fdbc968/image/779350.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Haze Sketch 30X32 Matte 6mm - 779350",
+        "codes": [
+          "779350"
+        ],
+        "family": "Sketch"
+      },
+      {
+        "file": "raw/images/decors/779349.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a605e5b-4a15-4d69-a93c-1cf2ef07dc0f/image/779349.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life Shell Sketch 30X32 Matte 6mm - 779349",
+        "codes": [
+          "779349"
+        ],
+        "family": "Sketch"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "779595",
+          "779596",
+          "779597",
+          "779598"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Стилизованное изображение шага",
+        "codes": [
+          "779090",
+          "779087",
+          "779088",
+          "779089"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/page/Stone Life - riv_cotton_pav Graphit orizz.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/72a00625-47ae-434f-9abd-54bc31fcba58/image/Stone%20Life%20-%20riv_cotton_pav%20Graphit%20orizz.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stone Life - riv_cotton_pav Graphit orizz",
+        "note": "the page's cover photograph, at the head of the page"
+      },
+      {
+        "file": "raw/images/settings/Stone Life - haze_decoro.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6653dd3d-60d4-42d0-9238-52ec89cf47f0/image/Stone%20Life%20-%20haze_decoro.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Stone - 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "STONE LIFE HAZE 6MM 120X280 RETT",
+            "description": "Haze",
+            "surface": "Matte",
+            "code": "778709"
+          },
+          {
+            "kind": "decor",
+            "name": "STONE LIFE CUBES HAZE 6MM 60X120 R",
+            "description": "Cubes Haze",
+            "surface": "Matte",
+            "code": "779341"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Stone Life - riv_shell_pav_haze.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c2072b7c-251c-41cb-8dbe-3fb7edb1cb00/image/Stone%20Life%20-%20riv_shell_pav_haze.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Stone - 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "STONE LIFE HAZE 6MM 120X280 RETT",
+            "description": "Haze",
+            "surface": "Matte",
+            "code": "778709"
+          },
+          {
+            "kind": "tile",
+            "name": "STONE LIFE SHELL 6MM 120X280 RETT",
+            "description": "Shell",
+            "surface": "Matte",
+            "code": "778707"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Stone Life - shell_pav_riv.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ac01ef06-66c6-403f-9ad7-db4b7a970467/image/Stone%20Life%20-%20shell_pav_riv.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Stone - 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "STONE LIFE SHELL 6MM 120X280 RETT",
+            "description": "Shell",
+            "surface": "Matte",
+            "code": "778707"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Stone Life - riv_cotton_pav Graphit.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8a895052-5cae-46ea-8b17-93e0c096e2e7/image/Stone%20Life%20-%20riv_cotton_pav%20Graphit.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Stone - 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "STONE LIFE GHAPHIT 6MM 120X280 RETT",
+            "description": "Graphit",
+            "surface": "Matte",
+            "code": "778708"
+          },
+          {
+            "kind": "decor",
+            "name": "STONE LIFE CUBES COTTON 6MM 60X120 R",
+            "description": "Cubes Cotton",
+            "surface": "Matte",
+            "code": "779339"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Stone Life - riv_graphit_decoro_pav_graphit.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9df813d-b81b-496f-ae2e-c97204e272a9/image/Stone%20Life%20-%20riv_graphit_decoro_pav_graphit.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Stone - 12",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "STONE LIFE GHAPHIT 6MM 120X280 RETT",
+            "description": "Graphit",
+            "surface": "Matte",
+            "code": "778708"
+          },
+          {
+            "kind": "decor",
+            "name": "STONE LIFE CUBES GRAPHIT 6MM 60X120 R",
+            "description": "Cubes Graphit",
+            "surface": "Matte",
+            "code": "779342"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/page/shell_pav_riv orizz.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7350aa62-1f1d-4e96-ae35-91aebad9ca56/image/shell_pav_riv%20orizz.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "shell_pav_riv orizz",
+        "note": "beside the page's text"
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Rivista_Stone Life.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a9e6dc39-7f94-41ac-b8f4-54b1a0dd387a/pdf/Rivista_Stone%20Life.pdf",
+        "title": "Stone Life - Catalog",
+        "kind": "catalogue",
+        "pages": 28,
+        "textFile": "raw/documents/text/Rivista_Stone Life.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "file": "raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7280250-fc9a-49d4-9226-bbc534e33702/pdf/2403%20-%20STONE%20LIFE%20-%20Technical%20Features.pdf",
+        "title": "STONE LIFE - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/2403 - STONE LIFE - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "file": "raw/documents/LEED Stone Life (9mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e2664488-26a2-43bc-8678-3d4bfbc40816/pdf/LEED%20Stone%20Life%20%289mm%29.pdf",
+        "title": "LEED Stone Life 9mm",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/LEED Stone Life (9mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      },
+      {
+        "file": "raw/documents/LEED Stone Life (6mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a475aee-c0e9-44e9-b0b3-4fcdda4b397a/pdf/LEED%20Stone%20Life%20%286mm%29.pdf",
+        "title": "LEED Stone Life 6mm",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/LEED Stone Life (6mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/stone-life"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "2403",
+    "articles": [
+      {
+        "code": "779248",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 60x120 cm - Grip",
+        "name": "STONE LIFE COTT R11PTV 9MM 60X120 RET",
+        "description": "Cotton",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb145e81-789a-4c12-9d5e-8dfd77ea9fe0/image/779248.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778956",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 60x60 cm - Matte",
+        "name": "STONE LIFE COTTON 9MM 60X60 RETT",
+        "description": "Cotton",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c67b878-0c09-45b1-b33d-d735bc38ea80/image/778956.jpg",
+        "faces": 32
+      },
+      {
+        "code": "778957",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 60x120 cm - Matte",
+        "name": "STONE LIFE COTTON 9MM 60X120 RET",
+        "description": "Cotton",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7350022d-1649-4346-a2e3-e20320f31ce7/image/778957.jpg",
+        "faces": 16
+      },
+      {
+        "code": "782615",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 80x80 cm - Matte",
+        "name": "STONE LIFE COTTON MATTE 80x80 RET",
+        "description": "Cotton",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": null,
+        "faces": 0
+      },
+      {
+        "code": "779273",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 60x120 cm - Matte",
+        "name": "STONE LIFE COTTON 6MM 60X120 RETT",
+        "description": "Cotton",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d60ae8f-5a80-40ad-b02f-d46272d57205/image/779273_16.jpg",
+        "faces": 16
+      },
+      {
+        "code": "779201",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 120x240 cm - Matte",
+        "name": "STONE LIFE COTTON 6MM 120X240 RETT",
+        "description": "Cotton",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/28c13c30-2df1-4012-ab6b-caf0519a5ec3/image/779201_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "778961",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 120x280 cm - Matte",
+        "name": "STONE LIFE COTTON 6MM 120X280 RETT",
+        "description": "Cotton",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cf8a8af-10bc-4b60-b50e-ee43f16dd327/image/778961_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "778962",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cotton",
+        "title": "Cotton 120x120 cm - Matte",
+        "name": "STONE LIFE COTTON 6MM 120X120 RETT",
+        "description": "Cotton",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da66d8d3-651a-4944-baa4-1681e048dee8/image/778962_08.jpg",
+        "faces": 8
+      },
+      {
+        "code": "778701",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 60x120 cm - Matte",
+        "name": "STONE LIFE SHELL 9MM 60X120 RET",
+        "description": "Shell",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/db469aa2-5bbd-413f-b33e-235f15e5018d/image/778701.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778698",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 60x60 cm - Matte",
+        "name": "STONE LIFE SHELL 9MM 60X60 RETT",
+        "description": "Shell",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/025a5eb4-5b34-4d1d-982f-2e3ea3868219/image/778698.jpg",
+        "faces": 32
+      },
+      {
+        "code": "779245",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 60x120 cm - Grip",
+        "name": "STONE LIFE SHELL R11PTV 9MM 60X120 RET",
+        "description": "Shell",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/098f5aba-80e4-403a-92bb-0d0215af62f3/image/779245.jpg",
+        "faces": 16
+      },
+      {
+        "code": "782616",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 80x80 cm - Matte",
+        "name": "STONE LIFE SHELL MATTE 80x80 RET",
+        "description": "Shell",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": null,
+        "faces": 0
+      },
+      {
+        "code": "779270",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 60x120 cm - Matte",
+        "name": "STONE LIFE SHELL 6MM 60X120 RETT",
+        "description": "Shell",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb47ebc3-7b48-4a13-86db-d98ec6b65370/image/779270.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778713",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 120x120 cm - Matte",
+        "name": "STONE LIFE SHELL 6MM 120X120 RETT",
+        "description": "Shell",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e8266ad2-fb9b-4f2f-981f-46d85c32185e/image/778713.jpg",
+        "faces": 8
+      },
+      {
+        "code": "778707",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 120x280 cm - Matte",
+        "name": "STONE LIFE SHELL 6MM 120X280 RETT",
+        "description": "Shell",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f809fc2e-811a-466e-bbdb-9d1f4f5e9e70/image/778707_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "778710",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Shell",
+        "title": "Shell 120x240 cm - Matte",
+        "name": "STONE LIFE SHELL 6MM 120X240 RETT",
+        "description": "Shell",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f86fed6-d65a-4dc0-ab92-7bf374ca7f5a/image/778710.jpg",
+        "faces": 4
+      },
+      {
+        "code": "778709",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 120x280 cm - Matte",
+        "name": "STONE LIFE HAZE 6MM 120X280 RETT",
+        "description": "Haze",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6ae454cd-0fbe-495b-be20-1f1b3198725c/image/778709_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "779247",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 60x120 cm - Grip",
+        "name": "STONE LIFE HAZE R11PTV 9MM 60X120 RET",
+        "description": "Haze",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35cd7f07-cc53-4c85-8c76-50540d3af1ae/image/779247.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778712",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 120x240 cm - Matte",
+        "name": "STONE LIFE HAZE 6MM 120X240 RETT",
+        "description": "Haze",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3dab9114-f816-4364-988e-b05007dd000d/image/778712.jpg",
+        "faces": 4
+      },
+      {
+        "code": "779272",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 60x120 cm - Matte",
+        "name": "STONE LIFE HAZE 6MM 60X120 RETT",
+        "description": "Haze",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/68bc0589-c2bc-4aad-abd5-73e69b957f3a/image/779272.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778704",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 60x60 cm - Matte",
+        "name": "STONE LIFE HAZE 9MM 60X60 RETT",
+        "description": "Haze",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7968f4ce-c3b9-4b49-8aff-624a1477d364/image/778704.jpg",
+        "faces": 32
+      },
+      {
+        "code": "778715",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 120x120 cm - Matte",
+        "name": "STONE LIFE HAZE 6MM 120X120 RETT",
+        "description": "Haze",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6eae7da4-ae38-4ad0-a089-f564124d1604/image/778715.jpg",
+        "faces": 8
+      },
+      {
+        "code": "778705",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 60x120 cm - Matte",
+        "name": "STONE LIFE HAZE 9MM 60X120 RET",
+        "description": "Haze",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/15cf54cc-d55e-41ba-be6f-f243fef613d7/image/778705.jpg",
+        "faces": 16
+      },
+      {
+        "code": "782617",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Haze",
+        "title": "Haze 80x80 cm - Matte",
+        "name": "STONE LIFE HAZE MATTE 80x80 RET",
+        "description": "Haze",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": null,
+        "faces": 0
+      },
+      {
+        "code": "779246",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 60x120 cm - Grip",
+        "name": "STONE LIFE GRAPH R11PTV 9MM 60X120 RET",
+        "description": "Graphit",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c5723a16-50da-4be2-9e6b-7e25097b7a0c/image/779246.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778711",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 120x240 cm - Matte",
+        "name": "STONE LIFE GRAPHIT 6MM 120X240 RETT",
+        "description": "Graphit",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d44fac2-2a9a-4cfc-bf37-af36a09d4ab0/image/778711_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "778702",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 60x60 cm - Matte",
+        "name": "STONE LIFE GRAPHIT 9MM 60X60 RETT",
+        "description": "Graphit",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/08069620-5522-4e7f-8035-2e93297837b3/image/778702.jpg",
+        "faces": 32
+      },
+      {
+        "code": "778708",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 120x280 cm - Matte",
+        "name": "STONE LIFE GHAPHIT 6MM 120X280 RETT",
+        "description": "Graphit",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c0ceb58-5aa8-4f01-8607-b138312f1ce5/image/778708_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "778703",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 60x120 cm - Matte",
+        "name": "STONE LIFE GRAPHIT 9MM 60X120 RET",
+        "description": "Graphit",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c9af04b4-697f-4e77-94f0-9322eaa156f3/image/778703.jpg",
+        "faces": 16
+      },
+      {
+        "code": "778714",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 120x120 cm - Matte",
+        "name": "STONE LIFE GRAPHIT 6MM 120X120 RETT",
+        "description": "Graphit",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c96da5ca-545a-4c15-8124-0617e43d61bf/image/778714_08.jpg",
+        "faces": 8
+      },
+      {
+        "code": "779271",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 60x120 cm - Matte",
+        "name": "STONE LIFE GRAPHIT 6MM 60X120 RETT",
+        "description": "Graphit",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/800d5bdd-341e-4a3b-828c-f95823e06764/image/779271_06.jpg",
+        "faces": 16
+      },
+      {
+        "code": "782618",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphit",
+        "title": "Graphit 80x80 cm - Matte",
+        "name": "STONE LIFE GRAPHIT MATTE 80x80 RET",
+        "description": "Graphit",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": null,
+        "faces": 0
+      },
+      {
+        "code": "779344",
+        "table": "Decors",
+        "family": "Blocks",
+        "colour": "Cotton",
+        "title": "Blocks Cotton - Matte",
+        "name": "Blocks Cotton",
+        "description": null,
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8041bcda-89da-43be-b6d8-d069c12001df/image/779344.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779347",
+        "table": "Decors",
+        "family": "Blocks",
+        "colour": "Graphit",
+        "title": "Blocks Graphit - Matte",
+        "name": "Blocks Graphit",
+        "description": null,
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/673bfaeb-2411-491b-a589-2c03b8328eee/image/779347.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779346",
+        "table": "Decors",
+        "family": "Blocks",
+        "colour": "Haze",
+        "title": "Blocks Haze - Matte",
+        "name": "Blocks Haze",
+        "description": null,
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af6e6e66-dc9b-4558-9414-2ecd33cf18ed/image/779346.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779345",
+        "table": "Decors",
+        "family": "Blocks",
+        "colour": "Shell",
+        "title": "Blocks Shell - Matte",
+        "name": "Blocks Shell",
+        "description": null,
+        "size": "33,5x37",
+        "sizeInch": "131⁷⁄₈″x14 ⁹⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a791ca90-6c3c-4592-8dbc-ae61035b14a8/image/779345.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779339",
+        "table": "Decors",
+        "family": "Cubes",
+        "colour": "Cotton",
+        "title": "Cubes Cotton - Matte",
+        "name": "Cubes Cotton",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a72f627f-0efb-4a1f-8608-d5fdc747c8b0/image/779339.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779342",
+        "table": "Decors",
+        "family": "Cubes",
+        "colour": "Graphit",
+        "title": "Cubes Graphit - Matte",
+        "name": "Cubes Graphit",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b280f2a6-fd2d-4829-bc21-1b438c0af4ab/image/779342.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779341",
+        "table": "Decors",
+        "family": "Cubes",
+        "colour": "Haze",
+        "title": "Cubes Haze - Matte",
+        "name": "Cubes Haze",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/03621e74-5f7c-4b7d-9f8d-114a40ada54c/image/779341.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779340",
+        "table": "Decors",
+        "family": "Cubes",
+        "colour": "Shell",
+        "title": "Cubes Shell - Matte",
+        "name": "Cubes Shell",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/110be943-5af1-4ec7-a5f8-45710ac19f5f/image/779340.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779348",
+        "table": "Decors",
+        "family": "Sketch",
+        "colour": "Cotton",
+        "title": "Sketch Cotton - Matte",
+        "name": "Sketch Cotton",
+        "description": null,
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c392d19a-ccc9-427a-9d13-e9c77a78b5b7/image/779348.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779351",
+        "table": "Decors",
+        "family": "Sketch",
+        "colour": "Graphit",
+        "title": "Sketch Graphit - Matte",
+        "name": "Sketch Graphit",
+        "description": null,
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/360d97a8-98ba-4938-b295-9fd9f874890e/image/779351.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779350",
+        "table": "Decors",
+        "family": "Sketch",
+        "colour": "Haze",
+        "title": "Sketch Haze - Matte",
+        "name": "Sketch Haze",
+        "description": null,
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2b11fb69-131b-4146-add1-c13c0fdbc968/image/779350.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779349",
+        "table": "Decors",
+        "family": "Sketch",
+        "colour": "Shell",
+        "title": "Sketch Shell - Matte",
+        "name": "Sketch Shell",
+        "description": null,
+        "size": "30x32",
+        "sizeInch": "11 ¹³⁄₁₆″x12⁵⁄₈″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a605e5b-4a15-4d69-a93c-1cf2ef07dc0f/image/779349.jpg",
+        "faces": 1
+      },
+      {
+        "code": "779595",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Cotton",
+        "title": "Skirting Cotton - Matte Naturale",
+        "name": "STONE LIFE COTTON MAT BS 4,6X120",
+        "description": "Battiscopa Cotton Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "779596",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Graphit",
+        "title": "Skirting Graphit - Matte Naturale",
+        "name": "STONE LIFE GRAPHITE MAT BS 4,6X120",
+        "description": "Battiscopa Graphit Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "779597",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Haze",
+        "title": "Skirting Haze - Matte Naturale",
+        "name": "STONE LIFE HAZELNUT MAT BS 4,6X120",
+        "description": "Battiscopa Haze Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "779598",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Shell",
+        "title": "Skirting Shell - Matte Naturale",
+        "name": "STONE LIFE SHELL MAT BS 4,6X120",
+        "description": "Battiscopa Shell Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "779090",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Cotton",
+        "title": "Step Cotton - Matte Naturale",
+        "name": "STONE LIFE COTTON MAT GR 33X120",
+        "description": "Gradino Cotton Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "779087",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Graphit",
+        "title": "Step Graphit - Matte Naturale",
+        "name": "STONE LIFE GRAPHITE MAT GR 33X120",
+        "description": "Gradino Graphit Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "779088",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Haze",
+        "title": "Step Haze - Matte Naturale",
+        "name": "STONE LIFE HAZELNUT MAT GR 33X120",
+        "description": "Gradino Haze Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "779089",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Shell",
+        "title": "Step Shell - Matte Naturale",
+        "name": "STONE LIFE SHELL MAT GR 33X120",
+        "description": "Gradino Shell Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+        "page": 1,
+        "title": "STONE LIFE / FLORIM",
+        "thickness": "6 mm",
+        "inch": "2/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "MATTE"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+        "page": 2,
+        "title": "STONE LIFE / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "MATTE",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Warnings - Decorated porcelain stoneware",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6bd09be-9db5-4597-8a3e-f0e36ae1c675/pdf/FLORIM%20prodotti%20decorati%2006_2024.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM prodotti decorati 06_2024.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "Magnum Oversize - Instructions manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d21f85dc-73ee-46d5-9b49-a30bfb1324e2/pdf/Florim%20Magnum%20Oversize%20Instructions%20manual.pdf",
+        "saved": "_SHARED/raw/documents/Florim Magnum Oversize Instructions manual.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13fdbb8b-84ac-4c1f-b6b5-07eb7f7bb7e1/pdf/CON-001-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-001-en.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/41c7abb3-b9de-44ab-8fbd-d67a42ddf67b/pdf/CON-003-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-003-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "QB UPEC - FLORIM - Mordano (IT)",
+        "url": "https://database.cstb.fr/fr-fr/CertificateDetails/QB32-662a3df32a53f60eba940609?id=66911d72b808f1d347260b08"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Magnum Compasso d'oro",
+        "logo": "https://www.florim.com/media/filer_public/38/3f/383f144d-02fa-4bd6-a481-45b45f6e7a5e/premio-magnum-compasso-doro.png"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ],
+    "videos": [
+      {
+        "where": "collection",
+        "url": "https://youtu.be/Cf2_lVsmHxY"
+      },
+      {
+        "where": "gallery",
+        "title": "Stone Life video",
+        "url": "https://youtu.be/Cf2_lVsmHxY?si=EUC5a1vRjGVf5Zya"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-60f7-725a-891b-2ff47ef38bec; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2403 - STONE LIFE - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each)."
+  ]
+}
