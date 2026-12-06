@@ -1,0 +1,178 @@
+{
+  "id": "florim-segnature-mosaico",
+  "slug": "florim-segnature-mosaico",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Segnature - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/CED-Segnature-LibroAutore-0925.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0ce455e-8dce-42a9-9643-64497628bdbf/pdf/CED-Segnature-LibroAutore-0925.pdf",
+      "page": "PDF page 28",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, SEGNATURE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/2584 - SEGNATURE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/536c1f63-7ad8-4acf-8f74-96ccdbb85cd8/pdf/2584%20-%20SEGNATURE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Segnature (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/Segnature (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4ec41b3e-a5b8-4b5d-9382-408c6343a14f/pdf/Segnature%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/segnature",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Cold», «Warm»). The rows of «Mosaico» print no colour of the collection as the colour list writes it: each title names its row by «Cold», «Warm» (collection page data, e.g. «Mosaic Foglio Cold - Matte», code 787442).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico",
+  "brand": "florim",
+  "collection": "florim-segnature",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x60",
+      "thickness": 9,
+      "codes": {
+        "foglio-corteccia-matte-r10": "787441",
+        "cold-matte": "787442",
+        "warm-matte": "787443",
+        "foglio-pergamena-matte-r10": "787438",
+        "foglio-sesamo-matte-r10": "787439",
+        "foglio-silice-matte-r10": "787440"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "foglio-corteccia-matte-r10",
+      "name": "Foglio Corteccia",
+      "swatch": "/media/florim/segnature/785446.webp",
+      "status": "documented",
+      "note": {
+        "el": "787441",
+        "en": "787441"
+      },
+      "group": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    },
+    {
+      "id": "cold-matte",
+      "name": "Cold",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "787442",
+        "en": "787442"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "warm-matte",
+      "name": "Warm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "787443",
+        "en": "787443"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "foglio-pergamena-matte-r10",
+      "name": "Foglio Pergamena",
+      "swatch": "/media/florim/segnature/785444.webp",
+      "status": "documented",
+      "note": {
+        "el": "787438",
+        "en": "787438"
+      },
+      "group": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    },
+    {
+      "id": "foglio-sesamo-matte-r10",
+      "name": "Foglio Sesamo",
+      "swatch": "/media/florim/segnature/785445.webp",
+      "status": "documented",
+      "note": {
+        "el": "787439",
+        "en": "787439"
+      },
+      "group": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    },
+    {
+      "id": "foglio-silice-matte-r10",
+      "name": "Foglio Silice",
+      "swatch": "/media/florim/segnature/785447.webp",
+      "status": "documented",
+      "note": {
+        "el": "787440",
+        "en": "787440"
+      },
+      "group": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Mosaico, ψηφιδωτό",
+        "en": "Mosaico, mosaic"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

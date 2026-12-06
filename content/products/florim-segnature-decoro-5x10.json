@@ -1,0 +1,189 @@
+{
+  "id": "florim-segnature-decoro-5x10",
+  "slug": "florim-segnature-decoro-5x10",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Segnature - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/CED-Segnature-LibroAutore-0925.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0ce455e-8dce-42a9-9643-64497628bdbf/pdf/CED-Segnature-LibroAutore-0925.pdf",
+      "page": "PDF page 28",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, SEGNATURE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/2584 - SEGNATURE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/536c1f63-7ad8-4acf-8f74-96ccdbb85cd8/pdf/2584%20-%20SEGNATURE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Segnature (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/Segnature (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4ec41b3e-a5b8-4b5d-9382-408c6343a14f/pdf/Segnature%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/segnature",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro 5x10",
+  "brand": "florim",
+  "collection": "florim-segnature",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x10",
+      "thickness": 9,
+      "codes": {
+        "fibra-cardo": "786043",
+        "fibra-cedro-rosa": "786042",
+        "fibra-corteccia": "786044",
+        "fibra-lago": "786041",
+        "fibra-pergamena": "786039",
+        "fibra-sesamo": "786040"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "fibra-cardo",
+      "name": "Fibra Cardo",
+      "swatch": "/media/florim/segnature/785436.webp",
+      "status": "documented",
+      "note": {
+        "el": "786043",
+        "en": "786043"
+      },
+      "image": 0
+    },
+    {
+      "id": "fibra-cedro-rosa",
+      "name": "Fibra Cedro Rosa",
+      "swatch": "/media/florim/segnature/785435.webp",
+      "status": "documented",
+      "note": {
+        "el": "786042",
+        "en": "786042"
+      }
+    },
+    {
+      "id": "fibra-corteccia",
+      "name": "Fibra Corteccia",
+      "swatch": "/media/florim/segnature/785437.webp",
+      "status": "documented",
+      "note": {
+        "el": "786044",
+        "en": "786044"
+      }
+    },
+    {
+      "id": "fibra-lago",
+      "name": "Fibra Lago",
+      "swatch": "/media/florim/segnature/785434.webp",
+      "status": "documented",
+      "note": {
+        "el": "786041",
+        "en": "786041"
+      }
+    },
+    {
+      "id": "fibra-pergamena",
+      "name": "Fibra Pergamena",
+      "swatch": "/media/florim/segnature/785432.webp",
+      "status": "documented",
+      "note": {
+        "el": "786039",
+        "en": "786039"
+      },
+      "image": 1
+    },
+    {
+      "id": "fibra-sesamo",
+      "name": "Fibra Sesamo",
+      "swatch": "/media/florim/segnature/785433.webp",
+      "status": "documented",
+      "note": {
+        "el": "786040",
+        "en": "786040"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x10"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-segnature-decoro-5x10/786043-07.webp",
+      "width": 295,
+      "height": 590,
+      "alt": {
+        "el": "Decoro 5x10 Fibra Cardo, διακοσμητικό",
+        "en": "Decoro 5x10 Fibra Cardo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-segnature-decoro-5x10/786039-06.webp",
+      "width": 295,
+      "height": 590,
+      "alt": {
+        "el": "Decoro 5x10 Fibra Pergamena, διακοσμητικό",
+        "en": "Decoro 5x10 Fibra Pergamena, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-segnature-decoro-5x10/786043-07.webp",
+      "width": 295,
+      "height": 590,
+      "alt": {
+        "el": "Decoro 5x10 Fibra Cardo, διακοσμητικό",
+        "en": "Decoro 5x10 Fibra Cardo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
