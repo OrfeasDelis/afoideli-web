@@ -1,0 +1,348 @@
+{
+  "slug": "florim-sensietna",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πέτρα λάβας από την Αίτνα σε συνδυασμό με γυαλί, σε Bugnato, Crosta και Rigatino, το καθένα σε έξι χρώματα.",
+      "en": "Lava stone from Mount Etna combined with glass, in Bugnato, Crosta and Rigatino, each in six colours."
+    },
+    "intro": {
+      "el": "Το SensiEtna γεννήθηκε από τη συνεργασία της Florim με τους Matteo Thun & Partners και υλοποιήθηκε με την τεχνογνωσία της Nerosicilia, ιταλικής εταιρείας που ειδικεύεται στην παραγωγή και την επεξεργασία φυσικών επιφανειών. Η αλληλεπίδραση της λάβας με τα ορυκτά του ηφαιστείου δημιουργεί μια ποικιλία αποχρώσεων, οπτική έκφραση μιας φυσικής διεργασίας.",
+      "en": "SensiEtna was born from the collaboration between Florim and Matteo Thun & Partners, brought to life through the know-how of Nerosicilia, an Italian company specialized in the production and processing of natural surfaces. The interaction between lava and the minerals present in the volcano generates a variety of hues, the visual expression of a natural process."
+    },
+    "source": "Florim, SensiEtna collection page (en): the summary from the last paragraph («SensiEtna combines lava stone and glass …»), the third («… a journey to Sicily, to Mount Etna and its volcano») and the colour list's three groups of six; the intro is the third paragraph's first clause and the fifth paragraph joined in one sentence, and the sixth paragraph without «surprising» and «unique»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "18 χρώματα",
+      "en": "18 colours"
+    },
+    {
+      "el": "Bugnato και Rigatino σε Glossy, 10 mm· Crosta σε Matte, 20 mm",
+      "en": "Bugnato and Rigatino in Glossy, 10 mm; Crosta in Matte, 20 mm"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πέτρα λάβας (10 mm, 20 mm)",
+        "en": "Lava stone (10 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Mass of water absorbed at atmospheric pressure, in percentage": "Μάζα νερού που απορροφάται σε ατμοσφαιρική πίεση, επί τοις εκατό",
+    "Mass of water absorbed by capillarity, in percentage": "Μάζα νερού που απορροφάται τριχοειδώς, επί τοις εκατό",
+    "Flexural strength in MPa": "Αντοχή σε κάμψη σε MPa",
+    "Average value 1.2%": "Μέση τιμή 1.2%",
+    "Average value 7 MPa": "Μέση τιμή 7 MPa"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Bugnato Avorio",
+      "image": "raw/images/products/Bugnato Avorio/786061.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bugnato Avorio» shows this photograph, titled «SensiEtna Bugnato Avorio 10x10 Glossy 10mm - 786061»; it is the photograph of article 786061 («Bugnato Avorio 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Bugnato Avorio. Checked by build_florim.py."
+    },
+    {
+      "option": "Bugnato Ocra",
+      "image": "raw/images/products/Bugnato Ocra/786062.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bugnato Ocra» shows this photograph, titled «SensiEtna Bugnato Ocra 10x10 Glossy 10mm - 786062»; it is the photograph of article 786062 («Bugnato Ocra 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Bugnato Ocra. Checked by build_florim.py."
+    },
+    {
+      "option": "Bugnato Mattone",
+      "image": "raw/images/products/Bugnato Mattone/786063.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bugnato Mattone» shows this photograph, titled «SensiEtna Bugnato Mattone 10x10 Glossy 10mm - 786063»; it is the photograph of article 786063 («Bugnato Mattone 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Bugnato Mattone. Checked by build_florim.py."
+    },
+    {
+      "option": "Bugnato Verde",
+      "image": "raw/images/products/Bugnato Verde/786064.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bugnato Verde» shows this photograph, titled «SensiEtna Bugnato Verde 10x10 Glossy 10mm - 786064»; it is the photograph of article 786064 («Bugnato Verde 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Bugnato Verde. Checked by build_florim.py."
+    },
+    {
+      "option": "Bugnato Blu",
+      "image": "raw/images/products/Bugnato Blu/786065.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bugnato Blu» shows this photograph, titled «SensiEtna Crosta Ocra 10x10 Glossy 10mm - 786065»; it is the photograph of article 786065 («Bugnato Blu 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Bugnato Blu. Checked by build_florim.py."
+    },
+    {
+      "option": "Bugnato Carbone",
+      "image": "raw/images/products/Bugnato Carbone/786066.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bugnato Carbone» shows this photograph, titled «SensiEtna Bugnato Carbone 10x10 Glossy 10mm - 786066»; it is the photograph of article 786066 («Bugnato Carbone 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Bugnato Carbone. Checked by build_florim.py."
+    },
+    {
+      "option": "Crosta Avorio",
+      "image": "raw/images/products/Crosta Avorio/786098.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crosta Avorio» shows this photograph, titled «SensiEtna Crosta Avorio 10x10 Matte 20mm - 786097»; it is the photograph of article 786097 («Crosta Avorio 10x10 cm - Matte»), the size table's 10x10 cm 20 mm Matte code of Crosta Avorio. Checked by build_florim.py."
+    },
+    {
+      "option": "Crosta Ocra",
+      "image": "raw/images/products/Crosta Avorio/786097.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crosta Ocra» shows this photograph, titled «SensiEtna Crosta Ocra 10x10 Matte 20mm - 786098»; article 786098 («Crosta Ocra 10x10 cm - Matte»), the size table's 10x10 cm 20 mm Matte code of Crosta Ocra, links to it, though Florim serves it under the file name «786097.jpg» (and Crosta Avorio's photograph, linked from 786097, under «786098.jpg»); seen: an ochre Crosta. Corrected by batch f from build_florim.py's proof, which matched the file name."
+    },
+    {
+      "option": "Crosta Mattone",
+      "image": "raw/images/products/Crosta Mattone/786099.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crosta Mattone» shows this photograph, titled «SensiEtna Crosta Mattone 10x10 Matte 20mm - 786099»; it is the photograph of article 786099 («Crosta Mattone 10x10 cm - Matte»), the size table's 10x10 cm 20 mm Matte code of Crosta Mattone. Checked by build_florim.py."
+    },
+    {
+      "option": "Crosta Verde",
+      "image": "raw/images/products/Crosta Verde/786100.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crosta Verde» shows this photograph, titled «SensiEtna Crosta Verde 10x10 Matte 20mm - 786100»; it is the photograph of article 786100 («Crosta Verde 10x10 cm - Matte»), the size table's 10x10 cm 20 mm Matte code of Crosta Verde. Checked by build_florim.py."
+    },
+    {
+      "option": "Crosta Blu",
+      "image": "raw/images/products/Crosta Blu/786101.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crosta Blu» shows this photograph, titled «SensiEtna Crosta Blu 10x10 Matte 20mm - 786101»; it is the photograph of article 786101 («Crosta Blu 10x10 cm - Matte»), the size table's 10x10 cm 20 mm Matte code of Crosta Blu. Checked by build_florim.py."
+    },
+    {
+      "option": "Crosta Carbone",
+      "image": "raw/images/products/Crosta Carbone/786102.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crosta Carbone» shows this photograph, titled «SensiEtna Crosta Carbone 10x10 Matte 20mm - 786102»; it is the photograph of article 786102 («Crosta Carbone 10x10 cm - Matte»), the size table's 10x10 cm 20 mm Matte code of Crosta Carbone. Checked by build_florim.py."
+    },
+    {
+      "option": "Rigatino Avorio",
+      "image": "raw/images/products/Rigatino Avorio/786085.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rigatino Avorio» shows this photograph, titled «SensiEtna Rigatino Avorio 10x10 Glossy 10mm - 786085»; it is the photograph of article 786085 («Rigatino Avorio 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Rigatino Avorio. Checked by build_florim.py."
+    },
+    {
+      "option": "Rigatino Ocra",
+      "image": "raw/images/products/Rigatino Ocra/786086.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rigatino Ocra» shows this photograph, titled «SensiEtna Rigatino Ocra 10x10 Glossy 10mm - 786086»; it is the photograph of article 786086 («Rigatino Ocra 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Rigatino Ocra. Checked by build_florim.py."
+    },
+    {
+      "option": "Rigatino Mattone",
+      "image": "raw/images/products/Rigatino Mattone/786087.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rigatino Mattone» shows this photograph, titled «SensiEtna Rigatino Mattone 10x10 Glossy 10mm - 786087»; it is the photograph of article 786087 («Rigatino Mattone 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Rigatino Mattone. Checked by build_florim.py."
+    },
+    {
+      "option": "Rigatino Verde",
+      "image": "raw/images/products/Rigatino Verde/786088.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rigatino Verde» shows this photograph, titled «SensiEtna Rigatino Verde 10x10 Glossy 10mm - 786088»; it is the photograph of article 786088 («Rigatino Verde 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Rigatino Verde. Checked by build_florim.py."
+    },
+    {
+      "option": "Rigatino Blu",
+      "image": "raw/images/products/Rigatino Blu/786089.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rigatino Blu» shows this photograph, titled «SensiEtna Rigatino Blu 10x10 Glossy 10mm - 786089»; it is the photograph of article 786089 («Rigatino Blu 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Rigatino Blu. Checked by build_florim.py."
+    },
+    {
+      "option": "Rigatino Carbone",
+      "image": "raw/images/products/Rigatino Carbone/786090.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rigatino Carbone» shows this photograph, titled «SensiEtna Rigatino Carbone 10x10 Glossy 10mm - 786090»; it is the photograph of article 786090 («Rigatino Carbone 10x10 cm - Glossy»), the size table's 10x10 cm 10 mm Glossy code of Rigatino Carbone. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall (CRE-SensiEtna-Catalogo-0925.pdf, PDF page 28)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/D1_rigatino ocra 10x40_Rigatino ocra 10x10_Etna black 160x320 copia.jpg",
+      "alt": {
+        "el": "Κουζίνα με νησίδα και τρία σκαμπό, η νησίδα ντυμένη με SensiEtna Rigatino Ocra 10x40 cm και 10x10 cm Glossy",
+        "en": "A kitchen with an island and three stools, the island clad in SensiEtna Rigatino Ocra 10x40 cm and 10x10 cm Glossy"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/C1_Rigatino mattone 20x20_Bugnato mattone 10x40_Etna grey 160x320 copia.jpg",
+      "alt": {
+        "el": "Χολ με κρεμαστή σκάλα μπροστά σε τοίχο από τετράγωνα πλακίδια σε SensiEtna Rigatino Mattone 20x20 cm Glossy, με Bugnato Mattone 10x40 cm Glossy",
+        "en": "A hall with a floating staircase before a wall of square tiles in SensiEtna Rigatino Mattone 20x20 cm Glossy, with Bugnato Mattone 10x40 cm Glossy"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CRE-SensiEtna-Catalogo-0925.pdf",
+      "label": {
+        "el": "Κατάλογος SensiEtna",
+        "en": "SensiEtna catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2586 - SENSIETNA - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiEtna (αγγλικά)",
+        "en": "SensiEtna technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, SENSIETNA - Technical Features: σελίδα 1, 10 mm (GLOSSY)",
+      "en": "Florim, SENSIETNA - Technical Features: page 1, 10 mm (GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "10 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Mass of water absorbed at atmospheric pressure, in percentage",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The sheet's 20 mm page (PDF page 2) heads its results GLOSSY, while every 20 mm tile of the collection, the six Crosta codes, is printed Matte by the page data and by the catalogue («CROSTA Wall - Matte», PDF page 22): its results are not shown until Florim says which tile they describe."
+      },
+      {
+        "label": "Mass of water absorbed by capillarity, in percentage",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The sheet's 20 mm page (PDF page 2) heads its results GLOSSY, while every 20 mm tile of the collection, the six Crosta codes, is printed Matte by the page data and by the catalogue («CROSTA Wall - Matte», PDF page 22): its results are not shown until Florim says which tile they describe."
+      },
+      {
+        "label": "Flexural strength in MPa",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The sheet's 20 mm page (PDF page 2) heads its results GLOSSY, while every 20 mm tile of the collection, the six Crosta codes, is printed Matte by the page data and by the catalogue («CROSTA Wall - Matte», PDF page 22): its results are not shown until Florim says which tile they describe."
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The record names no designer: the page data prints «Matteo Thun & Partners» as the designer, the catalogue's credit reads «Collection by Matteo Thun & Benedetto Fasciana» (PDF page 30); the intro keeps the page's «collaboration between Florim and Matteo Thun & Partners».",
+    "Uses: wall, as the catalogue's code table marks every line («Wall», PDF page 28) and each design's page prints it («Wall - Glossy», «Wall - Matte»).",
+    "The catalogue prints each code under its design and colour apart (BUGNATO, AVORIO …), not as the colour list joins them («Bugnato Avorio»): all 48 codes are printed there (PDF pages 20 to 29) with their size and thickness.",
+    "The technical table shows the sheet's 10 mm page only (GLOSSY, the Bugnato and Rigatino tiles); its 20 mm page heads its results GLOSSY, while every 20 mm tile, Crosta, is Matte on the page and in the catalogue: those three results are not shown until Florim says which tile they describe.",
+    "Florim's media library titles Bugnato Blu's photograph (786065) «SensiEtna Crosta Ocra 10x10 Glossy 10mm - 786065»; the photograph shows a blue glossy Bugnato, as its code says, and pictures Bugnato Blu. Florim serves Crosta Avorio's photograph under the file name «786098.jpg» and Crosta Ocra's under «786097.jpg», each linked from its own article and titled with its own colour and code: each colour card shows its own colour.",
+    "Thirty of the 48 tiles print no photograph (the 20x20 and 10x40 cm Bugnato and Rigatino, and the 10x40 cm Crosta): their finishes show none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's hall Rigatino Mattone 20x20 cm (786075) and Bugnato Mattone 10x40 cm (786057), the card's kitchen Rigatino Ocra 10x40 cm and 10x10 cm (786080, 786086). Seven gallery photographs of the Milan Design Week 2025 («MDW 2025») name no product and are not used.",
+    "No setting photograph is at least 1.75 times as wide as tall (1.51 at most), so the page has no band."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Lava stone': ['10 mm', '10 mm', '10 mm', '20 mm', '20 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen at 560 px; head = the page's cover (the 20x20 cm wall read as the Rigatino Mattone, the only 20x20 cm tile Florim lists for it), card D1 (the ochre island read as the Rigatino Ocra Florim lists).",
+    "Crosta Ocra's optionImages entry differs from a fresh skeleton (--check-sidecar names it): its proof and surface corrected, the tool having tied the card to article 786097 by the file name Florim serves.",
+    "Uses from per/SENSIETNA/readings.json (CRE-SensiEtna-Catalogo-0925.pdf PDF page 28), verified against the page's text by build_florim.py. The sheet's two pages and the catalogue's PDF pages 22 and 28 were looked at rendered."
+  ]
+}
