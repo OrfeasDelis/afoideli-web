@@ -1,0 +1,846 @@
+{
+  "id": "florim-essential-mood",
+  "slug": "florim-essential-mood",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Essential Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Cat_Essential Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2f9728e-4133-4cc4-a6f9-da1439a3db4f/pdf/Cat_Essential%20Mood.pdf",
+      "page": "PDF pages 7, 37, 43, 60",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ESSENTIAL MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/2406 - ESSENTIAL MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de079b2b-0c51-409c-a6cf-f50a3acc91c6/pdf/2406%20-%20ESSENTIAL%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood Magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36fad626-4f34-4aad-8e07-846d52fdca0a/pdf/Essential%20Mood%20Magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeba9693-fe1a-4312-b565-4b2c804df8e5/pdf/Essential%20Mood%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/essential-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Essential Mood.",
+    "No look of the site's list is named: the page says the colours, textures and reflections «recall the softness of resin», and resin is not among the site's looks.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Warm Powder 03 120x280 cm (778873), Warm Powder 02 120x240 cm (778881) and Line Warm 03 (779336); the card's still life Warm Powder 01 and Color Powder 01 120x280 cm (778871, 778874), whose file name puts the first on the wall and the second on the floor; the band's bathroom Color Powder 01 and Warm Powder 01 120x280 cm and the Dots decor (778874, 778871, 779337).",
+    "Uses: wall and floor as the catalogue's captions print them; worktop from the caption «kitchen countertop: cool powder 03 matte» (PDF page 37). The caption «table top» (PDF page 43) names «nature mood riverbed glossy», another collection's tile, so it gives this record no use; «washbasin» (PDF pages 60 and 65) is not a use of the site's list.",
+    "The Dots decor's use is printed in the catalogue (PDF page 91: «Decorated panels designed exclusively for tiling interior walls.»), which prints it as decorated porcelain tiles; the page data prints no production type for the decors. The facts line says it in our words. The same page advises against laying tiles of different thicknesses side by side; that is not in the facts.",
+    "The technical table is the sheet's (ESSENTIAL MOOD - Technical Features), in four columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page, the dynamic coefficient of friction and the pendulum test on the 6 mm page).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Essential Mood collection page (en): the summary from the third paragraph («… a blend of earthy and dusty tones …»), the fourth («The colours, textures and reflections of light recall the softness of resin.») and the articles' production type (fine porcelain stoneware); the intro is the third paragraph and the last paragraph's first sentence, as printed) and awaits the owner's review."
+  ],
+  "name": "Essential Mood",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο σε γήινους και σκονισμένους τόνους, με χρώματα, υφές και ανακλάσεις του φωτός που θυμίζουν την απαλότητα της ρητίνης.",
+    "en": "Fine porcelain stoneware in earthy and dusty tones, whose colours, textures and reflections of light recall the softness of resin."
+  },
+  "intro": {
+    "el": "Η συλλογή Essential Mood της Florim παρουσιάζει ένα μείγμα γήινων και σκονισμένων τόνων, υφών και εικόνων που παραπέμπουν σε έναν πιο αργό και συνειδητό τρόπο ζωής. Σχεδιασμένη για κατοικίες και επαγγελματικούς εσωτερικούς χώρους, η συλλογή δημιουργεί ζεστές, διαχρονικές ατμόσφαιρες.",
+    "en": "Florim’s Essential Mood collection presents a blend of earthy and dusty tones, textures and images that evoke a slower, more mindful way of living. Designed for residential and commercial interiors, the collection creates warm, timeless atmospheres."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Το διακοσμητικό Dots είναι μόνο για εσωτερικούς τοίχους.",
+      "en": "The Dots decor is for interior walls only."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "warm-powder-01",
+      "name": "Warm Powder 01",
+      "swatch": "/media/florim/essential-mood/778889.webp",
+      "status": "documented"
+    },
+    {
+      "id": "warm-powder-02",
+      "name": "Warm Powder 02",
+      "swatch": "/media/florim/essential-mood/778890.webp",
+      "status": "documented"
+    },
+    {
+      "id": "warm-powder-03",
+      "name": "Warm Powder 03",
+      "swatch": "/media/florim/essential-mood/778891.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cool-powder-01",
+      "name": "Cool Powder 01",
+      "swatch": "/media/florim/essential-mood/778886.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cool-powder-02",
+      "name": "Cool Powder 02",
+      "swatch": "/media/florim/essential-mood/778887.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cool-powder-03",
+      "name": "Cool Powder 03",
+      "swatch": "/media/florim/essential-mood/778888.webp",
+      "status": "documented"
+    },
+    {
+      "id": "color-powder-01",
+      "name": "Color Powder 01",
+      "swatch": "/media/florim/essential-mood/778892.webp",
+      "status": "documented"
+    },
+    {
+      "id": "color-powder-02",
+      "name": "Color Powder 02",
+      "swatch": "/media/florim/essential-mood/778893.webp",
+      "status": "documented"
+    },
+    {
+      "id": "color-powder-03",
+      "name": "Color Powder 03",
+      "swatch": "/media/florim/essential-mood/778894.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "warm-powder-01": "778871",
+          "warm-powder-02": "778872",
+          "warm-powder-03": "778873",
+          "cool-powder-01": "778868",
+          "cool-powder-02": "778869",
+          "cool-powder-03": "778870",
+          "color-powder-01": "778874",
+          "color-powder-02": "778875",
+          "color-powder-03": "778876"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "warm-powder-01": "778880",
+          "warm-powder-02": "778881",
+          "warm-powder-03": "778882",
+          "cool-powder-01": "778877",
+          "cool-powder-02": "778878",
+          "cool-powder-03": "778879",
+          "color-powder-01": "778883",
+          "color-powder-02": "778884",
+          "color-powder-03": "778885"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "warm-powder-01": "778889",
+          "warm-powder-02": "778890",
+          "warm-powder-03": "778891",
+          "cool-powder-01": "778886",
+          "cool-powder-02": "778887",
+          "cool-powder-03": "778888",
+          "color-powder-01": "778892",
+          "color-powder-02": "778893",
+          "color-powder-03": "778894"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "warm-powder-01": "778898",
+          "warm-powder-02": "778899",
+          "warm-powder-03": "778900",
+          "cool-powder-01": "778895",
+          "cool-powder-02": "778896",
+          "cool-powder-03": "778897",
+          "color-powder-01": "778901",
+          "color-powder-02": "778902",
+          "color-powder-03": "778903"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "warm-powder-01": "779565",
+          "warm-powder-02": "779566",
+          "warm-powder-03": "779567",
+          "cool-powder-01": "779562",
+          "cool-powder-02": "779563",
+          "cool-powder-03": "779564",
+          "color-powder-01": "779568",
+          "color-powder-02": "779569",
+          "color-powder-03": "779570"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "warm-powder-01": "779574",
+          "warm-powder-02": "779575",
+          "warm-powder-03": "779576",
+          "cool-powder-01": "779571",
+          "cool-powder-02": "779572",
+          "cool-powder-03": "779573",
+          "color-powder-01": "779577",
+          "color-powder-02": "779578",
+          "color-powder-03": "779579"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "warm-powder-01": "779606",
+          "warm-powder-02": "779607",
+          "cool-powder-01": "779602",
+          "cool-powder-02": "779605"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "warm-powder-01": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778889.webp",
+        "swatch": "/media/florim/essential-mood/778889.webp"
+      }
+    },
+    "warm-powder-02": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778890.webp",
+        "swatch": "/media/florim/essential-mood/778890.webp"
+      }
+    },
+    "warm-powder-03": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778891.webp",
+        "swatch": "/media/florim/essential-mood/778891.webp"
+      }
+    },
+    "cool-powder-01": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778886.webp",
+        "swatch": "/media/florim/essential-mood/778886.webp"
+      }
+    },
+    "cool-powder-02": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778887.webp",
+        "swatch": "/media/florim/essential-mood/778887.webp"
+      }
+    },
+    "cool-powder-03": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778888.webp",
+        "swatch": "/media/florim/essential-mood/778888.webp"
+      }
+    },
+    "color-powder-01": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778892.webp",
+        "swatch": "/media/florim/essential-mood/778892.webp"
+      }
+    },
+    "color-powder-02": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778893.webp",
+        "swatch": "/media/florim/essential-mood/778893.webp"
+      }
+    },
+    "color-powder-03": {
+      "matte-r10": {
+        "src": "/media/florim/essential-mood/778894.webp",
+        "swatch": "/media/florim/essential-mood/778894.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "worktop"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/essential-mood/essential-mood-riv-warm-01-pav-color-01.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Τρία μπουκάλια μπροστά σε τοίχο Essential Mood Warm Powder 01, πάνω σε δάπεδο Color Powder 01, και τα δύο 120x280 cm Matte",
+        "en": "Three bottles before a wall in Essential Mood Warm Powder 01, on a floor in Color Powder 01, both 120x280 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/essential-mood/cre-essential-mood-50.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Σαλόνι με γκρι γωνιακό καναπέ, τζάκι και τοίχο τηλεόρασης, σε Essential Mood Warm Powder 03 120x280 cm, Warm Powder 02 120x240 cm και το διακοσμητικό Line Warm 03, Matte",
+        "en": "A living room with a grey corner sofa, a fireplace and a television wall, in Essential Mood Warm Powder 03 120x280 cm, Warm Powder 02 120x240 cm and the Line Warm 03 decor, Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/essential-mood/cre-essential-mood-bathroom-03.webp",
+      "width": 1600,
+      "height": 852,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα μπροστά σε τοίχο με το διακοσμητικό Dots, δύο ντους και διπλό νιπτήρα, σε Essential Mood Color Powder 01 και Warm Powder 01 120x280 cm Matte",
+        "en": "A bathroom with a freestanding bath before a wall of the Dots decor, two showers and a double washbasin, in Essential Mood Color Powder 01 and Warm Powder 01 120x280 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm MATTE (Line)",
+      "9 mm MATTE",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ESSENTIAL MOOD - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE (Line))· σελίδα 2, 9 mm (MATTE, GRIP)",
+      "en": "Florim, ESSENTIAL MOOD - Technical Features: page 1, 6 mm (MATTE, MATTE (Line)); page 2, 9 mm (MATTE, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "",
+          "",
+          "-",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Essential Mood",
+        "en": "Essential Mood catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Essential Mood (αγγλικά)",
+        "en": "Essential Mood technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

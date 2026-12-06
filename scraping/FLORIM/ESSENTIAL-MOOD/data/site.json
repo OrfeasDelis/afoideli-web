@@ -1,0 +1,433 @@
+{
+  "slug": "florim-essential-mood",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο σε γήινους και σκονισμένους τόνους, με χρώματα, υφές και ανακλάσεις του φωτός που θυμίζουν την απαλότητα της ρητίνης.",
+      "en": "Fine porcelain stoneware in earthy and dusty tones, whose colours, textures and reflections of light recall the softness of resin."
+    },
+    "intro": {
+      "el": "Η συλλογή Essential Mood της Florim παρουσιάζει ένα μείγμα γήινων και σκονισμένων τόνων, υφών και εικόνων που παραπέμπουν σε έναν πιο αργό και συνειδητό τρόπο ζωής. Σχεδιασμένη για κατοικίες και επαγγελματικούς εσωτερικούς χώρους, η συλλογή δημιουργεί ζεστές, διαχρονικές ατμόσφαιρες.",
+      "en": "Florim’s Essential Mood collection presents a blend of earthy and dusty tones, textures and images that evoke a slower, more mindful way of living. Designed for residential and commercial interiors, the collection creates warm, timeless atmospheres."
+    },
+    "source": "Florim, Essential Mood collection page (en): the summary from the third paragraph («… a blend of earthy and dusty tones …»), the fourth («The colours, textures and reflections of light recall the softness of resin.») and the articles' production type (fine porcelain stoneware); the intro is the third paragraph and the last paragraph's first sentence, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Το διακοσμητικό Dots είναι μόνο για εσωτερικούς τοίχους.",
+      "en": "The Dots decor is for interior walls only."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte - R10": "Ματ - R10",
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Warm Powder 01",
+      "image": "raw/images/products/Warm Powder 01/778889.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Warm Powder 01» shows this photograph, titled «Essential Mood Warm Powder 01 120x120 Matte 6mm - 778889»; it is the photograph of article 778889 («Warm Powder 01 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Warm Powder 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Warm Powder 02",
+      "image": "raw/images/products/Warm Powder 02/778890.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Warm Powder 02» shows this photograph, titled «Essential Mood Warm Powder 02 120x120 Matte 6mm - 778890»; it is the photograph of article 778890 («Warm Powder 02 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Warm Powder 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Warm Powder 03",
+      "image": "raw/images/products/Warm Powder 03/778891.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Warm Powder 03» shows this photograph, titled «Essential Mood Warm Powder 03 120x120 Matte 6mm - 778891»; it is the photograph of article 778891 («Warm Powder 03 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Warm Powder 03. Checked by build_florim.py."
+    },
+    {
+      "option": "Cool Powder 01",
+      "image": "raw/images/products/Cool Powder 01/778886.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cool Powder 01» shows this photograph, titled «Essential Mood Cool Powder 01 120x120 Matte 6mm - 778886»; it is the photograph of article 778886 («Cool Powder 01 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Cool Powder 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Cool Powder 02",
+      "image": "raw/images/products/Cool Powder 02/778887.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cool Powder 02» shows this photograph, titled «Essential Mood Cool Powder 02 120x120 Matte 6mm - 778887»; it is the photograph of article 778887 («Cool Powder 02 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Cool Powder 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Cool Powder 03",
+      "image": "raw/images/products/Cool Powder 03/778888.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cool Powder 03» shows this photograph, titled «Essential Mood Cool Powder 03 120x120 Matte 6mm - 778888»; it is the photograph of article 778888 («Cool Powder 03 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Cool Powder 03. Checked by build_florim.py."
+    },
+    {
+      "option": "Color Powder 01",
+      "image": "raw/images/products/Color Powder 01/778892.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Color Powder 01» shows this photograph, titled «Essential Mood Color Powder 01 120x120 Matte 6mm - 778892»; it is the photograph of article 778892 («Color Powder 01 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Color Powder 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Color Powder 02",
+      "image": "raw/images/products/Color Powder 02/778893.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Color Powder 02» shows this photograph, titled «Essential Mood Color Powder 02 120x120 Matte 6mm - 778893»; it is the photograph of article 778893 («Color Powder 02 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Color Powder 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Color Powder 03",
+      "image": "raw/images/products/Color Powder 03/778894.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Color Powder 03» shows this photograph, titled «Essential Mood Color Powder 03 120x120 Matte 6mm - 778894»; it is the photograph of article 778894 («Color Powder 03 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Color Powder 03. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 11, 19, 24, 27, 29, 31, 34, 47, 49, 54, 55, 58, 60, 62, 63 and 65)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 9, 13, 17, 19, 24, 25, 31, 35, 37, 41, 43, 45, 47, 49, 52 and 54)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "table top (catalogue captions, PDF page 43)",
+      "as": []
+    },
+    {
+      "from": "washbasin (catalogue captions, PDF pages 60 and 65)",
+      "as": []
+    },
+    {
+      "from": "kitchen countertop: cool powder 03 matte (Cat_Essential Mood.pdf, PDF page 37)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Essential mood - riv WARM_01_pav COLOR_01.jpg",
+      "alt": {
+        "el": "Τρία μπουκάλια μπροστά σε τοίχο Essential Mood Warm Powder 01, πάνω σε δάπεδο Color Powder 01, και τα δύο 120x280 cm Matte",
+        "en": "Three bottles before a wall in Essential Mood Warm Powder 01, on a floor in Color Powder 01, both 120x280 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/CRE-essential-mood-50.jpg",
+      "alt": {
+        "el": "Σαλόνι με γκρι γωνιακό καναπέ, τζάκι και τοίχο τηλεόρασης, σε Essential Mood Warm Powder 03 120x280 cm, Warm Powder 02 120x240 cm και το διακοσμητικό Line Warm 03, Matte",
+        "en": "A living room with a grey corner sofa, a fireplace and a television wall, in Essential Mood Warm Powder 03 120x280 cm, Warm Powder 02 120x240 cm and the Line Warm 03 decor, Matte"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/CRE-essential-mood-bathroom-03.jpg",
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα μπροστά σε τοίχο με το διακοσμητικό Dots, δύο ντους και διπλό νιπτήρα, σε Essential Mood Color Powder 01 και Warm Powder 01 120x280 cm Matte",
+        "en": "A bathroom with a freestanding bath before a wall of the Dots decor, two showers and a double washbasin, in Essential Mood Color Powder 01 and Warm Powder 01 120x280 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Essential Mood.pdf",
+      "label": {
+        "el": "Κατάλογος Essential Mood",
+        "en": "Essential Mood catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2406 - ESSENTIAL MOOD - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Essential Mood (αγγλικά)",
+        "en": "Essential Mood technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, ESSENTIAL MOOD - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE (Line))· σελίδα 2, 9 mm (MATTE, GRIP)",
+      "en": "Florim, ESSENTIAL MOOD - Technical Features: page 1, 6 mm (MATTE, MATTE (Line)); page 2, 9 mm (MATTE, GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE (Line)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (Line)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2406 - ESSENTIAL MOOD - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2406 - ESSENTIAL MOOD - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm MATTE",
+        "note": "2406 - ESSENTIAL MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm MATTE (Line)",
+        "note": "2406 - ESSENTIAL MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE (Line)), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2406 - ESSENTIAL MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE (Line)",
+        "note": "2406 - ESSENTIAL MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE (Line)), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Line": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Dots": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Essential Mood Line Color 01 120x280 6mm Matte 779328»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Line": {
+        "names": [
+          "Color 01",
+          "Color 02",
+          "Color 03",
+          "Cool 01",
+          "Cool 02",
+          "Cool 03",
+          "Warm 01",
+          "Warm 02",
+          "Warm 03"
+        ],
+        "proof": "The rows of «Line» print no colour of the collection as the colour list writes it: each title names its row by «Color 01», «Color 02», «Color 03», «Cool 01», «Cool 02», «Cool 03», «Warm 01», «Warm 02», «Warm 03» (collection page data, e.g. «Line Color 01 - Matte», code 779328)."
+      },
+      "Dots": {
+        "names": [
+          "Dots"
+        ],
+        "proof": "The rows of «Dots» print no colour of the collection as the colour list writes it: each title names its row by «Dots» (collection page data, e.g. «Dots - Matte», code 779337)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Essential Mood.",
+    "No look of the site's list is named: the page says the colours, textures and reflections «recall the softness of resin», and resin is not among the site's looks.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Warm Powder 03 120x280 cm (778873), Warm Powder 02 120x240 cm (778881) and Line Warm 03 (779336); the card's still life Warm Powder 01 and Color Powder 01 120x280 cm (778871, 778874), whose file name puts the first on the wall and the second on the floor; the band's bathroom Color Powder 01 and Warm Powder 01 120x280 cm and the Dots decor (778874, 778871, 779337).",
+    "Uses: wall and floor as the catalogue's captions print them; worktop from the caption «kitchen countertop: cool powder 03 matte» (PDF page 37). The caption «table top» (PDF page 43) names «nature mood riverbed glossy», another collection's tile, so it gives this record no use; «washbasin» (PDF pages 60 and 65) is not a use of the site's list.",
+    "The Dots decor's use is printed in the catalogue (PDF page 91: «Decorated panels designed exclusively for tiling interior walls.»), which prints it as decorated porcelain tiles; the page data prints no production type for the decors. The facts line says it in our words. The same page advises against laying tiles of different thicknesses side by side; that is not in the facts.",
+    "The technical table is the sheet's (ESSENTIAL MOOD - Technical Features), in four columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page, the dynamic coefficient of friction and the pendulum test on the 6 mm page)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch b, 2026-12-06: setting photographs' shapes measured (55; one at least 1.75 times as wide as tall) and the candidates seen at 900 to 1100 px; hero CRE-essential-mood-50.jpg (the page's cover), band CRE-essential-mood-bathroom-03.jpg (4096x2180, 1.88), card «Essential mood - riv WARM_01_pav COLOR_01.jpg», in place of the skeleton's CRE-essential-mood-47.jpg, a closer view of the cover's living room.",
+    "Uses: the skeleton mapped «table top» (PDF page 43) to worktop; the caption names Nature Mood's Riverbed, so it maps to nothing here, and worktop comes from per/ESSENTIAL-MOOD/readings.json («kitchen countertop: cool powder 03 matte», PDF page 37), verified against the catalogue's text by build_florim.py.",
+    "Cross-check: 45 of 77 codes agree; the 22 9 mm codes print their sizes in one header line over the code columns (PDF pages 70, 78 and 86) and the 10 Line and Dots codes print their colour as «LINE WARM 01» (pages 73, 81, 89 and 91): read on the pages, all agree. Inch sizes: batch b's inchcheck.py finds none wrong."
+  ]
+}
