@@ -203,6 +203,12 @@
           "No thickness is shown for it: the drawing «TP EDGE» (PDF page 21) prints 8 mm (0.31 in) beside its profile."
         ]
       }
+    },
+    "typeLines": {
+      "EDGE XL": {
+        "en": "Edge XL",
+        "el": "Τελείωμα XL"
+      }
     }
   },
   "leftOut": {

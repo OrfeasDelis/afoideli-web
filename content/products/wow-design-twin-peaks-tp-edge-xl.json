@@ -14,6 +14,7 @@
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its photograph is the card's own, a white piece; its file is named «EdgeXL.jpg», which proves nothing about which colour it shows.",
     "No thickness is shown for it: the drawing «TP EDGE» (PDF page 21) prints 8 mm (0.31 in) beside its profile.",
+    "Its type line is set in sentence case from the capitals the maker prints (data/site.json): the same letters and digits in the same order, only case, accents and punctuation differing; codes and names stay as printed, and collected.json keeps the printed capitals.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "TP EDGE XL",
@@ -22,7 +23,7 @@
   "category": "tiles",
   "type": {
     "el": "Τελείωμα XL",
-    "en": "EDGE XL"
+    "en": "Edge XL"
   },
   "summary": null,
   "formats": [],
