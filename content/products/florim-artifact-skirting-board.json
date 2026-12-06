@@ -1,0 +1,173 @@
+{
+  "id": "florim-artifact-skirting-board",
+  "slug": "florim-artifact-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Artifact - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Cat_Artifact.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7754df70-85a6-4274-a2f1-af7b649a79a0/pdf/Cat_Artifact.pdf",
+      "page": "PDF pages 9, 13, 23",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ARTIFACT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/668f52de-475c-4c05-b34d-c6210e971f97/pdf/2170%20-%20EN%20-%20ARTIFACT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Artifact, certificate (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Artifact.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9b88286-0b1b-4216-9503-831d0e847863/pdf/Artifact.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Artifact Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Artifact (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3fbf1d9c-15d2-4f20-a7f1-6a23263f7a5c/pdf/Artifact%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/artifact",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Aged White», «Used Grey», «Vintage Taupe», «Worked Charcoal», «Worn Sand»). The rows of «Skirting Board» print no colour of the collection as the colour list writes it: each title names its row by «Aged White», «Used Grey», «Vintage Taupe», «Worked Charcoal», «Worn Sand» (collection page data, e.g. «Skirting Aged White - Matte Naturale», code 760911). The colour list and the size table print these colours with an underscore («Aged_White»), the special pieces' titles with a space («Aged White»).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-artifact",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "aged-white": "760911",
+        "used-grey": "760915",
+        "vintage-taupe": "760917",
+        "worked-charcoal": "760918",
+        "worn-sand": "760914"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aged-white",
+      "name": "Aged White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760911",
+        "en": "760911"
+      }
+    },
+    {
+      "id": "used-grey",
+      "name": "Used Grey",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760915",
+        "en": "760915"
+      }
+    },
+    {
+      "id": "vintage-taupe",
+      "name": "Vintage Taupe",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760917",
+        "en": "760917"
+      }
+    },
+    {
+      "id": "worked-charcoal",
+      "name": "Worked Charcoal",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760918",
+        "en": "760918"
+      }
+    },
+    {
+      "id": "worn-sand",
+      "name": "Worn Sand",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760914",
+        "en": "760914"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-artifact-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-artifact-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

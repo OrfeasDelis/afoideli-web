@@ -1,0 +1,711 @@
+{
+  "id": "florim-artifact",
+  "slug": "florim-artifact",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Artifact - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Cat_Artifact.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7754df70-85a6-4274-a2f1-af7b649a79a0/pdf/Cat_Artifact.pdf",
+      "page": "PDF pages 9, 13, 23",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ARTIFACT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/668f52de-475c-4c05-b34d-c6210e971f97/pdf/2170%20-%20EN%20-%20ARTIFACT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Artifact, certificate (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Artifact.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9b88286-0b1b-4216-9503-831d0e847863/pdf/Artifact.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Artifact Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Artifact (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3fbf1d9c-15d2-4f20-a7f1-6a23263f7a5c/pdf/Artifact%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/artifact",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Artifact.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Used_Grey 60x120 cm (760605) and the Staggered Strip Module in Used_Grey (760925), the head's room Aged_White 80x80 cm (760615).",
+    "The band's photograph, «FLORIM - Artifact - 02», is filed as artifact.vintage.taupe.60x120.jpg while Florim's list for it names Used_Grey 30x60 cm (760629): its alt text names the collection only, no colour or size, until the two agree.",
+    "Uses: floor and wall as the catalogue's captions print them (PDF pages 9, 11, 13 and 15); outdoor from the catalogue's «ARTIFACT OUTDOOR» page (PDF page 23), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (ARTIFACT - Technical Features): its 9 mm page prints the flatness row's label in Italian and its 20 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (crazing, surface abrasion and the dynamic coefficient of friction on the 20 mm page; high concentrations of acids and alkali and the pendulum test on the 9 mm page). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The 3D mosaic's photographs are 240 px squares, the only files the page data gives for those five rows.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Artifact collection page (en): the summary from the storytelling title («The simple look of trowelled concrete crafted by skilled hands.»), the page's «porcelain stoneware» (its description line and the articles' production types) and the second paragraph («… available in many neutral tones, ranging from white to charcoal …»); the intro is the second paragraph, its two sentences as printed) and awaits the owner's review."
+  ],
+  "name": "Artifact",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Γρες πορσελανάτο με την απλή όψη του πατητού τσιμέντου, σε ουδέτερους τόνους από το λευκό ως το ανθρακί.",
+    "en": "Porcelain stoneware with the simple look of trowelled concrete, in neutral tones ranging from white to charcoal."
+  },
+  "intro": {
+    "el": "Η συλλογή προσφέρει διάφορα πάχη και φινιρίσματα για αντιολισθητικές επιφάνειες σε εσωτερικούς και εξωτερικούς χώρους. Το σχέδιο του σκιασμένου τσιμέντου διατίθεται σε πολλούς ουδέτερους τόνους, από το λευκό ως το ανθρακί, περνώντας από γκρι και μπεζ.",
+    "en": "The collection offers various thicknesses and finishes for interior and exterior anti-slip surfaces. The shaded concrete graphic is available in many neutral tones, ranging from white to charcoal, passing through greys and beiges."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "80x80 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο (9 mm) · λεπτόκοκκο γρες πορσελανάτο (20 mm)",
+        "en": "Glazed porcelain stoneware (9 mm) · Fine porcelain stoneware (20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "aged-white",
+      "name": "Aged_White",
+      "swatch": "/media/florim/artifact/760603-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "worn-sand",
+      "name": "Worn_Sand",
+      "swatch": "/media/florim/artifact/760604-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "used-grey",
+      "name": "Used_Grey",
+      "swatch": "/media/florim/artifact/760605-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "vintage-taupe",
+      "name": "Vintage_Taupe",
+      "swatch": "/media/florim/artifact/760607-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "worked-charcoal",
+      "name": "Worked_Charcoal",
+      "swatch": "/media/florim/artifact/760608-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r12",
+      "name": "Grip - R12",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "aged-white": "760615",
+          "worn-sand": "760616",
+          "used-grey": "760617",
+          "vintage-taupe": "760619",
+          "worked-charcoal": "760620"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "aged-white": "760603",
+          "worn-sand": "760604",
+          "used-grey": "760605",
+          "vintage-taupe": "760607",
+          "worked-charcoal": "760608"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "aged-white": "760621",
+          "worn-sand": "760622",
+          "used-grey": "760623",
+          "vintage-taupe": "760625",
+          "worked-charcoal": "760626"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "aged-white": "760627",
+          "worn-sand": "760628",
+          "used-grey": "760629",
+          "vintage-taupe": "760631",
+          "worked-charcoal": "760632"
+        }
+      }
+    ],
+    "grip-r12": [
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "aged-white": "760634",
+          "worn-sand": "760635",
+          "used-grey": "760636",
+          "vintage-taupe": "760638",
+          "worked-charcoal": "760639"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "worn-sand": "762769"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "aged-white": {
+      "matte-r10": {
+        "src": "/media/florim/artifact/760603-01.webp",
+        "swatch": "/media/florim/artifact/760603-01.webp"
+      }
+    },
+    "worn-sand": {
+      "matte-r10": {
+        "src": "/media/florim/artifact/760604-01.webp",
+        "swatch": "/media/florim/artifact/760604-01.webp"
+      }
+    },
+    "used-grey": {
+      "matte-r10": {
+        "src": "/media/florim/artifact/760605-01.webp",
+        "swatch": "/media/florim/artifact/760605-01.webp"
+      }
+    },
+    "vintage-taupe": {
+      "matte-r10": {
+        "src": "/media/florim/artifact/760607-01.webp",
+        "swatch": "/media/florim/artifact/760607-01.webp"
+      }
+    },
+    "worked-charcoal": {
+      "matte-r10": {
+        "src": "/media/florim/artifact/760608-01.webp",
+        "swatch": "/media/florim/artifact/760608-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/artifact/003-amb.webp",
+      "width": 1600,
+      "height": 1198,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα, ξύλινο έπιπλο νιπτήρα και σκάλα για πετσέτες, σε Artifact Used_Grey 60x120 cm Matte, με το Staggered Strip Module σε Used_Grey σε δύο λωρίδες στον τοίχο",
+        "en": "A bathroom with a freestanding bath, a wooden washstand and a ladder towel rail, in Artifact Used_Grey 60x120 cm Matte, with the Staggered Strip Module in Used_Grey in two bands on the wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/artifact/001-amb.webp",
+      "width": 1600,
+      "height": 1252,
+      "alt": {
+        "el": "Ενιαίος χώρος με κρεβάτι, κρεμ καναπέ μπροστά σε σκούρο τοίχο και μαύρη ανοιχτή βιβλιοθήκη, με δάπεδο Artifact Aged_White 80x80 cm Matte",
+        "en": "An open room with a bed, a cream sofa before a dark wall and black open shelving, the floor in Artifact Aged_White 80x80 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/artifact/artifact-vintage-taupe-60x120.webp",
+      "width": 1600,
+      "height": 897,
+      "alt": {
+        "el": "Καθιστικό από ψηλά: λευκός καναπές, βοηθητικό τραπεζάκι με φωτιστικό και χαμηλό τραπέζι με περιοδικά, πάνω σε δάπεδο Artifact",
+        "en": "A sitting area seen from above: a white sofa, a side table with a lamp and a low table with magazines, on an Artifact floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ARTIFACT - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, ARTIFACT - Technical Features: page 1, 9 mm (MATTE, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          {
+            "el": "Aged White κλάση 4 | Worn Sand κλάση 4 | Used Grey κλάση 4 | Vintage Taupe κλάση 4 | Worked Charcoal κλάση 2",
+            "en": "Aged White Class 4 | Worn Sand Class 4 | Used Grey Class 4 | Vintage Taupe Class 4 | Worked Charcoal Class 2"
+          },
+          {
+            "el": "Aged White κλάση 4 | Worn Sand κλάση 4 | Used Grey κλάση 4 | Vintage Taupe κλάση 4 | Worked Charcoal κλάση 2",
+            "en": "Aged White Class 4 | Worn Sand Class 4 | Used Grey Class 4 | Vintage Taupe Class 4 | Worked Charcoal Class 2"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R12 (27° < α ≤ 35°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Artifact",
+        "en": "Artifact catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Artifact (αγγλικά)",
+        "en": "Artifact technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

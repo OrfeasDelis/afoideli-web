@@ -1,0 +1,409 @@
+{
+  "slug": "florim-artifact",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο με την απλή όψη του πατητού τσιμέντου, σε ουδέτερους τόνους από το λευκό ως το ανθρακί.",
+      "en": "Porcelain stoneware with the simple look of trowelled concrete, in neutral tones ranging from white to charcoal."
+    },
+    "intro": {
+      "el": "Η συλλογή προσφέρει διάφορα πάχη και φινιρίσματα για αντιολισθητικές επιφάνειες σε εσωτερικούς και εξωτερικούς χώρους. Το σχέδιο του σκιασμένου τσιμέντου διατίθεται σε πολλούς ουδέτερους τόνους, από το λευκό ως το ανθρακί, περνώντας από γκρι και μπεζ.",
+      "en": "The collection offers various thicknesses and finishes for interior and exterior anti-slip surfaces. The shaded concrete graphic is available in many neutral tones, ranging from white to charcoal, passing through greys and beiges."
+    },
+    "source": "Florim, Artifact collection page (en): the summary from the storytelling title («The simple look of trowelled concrete crafted by skilled hands.»), the page's «porcelain stoneware» (its description line and the articles' production types) and the second paragraph («… available in many neutral tones, ranging from white to charcoal …»); the intro is the second paragraph, its two sentences as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο (9 mm) · λεπτόκοκκο γρες πορσελανάτο (20 mm)",
+        "en": "Glazed porcelain stoneware (9 mm) · Fine porcelain stoneware (20 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Aged White Class 4 | Worn Sand Class 4 | Used Grey Class 4 | Vintage Taupe Class 4 | Worked Charcoal Class 2": "Aged White κλάση 4 | Worn Sand κλάση 4 | Used Grey κλάση 4 | Vintage Taupe κλάση 4 | Worked Charcoal κλάση 2"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R12",
+      "id": "grip-r12",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Aged_White",
+      "image": "raw/images/products/Aged_White/760603_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Aged_White» shows this photograph, titled «Artifact Aged_White 60X120 Naturale 760603»; it is the photograph of article 760603 («Aged_White 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Aged_White. Checked by build_florim.py."
+    },
+    {
+      "option": "Worn_Sand",
+      "image": "raw/images/products/Worn_Sand/760604_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Worn_Sand» shows this photograph, titled «Artifact Worn_Sand 60X120 Naturale 760604»; it is the photograph of article 760604 («Worn_Sand 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Worn_Sand. Checked by build_florim.py."
+    },
+    {
+      "option": "Used_Grey",
+      "image": "raw/images/products/Used_Grey/760605_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Used_Grey» shows this photograph, titled «Artifact Used_Grey 60X120 Naturale 760605»; it is the photograph of article 760605 («Used_Grey 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Used_Grey. Checked by build_florim.py."
+    },
+    {
+      "option": "Vintage_Taupe",
+      "image": "raw/images/products/Vintage_Taupe/760607_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Vintage_Taupe» shows this photograph, titled «Artifact Vintage_Taupe 60X120 Naturale 760607»; it is the photograph of article 760607 («Vintage_Taupe 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Vintage_Taupe. Checked by build_florim.py."
+    },
+    {
+      "option": "Worked_Charcoal",
+      "image": "raw/images/products/Worked_Charcoal/760608_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Worked_Charcoal» shows this photograph, titled «Artifact Worked_Charcoal 60X120 Naturale 760608»; it is the photograph of article 760608 («Worked_Charcoal 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Worked_Charcoal. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF pages 9, 11 and 15)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall (catalogue captions, PDF page 13)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Artifact.pdf, PDF page 23)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/003_amb.jpg",
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα, ξύλινο έπιπλο νιπτήρα και σκάλα για πετσέτες, σε Artifact Used_Grey 60x120 cm Matte, με το Staggered Strip Module σε Used_Grey σε δύο λωρίδες στον τοίχο",
+        "en": "A bathroom with a freestanding bath, a wooden washstand and a ladder towel rail, in Artifact Used_Grey 60x120 cm Matte, with the Staggered Strip Module in Used_Grey in two bands on the wall"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/001_amb.jpg",
+      "alt": {
+        "el": "Ενιαίος χώρος με κρεβάτι, κρεμ καναπέ μπροστά σε σκούρο τοίχο και μαύρη ανοιχτή βιβλιοθήκη, με δάπεδο Artifact Aged_White 80x80 cm Matte",
+        "en": "An open room with a bed, a cream sofa before a dark wall and black open shelving, the floor in Artifact Aged_White 80x80 cm Matte"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/artifact.vintage.taupe.60x120.jpg",
+      "alt": {
+        "el": "Καθιστικό από ψηλά: λευκός καναπές, βοηθητικό τραπεζάκι με φωτιστικό και χαμηλό τραπέζι με περιοδικά, πάνω σε δάπεδο Artifact",
+        "en": "A sitting area seen from above: a white sofa, a side table with a lamp and a low table with magazines, on an Artifact floor"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Artifact.pdf",
+      "label": {
+        "el": "Κατάλογος Artifact",
+        "en": "Artifact catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Artifact (αγγλικά)",
+        "en": "Artifact technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, ARTIFACT - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, ARTIFACT - Technical Features: page 1, 9 mm (MATTE, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "field": "label",
+        "printed": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "use": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "note": "The 9 mm page (PDF page 1) prints the flatness row's label in Italian, the 20 mm page (PDF page 2) in English, each between the orthogonality and the surface-quality rows under ISO 10545-2: one row, shown under the English label."
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to surface abrasion",
+        "column": "20 mm GRIP",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Crazing resistance",
+        "column": "20 mm GRIP",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "20 mm GRIP",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "20 mm GRIP",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm MATTE",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 1 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm GRIP",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 1 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm MATTE",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 1 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm GRIP",
+        "note": "2170 - EN - ARTIFACT - Technical Features.pdf, PDF page 1 (9 mm GRIP), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "3D mosaic 5x5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo listello sfalsato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Artifact mosaico 3d_5x5-30x30 aged_white - 760909»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Skirting Board": {
+        "names": [
+          "Aged White",
+          "Used Grey",
+          "Vintage Taupe",
+          "Worked Charcoal",
+          "Worn Sand"
+        ],
+        "proof": "The rows of «Skirting Board» print no colour of the collection as the colour list writes it: each title names its row by «Aged White», «Used Grey», «Vintage Taupe», «Worked Charcoal», «Worn Sand» (collection page data, e.g. «Skirting Aged White - Matte Naturale», code 760911). The colour list and the size table print these colours with an underscore («Aged_White»), the special pieces' titles with a space («Aged White»)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name, kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Artifact.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Used_Grey 60x120 cm (760605) and the Staggered Strip Module in Used_Grey (760925), the head's room Aged_White 80x80 cm (760615).",
+    "The band's photograph, «FLORIM - Artifact - 02», is filed as artifact.vintage.taupe.60x120.jpg while Florim's list for it names Used_Grey 30x60 cm (760629): its alt text names the collection only, no colour or size, until the two agree.",
+    "Uses: floor and wall as the catalogue's captions print them (PDF pages 9, 11, 13 and 15); outdoor from the catalogue's «ARTIFACT OUTDOOR» page (PDF page 23), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (ARTIFACT - Technical Features): its 9 mm page prints the flatness row's label in Italian and its 20 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (crazing, surface abrasion and the dynamic coefficient of friction on the 20 mm page; high concentrations of acids and alkali and the pendulum test on the 9 mm page). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The 3D mosaic's photographs are 240 px squares, the only files the page data gives for those five rows."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Glazed porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm', '9 mm'], 'Fine porcelain stoneware': ['20 mm']}.",
+    "Pilot, 2026-12-06: setting photographs seen on per/ARTIFACT/contact.jpg and each choice at 1100 px; card 003_amb.jpg (bathroom: Florim's list names Used_Grey 60x120 cm and the Used_Grey staggered strip module), hero 001_amb.jpg (the page's cover: Aged_White 80x80 cm), wide artifact.vintage.taupe.60x120.jpg, the only setting photograph wide enough for the tile page's band (3189×1788; the band takes one at least 1.75 times as wide as tall), its alt text naming the collection only, since its file name (vintage taupe 60x120) and Florim's list (Used_Grey 30x60, 760629) disagree. The first wide choice, 004_amb.jpg (1.57), was not drawn as a band: the page set it beside the card.",
+    "Copy: the summary's «porcelain stoneware» rather than «glazed», since the 20 mm tile is «Fine porcelain stoneware», classed BIa UGL on its sheet; the key fact names both production types by thickness. «Fine porcelain stoneware» reads «λεπτόκοκκο γρες πορσελανάτο» here, where Glam Luxe's glossary has «Λεπτό πορσελανάτο»: one of the two to be made the other by the integrator.",
+    "Uses: «outdoor» from per/ARTIFACT/readings.json (Cat_Artifact.pdf PDF page 23, «Direct installation on grass»), verified against the page's text by build_florim.py."
+  ]
+}

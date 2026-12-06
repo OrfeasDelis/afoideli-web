@@ -1,0 +1,220 @@
+{
+  "id": "florim-artifact-modulo-listello-sfalsato",
+  "slug": "florim-artifact-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Artifact - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Cat_Artifact.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7754df70-85a6-4274-a2f1-af7b649a79a0/pdf/Cat_Artifact.pdf",
+      "page": "PDF pages 9, 13, 23",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ARTIFACT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/668f52de-475c-4c05-b34d-c6210e971f97/pdf/2170%20-%20EN%20-%20ARTIFACT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Artifact, certificate (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Artifact.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9b88286-0b1b-4216-9503-831d0e847863/pdf/Artifact.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Artifact Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ARTIFACT/raw/documents/Artifact (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3fbf1d9c-15d2-4f20-a7f1-6a23263f7a5c/pdf/Artifact%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/artifact",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-artifact",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40",
+      "thickness": 9,
+      "codes": {
+        "aged-white": "760906",
+        "used-grey": "760925",
+        "vintage-taupe": "760927",
+        "worked-charcoal": "760928",
+        "worn-sand": "760924"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aged-white",
+      "name": "Aged_White",
+      "swatch": "/media/florim/artifact/760603-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "760906",
+        "en": "760906"
+      },
+      "image": 0
+    },
+    {
+      "id": "used-grey",
+      "name": "Used_Grey",
+      "swatch": "/media/florim/artifact/760605-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "760925",
+        "en": "760925"
+      },
+      "image": 1
+    },
+    {
+      "id": "vintage-taupe",
+      "name": "Vintage_Taupe",
+      "swatch": "/media/florim/artifact/760607-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "760927",
+        "en": "760927"
+      },
+      "image": 2
+    },
+    {
+      "id": "worked-charcoal",
+      "name": "Worked_Charcoal",
+      "swatch": "/media/florim/artifact/760608-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "760928",
+        "en": "760928"
+      },
+      "image": 3
+    },
+    {
+      "id": "worn-sand",
+      "name": "Worn_Sand",
+      "swatch": "/media/florim/artifact/760604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "760924",
+        "en": "760924"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-artifact-modulo-listello-sfalsato/760906.webp",
+      "width": 1600,
+      "height": 587,
+      "alt": {
+        "el": "Modulo listello sfalsato Aged_White, διακοσμητικό",
+        "en": "Modulo listello sfalsato Aged_White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-artifact-modulo-listello-sfalsato/760925.webp",
+      "width": 1600,
+      "height": 587,
+      "alt": {
+        "el": "Modulo listello sfalsato Used_Grey, διακοσμητικό",
+        "en": "Modulo listello sfalsato Used_Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-artifact-modulo-listello-sfalsato/760927.webp",
+      "width": 1600,
+      "height": 587,
+      "alt": {
+        "el": "Modulo listello sfalsato Vintage_Taupe, διακοσμητικό",
+        "en": "Modulo listello sfalsato Vintage_Taupe, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-artifact-modulo-listello-sfalsato/760928.webp",
+      "width": 1600,
+      "height": 587,
+      "alt": {
+        "el": "Modulo listello sfalsato Worked_Charcoal, διακοσμητικό",
+        "en": "Modulo listello sfalsato Worked_Charcoal, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-artifact-modulo-listello-sfalsato/760924.webp",
+      "width": 1600,
+      "height": 587,
+      "alt": {
+        "el": "Modulo listello sfalsato Worn_Sand, διακοσμητικό",
+        "en": "Modulo listello sfalsato Worn_Sand, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-artifact-modulo-listello-sfalsato/760906.webp",
+      "width": 1600,
+      "height": 587,
+      "alt": {
+        "el": "Modulo listello sfalsato Aged_White, διακοσμητικό",
+        "en": "Modulo listello sfalsato Aged_White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
