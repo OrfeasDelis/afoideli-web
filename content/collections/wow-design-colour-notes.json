@@ -1,0 +1,340 @@
+{
+  "id": "wow-design-colour-notes",
+  "slug": "wow-design-colour-notes",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Colour Notes, catalogue (PDF)",
+      "file": "scraping/WOW/COLOUR-NOTES/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/COLOUR-NOTES-baja-1.pdf",
+      "page": "PDF pages 2, 4, 14, 16, 17, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, COLOUR NOTES PACKING, packing list (PDF)",
+      "file": "scraping/WOW/COLOUR-NOTES/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/COLOUR_NOTES_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/colour-notes/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2024 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of CN 4X12,5 cm and the 10,5 mm of CN Bars 12,5X25 cm are the catalogue's (PDF page 19, the technical drawings «CN» and «CN Bars»); the technical table's Dimensional Features (PDF page 17) print length and width only.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every colour and size the cards print, and no other, and no finish word: the finish «GLOSS» is the cards'.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's kitchen is printed in the catalogue (PDF page 16) captioned «CN Indigo / CN Bars Indigo», and the hero's café (PDF page 14) captioned «CN Oat 40,35%, Agata 29,62%, Rosemist 14,19% & Indigo 15,84%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the sheet prints no row for the rounded edge. The cards' references (W23, W32, WS3) are printed on no packing sheet: the catalogue prints them beside a «$» mark at each size heading (PDF page 4), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Colour Notes collection page (en) and catalogue Colour Notes: the summary from the page's PRODUCT line («WHITE BODY»), the cards' «GLOSS», the uses table's wall uses and the second block's second paragraph («Mix and match according to your inspiration»); the intro is the second block's first paragraph and the first words of its second paragraph's second sentence, both printed also in the catalogue's introduction (PDF page 2), «creating a unique composition that resonates with style» trimmed) and awaits the owner's review."
+  ],
+  "name": "Colour Notes",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα σε γυαλιστερά χρώματα, για να τα συνδυάσετε σύμφωνα με την έμπνευσή σας.",
+    "en": "White body ceramic wall tiles in gloss colours, to mix and match according to your inspiration."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από ζωντανές νότες, η συλλογή συνδυάζει την καλλιτεχνική έκφραση των πιτσιλιών χρώματος με τη μελωδική αρμονία των μουσικών νοτών. Συνδυάστε τα χρώματα σύμφωνα με την έμπνευσή σας.",
+    "en": "Inspired by vibrant notes, this collection merges the artistic expression of colour splashes with the melodic harmony of musical notes. Mix and match according to your inspiration."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "4X12,5 cm / 1,6”x5” · 12,5X25 cm / 5”x10”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "oat",
+      "name": "Oat",
+      "swatch": "/media/wow-design/colour-notes/0003-133161-cn-bars-oat.webp",
+      "status": "documented"
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "swatch": "/media/wow-design/colour-notes/0006-133158-cn-bars-kiwi.webp",
+      "status": "documented"
+    },
+    {
+      "id": "azur",
+      "name": "Azur",
+      "swatch": "/media/wow-design/colour-notes/0004-133160-cn-bars-azur.webp",
+      "status": "documented"
+    },
+    {
+      "id": "agata",
+      "name": "Agata",
+      "swatch": "/media/wow-design/colour-notes/0005-133159-cn-bars-agata.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fennel",
+      "name": "Fennel",
+      "swatch": "/media/wow-design/colour-notes/0007-fondo.webp",
+      "status": "documented"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "swatch": "/media/wow-design/colour-notes/0002-133162-cn-bars-indigo.webp",
+      "status": "documented"
+    },
+    {
+      "id": "viola",
+      "name": "Viola",
+      "swatch": "/media/wow-design/colour-notes/0000-133164-cn-bars-viola.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosemist",
+      "name": "Rosemist",
+      "swatch": "/media/wow-design/colour-notes/0001-133163-cn-bars-rosemist.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5,
+        10.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "CN: 4X12,5 cm / 1,6”x5”",
+        "thickness": 8.5,
+        "codes": {
+          "oat": "132971",
+          "kiwi": "132966",
+          "azur": "132970",
+          "agata": "132968",
+          "fennel": "132962",
+          "indigo": "132967",
+          "viola": "132969",
+          "rosemist": "132965"
+        }
+      },
+      {
+        "format": "CN Bars: 12,5X25 cm / 5”x10”",
+        "thickness": 10.5,
+        "codes": {
+          "oat": "133161",
+          "kiwi": "133158",
+          "azur": "133160",
+          "agata": "133159",
+          "fennel": "133157",
+          "indigo": "133162",
+          "viola": "133164",
+          "rosemist": "133163"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5,
+    10.5
+  ],
+  "formatGroups": [
+    "tile",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/colour-notes/0005-amb02-cn-indigo-cn-bars-indigo.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Κουζίνα με ξύλινα ντουλάπια και καμπύλο πάγκο-μπαρ με σκαμπό, με πλακάκια CN Indigo και CN Bars Indigo στην πλάτη του πάγκου και στην πρόσοψη του μπαρ",
+        "en": "A kitchen with wooden cabinets and a curved breakfast bar with stools, with CN Indigo and CN Bars Indigo tiles on the splashback and the front of the bar"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/colour-notes/0011-amb09-cn-agata-oat-indigo-rosemist.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Καφέ με στρογγυλά τραπέζια μπροστά σε τοίχο με καρό μοτίβο από κάθετα πλακάκια CN Oat, Agata, Rosemist και Indigo",
+        "en": "A café with round tables before a wall laid in a check pattern of upright CN Oat, Agata, Rosemist and Indigo tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/colour-notes/colour-notes-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Colour Notes σε διάφορα χρώματα και στα δύο μεγέθη, πάνω σε ξύλινη βάση",
+        "en": "Panels of Colour Notes tiles in several colours and in both sizes, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Colour Notes"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος Colour Notes, σελίδα PDF 17 (σελίδα 30 του καταλόγου)",
+      "en": "WOW, catalogue Colour Notes, PDF page 17 (catalogue page 30)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "CN; 40 mm +/- 0,75 mm x 124 mm +/- 0,75 mm; CN Bars; 124 mm +/- 0,75 mm x 249 mm +/- 1,25 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 12 N/mm²; ≥ 600 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Colour Notes",
+        "en": "Colour Notes catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Colour Notes",
+        "en": "Colour Notes packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

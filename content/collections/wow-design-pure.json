@@ -1,0 +1,375 @@
+{
+  "id": "wow-design-pure",
+  "slug": "wow-design-pure",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Pure, catalogue (PDF)",
+      "file": "scraping/WOW/PURE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Pure-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 6, 12, 13, 16, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/pure/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of Pure, Pure Nexo and Pure Square and the 9 mm of Pure Comb are the catalogue's (PDF page 20, Dimensional Features; PDF page 21, the technical drawings «PURE», «PURE NEXO» and «PURE COMB»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every series, size and colour the cards print, the matt colours as «Chalk Matt» and «Sand Matt», and marks the five reactive glazes with an asterisk.",
+    "The page prints no uses table: the record's uses are the catalogue's captions' roles, «Wall:» (PDF page 5), «Floor:» (PDF page 6) and «Countertop:» (PDF page 16). The catalogue's technical page prints «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 20); no caption names an outdoor use, and the record states none.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 12) captioned «Pure Amber 49,5% / Pure Comb Amber 49,5% / Stick Chalk 1% (Accent Collection) / Floor: Pure Square Chalk Matt», and the hero's bathroom (PDF page 13) captioned «Pure Nexo Sand Matt 50% & Emerald 50% / Floor: Pure Square Sand Matt», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The page offers no packing sheet: the catalogue prints a QR code for the packing information (PDF page 20). The cards' references (W26, W28, W30, W18, WS3) are the catalogue's price codes of PURE, PURE COMB, PURE NEXO, PURE SQUARE and PURE ROUNDED EDGE (PDF page 20, «08. PRICE CODE / CÓDIGO DE TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Pure collection page (en) and catalogue Pure: the summary from the page's PRODUCT line («PORCELAIN BODY»), its paragraph («Its five reactive glazes»), the catalogue's introduction (PDF page 2, «Chalk and Sand, with their matte finishes») and the catalogue's captions' roles (wall, floor, countertop); the intro's first sentence is the page's paragraph (also PDF page 2), «Its» read «Pure's» and «introduce an important innovation,» trimmed, the second the catalogue's introduction (PDF page 2)) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Matt» as «ματ», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+  ],
+  "name": "Pure",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο σε πέντε αντιδραστικά σμάλτα και στα ματ Chalk και Sand, για τοίχους, δάπεδα και πάγκους.",
+    "en": "Porcelain tiles in five reactive glazes and the matt Chalk and Sand, for walls, floors and countertops."
+  },
+  "intro": {
+    "el": "Τα πέντε αντιδραστικά σμάλτα της συλλογής Pure προσφέρουν το βάθος, τις αποχρώσεις και τον οπτικό πλούτο των παραδοσιακών αντιδραστικών σμάλτων, χωρίς όμως μόλυβδο στη σύνθεσή τους. Η συλλογή εισάγει ένα νέο τραπεζοειδές σχήμα, που προσκαλεί σε πειραματισμό με διαφορετικά μοτίβα τοποθέτησης.",
+    "en": "Pure's five reactive glazes offer the depth, nuances and visual richness of traditional reactive glazes, but without lead in their formulation. The collection introduces a new trapezoidal format that invites experimentation with different laying patterns."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Quartz, Amber, Jasper, Emerald και Sapphire: λόγω της χειροποίητης φύσης και της πολυπλοκότητας αυτών των σμάλτων, μπορεί να υπάρχουν διαφορές στον τόνο, στην υφή και στο φινίρισμα της επιφάνειας ανάμεσα στα κομμάτια· τα αντιδραστικά σμάλτα δεν περιέχουν μόλυβδο.",
+      "en": "Quartz, Amber, Jasper, Emerald and Sapphire: due to the artisanal nature and complexity of these glazes, variations in tone, texture and surface finish may occur between pieces; the reactive glazes used are lead-free."
+    },
+    {
+      "el": "Δάπεδα: τα δάπεδα των φωτογραφιών του καταλόγου είναι σε Chalk Matt και Sand Matt· η αντιολισθηρότητα CLASS 2 / DCOF > 0,42 εξαιρεί τα γυαλιστερά και τα Comb.",
+      "en": "Floors: the catalogue's floors are in Chalk Matt and Sand Matt; its non-slip value CLASS 2 / DCOF > 0,42 excepts the gloss colours and Comb."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x15cm / 2”x6” · 15x15cm / 6”x6”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "quartz",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/pure/142276-5-copia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "swatch": "/media/wow-design/pure/142278-6-copia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "swatch": "/media/wow-design/pure/142277-1-copia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/pure/142280-1-copia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "swatch": "/media/wow-design/pure/142279-6-copia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/pure/142676-1-copia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/pure/142675-3-copia.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "5x15cm / 2”x6”",
+        "thickness": 8.5,
+        "codes": {
+          "quartz": "142276",
+          "amber": "142278",
+          "jasper": "142277",
+          "emerald": "142280",
+          "sapphire": "142279"
+        }
+      }
+    ],
+    "matt": [
+      {
+        "format": "5x15cm / 2”x6”",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "142281",
+          "sand": "142674"
+        }
+      },
+      {
+        "format": "Pure Square: 15x15cm / 6”x6”",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "142676",
+          "sand": "142675"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "floor",
+    "worktop"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/pure/amb09-amber-y-chalk-copia.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Μπάνιο με κρεμαστό ξύλινο έπιπλο νιπτήρα, με κάθετα πλακάκια Pure Amber και Pure Comb Amber στο κάτω μέρος του τοίχου και πλακάκια Pure Square Chalk Matt στο δάπεδο",
+        "en": "A bathroom with a wall-hung wooden vanity, with upright Pure Amber and Pure Comb Amber tiles on the lower wall and Pure Square Chalk Matt tiles on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/pure/amb02-emerald-y-sand-copia-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα μπροστά σε τοίχο με καρό από τραπεζοειδή πλακάκια Pure Nexo Sand Matt και Emerald, και πλακάκια Pure Square Sand Matt στο δάπεδο",
+        "en": "A bathroom with a freestanding bath before a wall laid in a check of trapezoidal Pure Nexo Sand Matt and Emerald tiles, with Pure Square Sand Matt tiles on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/pure/pure-paneles-paneles-web-1-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Pure σε διάφορα χρώματα, σχήματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Pure tiles in several colours, shapes and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Pure"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος Pure, σελίδα PDF 20 (σελίδα 36 του καταλόγου)",
+      "en": "WOW, catalogue Pure, PDF page 20 (catalogue page 36)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "Pure: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Comb: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 9 mm+/- 0,5 mm; Nexo: 58,8 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Square: 148,5 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm²· ατομικό ελάχιστο 32 N/mm²",
+            "en": "Minimum 35 N/mm²; Individual Minimum 32 N/mm²"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 4: Chalk ματ; PEI 3: Quartz & Sand ματ; PEI 2: Jasper, Amber, Sapphire & Emerald",
+            "en": "PEI 4: Chalk Matt; PEI 3: Quartz & Sand Matt; PEI 2: Jasper, Amber, Sapphire & Emerald"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "CLASS 2· DCOF > 0,42· εκτός από τα γυαλιστερά και τα Comb",
+            "en": "CLASS 2; DCOF > 0,42; Except Gloss & Comb"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Pure",
+        "en": "Pure catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

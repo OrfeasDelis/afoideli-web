@@ -1,0 +1,408 @@
+{
+  "id": "wow-design-vestige",
+  "slug": "wow-design-vestige",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Vestige, catalogue (PDF)",
+      "file": "scraping/WOW/VESTIGE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/Catalogo-Vestige-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 11, 18, 30, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, VESTIGE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/VESTIGE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/VESTIGE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/vestige/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 32); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of Vestige, Vestige Square and Vestige Pixel is the catalogue's (PDF page 30, Dimensional Features; PDF page 31, the technical drawings «VESTIGE», «VESTIGE SQUARE» and «VESTIGE PIXEL»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4 and 5) print every series, size and colour the cards print, Bluette R11 and Sagano R11 as the footnote «*Bluette and Sagano are available in R11 non-slip.», and no other.",
+    "The page's characteristics block prints «7 COLOURS»; its cards print Bluette R11 and Sagano R11 as colours of their own, each with its own codes, which the record keeps as printed: 9 colours.",
+    "The cards of Bluette R11 and Sagano R11 print the photographs of the Bluette and Sagano cards (139711-3.jpg, 139710-3.jpg, 139720-3-108x450.jpg, 139719-1-245x1024.jpg), and Vestige Pixel Sagano and Sagano R11 print one photograph (142001-1.jpg): the record shows them as printed.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's kitchen is printed in the catalogue (PDF page 11) captioned «Vestige Calatorao», and the hero's shop (PDF page 18) captioned «Vestige Carrara & Calatorao / Display counters: Vestige Calatorao», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W16, W18, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 30; the rounded edge's as «SW3» on PDF page 4), and the record shows no price data.",
+    "The «Pieces» and «Installation» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Vestige collection page (en) and catalogue Vestige: the summary from the page's PRODUCT line («PORCELAIN BODY»), its paragraph («a reinterpreted vision of marble», «softened, time-worn surfaces») and the catalogue's technical features (PDF page 30, «… for interior and exterior floors and walls»); the intro is the paragraph's first two sentences, printed also in the catalogue's introduction (PDF page 2)) and awaits the owner's review."
+  ],
+  "name": "Vestige",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο που ξαναδιαβάζουν το μάρμαρο, με μαλακές, φθαρμένες από τον χρόνο επιφάνειες, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles that reinterpret marble, with softened, time-worn surfaces, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Vestige είναι μια νέα ματιά στο μάρμαρο: μια πρόσκληση να ξεπεράσουμε τη γυαλισμένη, λαμπερή τελειότητά του αναζητώντας μια νέα ευαισθησία, όπου πρωταγωνιστεί η υφή και η ατέλεια γίνεται ομορφιά. Τιμά το πέρασμα του χρόνου και αναβιώνει την αληθινή ουσία του υλικού με μαλακές, φθαρμένες από τον χρόνο επιφάνειες και στρογγυλεμένα, ακανόνιστα περιγράμματα που θυμίζουν τα κλασικά καλντερίμια.",
+    "en": "To speak of Vestige is to speak of a reinterpreted vision of marble — an invitation to move beyond its polished, gleaming perfection in search of a new sensibility, where texture takes the lead and imperfection becomes beauty. A collection that pays homage to the passage of time, reviving the true essence of the material through softened, time-worn surfaces with rounded, irregular contours that recall classic cobblestones."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Τα Bluette και Sagano διατίθενται και σε αντιολισθητικό R11 (Bluette R11, Sagano R11).",
+      "en": "Bluette and Sagano are available in R11 non-slip (Bluette R11, Sagano R11)."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5,5x22 cm / 2.1”x8.6” · 11x11 cm / 4.3”x4.3”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "carrara",
+      "name": "Carrara",
+      "swatch": "/media/wow-design/vestige/139706-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arabescato",
+      "name": "Arabescato",
+      "swatch": "/media/wow-design/vestige/139708-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tivolino",
+      "name": "Tivolino",
+      "swatch": "/media/wow-design/vestige/139709-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bluette",
+      "name": "Bluette",
+      "swatch": "/media/wow-design/vestige/139711-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brescia",
+      "name": "Brescia",
+      "swatch": "/media/wow-design/vestige/139707-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sagano",
+      "name": "Sagano",
+      "swatch": "/media/wow-design/vestige/139710-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "calatorao",
+      "name": "Calatorao",
+      "swatch": "/media/wow-design/vestige/139712-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bluette-r11",
+      "name": "Bluette R11",
+      "swatch": "/media/wow-design/vestige/139711-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sagano-r11",
+      "name": "Sagano R11",
+      "swatch": "/media/wow-design/vestige/139710-3.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "5,5x22 cm / 2.1”x8.6”",
+        "thickness": 8.5,
+        "codes": {
+          "carrara": "139715",
+          "arabescato": "139717",
+          "tivolino": "139718",
+          "bluette": "139720",
+          "brescia": "139716",
+          "sagano": "139719",
+          "calatorao": "139721",
+          "bluette-r11": "140984",
+          "sagano-r11": "140983"
+        }
+      },
+      {
+        "format": "Vestige Square: 11x11 cm / 4.3”x4.3”",
+        "thickness": 8.5,
+        "codes": {
+          "carrara": "139706",
+          "arabescato": "139708",
+          "tivolino": "139709",
+          "bluette": "139711",
+          "brescia": "139707",
+          "sagano": "139710",
+          "calatorao": "139712",
+          "bluette-r11": "140985",
+          "sagano-r11": "140986"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/vestige/amb01-vestige-calatorao.webp",
+      "width": 1500,
+      "height": 1500,
+      "alt": {
+        "el": "Κουζίνα με ξύλινα ντουλάπια και σκούρο πάγκο, με κάθετα πλακάκια Vestige Calatorao στον τοίχο πάνω από τον πάγκο",
+        "en": "A kitchen with wooden cabinets and a dark worktop, with upright Vestige Calatorao tiles on the wall above the worktop"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/vestige/amb17-vestige-carrara-calatorao.webp",
+      "width": 1500,
+      "height": 1500,
+      "alt": {
+        "el": "Κατάστημα ρούχων με τοξωτό πέρασμα, με δάπεδο από πλακάκια Vestige Carrara σε ψαροκόκαλο και Vestige Calatorao στις βιτρίνες-πάγκους",
+        "en": "A clothes shop with an arched passage, its floor in Vestige Carrara tiles laid in herringbone and Vestige Calatorao tiles on the display counters"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/vestige/vestige-2-copia-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Vestige σε διάφορα χρώματα, μεγέθη και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Vestige tiles in several colours, sizes and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Vestige"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος Vestige, σελίδα PDF 30 (σελίδα 56 του καταλόγου)",
+      "en": "WOW, catalogue Vestige, PDF page 30 (catalogue page 56)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "Vestige: 54,0 mm +/- 0,5 mm x 222,0 mm +/- 1,3 mm x 8,5 mm+/- 0,5 mm; Vestige Square: 110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Vestige Pixel: 148,5 mm +/- 0,9 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 2: Calatorao; PEI 3: Tivolino, Bluette, Sagano & Brescia; PEI 4: Arabescato & Carrara"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R9 / CLASS 1 / DCOF >0,42· R11 / CLASS 3 / DCOF >0,60· (Τα Bluette και Sagano διατίθενται και στα δύο φινιρίσματα.)",
+            "en": "R9 / CLASS 1 / DCOF >0,42; R11 / CLASS 3 / DCOF >0,60; (Bluette and Sagano are available in both finishes.)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Χρήση σε εσωτερικούς και εξωτερικούς χώρους",
+          "en": "Indoor & Outdoor Use"
+        },
+        "norm": "",
+        "values": [
+          {
+            "el": "Τα Bluette και Sagano διατίθενται σε μια νέα, απαλή, αντιολισθητική επιφάνεια, κατάλληλη για εσωτερικούς και εξωτερικούς χώρους και πισίνες.",
+            "en": "Bluette and Sagano are available in an innovative soft, non-slip surface suitable for indoor, outdoor and pool use."
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Vestige",
+        "en": "Vestige catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Vestige",
+        "en": "Vestige packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

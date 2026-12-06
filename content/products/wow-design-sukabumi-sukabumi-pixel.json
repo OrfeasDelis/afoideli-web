@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-sukabumi-sukabumi-pixel",
+  "slug": "wow-design-sukabumi-sukabumi-pixel",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SUKABUMI | WELLNESS, catalogue (PDF)",
+      "file": "scraping/WOW/SUKABUMI/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/SUKABUMI-web-baja.pdf",
+      "page": "PDF pages 3, 4, 6, 10, 12, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, WELLNESS SUKABUMI PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SUKABUMI/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_SUKABUMI_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/sukabumi/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Sukabumi Pixel",
+  "brand": "wow-design",
+  "collection": "wow-design-sukabumi",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6\"x6\"",
+      "thickness": 8.5,
+      "codes": {
+        "white": "142002",
+        "green": "142003",
+        "blue": "142004"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/sukabumi/132915-sukabumi-white-300x300-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "142002",
+        "en": "142002"
+      },
+      "image": 0
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/sukabumi/132914-sukabumi-green.webp",
+      "status": "documented",
+      "note": {
+        "el": "142003",
+        "en": "142003"
+      },
+      "image": 1
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "swatch": "/media/wow-design/sukabumi/132916-sukabumi-blue.webp",
+      "status": "documented",
+      "note": {
+        "el": "142004",
+        "en": "142004"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ, αντιολισθητικό R11 (ματ)",
+        "en": "Matt, R11 Non-Slip (Matt)"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-sukabumi-sukabumi-pixel/142002-sukabumi-pixel-white-1-1.webp",
+      "width": 561,
+      "height": 562,
+      "alt": {
+        "el": "Sukabumi Pixel White, ψηφιδωτό",
+        "en": "Sukabumi Pixel White, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sukabumi-sukabumi-pixel/142003-sukabumi-pixel-green-2.webp",
+      "width": 561,
+      "height": 562,
+      "alt": {
+        "el": "Sukabumi Pixel Green, ψηφιδωτό",
+        "en": "Sukabumi Pixel Green, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sukabumi-sukabumi-pixel/142004-sukabumi-pixel-blue-1.webp",
+      "width": 561,
+      "height": 562,
+      "alt": {
+        "el": "Sukabumi Pixel Blue, ψηφιδωτό",
+        "en": "Sukabumi Pixel Blue, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-sukabumi-sukabumi-pixel/142002-sukabumi-pixel-white-1-1.webp",
+      "width": 561,
+      "height": 562,
+      "alt": {
+        "el": "Sukabumi Pixel White, ψηφιδωτό",
+        "en": "Sukabumi Pixel White, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

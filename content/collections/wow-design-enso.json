@@ -1,0 +1,262 @@
+{
+  "id": "wow-design-enso",
+  "slug": "wow-design-enso",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ENSŌ, catalogue (PDF)",
+      "file": "scraping/WOW/ENSO/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO_enso-WEB.pdf",
+      "page": "PDF pages 2, 4, 5, 7, 9, 10, 11",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ENSŌ PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ENSO/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ENSO_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/enso/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 12); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every piece is the catalogue's (PDF page 10, Dimensional Features; PDF page 11, the technical drawing «WHITE BODY»).",
+    "The page prints no plain tile of the collection: Nakama, the tile, and «its decors» Wabi and Kintsugi (catalogue PDF page 2) are its products, and its colours are their labels.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4 and 5) print every family, size and colour the cards print, and no other, and no finish word: the finish «MATT» is the cards'.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 9) captioned «Nakama Blue / Wabi Blue», and the hero's lounge (PDF page 7) captioned «Nakama Green», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the sheet prints no row for the rounded edge. The cards' references (W18, W21, WS6, WS3) are printed on no packing sheet: the catalogue prints them as the price codes of Nakama, Wabi, Kintsugi and the rounded edge (PDF page 10, «09. PRICE CODE / CÓDIGO DE TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Ensō collection page (en) and catalogue ENSŌ: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the catalogue's introduction (PDF page 2, «“Nakama” and its decors “Wabi” and “Kintsugi”»); the intro's first sentence is that introduction's, «that gives elegance to the whole» trimmed, the quotation marks and the comma before «are» left out and «inspired in» corrected to «inspired by»; the second is the page's slogan, also PDF page 2 («Ensō, ancestral symbol within the Zen Buddhism that means: Circle.»), «Ensō,» read «Ensō is an») and awaits the owner's review."
+  ],
+  "name": "Ensō",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα: η σειρά Nakama και τα διακοσμητικά της Wabi και Kintsugi.",
+    "en": "White body ceramic wall tiles: Nakama and its decors Wabi and Kintsugi."
+  },
+  "intro": {
+    "el": "Η σειρά Nakama και τα διακοσμητικά της Wabi και Kintsugi εμπνέονται από την αγροτική απλότητα, την ηρεμία και την ατελή ποιότητα κάθε αντικειμένου. Ensō: ένα πανάρχαιο σύμβολο του Ζεν Βουδισμού που σημαίνει «κύκλος».",
+    "en": "Nakama and its decors Wabi and Kintsugi are inspired by the rustic simplicity, stillness and the imperfect quality of any object. Ensō is an ancestral symbol within the Zen Buddhism that means: Circle."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Nakama: 24 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Nakama: 24 different patterns randomly mixed within the box."
+    },
+    {
+      "el": "Wabi: 8 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Wabi: 8 different patterns randomly mixed within the box."
+    },
+    {
+      "el": "Kintsugi: 20 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Kintsugi: 20 different patterns randomly mixed within the box."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/wow-design/enso/120839-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/enso/120845-animacion-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "swatch": "/media/wow-design/enso/120846-animacion-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/enso/01-12.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με επιτραπέζιο νιπτήρα σε μαύρο μεταλλικό έπιπλο και στρογγυλό καθρέφτη, με πλακάκια Nakama Blue και Wabi Blue στον τοίχο",
+        "en": "A bathroom with a countertop basin on a black metal stand and a round mirror, with Nakama Blue and Wabi Blue tiles on the wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/enso/03-12.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Καθιστικό με ψηλά παράθυρα, ψηλό τραπέζι με σκαμπό και δύο πολυθρόνες, με πλακάκια Nakama Green στον τοίχο",
+        "en": "A lounge with tall windows, a high table with stools and two armchairs, with Nakama Green tiles on the wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/enso/enso-1-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Τρία πάνελ με πλακάκια Ensō σε τρία χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Three panels of Ensō tiles in three colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "ENSŌ"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος ENSŌ, σελίδα PDF 10 (σελίδα 18 του καταλόγου)",
+      "en": "WOW, catalogue ENSŌ, PDF page 10 (catalogue page 18)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "124,3 mm +/- 0,75 mm x 124,3 mm +/- 0,75 mm x 8,5mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          "Thickness ≥ 7,5 mm mínimo 12 N/mm²; Thickness < 7,5 mm mínimo 15 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "Class 5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Ensō",
+        "en": "Ensō catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Ensō",
+        "en": "Ensō packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

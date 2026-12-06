@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -78,7 +83,7 @@
       {
         "name": null,
         "size": "11x11cm / 4.3\"x4.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -117,7 +122,7 @@
         "family": "Sukabumi Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "142002",
@@ -138,7 +143,7 @@
         "family": "Sukabumi Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "142003",
@@ -159,7 +164,7 @@
         "family": "Sukabumi Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "142004",
@@ -176,7 +181,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 35 N/mm²; ≥ 1300 N",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 2: Graphite; PEI 3: Green & Blue; PEI 4: White",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "value": "R11 / CLASS 3 / DCOF >0,60",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=18"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -730,7 +808,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/SUKABUMI-web-baja.pdf",
-        "title": null,
+        "title": "SUKABUMI | WELLNESS",
         "kind": "catalogue",
         "pages": 21,
         "textFile": "documents/text/catalogue.txt",
@@ -1114,6 +1192,14 @@
           "printed": "SUKABUMI PIXEL    15x15 cm         25        10,55 kg     0,563 m2         100         56,300 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=10",
+      "catalogue.pdf#page=12",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [],
@@ -1127,6 +1213,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «SUKABUMI | WELLNESS» (PDF page 1) and the packing sheet's «WELLNESS SUKABUMI PACKING»; the thickness, 8,5 mm for the tile and for Sukabumi Pixel, on PDF page 18 (Dimensional Features) and PDF page 19 (catalogue page 34, the drawings «SUKABUMI» and «SUKABUMI PIXEL», both 8,5 mm / 0.33 in); the technical table, PDF page 18 (catalogue page 32), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the norm and the specification as printed: the two lines of Dimensional Features, of Modulus of rupture and of the non-slip norms and the three of the PEI cell joined by «; », the superscript «N/mm²» as printed; the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain tile» prints «-» in both cells beside its icon.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 18), is collected among the features, as printed.",
+    "The catalogue's PDF page 18 also prints «05. PRICE CODE / CODIGO TARIFA»: SUKABUMI «W14» and SUKABUMI PIXEL «W18», the references the cards print after their codes; PDF page 6 prints them beside the size headings with a «$» mark. Not collected: the record shows no price data. The catalogue's own packing table (PDF page 18) prints Sukabumi Pixel at 10,67 kg a box and 75 boxes a pallet, the packing sheet 10,55 kg and 100: packing is not modelled, and the sheet is offered as printed.",
+    "Cites: PDF page 3 (the catalogue's introduction, the page's paragraphs), page 4 («NO LIMITS!»: the matt enamel for use indoors and outdoors and the non-slip surface R11 / Class 3 / DCOF > 0.60), page 6 (sizes and colours: «SUKABUMI 11x11 cm / 4.3”x4.3”» in White, Green, Blue and Graphite, «SUKABUMI PIXEL 15x15 cm / 6”x6”» in White, Green and Blue; no finish word), page 10 (the pool captioned «Sukabumi Pixel Blue / Floor: Terre Umber & Smoke Blue Gloss (Terre Collection)», which the cross-check read as a finish conflict), page 12 (the courtyard pool the record's card shows, captioned «Sukabumi Green») and page 19 (the drawings' thickness)."
   ]
 }

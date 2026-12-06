@@ -1,0 +1,311 @@
+{
+  "id": "wow-design-zellige-hexa",
+  "slug": "wow-design-zellige-hexa",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ZELLIGE HEXA, catalogue (PDF)",
+      "file": "scraping/WOW/ZELLIGE-HEXA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO_HEXA_baja.pdf",
+      "page": "PDF pages 2, 4, 5, 8, 13, 14",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ZELLIGE HEXA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ZELLIGE-HEXA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ZELLIGE_HEXA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/zellige-hexa/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row is the catalogue's (PDF page 13, Dimensional Features; PDF page 14, the technical drawing «HEXA ZELLIGE»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints the size and the six colours the cards print, and no finish word: the finish «GLOSS» is the cards'.",
+    "The catalogue's sizes page (PDF page 4) prints nine colours, Grey, Cobalt and Graphite beside the page's six, and its introduction counts «10 charming options» (PDF page 2); the page prints «6 COLOURS» and six coded cards: the record shows those six.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's kitchen is printed in the catalogue (PDF page 5) captioned «Wall tile: Zellige Hexa Nude / Floor tile: Concrete Strip Light Grey (Love Affairs Collection)», and the hero's bar (PDF page 8, printed mirrored) captioned «Zellige Hexa Emerald / Zellige Hexa White», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W27, WS3) are printed on no packing sheet.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the Tone variation row's norm as a lone «.» and its Modulus of rupture cells with the Spanish «mínimo»; they are shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Zellige Hexa collection page (en) and catalogue ZELLIGE HEXA: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features (PDF page 13, «Dry-Pressed ceramic tiles») and introduction (PDF page 2, «each one of them with its own character and shaded blend of tones», «one of them» read «colours»), and the uses table's wall uses; the intro's first sentence is the catalogue's introduction (PDF page 2, «HEXA ZELLIGE is a rainbow of vibrant colours.», the name as the page's h1 writes it), the second the page's paragraph) and awaits the owner's review."
+  ],
+  "name": "Zellige Hexa",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα, σε χρώματα με τον δικό τους χαρακτήρα και διαβαθμισμένη ανάμειξη τόνων.",
+    "en": "White body ceramic wall tiles, in colours each with its own character and shaded blend of tones."
+  },
+  "intro": {
+    "el": "Η συλλογή Zellige Hexa είναι ένα ουράνιο τόξο από ζωντανά χρώματα. Βυθιστείτε σε έναν κόσμο από υποβλητικές επενδύσεις τοίχου με έντονη προσωπικότητα.",
+    "en": "Zellige Hexa is a rainbow of vibrant colours. Immerse yourself in a world of suggestive wall coverings with highlighted personality."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "10.8x12.4 cm / 4\"x5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/zellige-hexa/122078-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nude",
+      "name": "Nude",
+      "swatch": "/media/wow-design/zellige-hexa/122080-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua",
+      "swatch": "/media/wow-design/zellige-hexa/122081-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "swatch": "/media/wow-design/zellige-hexa/122082-6.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "/media/wow-design/zellige-hexa/122083-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/zellige-hexa/122086-3.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "10.8x12.4 cm / 4\"x5\"",
+        "thickness": 8.5,
+        "codes": {
+          "white": "122078",
+          "nude": "122080",
+          "aqua": "122081",
+          "pink": "122082",
+          "mint": "122083",
+          "emerald": "122086"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/zellige-hexa/14-39.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Κουζίνα με ξύλινα ντουλάπια και ράφια, με εξάγωνα πλακάκια Zellige Hexa Nude στον τοίχο πάνω από τον πάγκο",
+        "en": "A kitchen with wooden cabinets and shelves, with hexagonal Zellige Hexa Nude tiles on the wall above the worktop"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/zellige-hexa/7-43.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπαρ με εξάγωνα πλακάκια Zellige Hexa Emerald στην πρόσοψη του πάγκου και Zellige Hexa White στον τοίχο πίσω από τα γυάλινα ράφια, με σκαμπό και ψηλό παράθυρο",
+        "en": "A bar with hexagonal Zellige Hexa Emerald tiles on the counter front and Zellige Hexa White tiles on the wall behind the glass shelves, with stools and a tall window"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/zellige-hexa/hexa-paneles-web-1-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με εξάγωνα πλακάκια Zellige Hexa σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of hexagonal Zellige Hexa tiles in several colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "ZELLIGE HEXA"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος ZELLIGE HEXA, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue ZELLIGE HEXA, PDF page 13 (catalogue page 25)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "108 mm +/- 0,75 mm x 124 mm +/- 0,75 mm x 8,5 mm+/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          "Thickness ≤ 7,5 mm mínimo 15 N/mm²; Thickness > 7,5 mm mínimo 12 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": ".",
+        "values": [
+          "V - 3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Zellige Hexa",
+        "en": "Zellige Hexa catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Zellige Hexa",
+        "en": "Zellige Hexa packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

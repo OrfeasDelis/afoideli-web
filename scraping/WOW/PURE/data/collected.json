@@ -28,6 +28,16 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/pure/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "lang": "en",
+        "text": "* WARNING: Due to the artisanal nature and complexity of these glazes, variations in tone, texture and surface finish may occur between pieces. These characteristics are inherent to the manufacturing process and are not considered defects, nor do they affect the product’s performance. The reactive glazes used are lead-free.",
+        "sourceUrl": "catalogue.pdf#page=4"
       }
     ],
     "colours": [
@@ -101,7 +111,7 @@
       {
         "name": null,
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -135,7 +145,7 @@
       {
         "name": null,
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -160,7 +170,7 @@
       {
         "name": "Pure Square",
         "size": "15x15cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -189,7 +199,7 @@
         "family": "Pure Comb",
         "kind": "variant",
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142288",
@@ -206,7 +216,7 @@
         "family": "Pure Comb",
         "kind": "variant",
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142290",
@@ -223,7 +233,7 @@
         "family": "Pure Comb",
         "kind": "variant",
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142289",
@@ -240,7 +250,7 @@
         "family": "Pure Comb",
         "kind": "variant",
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142292",
@@ -257,7 +267,7 @@
         "family": "Pure Comb",
         "kind": "variant",
         "size": "5x15cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142291",
@@ -274,7 +284,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142331",
@@ -291,7 +301,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142333",
@@ -308,7 +318,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142332",
@@ -325,7 +335,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142335",
@@ -342,7 +352,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142334",
@@ -359,7 +369,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "142337",
@@ -376,7 +386,7 @@
         "family": "Pure Nexo",
         "kind": "variant",
         "size": "6x15cm / 2.4”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "142336",
@@ -389,8 +399,94 @@
         "packing": null
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Pure: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Comb: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 9 mm+/- 0,5 mm; Nexo: 58,8 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Square: 148,5 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm²; Individual Minimum 32 N/mm²",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4: Chalk Matt; PEI 3: Quartz & Sand Matt; PEI 2: Jasper, Amber, Sapphire & Emerald",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "value": "CLASS 2; DCOF > 0,42; Except Gloss & Comb",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V3",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=20"
+      }
+    ],
+    "applications": [
+      {
+        "text": "Wall: Pure Jasper (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=5"
+      },
+      {
+        "text": "Floor: Pure Square Sand Matt (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=6"
+      },
+      {
+        "text": "Countertop: Pure Sand Matt (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=16"
+      }
+    ],
     "images": [
       {
         "file": "images/colours/quartz.jpg",
@@ -2320,7 +2416,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Pure-baja.pdf",
-        "title": null,
+        "title": "Pure",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -2906,6 +3002,13 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=12",
+      "catalogue.pdf#page=13",
+      "catalogue.pdf#page=21"
     ]
   },
   "products": [
@@ -2965,6 +3068,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «Pure» (PDF page 1); no packing sheet; the thickness on PDF page 20 (Dimensional Features: Pure 8,5 mm, Comb 9 mm, Nexo 8,5 mm, Square 8,5 mm) and PDF page 21 (catalogue page 38, the drawings «PURE NEXO» 8,5 mm, «PURE» 8,5 mm, «PURE COMB» 9 mm over a ridged profile, «PURE ROUNDED EDGE» 11 mm by 148 mm); the technical table, PDF page 20 (catalogue page 36), «06. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the norm and the specification as printed: the four lines of Dimensional Features, the two of Modulus of rupture (with the superscript «N/mm²»), the three of the PEI cell, the three of the non-slip cell (the third, «Except Gloss & Comb», in italics) and its two norms joined by «; »; the non-slip row's first norm is printed «UNE-EN 16165:2022», without «ISO»; the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells beside its icon.",
+    "The bold line above the table (PDF page 20, «whith» as printed) and the warning under the sizes page's asterisked colours (PDF page 4) are collected among the features, as printed.",
+    "Uses: the page prints no uses table; the catalogue's captions name the roles «Wall:» (first on PDF page 5, «Wall: Pure Jasper»), «Floor:» (first on PDF page 6, «Floor: Pure Square Sand Matt») and «Countertop:» (PDF page 16, «Countertop: Pure Sand Matt»), each collected once as an application; «Back wall:», «Bar:», «Table:» and «Artwork:» name no further use. Every floor the captions name is in Chalk Matt or Sand Matt (PDF pages 6, 7, 9, 10, 11, 12, 13, 14, 17).",
+    "The sizes page (PDF page 4) prints «PURE 5x15 cm / 2”x6”» (Quartz*, Amber*, Jasper*, Emerald*, Sapphire*, Chalk Matt, Sand Matt), «PURE COMB 5x15 cm» (the five asterisked), «PURE NEXO 6x15 cm / 2.4”x6”» (all seven), «PURE SQUARE 15x15 cm / 6”x6”» (Chalk Matt, Sand Matt) and «PURE ROUNDED EDGE 1,1x15 cm / 1.2”x6”» «Available in Sand Matt & Chalk Matt.», with «W26», «W28», «W30», «W18» and «WS3» beside a «$» mark; PDF page 20 prints them as the «08. PRICE CODE / CÓDIGO DE TARIFA» of PURE, PURE COMB, PURE NEXO, PURE SQUARE and PURE ROUNDED EDGE, the references the cards print after their codes (not collected: the record shows no price data), and a QR code for the packing information («Scan the QR code to view and download the latest packing information for this collection.»).",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraphs and the trapezoidal format), page 4 (sizes, colours, the warning and the rounded edge), page 12 (the bathroom the record's card shows, captioned «Pure Amber 49,5% / Pure Comb Amber 49,5% / Stick Chalk 1% (Accent Collection) / Floor: Pure Square Chalk Matt»), page 13 (the bathroom the record's hero shows, captioned with an arrow towards it «Pure Nexo Sand Matt 50% & Emerald 50% / Floor: Pure Square Sand Matt») and page 21 (the drawings' thickness)."
   ]
 }

@@ -1,0 +1,76 @@
+{
+  "id": "wow-design-zellige-hexa-zellige-hexa-rounded-edge",
+  "slug": "wow-design-zellige-hexa-zellige-hexa-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/zellige-hexa/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its size is not shown while the maker's sources disagree: the page's card prints «1.1x18 cm / 0.43\"x7\"», the catalogue «0.43” x 7” / 1,1 x 18,8 cm» (PDF page 4), its drawing «HEXA ZELLIGE ROUNDED EDGE» 188 mm by 11 mm (PDF page 14) and the packing sheet «1,1x18,8 cm».",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Zellige Hexa Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-zellige-hexa",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "GLOSS"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-zellige-hexa-zellige-hexa-rounded-edge/zelligehexaroundededge.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Zellige Hexa: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό σμάλτο, σε λευκό φόντο",
+        "en": "A Zellige Hexa Rounded Edge trim: a slim rounded strip with a gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-zellige-hexa-zellige-hexa-rounded-edge/zelligehexaroundededge.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Zellige Hexa: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό σμάλτο, σε λευκό φόντο",
+        "en": "A Zellige Hexa Rounded Edge trim: a slim rounded strip with a gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

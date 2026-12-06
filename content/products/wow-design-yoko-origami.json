@@ -1,0 +1,230 @@
+{
+  "id": "wow-design-yoko-origami",
+  "slug": "wow-design-yoko-origami",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, YŌKO, catalogue (PDF)",
+      "file": "scraping/WOW/YOKO/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/09/yoko_web_baja.pdf",
+      "page": "PDF pages 2, 4, 7, 13, 14, 15",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, YŌKO PACKING, packing list (PDF)",
+      "file": "scraping/WOW/YOKO/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/YOKO_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/yoko/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Origami",
+  "brand": "wow-design",
+  "collection": "wow-design-yoko",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "6,2x12,5 cm / / 2.5”x5”",
+      "thickness": 9.5,
+      "codes": {
+        "daisy": "134633",
+        "pewter": "134632",
+        "moss": "134630",
+        "bordo": "134629",
+        "marine": "134631",
+        "onix": "134634"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "swatch": "/media/wow-design/yoko/134627-yoko-daisy.webp",
+      "status": "documented",
+      "note": {
+        "el": "134633",
+        "en": "134633"
+      },
+      "image": 0
+    },
+    {
+      "id": "pewter",
+      "name": "Pewter",
+      "swatch": "/media/wow-design/yoko/134626-yoko-pewter.webp",
+      "status": "documented",
+      "note": {
+        "el": "134632",
+        "en": "134632"
+      },
+      "image": 1
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/yoko/134624-yoko-moss.webp",
+      "status": "documented",
+      "note": {
+        "el": "134630",
+        "en": "134630"
+      },
+      "image": 2
+    },
+    {
+      "id": "bordo",
+      "name": "Bordo",
+      "swatch": "/media/wow-design/yoko/134623-yoko-bordo.webp",
+      "status": "documented",
+      "note": {
+        "el": "134629",
+        "en": "134629"
+      },
+      "image": 3
+    },
+    {
+      "id": "marine",
+      "name": "Marine",
+      "swatch": "/media/wow-design/yoko/134625-yoko-marine.webp",
+      "status": "documented",
+      "note": {
+        "el": "134631",
+        "en": "134631"
+      },
+      "image": 4
+    },
+    {
+      "id": "onix",
+      "name": "Onix",
+      "swatch": "/media/wow-design/yoko/134628-yoko-onyx.webp",
+      "status": "documented",
+      "note": {
+        "el": "134634",
+        "en": "134634"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6,2x12,5 cm / / 2.5”x5”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-yoko-origami/origami-daisy-8.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Daisy, διακοσμητικό",
+        "en": "Origami Daisy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-yoko-origami/orogami-pewter-1.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Pewter, διακοσμητικό",
+        "en": "Origami Pewter, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-yoko-origami/origami-moss-8.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Moss, διακοσμητικό",
+        "en": "Origami Moss, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-yoko-origami/origami-bordo-8.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Bordo, διακοσμητικό",
+        "en": "Origami Bordo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-yoko-origami/origami-marine-8-1.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Marine, διακοσμητικό",
+        "en": "Origami Marine, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-yoko-origami/origami-onix-8.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Onix, διακοσμητικό",
+        "en": "Origami Onix, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-yoko-origami/origami-daisy-8.webp",
+      "width": 458,
+      "height": 227,
+      "alt": {
+        "el": "Origami Daisy, διακοσμητικό",
+        "en": "Origami Daisy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

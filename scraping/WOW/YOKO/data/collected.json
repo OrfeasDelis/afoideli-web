@@ -28,6 +28,16 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/yoko/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "lang": "en",
+        "text": "ORIGAMI: * 8 different patterns randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=4"
       }
     ],
     "colours": [
@@ -87,7 +97,7 @@
       {
         "name": null,
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -132,7 +142,7 @@
         "family": "Origami",
         "kind": "variant",
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "134633",
@@ -153,7 +163,7 @@
         "family": "Origami",
         "kind": "variant",
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "134632",
@@ -174,7 +184,7 @@
         "family": "Origami",
         "kind": "variant",
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "134630",
@@ -195,7 +205,7 @@
         "family": "Origami",
         "kind": "variant",
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "134629",
@@ -216,7 +226,7 @@
         "family": "Origami",
         "kind": "variant",
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "134631",
@@ -237,7 +247,7 @@
         "family": "Origami",
         "kind": "variant",
         "size": "6,2x12,5 cm / / 2.5”x5”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "134634",
@@ -254,7 +264,62 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Yōko; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm; Origami; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 12 N/mm²; ≥ 600 N",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V2",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "White body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=14"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1359,7 +1424,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/09/yoko_web_baja.pdf",
-        "title": null,
+        "title": "YŌKO",
         "kind": "catalogue",
         "pages": 17,
         "textFile": "documents/text/catalogue.txt",
@@ -1915,6 +1980,13 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=13",
+      "catalogue.pdf#page=15"
     ]
   },
   "products": [
@@ -1974,6 +2046,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «YŌKO» (PDF page 1) and the packing sheet's «YŌKO PACKING»; the thickness on PDF page 15 (catalogue page 26, the drawings «Yōko», 8,5 mm, and «Origami», 9,5 mm over its raised fold and 8,5 mm for the body), since the technical table's Dimensional Features print length and width only; the technical table, PDF page 14 (catalogue page 24), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the norm and the specification as printed: the Dimensional Features cell prints four lines, the bold «Yōko», its size, the bold «Origami» and its size, joined by «; »; the label «Modulus of rupture and breaking strength» wrapped over two lines read as one, its two lines of values joined by «; », the superscript «N/mm²» as printed; the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the row «White body» prints «-» in both cells beside its icon. The table has no frost or non-slip row.",
+    "The bold line above the table (PDF page 14) and Origami's line on the sizes page, «* 8 different patterns randomly mixed within the box» (PDF page 4, under the heading ORIGAMI, which the feature puts before it), are collected among the features, as printed.",
+    "The sizes page (PDF page 4) prints «YŌKO 6,25x12,5 cm / 2.5”x5”» and «ORIGAMI 6,25x12,5 cm / 2.5”x5”», each in Daisy, Pewter, Moss, Bordo, Marine and Onix, and «YOKO ROUNDED EDGE 1,1x12,5 cm / 0.43”x5” * Available in all Yōko Colours», with «W18», «W21» and «WS3» beside a «$» mark; PDF page 14 prints «06. PRICE CODE»: YŌKO W18, ORIGAMI W21, ROUNDED EDGE WS3, the references the cards print after their codes (not collected: the record shows no price data). The cards and the packing sheet print the size «6,2x12,5 cm», the catalogue's sizes page and its packing table «6,25x12,5 cm», its Dimensional Features 62,0 mm by 125,0 mm and its drawings 62,0 mm by 125 mm.",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraphs), page 4 (sizes, colours, Origami's pattern count and the rounded edge), page 7 (the bathroom the record's card shows, captioned «Yōko Daisy / Wall: Origami Pewter»), page 13 (the café the record's hero shows, beside a close view of its bench, captioned «Yōko Bordo 60% / Origami Bordo 40% / Floor: Abbey Stone XXL Rila (Abbey Stone Collection)») and page 15 (the drawings' thickness)."
   ]
 }

@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=16"
       }
     ],
     "colours": [
@@ -78,7 +83,7 @@
       {
         "name": "Halo XXL",
         "size": "44x44 cm / 17.2\"x17.2\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -113,7 +118,7 @@
       {
         "name": "Halo M",
         "size": "11x22 cm / 4.3\"x8.6\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -148,7 +153,7 @@
       {
         "name": "Halo S",
         "size": "11x11 cm / 4.3\"x4.3\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -182,7 +187,80 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm; 110,0 mm +/- 0,9 mm x 222,0 mm +/- 1,3 mm; 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 3: Dawn, Noon & Middday Sand; PEI 2: Night",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "value": "R10 / CLASS 2 / DCOF >0,42",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V3",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=16"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -655,7 +733,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/HALO-CAT.pdf",
-        "title": null,
+        "title": "HALO",
         "kind": "catalogue",
         "pages": 19,
         "textFile": "documents/text/catalogue.txt",
@@ -1178,6 +1256,13 @@
           "printed": "Halo S             11x11 cm         30        7,77 kg     0,363 m2         125           45,375 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=14",
+      "catalogue.pdf#page=17"
     ]
   },
   "products": [],
@@ -1191,6 +1276,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «HALO» (PDF page 1) and the packing sheet's «HALO PACKING»; the thickness, 10 mm for every size, on PDF page 17 (catalogue page 30, 06. TECHNICAL DRAWINGS: «HALO XXL», «HALO M» and «HALO S», each 10 mm / 0.39 in), since the technical table's Dimensional Features print length and width only; the technical table, PDF page 16 (catalogue page 28), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature: the English label, the norm and the specification as printed, the three sizes of Dimensional Features, the two lines of Modulus of rupture and of the PEI cell and the two norms of Non-slip value joined by «; », a norm wrapped over two lines («UNE-EN ISO» / «10545-2:2019») read as one; the subscript of «Eb» written inline; the PEI cell prints «Middday Sand» (as printed); the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain tile» prints «-» in both cells beside its icon.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 16), is collected among the features, as printed.",
+    "The catalogue's PDF page 16 also prints «05. PRICE CODE / CODIGO TARIFA»: HALO S, HALO M and HALO XXL, each «W25», the reference every card prints after its code; PDF page 4 prints «W25» beside each size heading with a «$» mark. Not collected: the record shows no price data.",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraphs), page 4 (sizes and colours: HALO XXL 44x44 cm, HALO M 11x22 cm and HALO S 11x11 cm, each in Dawn, Midday Sand, Noon and Night; no finish word is printed), page 7 (the bedroom photograph the record's hero shows, captioned «Halo XXL Midday Sand 94,2% / Roots S White Gloss 5,8% / Wall: Fayenza & Fayenza Square Deep White (Fayenza Collection)»), page 14 (a close view of the bathroom the record's card shows, captioned «Halo XXL Noon 94,2% / Halo S Dawn 5,8%», beside the whole room) and page 17 (the drawings' thickness)."
   ]
 }

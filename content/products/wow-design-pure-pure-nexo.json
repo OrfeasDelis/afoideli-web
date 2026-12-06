@@ -1,0 +1,265 @@
+{
+  "id": "wow-design-pure-pure-nexo",
+  "slug": "wow-design-pure-pure-nexo",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Pure, catalogue (PDF)",
+      "file": "scraping/WOW/PURE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Pure-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 6, 12, 13, 16, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/pure/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Pure Nexo",
+  "brand": "wow-design",
+  "collection": "wow-design-pure",
+  "category": "tiles",
+  "type": {
+    "el": "Πλακάκι",
+    "en": "Tile"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "6x15cm / 2.4”x6”",
+      "thickness": 8.5,
+      "codes": {
+        "quartz-gloss": "142331",
+        "amber-gloss": "142333",
+        "jasper-gloss": "142332",
+        "emerald-gloss": "142335",
+        "sapphire-gloss": "142334",
+        "chalk-matt": "142337",
+        "sand-matt": "142336"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "quartz-gloss",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/pure/142276-5-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142331",
+        "en": "142331"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 0
+    },
+    {
+      "id": "amber-gloss",
+      "name": "Amber",
+      "swatch": "/media/wow-design/pure/142278-6-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142333",
+        "en": "142333"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 1
+    },
+    {
+      "id": "jasper-gloss",
+      "name": "Jasper",
+      "swatch": "/media/wow-design/pure/142277-1-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142332",
+        "en": "142332"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 2
+    },
+    {
+      "id": "emerald-gloss",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/pure/142280-1-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142335",
+        "en": "142335"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 3
+    },
+    {
+      "id": "sapphire-gloss",
+      "name": "Sapphire",
+      "swatch": "/media/wow-design/pure/142279-6-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142334",
+        "en": "142334"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 4
+    },
+    {
+      "id": "chalk-matt",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/pure/142676-1-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142337",
+        "en": "142337"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 5
+    },
+    {
+      "id": "sand-matt",
+      "name": "Sand",
+      "swatch": "/media/wow-design/pure/142675-3-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142336",
+        "en": "142336"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6x15cm / 2.4”x6”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142331-4-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Quartz Gloss, πλακάκι",
+        "en": "Pure Nexo Quartz Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142333-6-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Amber Gloss, πλακάκι",
+        "en": "Pure Nexo Amber Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142332-6-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Jasper Gloss, πλακάκι",
+        "en": "Pure Nexo Jasper Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142335-5-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Emerald Gloss, πλακάκι",
+        "en": "Pure Nexo Emerald Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142334-6-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Sapphire Gloss, πλακάκι",
+        "en": "Pure Nexo Sapphire Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142337-1-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Chalk Matt, πλακάκι",
+        "en": "Pure Nexo Chalk Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142336-6-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Sand Matt, πλακάκι",
+        "en": "Pure Nexo Sand Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-pure-pure-nexo/142331-4-copia.webp",
+      "width": 224,
+      "height": 571,
+      "alt": {
+        "el": "Pure Nexo Quartz Gloss, πλακάκι",
+        "en": "Pure Nexo Quartz Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

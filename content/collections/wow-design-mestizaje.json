@@ -1,0 +1,419 @@
+{
+  "id": "wow-design-mestizaje",
+  "slug": "wow-design-mestizaje",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MESTIZAJE, catalogue (PDF)",
+      "file": "scraping/WOW/MESTIZAJE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoMestizaje-1.pdf",
+      "page": "PDF pages 2, 3, 6, 16, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, MESTIZAJE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MESTIZAJE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MESTIZAJE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/mestizaje/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 27); no year of design is printed (the catalogue is ©2023 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 11 mm of Zellige and Zellige Decor and the 10 mm of Chateau, Chateau Antique and Chateau Crayon are the catalogue's (PDF page 25, the technical drawings «ZELLIGE», «CHATEAU» and «CHATEAU CRAYON»); the technical tables' Dimensional Features (PDF page 24) print length and width only.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's product introduction (PDF page 3) prints every series, size and colour the cards print, and no other.",
+    "The page's characteristics block prints «7 COLOURS»: it counts White and Graphite in the Zellige and the Chateau groups; the record names each once: 5 colours.",
+    "The uses table also marks «Showers & Steam S.» for both bodies, for which the site has no use.",
+    "The uses table marks Indoor Floor and Outdoor Floor for the porcelain body with «Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states its first two sentences, beside the catalogue's non-slip row (CHATEAU: R10 / CLASS 1 / DCOF >0,46, except Chateau White Gloss).",
+    "The uses table prints «Anti-Slip (DCOF) >0.42 Graphite Matt» and «>0.48 Cotto Matt», the catalogue «DCOF >0,46» (2023): the record shows the catalogue's row as printed and not the page's figures.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 6) captioned «Zellige Aqua / Chateau White Gloss», and the hero's dining room (PDF page 16) captioned «Chateau Cotto», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W14, W16, W18, W20, W21, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 24, «Price Code / Código de tarifa»), and the record shows no price data.",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The page prints code 120455 on two cards of the group «Chateau» (18.5x18.5 cm): «Chateau White», GLOSS, with the photograph 111379.jpg, and «Chateau Graphite», MATT, with the photograph 111381.jpg; the catalogue prints no code (its product introduction, PDF page 3, lists Chateau in White Gloss, Cotto and Graphite): the code is shown for neither until the maker says which tile it is.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Mestizaje collection page (en) and catalogue MESTIZAJE: the summary from the page's PRODUCT line («PORCELAIN BODY», «WHITE BODY»), the uses tables and the page's paragraph («Embracing ancestral “Zellige” art and the antique terracotta charms»); the intro is the catalogue's introduction (PDF page 2): its second sentence whole, and the third trimmed («We propose», «with 12 blended shades for each one», «graceful», «century old beauty of clay in chalky colours, embellished by the passage of time» left out), «inspired in» corrected to «inspired by») and awaits the owner's review."
+  ],
+  "name": "Mestizaje",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια τοίχου Zellige από λευκή μάζα και πλακάκια δαπέδου Chateau από πορσελανάτο, που αγκαλιάζουν την πανάρχαιη τέχνη του Zellige και την παλιά terracotta.",
+    "en": "White body Zellige wall tiles and porcelain body Chateau floor tiles, embracing ancestral Zellige art and antique terracotta."
+  },
+  "intro": {
+    "el": "Οι τοίχοι Zellige αποτίουν φόρο τιμής στην τέχνη του βορειοαφρικανικού Zellige, που περνά από γενιά σε γενιά. Ζωντανά διαφανή χρώματα, υφές και διαμορφωμένες πλάτες για τους τοίχους σας, σε συνδυασμό με τα δάπεδα Chateau, εμπνευσμένα από τη γαλλική terracotta.",
+    "en": "Zellige walls are a tribute to the North African Zellige craftsmanship, treasured from one generation to another. Vibrant translucent colours, surface textures and shaped backs for your walls, in combination with Chateau floors inspired by French terracotta."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Zellige Decor: 24 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Zellige Decor: 24 different patterns randomly mixed within the box."
+    },
+    {
+      "el": "Chateau Antique: 28 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Chateau Antique: 28 different patterns randomly mixed within the box."
+    },
+    {
+      "el": "Πορσελανάτο (Chateau, Chateau Antique, Chateau Crayon): τοίχοι και δάπεδα εσωτερικά και εξωτερικά, ντουζιέρες και πισίνες.",
+      "en": "Porcelain body (Chateau, Chateau Antique, Chateau Crayon): indoor and outdoor walls and floors, showers and pools."
+    },
+    {
+      "el": "Λευκή μάζα (Zellige, Zellige Decor, Rounded Edge): εσωτερικοί τοίχοι και ντουζιέρες.",
+      "en": "White body (Zellige, Zellige Decor, Rounded Edge): indoor walls and showers."
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "12.5x12.5 cm / 5\"x5\" · 18.5x18.5 cm / 7\"x7\" · 4x22.6 cm / 1.5\"x9\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο / Λευκή μάζα",
+        "en": "Porcelain body / White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/mestizaje/111338.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/mestizaje/111344.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua",
+      "swatch": "/media/wow-design/mestizaje/111346.webp",
+      "status": "documented"
+    },
+    {
+      "id": "turques",
+      "name": "Turques",
+      "swatch": "/media/wow-design/mestizaje/111345.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/mestizaje/111380.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        11,
+        10
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        11,
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Zellige: 12.5x12.5 cm / 5\"x5\"",
+        "thickness": 11,
+        "codes": {
+          "white": "111338"
+        }
+      },
+      {
+        "format": "Chateau: 18.5x18.5 cm / 7\"x7\"",
+        "thickness": 10,
+        "codes": {
+          "cotto": "120440"
+        }
+      },
+      {
+        "format": "Chateau Crayon: 4x22.6 cm / 1.5\"x9\"",
+        "thickness": 10,
+        "codes": {
+          "cotto": "111377",
+          "graphite": "111378"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "Zellige: 12.5x12.5 cm / 5\"x5\"",
+        "thickness": 11,
+        "codes": {
+          "white": "111339",
+          "graphite": "111344",
+          "aqua": "111346",
+          "turques": "111345"
+        }
+      },
+      {
+        "format": "Chateau Crayon: 4x22.6 cm / 1.5\"x9\"",
+        "thickness": 10,
+        "codes": {
+          "white": "111376"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    11,
+    10
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/mestizaje/25-16.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα και ξύλινη σκάλα-πετσετοκρεμάστρα, με πλακάκια Zellige Aqua στον τοίχο και Chateau White Gloss στο δάπεδο",
+        "en": "A bathroom with a freestanding bath and a wooden towel ladder, with Zellige Aqua tiles on the wall and Chateau White Gloss tiles on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/mestizaje/28-10.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Τραπεζαρία με ξύλινο τραπέζι και δύο παράθυρα, με δάπεδο από πλακάκια Chateau Cotto",
+        "en": "A dining room with a wooden table and two windows, its floor in Chateau Cotto tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/mestizaje/mestizaje-2026-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Mestizaje, Zellige και Chateau σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Mestizaje tiles, Zellige and Chateau in several colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "CHATEAU",
+      "ZELLIGE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος MESTIZAJE, σελίδα PDF 24 (σελίδες 46 και 47 του καταλόγου)",
+      "en": "WOW, catalogue MESTIZAJE, PDF page 24 (catalogue pages 46 and 47)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "186 mm +/- 0,6 % x 186 mm +/- 0,6 %; 40,3 mm +/- 0,6 % x 226,7 mm +/- 0,6 %",
+          "125,7 mm +/- 0,75 mm x 125,7 mm +/- 0,75 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%",
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          },
+          "Thickness ≥ 7,5 mm mínimo 12 N/mm²; Thickness < 7,5 mm mínimo 15 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "White Gloss: PEI 4; Cotto: PEI 3; Graphite: PEI 2",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          },
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA",
+          "GA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          {
+            "el": "Cotto και Graphite: GHA· White Gloss: GLB",
+            "en": "Cotto & Graphite: GHA; White Gloss: GLB"
+          },
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          ">3",
+          "Class 5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R10 / CLASS 1· DCOF >0,46· (εκτός από Chateau White Gloss)",
+            "en": "R10 / CLASS 1; DCOF >0,46; (Except Chateau White Gloss)"
+          },
+          ""
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Mestizaje",
+        "en": "Mestizaje catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Mestizaje",
+        "en": "Mestizaje packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

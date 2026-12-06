@@ -28,6 +28,21 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sweet-bars/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "lang": "en",
+        "text": "WARNING! The size of the piece may vary depending on the colour. We do not recommend using compositions that mix different colours.",
+        "sourceUrl": "catalogue.pdf#page=21"
       }
     ],
     "colours": [
@@ -199,7 +214,7 @@
       {
         "name": "Porcelain Body",
         "size": "11,6x11,6 cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -228,7 +243,7 @@
       {
         "name": "Porcelain Body",
         "size": "11,6x11,6 cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -269,7 +284,7 @@
       {
         "name": "White Body Matt",
         "size": "12,5x25 cm / 5”x10”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -313,7 +328,7 @@
       {
         "name": "White Body Gloss",
         "size": "12,5x25 cm / 5”x10”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -359,7 +374,120 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "116 mm +/- 0,6% x 116 mm +/- 0,6%",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "≤ 0,5%",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm²; Individual Minimum 32 N/mm²",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Porcelain Body",
+        "norm": "",
+        "value": "-",
+        "sheet": "Porcelain Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "125 mm +/- 0,75 mm x 250 mm +/- 0,75mm",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm²; Thickness < 7,5 mm mínimo 15 N/mm²",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "White Body",
+        "norm": "",
+        "value": "-",
+        "sheet": "White Body",
+        "sourceUrl": "catalogue.pdf#page=22"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1327,7 +1455,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/10/SWEET-BARS-baja-1.pdf",
-        "title": null,
+        "title": "SWEET BARS",
         "kind": "catalogue",
         "pages": 25,
         "textFile": "documents/text/catalogue.txt",
@@ -2202,6 +2330,15 @@
           "printed": "SB (White body)       12,5x25 cm         14         7,05 kg     0,438 m2         138         60,444 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=14",
+      "catalogue.pdf#page=17",
+      "catalogue.pdf#page=21"
     ]
   },
   "products": [],
@@ -2215,6 +2352,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «SWEET BARS» (PDF page 1) and the packing sheet's «SWEET BARS PACKING»; the thickness on PDF page 21 (catalogue page 39, the drawings «Porcelain Body» and «Ceramic Tiles (white body)», each 8,5 mm through the body and 10,5 mm over the bars); the technical tables, PDF page 22 (catalogue pages 40 and 41), «SWEET BARS | Technical Features - Características técnicas»: two tables side by side, the porcelain body's under «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» and the white body's under «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)», each row with its table in «sheet», named by the body its last row prints («Porcelain Body», «White Body»); labels, norms and specifications as printed (read at 200 dpi): «Modulus of rupture and breaking strength» wrapped over two lines read as one, two or three lines of one cell joined by «; », the superscript «N/mm²» as printed, the white body's «15  N/mm²» double space written single; the last rows print «-» and no norm. Neither table prints a frost, non-slip, abrasion or tone row.",
+    "The bold lines above the two tables (PDF page 22) and the drawings' warning, «WARNING! The size of the piece may vary depending on the colour. We do not recommend using compositions that mix different colours.» (PDF page 21), are collected among the features, as printed.",
+    "The sizes pages print «SB 11,6x11,6cm / 4.6”x4.6”» with «W32 (Matt & White Gloss)» and «W41 (Gloss)» beside a «$» mark: SB White Gloss, Turques Gloss, Honey Gloss, Olive Gloss, Teal Gloss, Indigo Gloss, Biscuit Matt and Tan Matt (PDF page 4); «SB 12,5x25 cm / 5”x10”» W32: SB White Matt, Sand Matt, Grey Matt, Blush Matt, Sage Matt, Teal Matt and Berry Matt (PDF page 6), and SB Deep White, Greige, Mineral Grey, Coral, Fern, Royal Green, Peacock Blue and Ebony (PDF page 8). PDF page 21 prints «Price code - Código de tarifa»: W32 for SB Biscuit Matt, Tan Matt & White Gloss and for both white-body groups, W41 for SB Turques Gloss, Honey Gloss, Olive Gloss, Teal Gloss & Indigo Gloss, the references the cards print after their codes (not collected: the record shows no price data).",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraph), pages 4, 6 and 8 (sizes, colours and finishes), page 14 (the gelato bar the record's card shows, captioned «SB Tan Matt / SB Teal Gloss»), page 17 (the bathroom the record's hero shows, captioned «SB Fern») and page 21 (the drawings' thickness and the warning)."
   ]
 }

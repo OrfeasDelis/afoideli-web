@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-enso-kintsugi",
+  "slug": "wow-design-enso-kintsugi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ENSŌ, catalogue (PDF)",
+      "file": "scraping/WOW/ENSO/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO_enso-WEB.pdf",
+      "page": "PDF pages 2, 4, 5, 7, 9, 10, 11",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ENSŌ PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ENSO/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ENSO_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/enso/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Kintsugi",
+  "brand": "wow-design",
+  "collection": "wow-design-enso",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12.5x12.5 cm / 5\"x5\"",
+      "thickness": 8.5,
+      "codes": {
+        "ivory": "120847",
+        "green": "120849",
+        "blue": "120850"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/wow-design/enso/120839-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "120847",
+        "en": "120847"
+      },
+      "image": 0
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/enso/120845-animacion-4.webp",
+      "status": "documented",
+      "note": {
+        "el": "120849",
+        "en": "120849"
+      },
+      "image": 1
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "swatch": "/media/wow-design/enso/120846-animacion-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "120850",
+        "en": "120850"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12.5x12.5 cm / 5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-enso-kintsugi/4-49.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Kintsugi Ivory, διακοσμητικό",
+        "en": "Kintsugi Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-enso-kintsugi/4-51.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Kintsugi Green, διακοσμητικό",
+        "en": "Kintsugi Green, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-enso-kintsugi/4-52.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Kintsugi Blue, διακοσμητικό",
+        "en": "Kintsugi Blue, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-enso-kintsugi/4-49.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Kintsugi Ivory, διακοσμητικό",
+        "en": "Kintsugi Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

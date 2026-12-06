@@ -1,0 +1,201 @@
+{
+  "id": "wow-design-pure-pure-comb",
+  "slug": "wow-design-pure-pure-comb",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Pure, catalogue (PDF)",
+      "file": "scraping/WOW/PURE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Pure-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 6, 12, 13, 16, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/pure/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Pure Comb",
+  "brand": "wow-design",
+  "collection": "wow-design-pure",
+  "category": "tiles",
+  "type": {
+    "el": "Πλακάκι",
+    "en": "Tile"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x15cm / 2”x6”",
+      "thickness": 9,
+      "codes": {
+        "quartz": "142288",
+        "amber": "142290",
+        "jasper": "142289",
+        "emerald": "142292",
+        "sapphire": "142291"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "quartz",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/pure/142276-5-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142288",
+        "en": "142288"
+      },
+      "image": 0
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "swatch": "/media/wow-design/pure/142278-6-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142290",
+        "en": "142290"
+      },
+      "image": 1
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "swatch": "/media/wow-design/pure/142277-1-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142289",
+        "en": "142289"
+      },
+      "image": 2
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/pure/142280-1-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142292",
+        "en": "142292"
+      },
+      "image": 3
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "swatch": "/media/wow-design/pure/142279-6-copia.webp",
+      "status": "documented",
+      "note": {
+        "el": "142291",
+        "en": "142291"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15cm / 2”x6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-comb/142288-7-copia.webp",
+      "width": 190,
+      "height": 568,
+      "alt": {
+        "el": "Pure Comb Quartz, πλακάκι",
+        "en": "Pure Comb Quartz, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-comb/142290-1-copia.webp",
+      "width": 190,
+      "height": 568,
+      "alt": {
+        "el": "Pure Comb Amber, πλακάκι",
+        "en": "Pure Comb Amber, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-comb/142289-6-copia.webp",
+      "width": 190,
+      "height": 568,
+      "alt": {
+        "el": "Pure Comb Jasper, πλακάκι",
+        "en": "Pure Comb Jasper, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-comb/142292-6-copia.webp",
+      "width": 190,
+      "height": 568,
+      "alt": {
+        "el": "Pure Comb Emerald, πλακάκι",
+        "en": "Pure Comb Emerald, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pure-pure-comb/142291-6-copia.webp",
+      "width": 190,
+      "height": 568,
+      "alt": {
+        "el": "Pure Comb Sapphire, πλακάκι",
+        "en": "Pure Comb Sapphire, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-pure-pure-comb/142288-7-copia.webp",
+      "width": 190,
+      "height": 568,
+      "alt": {
+        "el": "Pure Comb Quartz, πλακάκι",
+        "en": "Pure Comb Quartz, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
