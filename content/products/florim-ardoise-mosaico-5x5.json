@@ -1,0 +1,194 @@
+{
+  "id": "florim-ardoise-mosaico-5x5",
+  "slug": "florim-ardoise-mosaico-5x5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Ardoise - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/cat_ardoise.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cf7da8f-20f0-4f28-9ca8-ad98d8555fe4/pdf/cat_ardoise.pdf",
+      "page": "PDF pages 8, 11, 22, 47",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ARDOISE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/1713 - ARDOISE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/907ee0ea-a461-4035-aaed-ee9a61e72768/pdf/1713%20-%20ARDOISE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Ardoise, certificate (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/Ardoise.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a91be7f8-c32e-430c-b6d8-736a6c94dd84/pdf/Ardoise.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Ardoise Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/Ardoise (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32d4f0ad-6f48-45c9-9672-a1ecf5c1b492/pdf/Ardoise%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/ardoise",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico 5x5",
+  "brand": "florim",
+  "collection": "florim-ardoise",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "blanc": "739356",
+        "ecr": "739358",
+        "ivoire": "739357",
+        "noir": "739361"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "swatch": "/media/florim/ardoise/745924-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739356",
+        "en": "739356"
+      },
+      "image": 0
+    },
+    {
+      "id": "ecr",
+      "name": "Ecrù",
+      "swatch": "/media/florim/ardoise/745925-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739358",
+        "en": "739358"
+      },
+      "image": 1
+    },
+    {
+      "id": "ivoire",
+      "name": "Ivoire",
+      "swatch": "/media/florim/ardoise/738712-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739357",
+        "en": "739357"
+      },
+      "image": 2
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "swatch": "/media/florim/ardoise/745927-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739361",
+        "en": "739361"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Grip"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-ardoise-mosaico-5x5/739356-e3415a97.webp",
+      "width": 1594,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Blanc, ψηφιδωτό",
+        "en": "Mosaico 5x5 Blanc, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-ardoise-mosaico-5x5/739358.webp",
+      "width": 1594,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Ecrù, ψηφιδωτό",
+        "en": "Mosaico 5x5 Ecrù, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-ardoise-mosaico-5x5/739357.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Ivoire, ψηφιδωτό",
+        "en": "Mosaico 5x5 Ivoire, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-ardoise-mosaico-5x5/739361.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Noir, ψηφιδωτό",
+        "en": "Mosaico 5x5 Noir, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-ardoise-mosaico-5x5/739356-e3415a97.webp",
+      "width": 1594,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Blanc, ψηφιδωτό",
+        "en": "Mosaico 5x5 Blanc, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

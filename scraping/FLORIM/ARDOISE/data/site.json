@@ -1,0 +1,429 @@
+{
+  "slug": "florim-ardoise",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο που θυμίζει λαξευμένο σχιστόλιθο, σε ουδέτερες και σύγχρονες αποχρώσεις.",
+      "en": "Fine porcelain stoneware reminiscent of hewn slate, in neutral and modern shades."
+    },
+    "intro": {
+      "el": "Η συλλογή θυμίζει λαξευμένο σχιστόλιθο, πέτρα τυπική της Βόρειας Ευρώπης αλλά αρκετά συνηθισμένη και στην Κεντρική Ευρώπη, ιδίως στη Γαλλία και στο Βέλγιο. Μια προσεκτική χρωματική επιλογή κατέληξε σε ουδέτερες και σύγχρονες αποχρώσεις που υπηρετούν τη ζωντανή υφή.",
+      "en": "The collection is reminiscent of hewn slate, a typical stone of Northern Europe but also rather common in Central Europe, particularly in France and Belgium. A precise chromatic choice selected neutral and modern shades that cater to the vivid texture."
+    },
+    "source": "Florim, Ardoise collection page (en): the summary from the third paragraph («… reminiscent of hewn slate …»), the fourth («… neutral and modern shades …») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph's second sentence as printed and the fourth paragraph's first sentence as printed up to «the vivid texture»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Grip": "Grip",
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11",
+      "id": "grip-r11",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Blanc",
+      "image": "raw/images/products/Blanc/745924_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Blanc» shows this photograph, titled «Ardoise Blanc 120X120 Matte 745924»; it is the photograph of article 745924 («Blanc 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Blanc. Checked by build_florim.py."
+    },
+    {
+      "option": "Ivoire",
+      "image": "raw/images/products/Ivoire/738712_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Ivoire» shows this photograph, titled «Ardoise Ivoire 60X120 Matte 738712»; it is the photograph of article 738712 («Ivoire 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Ivoire. Checked by build_florim.py."
+    },
+    {
+      "option": "Ecrù",
+      "image": "raw/images/products/Ecrù/745925_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Ecrù» shows this photograph, titled «Ardoise Ecrù 120X120 Matte 745925»; it is the photograph of article 745925 («Ecrù 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Ecrù. Checked by build_florim.py."
+    },
+    {
+      "option": "Gris",
+      "image": "raw/images/products/Gris/745926_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Gris» shows this photograph, titled «Ardoise Gris 120X120 Matte 745926»; it is the photograph of article 745926 («Gris 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Gris. Checked by build_florim.py."
+    },
+    {
+      "option": "Plomb",
+      "image": "raw/images/products/Plomb/738715_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Plomb» shows this photograph, titled «Ardoise Plomb 60X120 Matte 738715»; it is the photograph of article 738715 («Plomb 60x120 cm - Matte»), the size table's 60x120 cm 9 mm Matte - R10 code of Plomb. Checked by build_florim.py."
+    },
+    {
+      "option": "Noir",
+      "image": "raw/images/products/Noir/745927_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Noir» shows this photograph, titled «Ardoise Noir 120X120 Matte 745927»; it is the photograph of article 745927 («Noir 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Noir. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 11, 13, 15, 22, 25 and 47)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor: ivoire 80x80 (cat_ardoise.pdf, PDF page 8)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Floor: plombe 60x120 (cat_ardoise.pdf, PDF page 22)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Floor: noir 80x80 (cat_ardoise.pdf, PDF page 47)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/001_amb.jpg",
+      "alt": {
+        "el": "Γωνιά φαγητού με σκούρο τραπέζι, μαύρες και διάφανες καρέκλες και μπουκάλια κρασιού κάτω από ράφι με φωτογραφίες σε κορνίζες, με δάπεδο Ardoise Noir 80x80 cm Grip",
+        "en": "A dining corner with a dark table, black and clear chairs and wine bottles under a shelf of framed photographs, the floor in Ardoise Noir 80x80 cm Grip"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/ardoise.ecru.60x120.jpg",
+      "alt": {
+        "el": "Ενιαίος χώρος με λευκοβαμμένους τοίχους από τούβλο, ξύλινο τραπέζι με λευκές καρέκλες, δερμάτινες πολυθρόνες και καναπέ κάτω από κρυστάλλινο πολυέλαιο, πάνω σε δάπεδο Ardoise",
+        "en": "An open room with white-painted brick walls, a wooden table with white chairs, leather armchairs and a sofa under a crystal chandelier, on an Ardoise floor"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/ardoise.80x80.40x80.20x80.jpg",
+      "alt": {
+        "el": "Χώρος εργασίας από ψηλά: γυάλινο γραφείο με δύο καρέκλες, σκούρος ξύλινος μπουφές με βιβλία και φωτιστικό με τόξο, πάνω σε δάπεδο Ardoise",
+        "en": "A study seen from above: a glass desk with two chairs, a dark wooden sideboard with books and an arc lamp, on an Ardoise floor"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/cat_ardoise.pdf",
+      "label": {
+        "el": "Κατάλογος Ardoise",
+        "en": "Ardoise catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1713 - ARDOISE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Ardoise (αγγλικά)",
+        "en": "Ardoise technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, ARDOISE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)",
+      "en": "Florim, ARDOISE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm MATTE",
+        "note": "1713 - ARDOISE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm GRIP",
+        "note": "1713 - ARDOISE - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "1713 - ARDOISE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "1713 - ARDOISE - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "6 mm MATTE",
+        "note": "1713 - ARDOISE - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Mosaico 5x5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo listello sfalsato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Modulo muretto 3D": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 1,5x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "L-Shaped Element": {
+        "el": "Γωνιακό τεμάχιο",
+        "en": "L-shaped element"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      },
+      "Right/Left Corner Step": {
+        "el": "Γωνιακό σκαλοπάτι, δεξί ή αριστερό",
+        "en": "Right/left corner step"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Ardoise Blanc Mosaico_5X5-30X30 Grip - 739356»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "L-Shaped Element": "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right/Left Corner Step": "Every Right/Left Corner Step row prints the same drawing (gradino angolo dxsx.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "untied": [
+      {
+        "code": "739366",
+        "image": "raw/images/decors/739365.jpg",
+        "note": "The page data gives Staggered Strip Module Gris (739366) the photograph 739365.jpg, which shows the darker, plombe module; the catalogue's code table (cat_ardoise.pdf, PDF page 60) prints 739366 in its gris row and 739365 in its plombe row, as the page's codes do. The Gris finish shows no photograph until the page ties its own."
+      },
+      {
+        "code": "739365",
+        "image": "raw/images/decors/739366.jpg",
+        "note": "The page data gives Staggered Strip Module Plomb (739365) the photograph 739366.jpg, which shows the lighter, gris module; the catalogue's code table (cat_ardoise.pdf, PDF page 60) prints 739365 in its plombe row and 739366 in its gris row, as the page's codes do. The Plomb finish shows no photograph until the page ties its own."
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "withheld": [
+    {
+      "code": "739359",
+      "note": "Mosaico 5x5 739359: the page data prints it as «Mosaic Gris - Grip», the catalogue's code table (cat_ardoise.pdf, PDF page 60, «mosaico grip tessere 5x5») in its plombe row; the page's own photograph 739359.jpg shows the darker grey. Withheld until Florim says which colour it is."
+    },
+    {
+      "code": "739360",
+      "note": "Mosaico 5x5 739360: the page data prints it as «Mosaic Plomb - Grip», the catalogue's code table (cat_ardoise.pdf, PDF page 60, «mosaico grip tessere 5x5») in its gris row; the page's own photograph 739360.jpg shows the lighter grey. Withheld until Florim says which colour it is."
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Ardoise.",
+    "Thickness: the page data and the technical sheet (ARDOISE - Technical Features, PDF page 2) print 9 mm for the 80x80, 60x120 and 40x80 cm tiles and their decors and special pieces; the catalogue's code table (cat_ardoise.pdf, PDF page 60) prints the same codes under «10 mm 3/8”». The record shows the page's 9 mm, as the owner decided for Kronos's 9 and 10 mm (round 22, «Trust the website, 9 mm»); the difference is a question for Florim.",
+    "The catalogue's code table (PDF page 60) also prints 20x80 and 30,4x60,8 cm matte tiles and a 20x80 cm grip tile that the page does not list; the record shows the page's range.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's dining corner, Noir 80x80 cm Grip (738655).",
+    "The head's photograph, «FLORIM - Ardoise - 02» (the page's cover), is filed as ardoise.ecru.60x120.jpg while Florim's list for it names Ecrù 40x80 cm (738719); the band's, «FLORIM - Ardoise - 01», is filed as ardoise.80x80.40x80.20x80.jpg, its floor laid in squares and strips, while Florim's list names Gris 80x80 cm (738647) alone: both alt texts name the collection only, no colour or size.",
+    "Uses: wall as the catalogue's captions print it (PDF pages 11, 13, 15, 22, 25 and 47) and floor from its «Floor:» captions (PDF pages 8, 22 and 47, read on the rendered pages, where they stand on the lines of the wall captions). No document of the collection names an outdoor use.",
+    "The technical table is the sheet's (ARDOISE - Technical Features): page 1, 6 mm (MATTE), and page 2, 9 mm (MATTE, GRIP); a cell is empty where its page prints no such row (high concentrations of acids and alkali and the release of hazardous substances on the 9 mm page, barefoot ramp slipperiness on the 6 mm page). The 9 mm page prints «-» in its MATTE column for barefoot ramp slipperiness, shown as printed."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch c, 2026-12-06: setting photographs seen on per/ARDOISE/contact.jpg and each choice at 1100 px; card 001_amb.jpg (dining corner: Florim's list names Noir 80x80 cm Grip, 738655); hero ardoise.ecru.60x120.jpg, the page's cover; wide ardoise.80x80.40x80.20x80.jpg (3189×1782, 1.79), the view from above. The skeleton proposed no band: it measured the photographs before --place had put them in raw/.",
+    "Cross-check 0/108: every code is printed on the catalogue's code table (PDF page 60), whose colour names are set vertically (the text layer reads «cnalb» for «blanc»), in lower case and as «ecru» and «plombe»; read on the rendered page, every code but the Mosaico 5x5's 739359 and 739360 stands in its colour's row and its size's column.",
+    "Decor photographs checked by their mean colour against the colour cards (Gris about 190, Plomb about 154 in the red channel; the mosaics' grout adds about 20): 739359.jpg and 739365.jpg are the darker grey, 739360.jpg and 739366.jpg the lighter."
+  ]
+}
