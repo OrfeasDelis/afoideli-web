@@ -1,0 +1,310 @@
+{
+  "id": "wow-design-gradient",
+  "slug": "wow-design-gradient",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GRADIENT, catalogue (PDF)",
+      "file": "scraping/WOW/GRADIENT/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRADIENT_2025-web.pdf",
+      "page": "PDF pages 2, 5, 8, 9, 11, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/gradient/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no paragraph, no uses table and no packing sheet; the catalogue states no use: the record shows no application, and its copy is the catalogue's.",
+    "The page prints no thickness: the 9,5 mm of every size row is the catalogue's (PDF page 12, the drawings «GRADIENT / GRADIENT DECOR» and «GRADIENT CRAYON», 9,5 mm / 0.37 in); the technical table's Dimensional Features (PDF page 13) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue (PDF pages 2, 4 and 8) prints every colour, finish and size the cards print.",
+    "The page's characteristics block prints «4 COLOURS», and the catalogue four colours in each format: White Matt, White Gloss, Greige Gloss and Indigo Gloss (PDF page 2). The record lists five names because the page labels its white tiles «White Gloss» and «White Matt» on the Gradient cards and the matt white «White» on the Gradient Crayon card, and prints Greige and Indigo without a finish: those labels are kept as printed.",
+    "The Gradient Crayon cards print «4.3x24.3 cm / 1.7\"x9.5\"», as the catalogue does (4,3x24,3 cm, PDF page 2); the page's group heading prints «4,3x24,5cm / 1.7\"x9.5\"».",
+    "The catalogue also prints «GRADIENT DECOR» (PDF pages 4 and 12; price code W12, PDF page 13), which the page prints no card of: the record shows none.",
+    "The photographs print no captions on the page; the hero's bathroom is printed in the catalogue (PDF page 5) with the caption «GRADIENT Greige Gloss», and the card's desk corner (PDF page 9) with «GRADIENT CRAYON Indigo Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 12); the record has no field for them. The cards' references (W07, W21, WS3, WS5) are the catalogue's price codes («Price Code», PDF page 13: W07 Gradient Matt / Gloss, W12 Gradient Decor, W21 Crayon, WS3 Rounded Edge, WS5 Edge Corner); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The page prints 109249 on two cards of its group «Crayon»: «Gradient Crayon / Greige», 4.3x24.3 cm, GLOSS, whose photograph is 109249-113x450.jpg, and «Gradient Crayon / Indigo», 4.3x24.3 cm, GLOSS, whose photograph is 109325-113x450.jpg; the catalogue prints no code (it prints both colours, Greige Gloss and Indigo Gloss, for Gradient Crayon: PDF pages 2 and 8). Not shown until the maker confirms each card's code.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, catalogue GRADIENT (the page prints no paragraph): the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 13), the cards' finishes («GLOSS», «MATT») and the catalogue's note (PDF page 2, «Each color presents variations of tone between the pieces»); the intro is the catalogue's introduction (PDF page 2): «Blend of chromatic intensities.» as printed, and its note trimmed of «to create the effect that can be seen in the following pages».) and awaits the owner's review."
+  ],
+  "name": "Gradient",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, σε γυαλιστερό και ματ, με διαφορές τόνου από κομμάτι σε κομμάτι σε κάθε χρώμα.",
+    "en": "Dry-pressed white body ceramic tiles, in gloss and matt, each colour with variations of tone between the pieces."
+  },
+  "intro": {
+    "el": "Συνδυασμός χρωματικών εντάσεων. Κάθε χρώμα παρουσιάζει διαφορές τόνου από κομμάτι σε κομμάτι, που έχουν αναζητηθεί σκόπιμα.",
+    "en": "Blend of chromatic intensities. Each color presents variations of tone between the pieces, which have been searched on purpose."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "7,5x30cm / 3\"x12\" · 4.3x24.3 cm / 1.7\"x9.5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white-gloss",
+      "name": "White Gloss",
+      "swatch": "/media/wow-design/gradient/109155-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-matt",
+      "name": "White Matt",
+      "swatch": "/media/wow-design/gradient/109159-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "greige",
+      "name": "Greige",
+      "swatch": "/media/wow-design/gradient/109160-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "swatch": "/media/wow-design/gradient/109324-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/gradient/109245-113x450.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        9.5
+      ]
+    },
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        9.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "7,5x30cm / 3\"x12\"",
+        "thickness": 9.5,
+        "codes": {
+          "white-gloss": "109155",
+          "greige": "109160",
+          "indigo": "109324"
+        }
+      },
+      {
+        "format": "Gradient Crayon: 4.3x24.3 cm / 1.7\"x9.5\"",
+        "thickness": 9.5,
+        "codes": {
+          "white-gloss": "109248"
+        }
+      }
+    ],
+    "matt": [
+      {
+        "format": "7,5x30cm / 3\"x12\"",
+        "thickness": 9.5,
+        "codes": {
+          "white-matt": "109159"
+        }
+      },
+      {
+        "format": "Gradient Crayon: 4.3x24.3 cm / 1.7\"x9.5\"",
+        "thickness": 9.5,
+        "codes": {
+          "white": "109245"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    9.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/gradient/25-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Γωνιά γραφείου σε υπνοδωμάτιο: λευκό γραφείο και καρέκλα μπροστά σε τοίχο με πλακάκια Gradient Crayon Indigo Gloss σε όρθια τοποθέτηση",
+        "en": "A desk corner in a bedroom: a white desk and chair against a wall of Gradient Crayon Indigo Gloss tiles laid upright"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/gradient/1-1.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα και ξύλινο σκαμπό, με τον τοίχο σε πλακάκια Gradient Greige Gloss σε οριζόντιες σειρές, σε διαφορετικούς τόνους",
+        "en": "A bathroom with a free-standing bath and a wooden stool, its wall in Gradient Greige Gloss tiles laid in horizontal rows, in varying tones"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/gradient/gradient-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Gradient σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Gradient tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "GRADIENT"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος GRADIENT, σελίδα PDF 13 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue GRADIENT, PDF page 13 (catalogue page 24)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "74 mm +/- 0,5 % x 300 mm +/- 0,5 %; 43 mm +/- 0,5 % x 243 mm+/- 0,5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≤ 7,5 mm ελάχιστο 15 N/mm2· πάχος > 7,5 mm ελάχιστο 12 N/mm2",
+            "en": "Thickness ≤ 7,5 mm mínimo 15 N/mm2; Thickness > 7,5 mm mínimo 12 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Gradient",
+        "en": "Gradient catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
