@@ -4,7 +4,7 @@
 // publishing stays the owner's decision.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { clearImageRights, OWNER_CATEGORY_PHOTOS_STATEMENT, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_CONFIRMATION_2026_11_29, OWNER_RIGHTS_STATEMENT, photoRights } from "../../scripts/lib/rights.ts";
+import { clearImageRights, OWNER_CATEGORY_PHOTOS_STATEMENT, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_CONFIRMATION_2026_11_29, OWNER_RIGHTS_CONFIRMATION_2026_12_06, OWNER_RIGHTS_STATEMENT, photoRights } from "../../scripts/lib/rights.ts";
 
 const image = (src: string | null, rights = "review") => ({ src, width: src === null ? null : 800, height: src === null ? null : 600, alt: { el: "α", en: "a" }, rights });
 
@@ -56,6 +56,14 @@ describe("clearImageRights", () => {
     expect(OWNER_RIGHTS_CONFIRMATION_2026_11_29).toContain("photographs and logos");
   });
 
+  it("states the owner's dated confirmation that his statement covers the maker new to the site on 2026-12-06, his answer in his words", () => {
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_12_06).toMatch(/2026-12-06/);
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_12_06).toMatch(/2026-11-20/);
+    for (const maker of ["WOW Design"]) expect(OWNER_RIGHTS_CONFIRMATION_2026_12_06).toContain(maker);
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_12_06).toContain("asked «Publish WOW's photos?», he answered «Yes, publish them»");
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_12_06).toContain("photographs and logos");
+  });
+
   it("states the owner's answer, with its date and the statement's, that his statement covers the drawings cut from the makers' data sheets", () => {
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-20/);
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-22/);
@@ -88,16 +96,17 @@ describe("photoRights", () => {
 /**
  * The makers the owner was asked about after his statement, by the day he confirmed that it covers them: their brand
  * files name that confirmation (OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28,
- * OWNER_RIGHTS_CONFIRMATION_2026_11_29), and every other brand file names the statement itself. No maker's rights await
- * his word.
+ * OWNER_RIGHTS_CONFIRMATION_2026_11_29, OWNER_RIGHTS_CONFIRMATION_2026_12_06), and every other brand file names the
+ * statement itself. No maker's rights await his word.
  */
 const CONFIRMED_ON_2026_11_21 = ["4DESIGN", "OPIFICIO-CERAMICO", "ZEBIS"];
 const CONFIRMED_ON_2026_11_28 = ["CERAMICA-SANT-AGOSTINO", "PROVENZA"];
 const CONFIRMED_ON_2026_11_29 = ["FIMA"];
+const CONFIRMED_ON_2026_12_06 = ["WOW"];
 
 /** The source a brand folder's brand file names: the owner's confirmation for a maker he confirmed, else his statement. */
 const statedFor = (brand: string): string =>
-  CONFIRMED_ON_2026_11_21.includes(brand) ? OWNER_RIGHTS_CONFIRMATION : CONFIRMED_ON_2026_11_28.includes(brand) ? OWNER_RIGHTS_CONFIRMATION_2026_11_28 : CONFIRMED_ON_2026_11_29.includes(brand) ? OWNER_RIGHTS_CONFIRMATION_2026_11_29 : OWNER_RIGHTS_STATEMENT;
+  CONFIRMED_ON_2026_11_21.includes(brand) ? OWNER_RIGHTS_CONFIRMATION : CONFIRMED_ON_2026_11_28.includes(brand) ? OWNER_RIGHTS_CONFIRMATION_2026_11_28 : CONFIRMED_ON_2026_11_29.includes(brand) ? OWNER_RIGHTS_CONFIRMATION_2026_11_29 : CONFIRMED_ON_2026_12_06.includes(brand) ? OWNER_RIGHTS_CONFIRMATION_2026_12_06 : OWNER_RIGHTS_STATEMENT;
 
 describe("the brand files", () => {
   it("each state the makers' permission in the owner's words, so a digest writes its pictures cleared: the statement, or for the makers he confirmed it covers since, his confirmation", async () => {
@@ -106,10 +115,10 @@ describe("the brand files", () => {
     expect(brands.length).toBeGreaterThan(5);
     for (const brand of brands) {
       const file = JSON.parse(readFileSync(`scraping/${brand}/brand.json`, "utf8")) as { rights?: { source: string } };
-      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_CONFIRMATION_2026_11_29], brand).toContain(file.rights?.source);
+      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_CONFIRMATION_2026_11_29, OWNER_RIGHTS_CONFIRMATION_2026_12_06], brand).toContain(file.rights?.source);
       expect(file.rights?.source, brand).toBe(statedFor(brand));
     }
-    for (const brand of [...CONFIRMED_ON_2026_11_21, ...CONFIRMED_ON_2026_11_28, ...CONFIRMED_ON_2026_11_29]) expect(brands, brand).toContain(brand);
+    for (const brand of [...CONFIRMED_ON_2026_11_21, ...CONFIRMED_ON_2026_11_28, ...CONFIRMED_ON_2026_11_29, ...CONFIRMED_ON_2026_12_06]) expect(brands, brand).toContain(brand);
   });
 
   // Zucchetti's brand file is new with Veloce, but the maker is not: its records (Octo X and its products) were on the
@@ -224,7 +233,7 @@ describe("the pictures the owner's answer on drawings clears", () => {
     expect(others.length).toBeGreaterThan(1000);
     const stated = statedByBrand();
     for (const picture of others) {
-      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_CONFIRMATION_2026_11_29], picture.src).toContain(picture.rightsSource);
+      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_CONFIRMATION_2026_11_29, OWNER_RIGHTS_CONFIRMATION_2026_12_06], picture.src).toContain(picture.rightsSource);
       const brand = picture.src.split("/")[2] ?? "";
       expect(picture.rightsSource, picture.src).toBe(stated.has(brand) ? stated.get(brand) : OWNER_RIGHTS_STATEMENT);
     }
