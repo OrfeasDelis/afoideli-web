@@ -1,0 +1,168 @@
+{
+  "id": "florim-rawtech-right-corner-step",
+  "slug": "florim-rawtech-right-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rawtech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/RAWTECH/raw/documents/Cat_Rawtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/256c119b-1dd3-443d-8ec6-3c5f6580d155/pdf/Cat_Rawtech.pdf",
+      "page": "PDF pages 9, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RAWTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/RAWTECH/raw/documents/1844 - RAWTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebbd5307-a69a-4954-a791-f0f03fa73b76/pdf/1844%20-%20RAWTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rawtech Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RAWTECH/raw/documents/Rawtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9679b3ad-fff2-4a86-aed9-f05762fc97e0/pdf/Rawtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rawtech, certificate (PDF)",
+      "file": "scraping/FLORIM/RAWTECH/raw/documents/Rawtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9272faba-3e06-4c8a-83c6-9e5016d74c99/pdf/Rawtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rawtech Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RAWTECH/raw/documents/Rawtech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a2bca030-cc5d-4d7e-8f53-43d62cb0bf17/pdf/Rawtech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rawtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Coal», «Dust», «Mud», «White»). The rows of «Right Corner Step» print no colour of the collection as the colour list writes it: each title names its row by «Coal», «Dust», «Mud», «White» (collection page data, e.g. «Right Corner Step Raw Coal - Matte Naturale», code 753915).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Right Corner Step",
+  "brand": "florim",
+  "collection": "florim-rawtech",
+  "category": "tiles",
+  "type": {
+    "el": "Δεξί γωνιακό σκαλοπάτι",
+    "en": "Right corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "coal": "753915",
+        "dust": "753914",
+        "mud": "753913",
+        "white": "753912"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "coal",
+      "name": "Coal",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753915",
+        "en": "753915"
+      }
+    },
+    {
+      "id": "dust",
+      "name": "Dust",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753914",
+        "en": "753914"
+      }
+    },
+    {
+      "id": "mud",
+      "name": "Mud",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753913",
+        "en": "753913"
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753912",
+        "en": "753912"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/rawtech/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/rawtech/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
