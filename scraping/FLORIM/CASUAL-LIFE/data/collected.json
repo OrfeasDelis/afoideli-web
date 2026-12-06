@@ -1,0 +1,3634 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+  },
+  "collection": {
+    "name": "Casual Life",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Natural simplicity",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "lang": "en",
+        "text": "Casual Life adapts with ease and lightness to multiple design languages, from modern design to more traditional aesthetics.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "lang": "en",
+        "text": "Authentic and tactile, the Casual Life collection captivates with its freshness, distinctive monochrome look, and subtle veining that makes it versatile and adaptable to a variety of design styles. It takes center stage across different design languages, maintaining a constant balance between sandy tones and natural shades.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "lang": "en",
+        "text": "Its 4 warm and essential colors, inspired by Beaumanière limestone, create a subtle pattern that embraces the space, bringing a delicate and elegant touch to every architectural setting. The material, shaped by the force of time, reflects the language of a discreet style interpreted in an evolved and captivating way by this collection.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "lang": "en",
+        "text": "Its intrinsic simplicity, in deep harmony with nature, embodies a sober and distinctive elegance.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Talc",
+        "code": null,
+        "swatch": "raw/images/products/Talc/784392.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/casual-life/talc",
+        "previewTitle": "Casual Life Talc 120x120 Matte 9mm",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Champagne",
+        "code": null,
+        "swatch": "raw/images/products/Champagne/784393.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/casual-life/champagne",
+        "previewTitle": "Casual Life Champagne 120x120 Matte 9 mm -784393",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Dove Grey",
+        "code": null,
+        "swatch": "raw/images/products/Dove Grey/784395.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/casual-life/dove-grey",
+        "previewTitle": "Casual Life Dove Grey 120x120 Matte 9mm",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Iron",
+        "code": null,
+        "swatch": "raw/images/products/Iron/784397.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/casual-life/iron",
+        "previewTitle": "Casual Life Iron 120x120 Matte 9mm",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R10",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Smart In&Out - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Canneté",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "120x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784392",
+          "Champagne": "784393",
+          "Dove Grey": "784395",
+          "Iron": "784397"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "80x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784433",
+          "Champagne": "784434",
+          "Dove Grey": "784436",
+          "Iron": "784438"
+        },
+        "sizeInch": [
+          "31¹⁄₂″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784398",
+          "Champagne": "784399",
+          "Dove Grey": "784401",
+          "Iron": "784404"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Smart In&Out - R11 + PTV"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784425",
+          "Champagne": "784426",
+          "Dove Grey": "784428",
+          "Iron": "784430"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784405",
+          "Champagne": "784408",
+          "Dove Grey": "784410",
+          "Iron": "784412"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Smart In&Out - R11 + PTV"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784419",
+          "Champagne": "784420",
+          "Dove Grey": "784422",
+          "Iron": "784424"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784413",
+          "Champagne": "784414",
+          "Dove Grey": "784416",
+          "Iron": "784418"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Smart In&Out - R11 + PTV"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "784446",
+          "Champagne": "784447",
+          "Dove Grey": "784449",
+          "Iron": "784451"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Smart In&Out - R11 + PTV"
+        ],
+        "colours": [
+          "Talc",
+          "Champagne",
+          "Dove Grey",
+          "Iron"
+        ],
+        "codes": {
+          "Talc": "785222",
+          "Champagne": "785223",
+          "Dove Grey": "785224",
+          "Iron": "785225"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Split Wall Champagne - Matte",
+        "title": "Split Wall Champagne - Matte",
+        "family": "Split wall",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Champagne",
+        "code": "785975",
+        "image": "raw/images/decors/785975.jpg",
+        "articleName": "Champagne",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Split Wall Dove Grey - Matte",
+        "title": "Split Wall Dove Grey - Matte",
+        "family": "Split wall",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Dove Grey",
+        "code": "785976",
+        "image": "raw/images/decors/785976.jpg",
+        "articleName": "Dove Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Split Wall Iron - Matte",
+        "title": "Split Wall Iron - Matte",
+        "family": "Split wall",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Iron",
+        "code": "785977",
+        "image": "raw/images/decors/785977.jpg",
+        "articleName": "Iron",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Split Wall Talc - Matte",
+        "title": "Split Wall Talc - Matte",
+        "family": "Split wall",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Talc",
+        "code": "785974",
+        "image": "raw/images/decors/785974.jpg",
+        "articleName": "Talc",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Champagne - Canneté",
+        "title": "Champagne - Canneté",
+        "family": "Cannettato",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Canneté",
+        "colour": "Champagne",
+        "code": "784440",
+        "image": "raw/images/decors/Champagne_cannetè.jpg",
+        "articleName": "Champagne",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Dove Grey - Canneté",
+        "title": "Dove Grey - Canneté",
+        "family": "Cannettato",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Canneté",
+        "colour": "Dove Grey",
+        "code": "784442",
+        "image": "raw/images/decors/Dove_Grey_cannetè.jpg",
+        "articleName": "Dove Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Iron - Canneté",
+        "title": "Iron - Canneté",
+        "family": "Cannettato",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Canneté",
+        "colour": "Iron",
+        "code": "784444",
+        "image": "raw/images/decors/Iron_cannetè.jpg",
+        "articleName": "Iron",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Talc - Canneté",
+        "title": "Talc - Canneté",
+        "family": "Cannettato",
+        "kind": "decor",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Canneté",
+        "colour": "Talc",
+        "code": "784439",
+        "image": "raw/images/decors/Talc_cannetè.jpg",
+        "articleName": "Talc",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Skirting Champagne - Matte Naturale",
+        "title": "Skirting Champagne - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Champagne",
+        "code": "785659",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "CASUAL LIFE CHAMPAGNE MAT BS 4,6X120",
+        "description": "Battiscopa Champagne Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Skirting Dove Grey - Matte Naturale",
+        "title": "Skirting Dove Grey - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Dove Grey",
+        "code": "785658",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "CASUAL LIFE DOVE GREY MAT BS 4,6X120",
+        "description": "Battiscopa Dove Grey Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Skirting Iron - Matte Naturale",
+        "title": "Skirting Iron - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Iron",
+        "code": "785660",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "CASUAL LIFE IRON MAT BS 4,6X120",
+        "description": "Battiscopa Iron Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Skirting Talc - Matte Naturale",
+        "title": "Skirting Talc - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Talc",
+        "code": "785657",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "CASUAL LIFE TALC MAT BS 4,6X120",
+        "description": "Battiscopa Talc Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Step Champagne - Matte Naturale",
+        "title": "Step Champagne - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Champagne",
+        "code": "785663",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "CASUAL LIFE CHAMPAGNE MAT GR 33X120",
+        "description": "Gradino Champagne Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Step Dove Grey - Matte Naturale",
+        "title": "Step Dove Grey - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Dove Grey",
+        "code": "785662",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "CASUAL LIFE DOVE GREY MAT GR 33X120",
+        "description": "Gradino Dove Grey Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Step Iron - Matte Naturale",
+        "title": "Step Iron - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Iron",
+        "code": "785664",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "CASUAL LIFE IRON MAT GR 33X120",
+        "description": "Gradino Iron Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "name": "Step Talc - Matte Naturale",
+        "title": "Step Talc - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Talc",
+        "code": "785661",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "CASUAL LIFE TALC MAT GR 33X120",
+        "description": "Gradino Talc Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "CANNETÉ",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "CANNETÉ",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "CANNETÉ",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "CANNETÉ",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "CANNETÉ",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2478 - CASUAL LIFE - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [
+      {
+        "text": "wall (catalogue captions, PDF pages 11, 17, 19, 21 and 23)",
+        "sourceUrl": "Cat_CASUAL LIFE .pdf#page=11"
+      },
+      {
+        "text": "floor (catalogue captions, PDF pages 13, 15, 17, 19, 21 and 25)",
+        "sourceUrl": "Cat_CASUAL LIFE .pdf#page=13"
+      },
+      {
+        "text": "Direct installation on grass (Cat_CASUAL LIFE .pdf, PDF page 43)",
+        "sourceUrl": "Cat_CASUAL LIFE .pdf#page=43"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Talc/784392.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/12cec004-5c07-4d6c-af35-1c42d6eca027/image/784392.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 120x120 Matte 9mm"
+      },
+      {
+        "file": "raw/images/products/Champagne/784393.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e9eee1b-2b7e-4a25-99f1-e7e9ad6c5267/image/784393.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 120x120 Matte 9 mm -784393"
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784395.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/27d389e9-cd5c-4ed0-87d6-2a9417fc0c0c/image/784395.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 120x120 Matte 9mm",
+        "codes": [
+          "784395"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784397.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a9a2f305-0fb3-4ef7-8fbc-d45afe7ca73a/image/784397.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 120x120 Matte 9mm"
+      },
+      {
+        "file": "raw/images/products/Talc/784433_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c91560a6-3147-4728-a920-ab6ece0e1f00/image/784433_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 80x80 Matte 9 mm -784433 faccia 20",
+        "codes": [
+          "784433"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784392_07.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/46c23535-092d-4fdd-a6b6-752424039dd6/image/784392_07.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 120x120 Matte 9mm - faccia 07",
+        "codes": [
+          "784392"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784398_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/84d58f78-e091-4990-a690-658d84c6b8f1/image/784398_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x120 Matte 9 mm -784398 faccia 20",
+        "codes": [
+          "784398"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784425_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dad271bc-4e5a-49dd-98d7-fb527ed34d18/image/784425_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x120 Grip 9 mm -784425 faccia 20",
+        "codes": [
+          "784425"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784405_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/47443327-9a82-4bcf-ac39-cacc849d1a9f/image/784405_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x60 Matte 9 mm -784405 faccia 40",
+        "codes": [
+          "784405"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/785222_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/261f1a21-19ec-4a1f-b389-caad7a0c4b96/image/785222_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x60 Grip 20 mm -785222 faccia 40",
+        "codes": [
+          "785222"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784413_80.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b253c9bf-52f9-46a2-82d2-8dc126dfffa0/image/784413_80.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 30x60 Matte 9 mm -784413 faccia 80",
+        "codes": [
+          "784413"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784419_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fd419b66-8334-48bb-bfef-f229b9e729f8/image/784419_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x60 Grip 9 mm -784419 faccia 40",
+        "codes": [
+          "784419"
+        ]
+      },
+      {
+        "file": "raw/images/products/Talc/784446_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2a577982-278f-4182-b78f-3a6825c91ee4/image/784446_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x120 Grip 20 mm -784446 faccia 20",
+        "codes": [
+          "784446"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/785223_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dfa741c8-5424-44f4-bdb9-3f5761432568/image/785223_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x60 Grip 20 mm -785223 faccia 40",
+        "codes": [
+          "785223"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784426_18.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bf213a12-8fae-467d-bada-8630cd633677/image/784426_18.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x120 Grip 9 mm -784426 faccia 18",
+        "codes": [
+          "784426"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784414_80.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e2cae2-4e04-4ffd-bb9e-9d8ccb0da4f0/image/784414_80.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 30x60 Matte 9 mm -784414 faccia 80",
+        "codes": [
+          "784414"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784399_19.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/460384d6-bef3-4d02-8001-d1734b5ab5b3/image/784399_19.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x120 Matte 9 mm -784399 faccia 19",
+        "codes": [
+          "784399"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784408_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b82ae95c-38d7-4dfd-bb31-27c874b3bb6c/image/784408_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x60 Matte 9 mm -784408 faccia 40",
+        "codes": [
+          "784408"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784393_19.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/afc38726-4670-4d02-a4d8-a3c254e9a7d6/image/784393_19.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 120x120 Matte 9 mm -784393 faccia 20",
+        "codes": [
+          "784393"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784447_19.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/196d72fc-c3b0-4a88-a5ec-93acbc3f8139/image/784447_19.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x120 Grip 20 mm -784447 faccia 19",
+        "codes": [
+          "784447"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784434_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c8cfc12-fba1-490c-8236-32e74c395aba/image/784434_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 80x80 Matte 9 mm -784434 faccia 20",
+        "codes": [
+          "784434"
+        ]
+      },
+      {
+        "file": "raw/images/products/Champagne/784420_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/741e4946-7292-4705-a94d-d6000fac729a/image/784420_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x60 Grip 9 mm -784420 faccia 40",
+        "codes": [
+          "784420"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/785224_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0cf40c47-57e5-4955-8233-fc0a462a0a26/image/785224_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x60 Grip 20 mm -785224 faccia 40",
+        "codes": [
+          "785224"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784401_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/47344e23-2c78-4b20-8424-61eeecabf3a0/image/784401_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x120 Matte 9 mm -784401 faccia 20",
+        "codes": [
+          "784401"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784410_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a69d9e30-b236-4ba7-ba6f-8d2af85f7c90/image/784410_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x60 Matte 9 mm -784410 faccia 40",
+        "codes": [
+          "784410"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784416_80.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fd1ed6e-52ca-4f30-b2b7-da16f633bef7/image/784416_80.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 30x60 Matte 9 mm -784416 faccia 80",
+        "codes": [
+          "784416"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784436_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ba62d8d-36eb-4541-a9fd-dedd7be3b913/image/784436_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 80x80 Matte 9 mm -784436 faccia 20",
+        "codes": [
+          "784436"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784422_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6970c93f-250d-466e-9e0c-29bf69e805cf/image/784422_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x60 Grip 9 mm -784422 faccia 40",
+        "codes": [
+          "784422"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784428_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9c16073c-1d03-4979-9802-eb74df8c086f/image/784428_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x120 Grip 9 mm -784428 faccia 20",
+        "codes": [
+          "784428"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dove Grey/784449_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/17b609db-d5af-4f01-94dd-35e2475249c3/image/784449_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x120 Grip 20 mm -784449 faccia 20",
+        "codes": [
+          "784449"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784418_80.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fb9eb69-83cb-4dd7-9d46-f2a5fcbf99ae/image/784418_80.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 30x60 Matte 9 mm -784418 faccia 80",
+        "codes": [
+          "784418"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784404_19.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6a129b8-34e5-45eb-92cd-3b647986c8a9/image/784404_19.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x120 Matte 9 mm -784404 faccia 19",
+        "codes": [
+          "784404"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/785225_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a681ab6c-1fb5-4c8a-9eec-8a9b86dad5f5/image/785225_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x60 Grip 20 mm -785225 faccia 40",
+        "codes": [
+          "785225"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784438_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/04e8fb63-aacb-4f11-934a-069b11194b3c/image/784438_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 80x80 Matte 9 mm -784438 faccia 20",
+        "codes": [
+          "784438"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784397_10.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/105406dc-0007-4121-b8c0-bb00f9c9fc78/image/784397_10.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 120x120 Matte 9mm - faccia 10",
+        "codes": [
+          "784397"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784412_40.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89016838-3731-434d-8f04-32e358b096e7/image/784412_40.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x60 Matte 9 mm -784412 faccia 40",
+        "codes": [
+          "784412"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784424_38.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d7337f9-d27d-40b8-8d1b-a4614211e8fd/image/784424_38.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x60 Grip 9 mm -784424 faccia 38",
+        "codes": [
+          "784424"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784430_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a7344148-5fc2-4105-a710-024e5b54df92/image/784430_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x120 Grip 9 mm -784430 faccia 20",
+        "codes": [
+          "784430"
+        ]
+      },
+      {
+        "file": "raw/images/products/Iron/784451_20.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9f1bc1b6-669b-45c5-8063-aa420609c702/image/784451_20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x120 Grip 20 mm -784451 faccia 20",
+        "codes": [
+          "784451"
+        ]
+      },
+      {
+        "file": "raw/images/decors/785975.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93f69757-d985-43a7-9cd7-5449f5edc284/image/785975.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne Split Wall 60x120 Canneté 9mm",
+        "codes": [
+          "785975"
+        ],
+        "family": "Split wall"
+      },
+      {
+        "file": "raw/images/decors/785976.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51f50fca-ab72-4d0f-a623-36a43e225397/image/785976.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey Split Wall 60x120 Canneté 9mm",
+        "codes": [
+          "785976"
+        ],
+        "family": "Split wall"
+      },
+      {
+        "file": "raw/images/decors/785977.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a07628b9-8aa5-453d-a3c6-e12abc2c924d/image/785977.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron Split Wall 60x120 Canneté 9mm",
+        "codes": [
+          "785977"
+        ],
+        "family": "Split wall"
+      },
+      {
+        "file": "raw/images/decors/785974.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c3a40f22-65b5-4fe7-9f01-87d58ebdc557/image/785974.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc Split Wall 60x120 Canneté 9mm",
+        "codes": [
+          "785974"
+        ],
+        "family": "Split wall"
+      },
+      {
+        "file": "raw/images/decors/Champagne_cannetè.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/605732ea-bbe9-489d-b358-455f5bbee3a0/image/Champagne_cannet%C3%A8.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Champagne 60x120 Canneté 9 mm -784440",
+        "codes": [
+          "784440"
+        ],
+        "family": "Cannettato"
+      },
+      {
+        "file": "raw/images/decors/Dove_Grey_cannetè.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2edc8c73-cd25-4d79-a3cf-be22cfd5931a/image/Dove_Grey_cannet%C3%A8.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Dove Grey 60x120 Canneté 9 mm -784442",
+        "codes": [
+          "784442"
+        ],
+        "family": "Cannettato"
+      },
+      {
+        "file": "raw/images/decors/Iron_cannetè.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ffd0f859-4f1c-451d-9d2e-321854f51128/image/Iron_cannet%C3%A8.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Iron 60x120 Canneté 9 mm -784444",
+        "codes": [
+          "784444"
+        ],
+        "family": "Cannettato"
+      },
+      {
+        "file": "raw/images/decors/Talc_cannetè.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d977aaa6-97a7-4e3a-ada9-8505e4cf2ec8/image/Talc_cannet%C3%A8.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Casual Life Talc 60x120 Canneté 9 mm -784439",
+        "codes": [
+          "784439"
+        ],
+        "family": "Cannettato"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "785659",
+          "785658",
+          "785660",
+          "785657"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Stufenbild",
+        "codes": [
+          "785663",
+          "785662",
+          "785664",
+          "785661"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/settings/A4_Talc 120x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/08035071-5914-4620-ab1a-50276da1d9dd/image/A4_Talc%20120x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 04",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE TALC MATTE 120x120 RET",
+            "description": "Talc",
+            "surface": "Matte",
+            "code": "784392"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/A1_Talc 120x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/483a306c-65df-4dbe-960d-27a4179a4870/image/A1_Talc%20120x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 01",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE TALC MATTE 120x120 RET",
+            "description": "Talc",
+            "surface": "Matte",
+            "code": "784392"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/A3_Talc 120x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c25357cc-d535-41d0-b85d-70d61f10f87b/image/A3_Talc%20120x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE TALC MATTE 120x120 RET",
+            "description": "Talc",
+            "surface": "Matte",
+            "code": "784392"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/A2_Talc 120x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b86afb3a-a8a8-4ed8-8abd-4ceb3927b967/image/A2_Talc%20120x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE TALC MATTE 120x120 RET",
+            "description": "Talc",
+            "surface": "Matte",
+            "code": "784392"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/B3_Dove grey 120x120_Canettato Dove grey 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6a368836-08b7-4a58-883d-2fb371ffdcd4/image/B3_Dove%20grey%20120x120_Canettato%20Dove%20grey%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE DOVE GREY MATTE 120x120 RET",
+            "description": "Dove Grey",
+            "surface": "Matte",
+            "code": "784395"
+          },
+          {
+            "kind": "decor",
+            "name": "CASUAL LIFE DOVE GREY CANN 60x120 RET",
+            "description": "Dove Grey Cannet&eacute;",
+            "surface": "Canneté",
+            "code": "784442"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/B1_Dove grey 120x120_Canettato Dove grey 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8be39589-de92-4664-8392-580bcb74fa75/image/B1_Dove%20grey%20120x120_Canettato%20Dove%20grey%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE DOVE GREY MATTE 120x120 RET",
+            "description": "Dove Grey",
+            "surface": "Matte",
+            "code": "784395"
+          },
+          {
+            "kind": "decor",
+            "name": "CASUAL LIFE DOVE GREY CANN 60x120 RET",
+            "description": "Dove Grey Cannet&eacute;",
+            "surface": "Canneté",
+            "code": "784442"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/B2_Dove grey 120x120_Canettato Dove grey 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e3e3b315-d7c5-4b1c-804b-af3a5dd0bccb/image/B2_Dove%20grey%20120x120_Canettato%20Dove%20grey%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE DOVE GREY MATTE 120x120 RET",
+            "description": "Dove Grey",
+            "surface": "Matte",
+            "code": "784395"
+          },
+          {
+            "kind": "decor",
+            "name": "CASUAL LIFE DOVE GREY CANN 60x120 RET",
+            "description": "Dove Grey Cannet&eacute;",
+            "surface": "Canneté",
+            "code": "784442"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/C1_Champagne grip 60x120_Champagne 120x120_Canettè verticale 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aecf7126-eb80-4118-922a-3665d8427123/image/C1_Champagne%20grip%2060x120_Champagne%20120x120_Canette%CC%80%20verticale%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE GRIP 60X120 RET",
+            "description": "Champagne",
+            "surface": "Smart In&Out",
+            "code": "784426"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE MATTE 120x120 RET",
+            "description": "Champagne",
+            "surface": "Matte",
+            "code": "784393"
+          },
+          {
+            "kind": "decor",
+            "name": "CASUAL LIFE CHAMPAGNE CANN 60x120 RET",
+            "description": "Champagne Cannet&eacute;",
+            "surface": "Canneté",
+            "code": "784440"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/C2_Champagne grip 60x120_Champagne 120x120_Canettè verticale 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/351541e1-8253-4c4d-b7e2-cf6621aa2fa1/image/C2_Champagne%20grip%2060x120_Champagne%20120x120_Canette%CC%80%20verticale%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE GRIP 60X120 RET",
+            "description": "Champagne",
+            "surface": "Smart In&Out",
+            "code": "784426"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE MATTE 120x120 RET",
+            "description": "Champagne",
+            "surface": "Matte",
+            "code": "784393"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/C3_Champagne grip 60x120_Champagne 120x120_Canettè verticale 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d4292480-8d78-4b8a-9f70-bba1ac6675d1/image/C3_Champagne%20grip%2060x120_Champagne%20120x120_Canette%CC%80%20verticale%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE GRIP 60X120 RET",
+            "description": "Champagne",
+            "surface": "Smart In&Out",
+            "code": "784426"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE MATTE 120x120 RET",
+            "description": "Champagne",
+            "surface": "Matte",
+            "code": "784393"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/C4_Champagne grip 60x120_Champagne 120x120_Canettè verticale 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c7d54741-2d0e-44da-94aa-7c2f5150ad32/image/C4_Champagne%20grip%2060x120_Champagne%20120x120_Canette%CC%80%20verticale%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE GRIP 60X120 RET",
+            "description": "Champagne",
+            "surface": "Smart In&Out",
+            "code": "784426"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE MATTE 120x120 RET",
+            "description": "Champagne",
+            "surface": "Matte",
+            "code": "784393"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/C5_Champagne grip 60x120_Champagne 120x120_Canettè verticale 60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/402f0501-540b-468a-b345-7a52144a9fed/image/C5_Champagne%20grip%2060x120_Champagne%20120x120_Canette%CC%80%20verticale%2060x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 12",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE GRIP 60X120 RET",
+            "description": "Champagne",
+            "surface": "Smart In&Out",
+            "code": "784426"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE CHAMPAGNE MATTE 120x120 RET",
+            "description": "Champagne",
+            "surface": "Matte",
+            "code": "784393"
+          },
+          {
+            "kind": "decor",
+            "name": "CASUAL LIFE CHAMPAGNE CANN 60x120 RET",
+            "description": "Champagne Cannet&eacute;",
+            "surface": "Canneté",
+            "code": "784440"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio A1_Iron 60x120 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/859db733-5af7-4635-a443-8fe56061c7d1/image/Servizio%20A1_Iron%2060x120%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 13 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x120 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784404"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio A2_Iron 60x120 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2ea0d73d-adc0-4d56-9418-bcf386727b5e/image/Servizio%20A2_Iron%2060x120%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 14 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x120 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784404"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio A3_Iron 60x120 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3171cc57-16ff-4b41-936d-3eae92c806cd/image/Servizio%20A3_Iron%2060x120%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 15 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x120 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784404"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio B1_Iron 60x60 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/587b675e-299b-477c-ba0f-db50e5ddeff4/image/Servizio%20B1_Iron%2060x60%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 16 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x60 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784412"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio B2_Iron 60x60 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/85a11b9d-85c0-4391-a8b6-37ae5892e79e/image/Servizio%20B2_Iron%2060x60%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 17 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x60 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784412"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio C1_Iron 30x60 60x60 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/84b3cffa-36c6-423f-882e-35d2600c5f98/image/Servizio%20C1_Iron%2030x60%2060x60%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 18 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 30x60 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784418"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x60 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784412"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Servizio C2_Iron 30x60 60x60 copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/61b7ec45-760d-4435-9560-a6ca52c4d26a/image/Servizio%20C2_Iron%2030x60%2060x60%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Casual Life - 19 - Iron",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 30x60 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784418"
+          },
+          {
+            "kind": "tile",
+            "name": "CASUAL LIFE IRON MATTE 60x60 RET",
+            "description": "Iron",
+            "surface": "Matte",
+            "code": "784412"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_CASUAL LIFE .pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/23a4be59-86fe-4043-a06b-ca28100ef184/pdf/Cat_CASUAL%20LIFE%20.pdf",
+        "title": "Casual Life - Catalog",
+        "kind": "catalogue",
+        "pages": 51,
+        "textFile": "raw/documents/text/Cat_CASUAL LIFE .txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "file": "raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7354f1c4-9cbc-4b41-97d1-670efea68f99/pdf/2478%20-%20CASUAL%20LIFE%20-%20Technical%20Features.pdf",
+        "title": "CASUAL LIFE - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/2478 - CASUAL LIFE - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "file": "raw/documents/Casual Life (9 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc411bb3-3bb9-48b3-b757-fcd049e86c23/pdf/Casual%20Life%20%289%20mm%29.pdf",
+        "title": "LEED Casual Life (9 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Casual Life (9 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      },
+      {
+        "file": "raw/documents/Casual Life (20 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/942b1cc0-8e44-4367-a8fa-684595fc5716/pdf/Casual%20Life%20%2820%20mm%29.pdf",
+        "title": "LEED Casual Life (20 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Casual Life (20 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/casual-life"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "2478",
+    "articles": [
+      {
+        "code": "784433",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 80x80 cm - Matte",
+        "name": "CASUAL LIFE TALC MATTE 80x80 RET",
+        "description": "Talc",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c91560a6-3147-4728-a920-ab6ece0e1f00/image/784433_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784392",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 120x120 cm - Matte",
+        "name": "CASUAL LIFE TALC MATTE 120x120 RET",
+        "description": "Talc",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/46c23535-092d-4fdd-a6b6-752424039dd6/image/784392_07.jpg",
+        "faces": 10
+      },
+      {
+        "code": "784398",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 60x120 cm - Matte",
+        "name": "CASUAL LIFE TALC MATTE 60x120 RET",
+        "description": "Talc",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/84d58f78-e091-4990-a690-658d84c6b8f1/image/784398_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784425",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 60x120 cm - Grip",
+        "name": "CASUAL LIFE TALC GRIP 60x120 RET",
+        "description": "Talc",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dad271bc-4e5a-49dd-98d7-fb527ed34d18/image/784425_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784405",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 60x60 cm - Matte",
+        "name": "CASUAL LIFE TALC MATTE 60x60 RET",
+        "description": "Talc",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/47443327-9a82-4bcf-ac39-cacc849d1a9f/image/784405_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "785222",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 60x60 cm - Grip",
+        "name": "CASUAL LIFE TALC GRIP 20MM 60x60 RET",
+        "description": "Talc",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/261f1a21-19ec-4a1f-b389-caad7a0c4b96/image/785222_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784413",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 30x60 cm - Matte",
+        "name": "CASUAL LIFE TALC MATTE 30x60 RET",
+        "description": "Talc",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b253c9bf-52f9-46a2-82d2-8dc126dfffa0/image/784413_80.jpg",
+        "faces": 80
+      },
+      {
+        "code": "784419",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 60x60 cm - Grip",
+        "name": "CASUAL LIFE TALC GRIP 60x60 RET",
+        "description": "Talc",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fd419b66-8334-48bb-bfef-f229b9e729f8/image/784419_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784446",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Talc",
+        "title": "Talc 60x120 cm - Grip",
+        "name": "CASUAL LIFE TALC GRIP 20MM 60x120 RET",
+        "description": "Talc",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2a577982-278f-4182-b78f-3a6825c91ee4/image/784446_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "785223",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 60x60 cm - Grip",
+        "name": "CASUAL LIFE CHAMPAGNE GRIP 20MM 60x60 R",
+        "description": "Champagne",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dfa741c8-5424-44f4-bdb9-3f5761432568/image/785223_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784426",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 60x120 cm - Grip",
+        "name": "CASUAL LIFE CHAMPAGNE GRIP 60X120 RET",
+        "description": "Champagne",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bf213a12-8fae-467d-bada-8630cd633677/image/784426_18.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784414",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 30x60 cm - Matte",
+        "name": "CASUAL LIFE CHAMPAGNE MATTE 30x60 RET",
+        "description": "Champagne",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e2cae2-4e04-4ffd-bb9e-9d8ccb0da4f0/image/784414_80.jpg",
+        "faces": 80
+      },
+      {
+        "code": "784399",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 60x120 cm - Matte",
+        "name": "CASUAL LIFE CHAMPAGNE MATTE 60x120 RET",
+        "description": "Champagne",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/460384d6-bef3-4d02-8001-d1734b5ab5b3/image/784399_19.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784408",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 60x60 cm - Matte",
+        "name": "CASUAL LIFE CHAMPAGNE MATTE 60x60 RET",
+        "description": "Champagne",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b82ae95c-38d7-4dfd-bb31-27c874b3bb6c/image/784408_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784393",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 120x120 cm - Matte",
+        "name": "CASUAL LIFE CHAMPAGNE MATTE 120x120 RET",
+        "description": "Champagne",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/afc38726-4670-4d02-a4d8-a3c254e9a7d6/image/784393_19.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784447",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 60x120 cm - Grip",
+        "name": "CASUAL LIFE CHAMPAGNE GRIP 20MM 60x120 R",
+        "description": "Champagne",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/196d72fc-c3b0-4a88-a5ec-93acbc3f8139/image/784447_19.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784434",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 80x80 cm - Matte",
+        "name": "CASUAL LIFE CHAMPAGNE MATTE 80x80 RET",
+        "description": "Champagne",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c8cfc12-fba1-490c-8236-32e74c395aba/image/784434_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784420",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Champagne",
+        "title": "Champagne 60x60 cm - Grip",
+        "name": "CASUAL LIFE CHAMPAGNE GRIP 60x60 RET",
+        "description": "Champagne",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/741e4946-7292-4705-a94d-d6000fac729a/image/784420_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "785224",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 60x60 cm - Grip",
+        "name": "CASUAL LIFE DOVE GREY GRIP 20MM 60x60 R",
+        "description": "Dove Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0cf40c47-57e5-4955-8233-fc0a462a0a26/image/785224_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784401",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 60x120 cm - Matte",
+        "name": "CASUAL LIFE DOVE GREY MATTE 60x120 RET",
+        "description": "Dove Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/47344e23-2c78-4b20-8424-61eeecabf3a0/image/784401_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784410",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 60x60 cm - Matte",
+        "name": "CASUAL LIFE DOVE GREY MATTE 60x60 RET",
+        "description": "Dove Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a69d9e30-b236-4ba7-ba6f-8d2af85f7c90/image/784410_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784416",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 30x60 cm - Matte",
+        "name": "CASUAL LIFE DOVE GREY MATTE 30x60 RET",
+        "description": "Dove Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fd1ed6e-52ca-4f30-b2b7-da16f633bef7/image/784416_80.jpg",
+        "faces": 80
+      },
+      {
+        "code": "784436",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 80x80 cm - Matte",
+        "name": "CASUAL LIFE DOVE GREY MATTE 80x80 RET",
+        "description": "Dove Grey",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ba62d8d-36eb-4541-a9fd-dedd7be3b913/image/784436_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784422",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 60x60 cm - Grip",
+        "name": "CASUAL LIFE DOVE GREY GRIP 60x60 RET",
+        "description": "Dove Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6970c93f-250d-466e-9e0c-29bf69e805cf/image/784422_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784395",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 120x120 cm - Matte",
+        "name": "CASUAL LIFE DOVE GREY MATTE 120x120 RET",
+        "description": "Dove Grey",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/27d389e9-cd5c-4ed0-87d6-2a9417fc0c0c/image/784395.jpg",
+        "faces": 10
+      },
+      {
+        "code": "784428",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 60x120 cm - Grip",
+        "name": "CASUAL LIFE DOVE GREY GRIP 60X120 RET",
+        "description": "Dove Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9c16073c-1d03-4979-9802-eb74df8c086f/image/784428_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784449",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dove Grey",
+        "title": "Dove Grey 60x120 cm - Grip",
+        "name": "CASUAL LIFE DOVE GREY GRIP 20MM 60x120 R",
+        "description": "Dove Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/17b609db-d5af-4f01-94dd-35e2475249c3/image/784449_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784418",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 30x60 cm - Matte",
+        "name": "CASUAL LIFE IRON MATTE 30x60 RET",
+        "description": "Iron",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fb9eb69-83cb-4dd7-9d46-f2a5fcbf99ae/image/784418_80.jpg",
+        "faces": 80
+      },
+      {
+        "code": "784404",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 60x120 cm - Matte",
+        "name": "CASUAL LIFE IRON MATTE 60x120 RET",
+        "description": "Iron",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6a129b8-34e5-45eb-92cd-3b647986c8a9/image/784404_19.jpg",
+        "faces": 20
+      },
+      {
+        "code": "785225",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 60x60 cm - Grip",
+        "name": "CASUAL LIFE IRON GRIP  20MM 60x60 RET",
+        "description": "Iron",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a681ab6c-1fb5-4c8a-9eec-8a9b86dad5f5/image/785225_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784438",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 80x80 cm - Matte",
+        "name": "CASUAL LIFE IRON MATTE 80x80 RET",
+        "description": "Iron",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/04e8fb63-aacb-4f11-934a-069b11194b3c/image/784438_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784397",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 120x120 cm - Matte",
+        "name": "CASUAL LIFE IRON MATTE 120x120 RET",
+        "description": "Iron",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/105406dc-0007-4121-b8c0-bb00f9c9fc78/image/784397_10.jpg",
+        "faces": 10
+      },
+      {
+        "code": "784412",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 60x60 cm - Matte",
+        "name": "CASUAL LIFE IRON MATTE 60x60 RET",
+        "description": "Iron",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89016838-3731-434d-8f04-32e358b096e7/image/784412_40.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784424",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 60x60 cm - Grip",
+        "name": "CASUAL LIFE IRON GRIP 60x60 RET",
+        "description": "Iron",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d7337f9-d27d-40b8-8d1b-a4614211e8fd/image/784424_38.jpg",
+        "faces": 40
+      },
+      {
+        "code": "784430",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 60x120 cm - Grip",
+        "name": "CASUAL LIFE IRON GRIP 60X120 RET",
+        "description": "Iron",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a7344148-5fc2-4105-a710-024e5b54df92/image/784430_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "784451",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Iron",
+        "title": "Iron 60x120 cm - Grip",
+        "name": "CASUAL LIFE IRON GRIP  20MM 60x120 RET",
+        "description": "Iron",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Smart In&Out - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9f1bc1b6-669b-45c5-8063-aa420609c702/image/784451_20.jpg",
+        "faces": 20
+      },
+      {
+        "code": "785975",
+        "table": "Decors",
+        "family": "Split wall",
+        "colour": "Champagne",
+        "title": "Split Wall Champagne - Matte",
+        "name": "Champagne",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93f69757-d985-43a7-9cd7-5449f5edc284/image/785975.jpg",
+        "faces": 1
+      },
+      {
+        "code": "785976",
+        "table": "Decors",
+        "family": "Split wall",
+        "colour": "Dove Grey",
+        "title": "Split Wall Dove Grey - Matte",
+        "name": "Dove Grey",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51f50fca-ab72-4d0f-a623-36a43e225397/image/785976.jpg",
+        "faces": 1
+      },
+      {
+        "code": "785977",
+        "table": "Decors",
+        "family": "Split wall",
+        "colour": "Iron",
+        "title": "Split Wall Iron - Matte",
+        "name": "Iron",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a07628b9-8aa5-453d-a3c6-e12abc2c924d/image/785977.jpg",
+        "faces": 1
+      },
+      {
+        "code": "785974",
+        "table": "Decors",
+        "family": "Split wall",
+        "colour": "Talc",
+        "title": "Split Wall Talc - Matte",
+        "name": "Talc",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c3a40f22-65b5-4fe7-9f01-87d58ebdc557/image/785974.jpg",
+        "faces": 1
+      },
+      {
+        "code": "784440",
+        "table": "Decors",
+        "family": "Cannettato",
+        "colour": "Champagne",
+        "title": "Champagne - Canneté",
+        "name": "Champagne",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Canneté",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/605732ea-bbe9-489d-b358-455f5bbee3a0/image/Champagne_cannet%C3%A8.jpg",
+        "faces": 1
+      },
+      {
+        "code": "784442",
+        "table": "Decors",
+        "family": "Cannettato",
+        "colour": "Dove Grey",
+        "title": "Dove Grey - Canneté",
+        "name": "Dove Grey",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Canneté",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2edc8c73-cd25-4d79-a3cf-be22cfd5931a/image/Dove_Grey_cannet%C3%A8.jpg",
+        "faces": 1
+      },
+      {
+        "code": "784444",
+        "table": "Decors",
+        "family": "Cannettato",
+        "colour": "Iron",
+        "title": "Iron - Canneté",
+        "name": "Iron",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Canneté",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ffd0f859-4f1c-451d-9d2e-321854f51128/image/Iron_cannet%C3%A8.jpg",
+        "faces": 1
+      },
+      {
+        "code": "784439",
+        "table": "Decors",
+        "family": "Cannettato",
+        "colour": "Talc",
+        "title": "Talc - Canneté",
+        "name": "Talc",
+        "description": null,
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Canneté",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d977aaa6-97a7-4e3a-ada9-8505e4cf2ec8/image/Talc_cannet%C3%A8.jpg",
+        "faces": 1
+      },
+      {
+        "code": "785659",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Champagne",
+        "title": "Skirting Champagne - Matte Naturale",
+        "name": "CASUAL LIFE CHAMPAGNE MAT BS 4,6X120",
+        "description": "Battiscopa Champagne Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "785658",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Dove Grey",
+        "title": "Skirting Dove Grey - Matte Naturale",
+        "name": "CASUAL LIFE DOVE GREY MAT BS 4,6X120",
+        "description": "Battiscopa Dove Grey Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "785660",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Iron",
+        "title": "Skirting Iron - Matte Naturale",
+        "name": "CASUAL LIFE IRON MAT BS 4,6X120",
+        "description": "Battiscopa Iron Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "785657",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Talc",
+        "title": "Skirting Talc - Matte Naturale",
+        "name": "CASUAL LIFE TALC MAT BS 4,6X120",
+        "description": "Battiscopa Talc Matte Naturale",
+        "size": "4,6x120",
+        "sizeInch": "1 13/16″x47¼″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "785663",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Champagne",
+        "title": "Step Champagne - Matte Naturale",
+        "name": "CASUAL LIFE CHAMPAGNE MAT GR 33X120",
+        "description": "Gradino Champagne Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "785662",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Dove Grey",
+        "title": "Step Dove Grey - Matte Naturale",
+        "name": "CASUAL LIFE DOVE GREY MAT GR 33X120",
+        "description": "Gradino Dove Grey Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "785664",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Iron",
+        "title": "Step Iron - Matte Naturale",
+        "name": "CASUAL LIFE IRON MAT GR 33X120",
+        "description": "Gradino Iron Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "785661",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Talc",
+        "title": "Step Talc - Matte Naturale",
+        "name": "CASUAL LIFE TALC MAT GR 33X120",
+        "description": "Gradino Talc Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+        "page": 1,
+        "title": "CASUAL LIFE / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE",
+          "GRIP",
+          "CANNETÉ"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+        "page": 2,
+        "title": "CASUAL LIFE / FLORIM",
+        "thickness": "20 mm",
+        "inch": "6/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ],
+    "videos": [
+      {
+        "where": "collection",
+        "url": "https://youtu.be/tT6t4a6HMzI"
+      },
+      {
+        "where": "gallery",
+        "title": "Casual Life video",
+        "url": "https://youtu.be/tT6t4a6HMzI?si=Vg7DujUKUBvecTYk"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c2f-ec6f-73cb-adb8-f6704533cd82; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2478 - CASUAL LIFE - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}
