@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-zellige-hexa",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα, σε χρώματα με τον δικό τους χαρακτήρα και διαβαθμισμένη ανάμειξη τόνων.",
+      "en": "White body ceramic wall tiles, in colours each with its own character and shaded blend of tones."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Zellige Hexa είναι ένα ουράνιο τόξο από ζωντανά χρώματα. Βυθιστείτε σε έναν κόσμο από υποβλητικές επενδύσεις τοίχου με έντονη προσωπικότητα.",
+      "en": "Zellige Hexa is a rainbow of vibrant colours. Immerse yourself in a world of suggestive wall coverings with highlighted personality."
     },
-    "source": "TODO",
+    "source": "WOW, Zellige Hexa collection page (en) and catalogue ZELLIGE HEXA: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features (PDF page 13, «Dry-Pressed ceramic tiles») and introduction (PDF page 2, «each one of them with its own character and shaded blend of tones», «one of them» read «colours»), and the uses table's wall uses; the intro's first sentence is the catalogue's introduction (PDF page 2, «HEXA ZELLIGE is a rainbow of vibrant colours.», the name as the page's h1 writes it), the second the page's paragraph",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,19 @@
       "en": "6 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "GLOSS": "Γυαλιστερό"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -85,18 +97,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/14-39.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κουζίνα με ξύλινα ντουλάπια και ράφια, με εξάγωνα πλακάκια Zellige Hexa Nude στον τοίχο πάνω από τον πάγκο",
+        "en": "A kitchen with wooden cabinets and shelves, with hexagonal Zellige Hexa Nude tiles on the wall above the worktop"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/7-43.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπαρ με εξάγωνα πλακάκια Zellige Hexa Emerald στην πρόσοψη του πάγκου και Zellige Hexa White στον τοίχο πίσω από τα γυάλινα ράφια, με σκαμπό και ψηλό παράθυρο",
+        "en": "A bar with hexagonal Zellige Hexa Emerald tiles on the counter front and Zellige Hexa White tiles on the wall behind the glass shelves, with stools and a tall window"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/HEXA_PANELES_WEB-1-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με εξάγωνα πλακάκια Zellige Hexa σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of hexagonal Zellige Hexa tiles in several colours, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -105,40 +125,18 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Zellige Hexa",
+        "en": "Zellige Hexa catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Zellige Hexa",
+        "en": "Zellige Hexa packing"
       }
     }
   ],
-  "products": {
-    "imageMode": "isolated",
-    "specs": {
-      "COLOURS": {
-        "leaveOut": "TODO"
-      },
-      "FINISHES": {
-        "key": "surface",
-        "label": {
-          "el": "Φινίρισμα",
-          "en": "Finish"
-        }
-      },
-      "SIZES": {
-        "key": "nominalSize",
-        "label": {
-          "el": "Μέγεθος",
-          "en": "Size"
-        }
-      }
-    }
-  },
   "leftOut": {
     "collection.heading": "The page's characteristics block as printed (PRODUCT, COLOURS, FINISHES, SIZES): the record states the sizes and finishes from the cards, the body and counts in its facts.",
     "collection.tagline": "The slogan under the page's name; the copy is selected from the page's paragraphs.",
@@ -171,15 +169,93 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the size row is the catalogue's (PDF page 13, Dimensional Features; PDF page 14, the technical drawing «HEXA ZELLIGE»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints the size and the six colours the cards print, and no finish word: the finish «GLOSS» is the cards'.",
+    "The catalogue's sizes page (PDF page 4) prints nine colours, Grey, Cobalt and Graphite beside the page's six, and its introduction counts «10 charming options» (PDF page 2); the page prints «6 COLOURS» and six coded cards: the record shows those six.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's kitchen is printed in the catalogue (PDF page 5) captioned «Wall tile: Zellige Hexa Nude / Floor tile: Concrete Strip Light Grey (Love Affairs Collection)», and the hero's bar (PDF page 8, printed mirrored) captioned «Zellige Hexa Emerald / Zellige Hexa White», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W27, WS3) are printed on no packing sheet.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the Tone variation row's norm as a lone «.» and its Modulus of rupture cells with the Spanish «mínimo»; they are shown as printed."
   ],
   "notes": [
-    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
+    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: each colour's card), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: a glazed hexagonal wall tile in the zellige manner, which the sources call «a rainbow of vibrant colours» and «suggestive wall coverings», naming none of the site's looks.",
+    "Facts: 6 colours, as the page's characteristics block prints «6 COLOURS» and the cards print six; the catalogue's nine colours and «10 charming options» go to unknown. The uses table marks Indoor Wall and Showers & Steam S. only, and prints no caveat, DCOF or PEI row.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»).",
+    "Media seen 2026-12-06 in a contact sheet of the 8 settings and the page's two photographs, then each choice at 900 px: card 14-39.jpg (kitchen, square; the catalogue's PDF page 5 prints it captioned «Wall tile: Zellige Hexa Nude / Floor tile: Concrete Strip Light Grey (Love Affairs Collection)»), hero 7-43.jpg (bar, square, beside the head; PDF page 8 prints it mirrored, captioned «Zellige Hexa Emerald / Zellige Hexa White»), wide HEXA_PANELES_WEB-1-scaled.jpg (the head's photograph, 2560×1440). The second block's 0000_f_hexazellige.jpg (865×431) is too small for a band. No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's running title; «Pass» takes the glossary's Greek; the modulus cell is shown as printed, its words through the site's word list.",
+    "Cross-check (per/ZELLIGE-HEXA/crosscheck.json): 6 of 6 codes' colour, size and series printed together on the catalogue's PDF page 4; the catalogue prints no finish word and no code.",
+    "Option images: each colour's picture is its own card's photograph (the skeleton's choice), seen 2026-12-06: White, Nude, Aqua, Pink, Mint and Emerald each show their colour.",
+    "The piece «Zellige Hexa Rounded Edge»: its type «Rounded Edge» takes batch b's Greek «Στρογγυλεμένο τελείωμα» (glossary-b.md); its size is withheld (products.items leaveOut SIZES) because the card's «1.1x18 cm» differs from the catalogue's, the drawing's and the packing sheet's 1,1 x 18,8 cm (PDF pages 4 and 14): reported, as a conflict the owner settles.",
+    "The piece's photograph (zelligeHexaRoundedEdge.jpg, 900×900), seen 2026-12-06: a slim rounded strip with a gloss glaze, pale, on white; its alt is written in products.items (the digest's own alt reads «rounded Edge»), naming no colour since the card prints «All colours». Its FINISHES «GLOSS» takes «Γυαλιστερό» (glossary-c.md)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος ZELLIGE HEXA, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue ZELLIGE HEXA, PDF page 13 (catalogue page 25)"
+    },
+    "columns": [
+      {
+        "heading": "ZELLIGE HEXA",
+        "value": "value"
+      }
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "specs": {
+      "COLOURS": {
+        "leaveOut": "The card prints «All colours» where a tile's colour stands, and the catalogue «* Available in all Zellige Hexa Colours.» (PDF page 4): the piece is made in the collection's colours, which the record lists."
+      },
+      "FINISHES": {
+        "key": "surface",
+        "label": {
+          "el": "Φινίρισμα",
+          "en": "Finish"
+        }
+      },
+      "SIZES": {
+        "key": "nominalSize",
+        "label": {
+          "el": "Μέγεθος",
+          "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Zellige Hexa Rounded Edge": {
+        "leaveOut": [
+          "SIZES"
+        ],
+        "unknown": [
+          "Its size is not shown while the maker's sources disagree: the page's card prints «1.1x18 cm / 0.43\"x7\"», the catalogue «0.43” x 7” / 1,1 x 18,8 cm» (PDF page 4), its drawing «HEXA ZELLIGE ROUNDED EDGE» 188 mm by 11 mm (PDF page 14) and the packing sheet «1,1x18,8 cm»."
+        ],
+        "alts": {
+          "images/products/zelligeHexaRoundedEdge.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα Zellige Hexa: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό σμάλτο, σε λευκό φόντο",
+            "en": "A Zellige Hexa Rounded Edge trim: a slim rounded strip with a gloss glaze, on a white ground"
+          }
+        }
+      }
+    }
+  }
 }

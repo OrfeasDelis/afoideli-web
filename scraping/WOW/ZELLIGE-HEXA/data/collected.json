@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/zellige-hexa/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=13"
       }
     ],
     "colours": [
@@ -82,7 +87,7 @@
       {
         "name": null,
         "size": "10.8x12.4 cm / 4\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -122,7 +127,56 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "108 mm +/- 0,75 mm x 124 mm +/- 0,75 mm x 8,5 mm+/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb ≤ 10%",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≤ 7,5 mm mínimo 15 N/mm²; Thickness > 7,5 mm mínimo 12 N/mm²",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Tone variation",
+        "norm": ".",
+        "value": "V - 3",
+        "sourceUrl": "catalogue.pdf#page=13"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -843,7 +897,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO_HEXA_baja.pdf",
-        "title": null,
+        "title": "ZELLIGE HEXA",
         "kind": "catalogue",
         "pages": 15,
         "textFile": "documents/text/catalogue.txt",
@@ -1228,6 +1282,13 @@
           "printed": "1,1x18,8 cm        10        0,279 kg     1,880 m          200           376 m / Rounded Edge"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=14"
     ]
   },
   "products": [
@@ -1291,6 +1352,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover prints no collection name, so the title «ZELLIGE HEXA» is the running head of every inside page (PDF pages 3 to 14); the packing sheet's «ZELLIGE HEXA PACKING»; the thickness, 8,5 mm, on PDF page 13 (Dimensional Features) and PDF page 14 (the drawing «HEXA ZELLIGE», 8,5 mm, under which the inches print «0.43 in»); the technical table, PDF page 13 (catalogue page 25), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the norm and the specification as printed: the two lines of Modulus of rupture joined by «; », with their Spanish «mínimo» and the superscript «N/mm²» as printed; the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the Tone variation row prints «V - 3» and a lone «.» in its norm cell (seen at 300 dpi), kept as printed. The table has no frost or non-slip row.",
+    "The bold line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 13), is collected among the features, as printed.",
+    "The sizes page (PDF page 4, catalogue pages 6 and 7) prints «ZELLIGE HEXA 4”x5” / 10,8x12,4cm» in nine colours, White, Grey, Nude, Cobalt, Emerald, Aqua, Pink, Mint and Graphite, «*Different shades randomly mixed within the box.», and among the complementary pieces «Zellige Hexa Rouded Edge» (as printed) «0.43” x 7” / 1,1 x 18,8 cm», «* Available in all Zellige Hexa Colours.»; the drawing «HEXA ZELLIGE ROUNDED EDGE» (PDF page 14) prints 188 mm by 11 mm by 11 mm, and the packing sheet «Zellige Hexa Rounded Edge 1,1x18,8 cm»; the page's card prints «1.1x18 cm / 0.43\"x7\"».",
+    "Cites: PDF page 2 (the catalogue's introduction), page 4 (sizes, colours and the complementary piece), page 5 (the kitchen photograph the record's card shows, captioned on the photograph «Wall tile: Zellige Hexa Nude / Floor tile: Concrete Strip Light Grey (Love Affairs Collection)»), page 8 (the bar photograph the record's hero shows, captioned on it «Zellige Hexa Emerald / Zellige Hexa White») and page 14 (the drawings' thickness and the piece's length)."
   ]
 }
