@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/nouvelle/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=22"
       }
     ],
     "colours": [
@@ -141,7 +146,7 @@
       {
         "name": null,
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -170,7 +175,7 @@
       {
         "name": null,
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -227,7 +232,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "139388",
@@ -248,7 +253,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139389",
@@ -269,7 +274,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139390",
@@ -290,7 +295,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139391",
@@ -311,7 +316,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139392",
@@ -332,7 +337,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139395",
@@ -353,7 +358,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139393",
@@ -374,7 +379,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139394",
@@ -395,7 +400,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139397",
@@ -416,7 +421,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139398",
@@ -437,7 +442,7 @@
         "family": "Nouvelle Vague",
         "kind": "variant",
         "size": "3x16 / 1.2”x6.3”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139396",
@@ -454,7 +459,62 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Nouvelle; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm; Nouvelle Vague; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 10,5 mm +/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 12 N/mm2; ≥ 600 N",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V3",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "label": "White body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=22"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1984,7 +2044,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/09/Catalogo-Nouvelle-baja.pdf",
-        "title": null,
+        "title": "Nouvelle",
         "kind": "catalogue",
         "pages": 25,
         "textFile": "documents/text/catalogue.txt",
@@ -2885,6 +2945,15 @@
           "printed": "Rounded Edge      1,1x16 cm        20        0,43 kg     3,19 m         429        1.368,51 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=15",
+      "catalogue.pdf#page=23"
     ]
   },
   "products": [
@@ -2948,6 +3017,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «Nouvelle» (PDF page 1, printed in upper and lower case) and the packing sheet's «NOUVELLE PACKING»; the thickness, 8,5 mm for the Nouvelle size rows and 10,5 mm for the Nouvelle Vague rows (key «Nouvelle Vague|3x16»), on PDF page 22 (Dimensional Features, each under its bold name) and PDF page 23 (the drawings «NOUVELLE», 8,5 mm / 0.33 in, and «NOUVELLE VAGUE», 10,5 mm / 0.41 in; «NOUVELLE ROUNDED EDGE» 11 mm / 0.43 in, a code-less piece that takes no thickness); the technical table, PDF page 22 (catalogue page 40), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», nine rows, one row per printed feature: the English label as printed (a label wrapped over two lines, «Modulus of rupture and» / «breaking strength», «Household products» / «resistance», read whole), the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' four lines, its bold names «Nouvelle» and «Nouvelle Vague» among them; the modulus cell's two), a norm wrapped over two lines joined by a space; the subscript of «Eb» and the superscript of «N/mm²» written inline («Eb>10%», «N/mm2», as the text layer prints them); the row «White body» prints «-» in both cells beside the body's icon.",
+    "The bold line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 22), is collected among the features, as printed.",
+    "The drawings (PDF page 23) print the pieces 30,5 mm × 159,5 mm; the table prints them 30,0 mm × 158,0 mm (with their tolerances): the record shows the table's row.",
+    "The catalogue's own packing table (PDF page 22, «05. PACKING») prints, for NOUVELLE ROUNDED EDGE, 200 boxes and 638 ml a pallet, where the packing sheet prints 429 and 1.368,51 m; collection.packing keeps the sheet's, as for every collection. Its «06. PRICE CODE» table prints W25 (NOUVELLE), W30 (NOUVELLE VAGUE) and WS3 (NOUVELLE ROUNDED EDGE), the references the cards print in brackets.",
+    "Cites: PDF page 2 (the introduction the intro trims), page 4 (sizes, colours and finishes: «NOUVELLE 3x16 cm» in twelve colours, each with its finish, and «NOUVELLE ROUNDED EDGE 1,1x16 cm», «Available in all colours.»), page 5 («NOUVELLE VAGUE 3x16 cm» in eleven colours), page 7 (the Vague pieces' spread, «“Reliefs that catch the light and change with it.”», which types them), page 8 (the photograph the record's hero shows, captioned «Nouvelle Dijon Gloss 70% & Old White Gloss / Nouvelle Vague Dijon Gloss 30% / Nouvelle Rounded Edge Dijon Gloss»), page 15 (the photograph the record's card shows, captioned «Nouvelle Old Rose Gloss / Nouvelle Rounded Edge Old Rose Gloss») and page 23 (the drawings' thickness)."
   ]
 }

@@ -1,0 +1,368 @@
+{
+  "id": "wow-design-nouvelle-nouvelle-vague",
+  "slug": "wow-design-nouvelle-nouvelle-vague",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Nouvelle, catalogue (PDF)",
+      "file": "scraping/WOW/NOUVELLE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/09/Catalogo-Nouvelle-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 7, 8, 15, 22, 23",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, NOUVELLE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/NOUVELLE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/NOUVELLE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/nouvelle/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Nouvelle Vague",
+  "brand": "wow-design",
+  "collection": "wow-design-nouvelle",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "3x16 / 1.2”x6.3”",
+      "thickness": 10.5,
+      "codes": {
+        "talc-matt-matt": "139388",
+        "old-white-gloss": "139389",
+        "almond-gloss": "139390",
+        "dijon-gloss": "139391",
+        "toffee-gloss": "139392",
+        "old-rose-gloss": "139395",
+        "sage-gloss": "139393",
+        "liquen-gloss": "139394",
+        "palladian-blue-gloss": "139397",
+        "storm-blue-gloss": "139398",
+        "charcoal-gloss": "139396"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "talc-matt-matt",
+      "name": "Talc Matt",
+      "swatch": "/media/wow-design/nouvelle/139376-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139388",
+        "en": "139388"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 0
+    },
+    {
+      "id": "old-white-gloss",
+      "name": "Old White",
+      "swatch": "/media/wow-design/nouvelle/139377-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "139389",
+        "en": "139389"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 0
+    },
+    {
+      "id": "almond-gloss",
+      "name": "Almond",
+      "swatch": "/media/wow-design/nouvelle/139378-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "139390",
+        "en": "139390"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 1
+    },
+    {
+      "id": "dijon-gloss",
+      "name": "Dijon",
+      "swatch": "/media/wow-design/nouvelle/139379-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139391",
+        "en": "139391"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 2
+    },
+    {
+      "id": "toffee-gloss",
+      "name": "Toffee",
+      "swatch": "/media/wow-design/nouvelle/139380-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139392",
+        "en": "139392"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 3
+    },
+    {
+      "id": "old-rose-gloss",
+      "name": "Old Rose",
+      "swatch": "/media/wow-design/nouvelle/139383-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139395",
+        "en": "139395"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 4
+    },
+    {
+      "id": "sage-gloss",
+      "name": "Sage",
+      "swatch": "/media/wow-design/nouvelle/139381-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139393",
+        "en": "139393"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 5
+    },
+    {
+      "id": "liquen-gloss",
+      "name": "Liquen",
+      "swatch": "/media/wow-design/nouvelle/139382-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139394",
+        "en": "139394"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    },
+    {
+      "id": "palladian-blue-gloss",
+      "name": "Palladian Blue",
+      "swatch": "/media/wow-design/nouvelle/139385-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139397",
+        "en": "139397"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 7
+    },
+    {
+      "id": "storm-blue-gloss",
+      "name": "Storm Blue",
+      "swatch": "/media/wow-design/nouvelle/139386-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139398",
+        "en": "139398"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 8
+    },
+    {
+      "id": "charcoal-gloss",
+      "name": "Charcoal",
+      "swatch": "/media/wow-design/nouvelle/139384-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "139396",
+        "en": "139396"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 9
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "3x16 / 1.2”x6.3”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139388-3.webp",
+      "width": 126,
+      "height": 639,
+      "alt": {
+        "el": "Nouvelle Vague Talc Matt Matt, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Talc Matt Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139390-1.webp",
+      "width": 126,
+      "height": 639,
+      "alt": {
+        "el": "Nouvelle Vague Almond Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Almond Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139391-1.webp",
+      "width": 126,
+      "height": 639,
+      "alt": {
+        "el": "Nouvelle Vague Dijon Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Dijon Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139392-3.webp",
+      "width": 103,
+      "height": 540,
+      "alt": {
+        "el": "Nouvelle Vague Toffee Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Toffee Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139395-1.webp",
+      "width": 103,
+      "height": 540,
+      "alt": {
+        "el": "Nouvelle Vague Old Rose Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Old Rose Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139393-1.webp",
+      "width": 103,
+      "height": 540,
+      "alt": {
+        "el": "Nouvelle Vague Sage Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Sage Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139394-1.webp",
+      "width": 126,
+      "height": 639,
+      "alt": {
+        "el": "Nouvelle Vague Liquen Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Liquen Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139397-1.webp",
+      "width": 103,
+      "height": 540,
+      "alt": {
+        "el": "Nouvelle Vague Palladian Blue Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Palladian Blue Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139398-3.webp",
+      "width": 103,
+      "height": 540,
+      "alt": {
+        "el": "Nouvelle Vague Storm Blue Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Storm Blue Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139396-1.webp",
+      "width": 103,
+      "height": 540,
+      "alt": {
+        "el": "Nouvelle Vague Charcoal Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Charcoal Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-nouvelle-nouvelle-vague/139388-3.webp",
+      "width": 126,
+      "height": 639,
+      "alt": {
+        "el": "Nouvelle Vague Talc Matt Matt, τρισδιάστατο διακοσμητικό",
+        "en": "Nouvelle Vague Talc Matt Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

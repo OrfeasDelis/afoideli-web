@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-nouvelle",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, εμπνευσμένα από τη διακοσμητική ουσία του Art Deco, για εσωτερικούς τοίχους.",
+      "en": "Dry-pressed white-body ceramic tiles inspired by the ornamental essence of Art Deco, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Nouvelle, εμπνευσμένη από τη διακοσμητική ουσία του Art Deco, ερμηνεύει εκ νέου το πνεύμα του με σύγχρονη ματιά. Ανοίγει έναν διάλογο ανάμεσα στη διακοσμητική παράδοση και στην εκφραστική γλώσσα της σύγχρονης κεραμικής.",
+      "en": "Inspired by the ornamental essence of Art Deco, Nouvelle reinterprets its spirit through a contemporary lens. The collection sparks a dialogue between decorative tradition and the expressive language of modern ceramics."
     },
-    "source": "TODO",
+    "source": "WOW, Nouvelle collection page (en) and catalogue Nouvelle: the summary from the head's paragraph («Inspired by the ornamental essence of Art Deco»), the page's PRODUCT line «WHITE BODY» and the catalogue's technical features (PDF page 22, «Dry-Pressed ceramic tiles»), the use from the uses table (Indoor Wall); the intro's first sentence is the head paragraph's second, its parenthesis on the movement («-a movement that revolutionized the late 19th century by weaving art into every aspect of life-,») trimmed, the second the page's next paragraph, its close («, where each piece becomes a gesture of sophistication») trimmed (also the catalogue's introduction, PDF page 2); the opening «Art beats within our DNA.» and the third paragraph («elegant formats», «luxury», «noble materials») are left out.",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,22 @@
       "en": "12 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Gloss": "Γυαλιστερό",
+    "Matt": "Ματ",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "GLOSS, MATT": "Γυαλιστερό, ματ",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Class 5": "Κλάση 5"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -126,18 +141,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb_NOUVELLE16_old-rose-1-scaled.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλάτη πάγκου κουζίνας με πλακάκια Nouvelle Old Rose Gloss σε ψαροκόκαλο και τελείωμα Nouvelle Rounded Edge Old Rose Gloss, πίσω από εστία γκαζιού, κάτω από λευκό απορροφητήρα",
+        "en": "A kitchen backsplash in Nouvelle Old Rose Gloss tiles laid in herringbone and finished with Nouvelle Rounded Edge Old Rose Gloss, behind a gas hob under a white hood"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Amb_NOUVELLE11_dijon_decor-dijon-scaled.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρεις καμπύλες κόγχες με γυάλινα ράφια και σκούρα ξύλινα ντουλάπια, επενδυμένες με πλακάκια Nouvelle Dijon Gloss και Nouvelle Vague Dijon Gloss σε κάθετη τοποθέτηση, ανάμεσα σε καμάρες με Nouvelle Old White Gloss· δίπλα τους ένας καναπές",
+        "en": "Three curved niches with glass shelves and dark wooden cabinets, lined in Nouvelle Dijon Gloss and Nouvelle Vague Dijon Gloss tiles laid upright, between arches in Nouvelle Old White Gloss; a sofa stands beside them"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/NOUVELLE_PANELES_WEB-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα χρώματα και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση",
+        "en": "Panels of tiles in several colours and laying patterns standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -146,15 +169,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Nouvelle",
+        "en": "Nouvelle catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Nouvelle",
+        "en": "Nouvelle packing"
       }
     }
   ],
@@ -162,18 +185,18 @@
     "by": "family",
     "types": {
       "Nouvelle Vague": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       }
     },
     "imageMode": "isolated",
-    "proof": "Each card on the collection page prints its own photograph above its series, colour, size, finish and code; collected.json ties each decor row to that card's photograph (the card's <img>, saved under images/products/), checked by build_wow.py."
+    "proof": "Each card on the collection page prints its own photograph above its series, colour, size, finish and code; collected.json ties each decor row to that card's photograph (the card's <img>, saved under images/products/), checked by build_wow.py. One card does not: Nouvelle Vague Old White (139389, GLOSS) prints the photograph of the Nouvelle Vague Talc Matt card (139388-3.jpg), which, seen beside the Talc Matt card's carousel (139388-1, -2), shows the matt tile; the record ties it as the page does (the collection's unknown says so)."
   },
   "products": {
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands: the piece is made in the collection's colours, which the record lists; the catalogue prints «Available in all colours.» beside it (PDF page 4)."
       },
       "FINISHES": {
         "key": "surface",
@@ -187,6 +210,16 @@
         "label": {
           "el": "Μέγεθος",
           "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Nouvelle Rounded Edge": {
+        "alts": {
+          "images/products/140076.jpg": {
+            "el": "Nouvelle Rounded Edge, στρογγυλεμένο τελείωμα τεταρτοκυκλίου, σε λευκό φόντο",
+            "en": "Nouvelle Rounded Edge, a quarter-round edging strip, on a white ground"
+          }
         }
       }
     }
@@ -229,15 +262,63 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 24); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the Nouvelle size rows and the 10,5 mm of Nouvelle Vague are the catalogue's (PDF page 22, Dimensional Features under «Nouvelle» and «Nouvelle Vague»; PDF page 23, the drawings «NOUVELLE» and «NOUVELLE VAGUE»). The drawings print the pieces 30,5 × 159,5 mm, the table 30,0 × 158,0 mm; the record shows the table's row.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes pages (PDF pages 4 and 5) print every colour the cards print, each with its finish («Biscuit Matt», «Talc Matt», «Old White Gloss» …), the 3x16 cm of Nouvelle and Nouvelle Vague and the 1,1x16 cm of the Rounded Edge, and no other.",
+    "The cards print the colour «Talc Matt» with its finish word, as the catalogue prints «Talc Matt» beside «Biscuit Matt» (PDF page 4): the record keeps «Talc Matt» as the colour's printed name.",
+    "The Nouvelle Vague Old White card (139389, GLOSS) prints the photograph of the Nouvelle Vague Talc Matt card (139388-3.jpg), which shows the matt tile: the page shows no photograph of Nouvelle Vague Old White, and the product shows that photograph for Old White, as the page does.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 15) with the caption «Nouvelle Old Rose Gloss / Nouvelle Rounded Edge Old Rose Gloss», and the hero's (PDF page 8, the same room as the caption's photograph on the facing page) with «Nouvelle Dijon Gloss 70% & Old White Gloss / Nouvelle Vague Dijon Gloss 30% / Nouvelle Rounded Edge Dijon Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue prints a packing table of its own (PDF page 22) whose figures for the Rounded Edge (200 boxes and 638 ml a pallet) differ from the sheet's (429 and 1.368,51 m). The cards' references (W25, W30, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 22, «PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name the movement it draws on («Art Deco») and no look in the site's words.",
+    "Facts: 12 colours, as the page's «12 COLOURS» and the plain tiles count them (Biscuit and Talc Matt matt; Old White, Almond, Dijon, Toffee, Old Rose, Sage, Liquen, Palladian Blue, Storm Blue and Charcoal gloss); the uses table prints no caveat for the white body.",
+    "Labels: «Talc Matt» carries its finish (the catalogue prints every colour with its finish, «Biscuit Matt», «Talc Matt»); kept as the printed colour name, as BRIEF-2's rule for Gradient, Nouvelle and Vestige.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White Body»).",
+    "Nouvelle Vague: typed «3D decor» (Τρισδιάστατο διακοσμητικό): the catalogue's spread of the Vague pieces prints «“Reliefs that catch the light and change with it.”» (PDF page 7), and its drawing gives them a relief profile, 10,5 mm against the flat tile's 8,5 mm (PDF page 23). Its labels are colours of the collection, so it has no variants. Its Old White row prints the Talc Matt row's photograph (decorProducts.proof, unknown): decorProducts has no field to untie one row's photograph, so the reading closest to Bejmat's (each row's own card photograph) stands, reported to the coordinator.",
+    "Nouvelle Rounded Edge: the code-less piece, typed «Rounded Edge» as its card prints it (Greek «Στρογγυλεμένο τελείωμα», batch b's glossary); its «All colours» is left out with the reason, its «GLOSS, MATT» shown as its finish with the Greek of GLOSSARY.md's «Gloss, Matt».",
+    "Media seen 2026-12-06 in a contact sheet of the 33 settings and the head's 7 photographs, matched to the catalogue's captioned pages 6–20, then each choice at 900 px: card Amb_NOUVELLE16_old-rose-1-scaled.jpg (kitchen backsplash in herringbone, 2560 px square; PDF page 15, the spread's only caption), hero Amb_NOUVELLE11_dijon_decor-dijon-scaled.jpg (three niches, 2560 px square: the tile page sets it beside the head; PDF page 8, the facing page's caption under a close crop of the same room), wide NOUVELLE_PANELES_WEB-scaled.jpg (the page's opening photograph, 2560×1440: the band). No other photograph is shown, to keep the pictures few until the owner decides their weight.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title «Nouvelle», as Bejmat's; «Pass» and «Class 5» take the glossary's Greek; the row «White body» prints «-» in both cells and is left out, as Bejmat's «Porcelain body».",
+    "Cross-check (per/NOUVELLE/crosscheck.json): 23 of 23 codes' colour, finish, size and series printed together on the catalogue's PDF pages 4 (Nouvelle, 3x16 cm) and 5 (Nouvelle Vague, 3x16 cm). No code is printed in the catalogue.",
+    "Option images: each colour's picture is its own plain tile's photograph on the card that prints the colour (group «Nouvelle»), seen enlarged beside the Vague photographs: Old White's (139377-2.jpg) shows a gloss white tile, Talc Matt's (139376-1.jpg) a matt one.",
+    "The Rounded Edge's picture (140076.jpg, seen: one glazed quarter-round strip, its colour unnamed) takes an alt written for it (products.items), since the generic line would read «Nouvelle Rounded Edge, rounded Edge»."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος Nouvelle, σελίδα PDF 22 (σελίδα 40 του καταλόγου)",
+      "en": "WOW, catalogue Nouvelle, PDF page 22 (catalogue page 40)"
+    },
+    "columns": [
+      {
+        "heading": "Nouvelle",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White body",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }
