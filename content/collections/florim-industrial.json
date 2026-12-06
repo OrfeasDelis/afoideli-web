@@ -1,0 +1,1129 @@
+{
+  "id": "florim-industrial",
+  "slug": "florim-industrial",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Industrial - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/03_2026_CATALOGO Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ebe35e6-517a-4b2b-bc7a-533ccb91e2e7/pdf/03_2026_CATALOGO%20Industrial.pdf",
+      "page": "PDF pages 7, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, INDUSTRIAL - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/1714 - INDUSTRIAL - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f5b7121-d647-4d52-8f2c-f10fa0d6994d/pdf/1714%20-%20INDUSTRIAL%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43db18c3-3aec-4d85-bcda-6b57b8fd878e/pdf/Industrial%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial, certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/50e03eee-ae52-41e1-88d3-3e03fd04f7c1/pdf/Industrial.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d6af854-2662-44fb-b1dc-7f57c70e4749/pdf/Industrial%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/industrial",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Industrial.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bench Steel 80x80 cm Matte Soft (738664); the head's room Moka and Ivory 120x240 cm (744402, 744399), Decoro A and Decoro B in Taupe/Ivory (739434, 739438) and the Puzzle decor in Ivory (739829_ivory). No setting photograph is wide enough for the tile page's band (the widest is 1.52 times as wide as tall), so the record has none.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 63), which prints the 20 mm tile's direct installation on grass or over gravel, on a sand-cement screed and on fixed or adjustable feet.",
+    "The technical table is the sheet's (INDUSTRIAL - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page, the pendulum test on the 9 mm and 14 mm pages), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The Puzzle decor's six codes are printed with the colour after an underscore (739829_ivory to 739829_taupe) and shown so; the catalogue (PDF page 60) prints one code, 739829, for its 160x160 cm panel, which it says is cut by water jet, can be adapted to any requested measurements, and takes six 80x80 pieces for a 160x160 cm panel.",
+    "The catalogue also prints 6 mm Matte tiles of 160x160 and 80x80 cm in every colour (PDF pages 53 to 58), which the page does not print: not shown.",
+    "784938 is not shown: the page prints it for Ivory 60x60 cm, 9 mm, Grip - R11, while the catalogue's code table for Ivory (03_2026_CATALOGO Industrial.pdf, PDF page 53) prints «-» in its 9 mm 60x60 GRIP cell, as it does for every colour: the catalogue offers no such tile. Withheld until the page and the catalogue agree.",
+    "784939 is not shown: the page prints it for Sage 60x60 cm, 9 mm, Grip - R11, while the catalogue's code table for Sage (03_2026_CATALOGO Industrial.pdf, PDF page 56) prints «-» in its 9 mm 60x60 GRIP cell, as it does for every colour: the catalogue offers no such tile. Withheld until the page and the catalogue agree.",
+    "784940 is not shown: the page prints it for Taupe 60x60 cm, 9 mm, Grip - R11, while the catalogue's code table for Taupe (03_2026_CATALOGO Industrial.pdf, PDF page 54) prints «-» in its 9 mm 60x60 GRIP cell, as it does for every colour: the catalogue offers no such tile. Withheld until the page and the catalogue agree.",
+    "784941 is not shown: the page prints it for Steel 60x60 cm, 9 mm, Grip - R11, while the catalogue's code table for Steel (03_2026_CATALOGO Industrial.pdf, PDF page 57) prints «-» in its 9 mm 60x60 GRIP cell, as it does for every colour: the catalogue offers no such tile. Withheld until the page and the catalogue agree.",
+    "784942 is not shown: the page prints it for Plomb 60x60 cm, 9 mm, Grip - R11, while the catalogue's code table for Plomb (03_2026_CATALOGO Industrial.pdf, PDF page 58) prints «-» in its 9 mm 60x60 GRIP cell, as it does for every colour: the catalogue offers no such tile. Withheld until the page and the catalogue agree.",
+    "784943 is not shown: the page prints it for Moka 60x60 cm, 9 mm, Grip - R11, while the catalogue's code table for Moka (03_2026_CATALOGO Industrial.pdf, PDF page 55) prints «-» in its 9 mm 60x60 GRIP cell, as it does for every colour: the catalogue offers no such tile. Withheld until the page and the catalogue agree.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Industrial collection page (en): the summary from the storytelling title and subtitle («The transversal texture of cement», «The cementitious material in its pure and rigorous form.») and the first paragraph's «fine porcelain stoneware»; the intro is the first paragraph («Made in fine porcelain stoneware, Industrial stands out …»), as printed up to its last comma, its closing words («effective and attractive in any architectural context») left out as a marketing line) and awaits the owner's review."
+  ],
+  "name": "Industrial",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με την εγκάρσια υφή του τσιμέντου, στην καθαρή και αυστηρή του μορφή.",
+    "en": "Fine porcelain stoneware with the transversal texture of cement, in its pure and rigorous form."
+  },
+  "intro": {
+    "el": "Από λεπτόκοκκο γρες πορσελανάτο, η Industrial ξεχωρίζει για τη μεγάλη γκάμα χρωμάτων, τα μεγέθη που συνδυάζονται μεταξύ τους και τις επιλογές πάχους και φινιρίσματος.",
+    "en": "Made in fine porcelain stoneware, Industrial stands out for its wide range of colors, modular sizes, thickness and finish options."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 30x60 cm · 60x60 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plomb",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9,
+        14
+      ]
+    },
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "744351",
+          "taupe": "744352",
+          "moka": "744354",
+          "sage": "744353",
+          "steel": "744350",
+          "plomb": "744355"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "757774",
+          "taupe": "757775",
+          "moka": "757776",
+          "sage": "757777",
+          "steel": "757778",
+          "plomb": "757779"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "744399",
+          "taupe": "744400",
+          "moka": "744402",
+          "sage": "744401",
+          "steel": "744398",
+          "plomb": "744403"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "744405",
+          "taupe": "744406",
+          "moka": "744408",
+          "sage": "744407",
+          "steel": "744404",
+          "plomb": "744409"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "744411",
+          "taupe": "744412",
+          "moka": "744414",
+          "sage": "744413",
+          "steel": "744410",
+          "plomb": "744415"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "758799",
+          "taupe": "758800",
+          "moka": "758801",
+          "sage": "758802",
+          "steel": "758803",
+          "plomb": "758804"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "ivory": "757780",
+          "taupe": "757781",
+          "moka": "757782",
+          "sage": "757783",
+          "steel": "757784",
+          "plomb": "757785"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "784933",
+          "taupe": "784935",
+          "moka": "784937",
+          "sage": "784934",
+          "steel": "781916",
+          "plomb": "784936"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738816",
+          "taupe": "738819",
+          "moka": "738820",
+          "sage": "738817",
+          "steel": "738818",
+          "plomb": "738821"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738803",
+          "taupe": "738807",
+          "moka": "738808",
+          "sage": "738804",
+          "steel": "738806",
+          "plomb": "738809"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738791",
+          "taupe": "738794",
+          "moka": "738795",
+          "sage": "738792",
+          "steel": "738793",
+          "plomb": "738796"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738656",
+          "taupe": "738659",
+          "moka": "738660",
+          "sage": "738657",
+          "steel": "738658",
+          "plomb": "738661"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 14,
+        "codes": {
+          "ivory": "784278",
+          "sage": "784279",
+          "steel": "784280"
+        }
+      }
+    ],
+    "matte-soft-r9": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738822",
+          "taupe": "738825",
+          "moka": "738826",
+          "sage": "738823",
+          "steel": "738824",
+          "plomb": "738827"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738810",
+          "taupe": "738813",
+          "moka": "738814",
+          "sage": "738811",
+          "steel": "738812",
+          "plomb": "738815"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738797",
+          "taupe": "738800",
+          "moka": "738801",
+          "sage": "738798",
+          "steel": "738799",
+          "plomb": "738802"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738662",
+          "taupe": "738665",
+          "moka": "738666",
+          "sage": "738663",
+          "steel": "738664",
+          "plomb": "738667"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "ivory": "738955",
+          "taupe": "738958",
+          "moka": "738959",
+          "sage": "738956",
+          "steel": "738957",
+          "plomb": "738960"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "ivory": "738961",
+          "taupe": "738964",
+          "moka": "738965",
+          "sage": "738962",
+          "steel": "738963",
+          "plomb": "738966"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "ivory": {
+      "matte-r9": {
+        "src": "/media/florim/industrial/744405-01.webp",
+        "swatch": "/media/florim/industrial/744405-01.webp"
+      }
+    },
+    "taupe": {
+      "matte-r9": {
+        "src": "/media/florim/industrial/744406-01.webp",
+        "swatch": "/media/florim/industrial/744406-01.webp"
+      }
+    },
+    "moka": {
+      "matte-r9": {
+        "src": "/media/florim/industrial/744408-01.webp",
+        "swatch": "/media/florim/industrial/744408-01.webp"
+      }
+    },
+    "sage": {
+      "matte-r9": {
+        "src": "/media/florim/industrial/744407-01.webp",
+        "swatch": "/media/florim/industrial/744407-01.webp"
+      }
+    },
+    "steel": {
+      "matte-r9": {
+        "src": "/media/florim/industrial/744404-01.webp",
+        "swatch": "/media/florim/industrial/744404-01.webp"
+      }
+    },
+    "plomb": {
+      "matte-r9": {
+        "src": "/media/florim/industrial/744409-01.webp",
+        "swatch": "/media/florim/industrial/744409-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    14,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/industrial/028-amb.webp",
+      "width": 1339,
+      "height": 1600,
+      "alt": {
+        "el": "Χτιστός καναπές με σκούρα μπλε μαξιλάρια κατά μήκος του τοίχου, σε Industrial Steel 80x80 cm Matte Soft",
+        "en": "A built-in bench with dark blue cushions along the wall, in Industrial Steel 80x80 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/industrial/009-amb.webp",
+      "width": 1600,
+      "height": 1061,
+      "alt": {
+        "el": "Ενιαίος χώρος καθιστικού με αρθρωτούς καναπέδες και ατσάλινη νησίδα κουζίνας, σε Industrial Moka και Ivory 120x240 cm Ματ, με τα Decoro A και Decoro B σε Taupe/Ivory και το Decoro puzzle σε Ivory",
+        "en": "An open living space with modular sofas and a steel kitchen island, in Industrial Moka and Ivory 120x240 cm Matte, with Decoro A and Decoro B in Taupe/Ivory and the Puzzle decor in Ivory"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm MATTE PTV",
+      "9 mm MATTE SOFT",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "14 mm MATTE",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, INDUSTRIAL - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE PTV)· σελίδα 2, 9 mm (MATTE SOFT, MATTE, GRIP)· σελίδα 3, 14 mm (MATTE)· σελίδα 4, 20 mm (GRIP)",
+      "en": "Florim, INDUSTRIAL - Technical Features: page 1, 6 mm (MATTE, MATTE PTV); page 2, 9 mm (MATTE SOFT, MATTE, GRIP); page 3, 14 mm (MATTE); page 4, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LB",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HB",
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)",
+          "",
+          "",
+          "",
+          "",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Industrial",
+        "en": "Industrial catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Industrial (αγγλικά)",
+        "en": "Industrial technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

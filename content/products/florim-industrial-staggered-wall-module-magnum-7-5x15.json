@@ -1,0 +1,249 @@
+{
+  "id": "florim-industrial-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-industrial-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Industrial - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/03_2026_CATALOGO Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ebe35e6-517a-4b2b-bc7a-533ccb91e2e7/pdf/03_2026_CATALOGO%20Industrial.pdf",
+      "page": "PDF pages 7, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, INDUSTRIAL - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/1714 - INDUSTRIAL - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f5b7121-d647-4d52-8f2c-f10fa0d6994d/pdf/1714%20-%20INDUSTRIAL%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43db18c3-3aec-4d85-bcda-6b57b8fd878e/pdf/Industrial%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial, certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/50e03eee-ae52-41e1-88d3-3e03fd04f7c1/pdf/Industrial.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d6af854-2662-44fb-b1dc-7f57c70e4749/pdf/Industrial%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/industrial",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-industrial",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "ivory": "747732",
+        "moka": "747734",
+        "plomb": "747737",
+        "sage": "747735",
+        "steel": "747736",
+        "taupe": "747733"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747732",
+        "en": "747732"
+      },
+      "image": 0
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747734",
+        "en": "747734"
+      },
+      "image": 1
+    },
+    {
+      "id": "plomb",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747737",
+        "en": "747737"
+      },
+      "image": 2
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747735",
+        "en": "747735"
+      },
+      "image": 3
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747736",
+        "en": "747736"
+      },
+      "image": 4
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747733",
+        "en": "747733"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747732.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Ivory, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747734.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Moka, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Moka, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747737.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Plomb, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Plomb, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747735.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Sage, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Sage, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747736.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Steel, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Steel, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747733.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Taupe, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Taupe, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-industrial-staggered-wall-module-magnum-7-5x15/747732.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Ivory, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
