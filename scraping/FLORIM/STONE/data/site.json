@@ -1,0 +1,313 @@
+{
+  "slug": "florim-stone",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Διαφορετικές ερμηνείες φυσικών πετρωμάτων σε μεγάλες πλάκες γρες πορσελανάτου, για την επένδυση της κουζίνας και του μπάνιου.",
+      "en": "Diverse interpretations of natural stones in large porcelain stoneware slabs, to cover the kitchen and bathroom environment."
+    },
+    "intro": {
+      "el": "Χάρη στα ιδιαίτερα χαρακτηριστικά παραγωγής του γρες πορσελανάτου, το υλικό δεν φοβάται τους λεκέδες, τη θερμότητα και τις χαρακιές, δεν αλλάζει χρώμα και συντηρείται εύκολα. Η FLORIM stone δίνει τη δυνατότητα να ολοκληρωθεί ο χώρος της κουζίνας και του μπάνιου με μία μόνο επιφάνεια ή με διαφορετικές ερμηνείες υλικού, απλώς αλλάζοντας τα πάχη.",
+      "en": "Thanks to the specific production features of porcelain stoneware, the material does not fear stains, heat, scratches, does not change color, and is easy to maintain. FLORIM stone offers the possibility of completing the kitchen and bathroom environment by choosing a single surface or different material interpretations simply by varying the thicknesses."
+    },
+    "source": "Florim, Stone collection page (en): the summary from the first paragraph («Diverse interpretations of natural stones to cover the kitchen environment.») and the third («Large slabs …», «… completing the kitchen and bathroom environment …»), with the page's «porcelain stoneware»; the intro is the second paragraph's last sentence without «offers high technical performance and», and the third paragraph's last sentence without «in the various proposed solutions» and «without losing functionality»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "22 χρώματα",
+      "en": "22 colours"
+    },
+    {
+      "el": "Ακμή: ρεκτιφιέ (ενιαίο καλιμπράρισμα) στις πλάκες λεπτόκοκκου γρες πορσελανάτου 6 mm, φυσική (πρεσαριστή) σε όλες τις άλλες",
+      "en": "Edge: rectified (single caliber) on the 6 mm fine porcelain stoneware slabs, natural (pressed) on every other"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm) · λεπτόκοκκο γρες πορσελανάτο (6 mm, 20 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm) · Fine porcelain stoneware (6 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {},
+  "surfaces": [
+    {
+      "name": "Matte Silk",
+      "id": "matte-silk",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - Naturale",
+      "id": "matte-naturale",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Lithos",
+      "id": "matte-lithos",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Leather",
+      "id": "matte-leather",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Shake Travertine",
+      "image": "raw/images/products/Shake Travertine/780359_shake travertine.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Shake Travertine» shows this photograph, titled «Stone Shake Travertine 160X320 Matte - 780359»; it is the photograph of article 780359 («Shake Travertine 160x320 cm - Matte Silk»), the size table's 160x320 cm 6 mm Matte Silk code of Shake Travertine. Checked by build_florim.py."
+    },
+    {
+      "option": "Plimawhite/01",
+      "image": "raw/images/products/Plimawhite_01/777607_plimawhite_01__2abe2824.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Plimawhite/01» shows this photograph, titled «Stone Plimawhite/01** 160X320 MATTE spessore 12 - 777607»; it is the photograph of article 777607 («Plimawhite/01 160x320 cm - Matte Naturale»), the size table's 160x320 cm 12 mm Matte - Naturale code of Plimawhite/01. Checked by build_florim.py."
+    },
+    {
+      "option": "Pearl Travertine",
+      "image": "raw/images/products/Pearl Travertine/780358_pearl travertine.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Pearl Travertine» shows this photograph, titled «Stone Pearl Travertine 160X320 Matte - 780358»; it is the photograph of article 780358 («Pearl Travertine 160x320 cm - Matte Silk»), the size table's 160x320 cm 6 mm Matte Silk code of Pearl Travertine. Checked by build_florim.py."
+    },
+    {
+      "option": "Gold Travertine",
+      "image": "raw/images/products/Gold Travertine/780361_gold travertine.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Gold Travertine» shows this photograph, titled «Stone Gold Travertine 160X320 Matte - 780361»; it is the photograph of article 780361 («Gold Travertine 160x320 cm - Matte Silk»), the size table's 160x320 cm 6 mm Matte Silk code of Gold Travertine. Checked by build_florim.py."
+    },
+    {
+      "option": "Nut Travertine",
+      "image": "raw/AUTHENTIC-LUXE/images/colours/791733_NUT TRAVERTINE.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Nut Travertine» shows this photograph, titled «791733»; it is the photograph of article 791733 («Nut Travertine 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Nut Travertine. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Grana Cotone",
+      "image": "raw/images/products/Stone Grana Cotone/784101_stone grana cotone.jpg",
+      "surfaces": [
+        "Matte Lithos"
+      ],
+      "proof": "Collection page data: the colour card «Stone Grana Cotone» shows this photograph, titled «FLORIM stone Stone Grana Cotone 160x320 Matte Lithos 12mm - 784101»; it is the photograph of article 784101 («Stone Grana Cotone 160x320 cm - Matte Lithos»), the size table's 160x320 cm 12 mm Matte Lithos code of Stone Grana Cotone. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Montpellier",
+      "image": "raw/images/products/Stone Montpellier/780355_stone montpellier.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Stone Montpellier» shows this photograph, titled «Stone Stone Montpellier 160X320 Matte - 780355»; it is the photograph of article 780355 («Stone Montpellier 160x320 cm - Matte Leather»), the size table's 160x320 cm 6 mm Matte Leather code of Stone Montpellier. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Dordogne",
+      "image": "raw/images/products/Stone Dordogne/780356_stone dordogne.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Stone Dordogne» shows this photograph, titled «Stone Stone Dordogne 160X320 Matte - 780356»; it is the photograph of article 780356 («Stone Dordogne 160x320 cm - Matte Leather»), the size table's 160x320 cm 6 mm Matte Leather code of Stone Dordogne. Checked by build_florim.py."
+    },
+    {
+      "option": "Sandscape Beige",
+      "image": "raw/images/products/Sandscape Beige/791504_Sandscape Beige.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Sandscape Beige» shows this photograph, titled «791504»; it is the photograph of article 791504 («Sandscape Beige 160x320 cm - Matte Leather»), the size table's 160x320 cm 12 mm Matte Leather code of Sandscape Beige. Checked by build_florim.py."
+    },
+    {
+      "option": "Arena Conchiglia",
+      "image": "raw/RINASCENZA/images/products/Arena Conchiglia/791734_ARENA CONCHIGLIA.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Arena Conchiglia» shows this photograph, titled «791734»; it is the photograph of article 791734 («Arena Conchiglia 160x320 cm - Matte Leather»), the size table's 160x320 cm 12 mm Matte Leather code of Arena Conchiglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Chablis",
+      "image": "raw/images/products/Stone Chablis/780357_stone chablis.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Stone Chablis» shows this photograph, titled «Stone Stone Chablis 160X320 Matte - 780357»; it is the photograph of article 780357 («Stone Chablis 160x320 cm - Matte Leather»), the size table's 160x320 cm 6 mm Matte Leather code of Stone Chablis. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Lucania",
+      "image": "raw/images/products/Stone Lucania/784098_stone lucania.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Stone Lucania» shows this photograph, titled «FLORIM stone Stone Lucania 160x320 Matte Leather 12mm - 784098»; it is the photograph of article 784098 («Stone Lucania 160x320 cm - Matte Leather»), the size table's 160x320 cm 12 mm Matte Leather code of Stone Lucania. Checked by build_florim.py."
+    },
+    {
+      "option": "Blue Granite",
+      "image": "raw/images/products/Blue Granite/780360_blue granite.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Blue Granite» shows this photograph, titled «Stone Blue Granite 160X320 Matte - 780360»; it is the photograph of article 780360 («Blue Granite 160x320 cm - Matte Leather»), the size table's 160x320 cm 6 mm Matte Leather code of Blue Granite. Checked by build_florim.py."
+    },
+    {
+      "option": "Sandscape Grey",
+      "image": "raw/images/products/Sandscape Grey/791732_Sandscape Grey.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Sandscape Grey» shows this photograph, titled «791732»; it is the photograph of article 791732 («Sandscape Grey 160x320 cm - Matte Leather»), the size table's 160x320 cm 12 mm Matte Leather code of Sandscape Grey. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Gris",
+      "image": "raw/images/products/Stone Gris/759755_stone.gris.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Stone Gris» shows this photograph, titled «Stone Stone Gris** 160X320 Matte - 759755»; it is the photograph of article 759755 («Stone Gris 160x320 cm - Matte Naturale»), the size table's 160x320 cm 6 mm Matte - Naturale code of Stone Gris. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Dijon",
+      "image": "raw/images/products/Stone Dijon/784097_stone dijon.jpg",
+      "surfaces": [
+        "Matte Lithos"
+      ],
+      "proof": "Collection page data: the colour card «Stone Dijon» shows this photograph, titled «FLORIM stone Stone Dijon 160x320 Matte Lithos 12mm - 784097»; it is the photograph of article 784097 («Stone Dijon 160x320 cm - Matte Lithos»), the size table's 160x320 cm 12 mm Matte Lithos code of Stone Dijon. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Jura",
+      "image": "raw/images/products/Stone Jura/780364_stone jura.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Stone Jura» shows this photograph, titled «Stone Stone Jura 160X320 Matte - 780364»; it is the photograph of article 780364 («Stone Jura 160x320 cm - Matte Silk»), the size table's 160x320 cm 6 mm Matte Silk code of Stone Jura. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Etna Grey",
+      "image": "raw/images/products/Stone Etna Grey/784105_stone etna grey.jpg",
+      "surfaces": [
+        "Matte Lithos"
+      ],
+      "proof": "Collection page data: the colour card «Stone Etna Grey» shows this photograph, titled «FLORIM stone Stone Etna Grey 160x320 Matte Lithos 12mm - 784105»; it is the photograph of article 784105 («Stone Etna Grey 160x320 cm - Matte Lithos»), the size table's 160x320 cm 12 mm Matte Lithos code of Stone Etna Grey. Checked by build_florim.py."
+    },
+    {
+      "option": "Black Granite",
+      "image": "raw/images/products/Black Granite/780363_black granite.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Black Granite» shows this photograph, titled «Stone Black Granite 160X320 Matte - 780363»; it is the photograph of article 780363 («Black Granite 160x320 cm - Matte Leather»), the size table's 160x320 cm 6 mm Matte Leather code of Black Granite. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Brown",
+      "image": "raw/images/products/Stone Brown/751235_stone.brown__f7fed83c.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Stone Brown» shows this photograph, titled «Stone stone brown** 160X320 matte - 751235»; it is the photograph of article 751235 («Stone Brown 160x320 cm - Matte Naturale»), the size table's 160x320 cm 6 mm Matte - Naturale code of Stone Brown. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Etna Black",
+      "image": "raw/images/products/Stone Etna Black/784099_stone etna black.jpg",
+      "surfaces": [
+        "Matte Lithos"
+      ],
+      "proof": "Collection page data: the colour card «Stone Etna Black» shows this photograph, titled «FLORIM stone Stone Etna Black 160x320 Matte Lithos 12mm - 784099»; it is the photograph of article 784099 («Stone Etna Black 160x320 cm - Matte Lithos»), the size table's 160x320 cm 12 mm Matte Lithos code of Stone Etna Black. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Noir",
+      "image": "raw/images/products/Stone Noir/759753_stone.noir.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Stone Noir» shows this photograph, titled «Stone Stone Noir** 160X320 Matte - 759753»; it is the photograph of article 759753 («Stone Noir 160x320 cm - Matte Naturale»), the size table's 160x320 cm 6 mm Matte - Naturale code of Stone Noir. Checked by build_florim.py."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/STO-stone-01.jpg",
+      "alt": {
+        "el": "Μπάνιο με δύο νιπτήρες μπροστά σε καθρέφτες και ντουζιέρα, οι τοίχοι σε Stone Montpellier 160x320 cm Matte Leather",
+        "en": "A bathroom with two washstands before mirrors and a walk-in shower, the walls in Stone Montpellier 160x320 cm Matte Leather"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/CASA_2_CUCINA_stone_brown_fossil_ivory_120x120_eternal_gold.jpg",
+      "alt": {
+        "el": "Ανοιχτή κουζίνα με νησίδα, μπαρ και ταπετσαρισμένα σκαμπό, η νησίδα σε Stone Brown 160x320 cm Matte - Naturale",
+        "en": "An open kitchen with an island, a breakfast bar and upholstered stools, the island in Stone Brown 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/C.jpg",
+      "alt": {
+        "el": "Νησίδα κουζίνας με ενσωματωμένο νεροχύτη και εστίες, σε Plimawhite/01 160x320 cm Matte - Naturale",
+        "en": "A kitchen island with a built-in sink and hob, in Plimawhite/01 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Stone.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use either, so the record states none.",
+    "The 160x320 cm 6 mm Matte - Naturale row is printed by two kinds of tile: Plimawhite/01 as «Fine porcelain stoneware» (rectified) and Stone Gris, Stone Brown and Stone Noir as «Porcelain tile with glass fibre mat backing» (natural edge, pressed). The page's size table prints them apart under its «Technology» column, and each row is named by it.",
+    "Four gallery photographs titled «Sand Ivory» are tagged by Florim with Mountain Peak articles of Marble and Nature Mood, not of this collection: not used.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's kitchen Stone Brown 160x320 cm Matte - Naturale (751236), the card's bathroom Stone Montpellier 160x320 cm Matte Leather (780355), the band's kitchen island Plimawhite/01 160x320 cm Matte - Naturale (777607)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Natural (pressed)', 'Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '20 mm', '20 mm'], 'Porcelain tile with glass fibre mat backing': ['6 mm', '12 mm', '12 mm', '12 mm', '12 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen on per/STONE/contact.jpg and the choices at 400 px; head = the page's cover (Florim's list names Stone Brown 12 mm only; its file name adds «fossil ivory 120x120» and «eternal gold», tiles of other collections, which the alt does not name), card STO-stone-01.jpg, band C.jpg (4096×1715, 2.39), which the skeleton did not propose because it read the photographs' sizes before --place had put them in.",
+    "Copy: «porcelain stoneware» as the page prints it; the key fact names both production types by thickness, and the fact states the edges, since rows differ."
+  ]
+}
