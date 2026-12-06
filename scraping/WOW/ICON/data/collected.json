@@ -10,7 +10,7 @@
     "name": "Icon",
     "category": "tiles",
     "pageUrl": "https://www.wowdesigneu.com/collection/icon/",
-    "designer": null,
+    "designer": "SUMMUMSTUDIO",
     "intro": [
       {
         "lang": "en",
@@ -831,7 +831,7 @@
     "robots.txt was not saved with this scrape.",
     "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «ICON» (PDF page 1, along the cover's band) and the packing sheet's «ICON PACKING»; the thickness of each block is its depth, the third measure of its nominal size and of its drawing (PDF page 4): 10 cm for IPN INOUT (10 x 20 x 10 cm) and for UPN INOUT (6 x 20 x 10 cm), as batch e reads Reef's blocks; the technical table, PDF page 21 (catalogue page 38), «Technical characteristics | Características técnicas», two columns headed «IPN-UPN INOUT COTTO» and «IPN-UPN INOUT SAND», read into rows with a «sheet» key naming the column, as batch e's Reef: each bullet one row, its English label as printed (with its full stop; the Spanish lines under it left out), its norm as printed (the thermal row's «UNE – EN ISO 10545 – 8 : 2014» with its spaces), the bullet's English value lines joined by «; », each sub-line's label before its value; the raised «-6/0» of «4,7x10 -6/0C» written inline («4,7x10-6/0C», as batch e writes it); «COMPLIES.» and «RESIST.» as printed. The two columns print the same values.",
     "Uses: the page prints no uses table; the catalogue's placement advice (PDF page 19) names two applications, «For the application of the lattices on the facade, we recommend the use of MURFOR type anchors …» and «For the application of lattices in interiors, we can use 3 mm diameter stainless steel or fiberglass threaded rod …», collected as printed up to the comma, as batch e's Reef.",
-    "Designer: the catalogue's introduction prints «ICON designed by SUMMUMSTUDIO» (PDF page 2), and the head's photograph «by SUMMUMSTUDIO»; collected.json's designer stays null (readings carry no designer): reported.",
+    "Designer: the catalogue's introduction prints «ICON designed by SUMMUMSTUDIO» (PDF page 2), and the head's photograph «by SUMMUMSTUDIO»; collected.json's designer is «SUMMUMSTUDIO», as printed, from these readings (designer, added at the integration of 6 Dec; PDF page 2 is among the cites).",
     "Cites: PDF page 2 (the introduction the intro trims), page 3 («ICON is a unique piece, inspired by a structural concrete profile …», which the intro quotes), page 4 (the dimensions and drawings: the thickness), page 5 (the finishes: «Stoneware Terracotta», IPN INOUT and UPN INOUT in Cotto and Sand, WS7), page 7 (the photograph the record's hero shows, captioned «IPN INOUT COTTO / UPN INOUT COTTO») and page 15 (the photograph the record's card shows, captioned «IPN INOUT COTTO / UPN INOUT COTTO»)."
   ]
 }
