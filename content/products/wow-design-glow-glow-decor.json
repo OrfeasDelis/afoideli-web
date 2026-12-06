@@ -1,0 +1,184 @@
+{
+  "id": "wow-design-glow-glow-decor",
+  "slug": "wow-design-glow-glow-decor",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GLOW, catalogue (PDF)",
+      "file": "scraping/WOW/GLOW/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/GLOW_web-1.pdf",
+      "page": "PDF pages 1, 3, 6, 8, 11, 12",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, GLOW PACKING, packing list (PDF)",
+      "file": "scraping/WOW/GLOW/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GLOW_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/glow/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Glow Decor",
+  "brand": "wow-design",
+  "collection": "wow-design-glow",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5,2x16 cm / 2\"x6.3\"",
+      "thickness": 8.5,
+      "codes": {
+        "salt": "129187",
+        "taupe": "129189",
+        "mint": "129188",
+        "caramel": "129192"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "salt",
+      "name": "Salt",
+      "swatch": "/media/wow-design/glow/129181.webp",
+      "status": "documented",
+      "note": {
+        "el": "129187",
+        "en": "129187"
+      },
+      "image": 0
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/wow-design/glow/129183.webp",
+      "status": "documented",
+      "note": {
+        "el": "129189",
+        "en": "129189"
+      },
+      "image": 1
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "/media/wow-design/glow/129182.webp",
+      "status": "documented",
+      "note": {
+        "el": "129188",
+        "en": "129188"
+      },
+      "image": 2
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "swatch": "/media/wow-design/glow/129186.webp",
+      "status": "documented",
+      "note": {
+        "el": "129192",
+        "en": "129192"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5,2x16 cm / 2\"x6.3\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-glow-glow-decor/white-decor4.webp",
+      "width": 683,
+      "height": 257,
+      "alt": {
+        "el": "Glow Decor Salt, διακοσμητικό",
+        "en": "Glow Decor Salt, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-glow-glow-decor/taupe-decor4.webp",
+      "width": 683,
+      "height": 257,
+      "alt": {
+        "el": "Glow Decor Taupe, διακοσμητικό",
+        "en": "Glow Decor Taupe, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-glow-glow-decor/mint-decor5.webp",
+      "width": 683,
+      "height": 257,
+      "alt": {
+        "el": "Glow Decor Mint, διακοσμητικό",
+        "en": "Glow Decor Mint, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-glow-glow-decor/caramel-decor8.webp",
+      "width": 683,
+      "height": 257,
+      "alt": {
+        "el": "Glow Decor Caramel, διακοσμητικό",
+        "en": "Glow Decor Caramel, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-glow-glow-decor/white-decor4.webp",
+      "width": 683,
+      "height": 257,
+      "alt": {
+        "el": "Glow Decor Salt, διακοσμητικό",
+        "en": "Glow Decor Salt, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
