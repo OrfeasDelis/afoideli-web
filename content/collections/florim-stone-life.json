@@ -1,0 +1,682 @@
+{
+  "id": "florim-stone-life",
+  "slug": "florim-stone-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stone Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/Rivista_Stone Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a9e6dc39-7f94-41ac-b8f4-54b1a0dd387a/pdf/Rivista_Stone%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7280250-fc9a-49d4-9226-bbc534e33702/pdf/2403%20-%20STONE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stone Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/LEED Stone Life (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e2664488-26a2-43bc-8678-3d4bfbc40816/pdf/LEED%20Stone%20Life%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stone Life 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/LEED Stone Life (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a475aee-c0e9-44e9-b0b3-4fcdda4b397a/pdf/LEED%20Stone%20Life%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stone-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Stone Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Shell 120x280 cm (778707) and Haze 120x280 cm (778709). The head's photograph (the page's cover) and the band's (beside the page's text) have no list in the page data, so their alt texts name the collection only; their file names read «riv_cotton_pav Graphit orizz» and «shell_pav_riv orizz».",
+    "No use is stated: the collection's catalogue (Rivista_Stone Life.pdf) prints no captions of where the tiles are laid, and the page prints none.",
+    "No material is stated: the page data and the catalogue's code tables (PDF pages 20 to 26) print «Fine porcelain stoneware», the technical sheet «Glazed Porcelain Stoneware» (group BIa GL) on both its pages, 6 mm and 9 mm.",
+    "The 80x80 cm tiles (782615 to 782618) are not in the catalogue, which predates them: the page data is their only source, and it prints no photograph of them.",
+    "The page data prints the inch size of the four Blocks decors (779344 to 779347) from the cm digits without the comma, «131⁷⁄₈″x14 ⁹⁄₁₆″»; the catalogue prints 33,5x37 cm (PDF page 26). The record shows the cm size as printed and no inch size, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website».",
+    "The technical table is the sheet's (STONE LIFE - Technical Features), in three columns: 6 mm MATTE, 9 mm MATTE and GRIP. Its 9 mm page prints the flatness row's label in Italian and its 6 mm page in English, shown as one row under the English label. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm MATTE, 9 mm GRIP; pendulum test slipperiness: 6 mm MATTE).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Stone Life collection page (en): the summary from the third paragraph («Loosely inspired by Burgundy limestone …»), the fourth («… whose warm, neutral colours …») and the articles' production type (porcelain stoneware); the intro is the third paragraph's first sentence without «perfect», and the fourth with «the collection» for «Florim's new collection») and awaits the owner's review."
+  ],
+  "name": "Stone Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο με ελεύθερη έμπνευση από τον ασβεστόλιθο της Βουργουνδίας, σε ζεστά, ουδέτερα χρώματα.",
+    "en": "Porcelain stoneware loosely inspired by Burgundy limestone, in warm, neutral colours."
+  },
+  "intro": {
+    "el": "Με ελεύθερη έμπνευση από τον ασβεστόλιθο της Βουργουνδίας, η ευέλικτη επιφάνειά της γίνεται το φόντο για ελεύθερους, σύγχρονους χώρους. Η συλλογή έχει καθαρή, μοντέρνα όψη, με ζεστά, ουδέτερα χρώματα για ευέλικτους, λιτούς χώρους χωρίς περιττά στοιχεία.",
+    "en": "Loosely inspired by Burgundy limestone, its versatile surface forms the backdrop for free, contemporary settings. There is a distinctively clean-cut and modern look to the collection, whose warm, neutral colours are ideal for versatile, understated spaces free from superfluous features."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm · 80x80 cm"
+    }
+  ],
+  "colours": [
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "swatch": "/media/florim/stone-life/778962.webp",
+      "status": "documented"
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "swatch": "/media/florim/stone-life/778713.webp",
+      "status": "documented"
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "swatch": "/media/florim/stone-life/778715.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphit",
+      "name": "Graphit",
+      "swatch": "/media/florim/stone-life/778714.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "778961",
+          "shell": "778707",
+          "haze": "778709",
+          "graphit": "778708"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "779201",
+          "shell": "778710",
+          "haze": "778712",
+          "graphit": "778711"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "778962",
+          "shell": "778713",
+          "haze": "778715",
+          "graphit": "778714"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "779273",
+          "shell": "779270",
+          "haze": "779272",
+          "graphit": "779271"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "778957",
+          "shell": "778701",
+          "haze": "778705",
+          "graphit": "778703"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "778956",
+          "shell": "778698",
+          "haze": "778704",
+          "graphit": "778702"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "782615",
+          "shell": "782616",
+          "haze": "782617",
+          "graphit": "782618"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "779248",
+          "shell": "779245",
+          "haze": "779247",
+          "graphit": "779246"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "cotton": {
+      "matte-r10": {
+        "src": "/media/florim/stone-life/778962.webp",
+        "swatch": "/media/florim/stone-life/778962.webp"
+      }
+    },
+    "shell": {
+      "matte-r10": {
+        "src": "/media/florim/stone-life/778713.webp",
+        "swatch": "/media/florim/stone-life/778713.webp"
+      }
+    },
+    "haze": {
+      "matte-r10": {
+        "src": "/media/florim/stone-life/778715.webp",
+        "swatch": "/media/florim/stone-life/778715.webp"
+      }
+    },
+    "graphit": {
+      "matte-r10": {
+        "src": "/media/florim/stone-life/778714.webp",
+        "swatch": "/media/florim/stone-life/778714.webp"
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/stone-life/stone-life-riv-shell-pav-haze.webp",
+      "width": 1187,
+      "height": 1600,
+      "alt": {
+        "el": "Ξύλινος πάγκος με κουτιά χρώματος και πινέλα, με τον τοίχο σε Stone Life Shell 120x280 cm Matte και το δάπεδο σε Haze 120x280 cm Matte",
+        "en": "A wooden bench with paint tins and brushes, the wall in Stone Life Shell 120x280 cm Matte and the floor in Haze 120x280 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/stone-life/stone-life-riv-cotton-pav-graphit-orizz.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Χρυσό τραπεζάκι με μαύρη τσαγιέρα και στοιβαγμένα μπολ μπροστά σε τοίχο Stone Life με ανάγλυφο σχέδιο",
+        "en": "A gold side table with a black teapot and stacked bowls before a Stone Life wall in relief"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/stone-life/shell-pav-riv-orizz.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Δύο γυάλινα μπουκάλια και ποτήρια σε λευκή μεταλλική βάση μπροστά σε τοίχο Stone Life",
+        "en": "Two glass bottles and glasses on a white wire stand before a Stone Life wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "9 mm MATTE",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, STONE LIFE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)",
+      "en": "Florim, STONE LIFE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          "Shell Class 4 | Cotton Class 4 | Haze Class 4 | Graphit Class 2",
+          "Shell Class 4 | Cotton Class 4 | Haze Class 4 | Graphit Class 2",
+          "Shell Class 4 | Cotton Class 4 | Haze Class 4 | Graphit Class 2"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Stone Life",
+        "en": "Stone Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Stone Life (αγγλικά)",
+        "en": "Stone Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

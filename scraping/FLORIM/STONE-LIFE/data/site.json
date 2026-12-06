@@ -1,0 +1,323 @@
+{
+  "slug": "florim-stone-life",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο με ελεύθερη έμπνευση από τον ασβεστόλιθο της Βουργουνδίας, σε ζεστά, ουδέτερα χρώματα.",
+      "en": "Porcelain stoneware loosely inspired by Burgundy limestone, in warm, neutral colours."
+    },
+    "intro": {
+      "el": "Με ελεύθερη έμπνευση από τον ασβεστόλιθο της Βουργουνδίας, η ευέλικτη επιφάνειά της γίνεται το φόντο για ελεύθερους, σύγχρονους χώρους. Η συλλογή έχει καθαρή, μοντέρνα όψη, με ζεστά, ουδέτερα χρώματα για ευέλικτους, λιτούς χώρους χωρίς περιττά στοιχεία.",
+      "en": "Loosely inspired by Burgundy limestone, its versatile surface forms the backdrop for free, contemporary settings. There is a distinctively clean-cut and modern look to the collection, whose warm, neutral colours are ideal for versatile, understated spaces free from superfluous features."
+    },
+    "source": "Florim, Stone Life collection page (en): the summary from the third paragraph («Loosely inspired by Burgundy limestone …»), the fourth («… whose warm, neutral colours …») and the articles' production type (porcelain stoneware); the intro is the third paragraph's first sentence without «perfect», and the fourth with «the collection» for «Florim's new collection»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - R10": "Ματ - R10",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cotton",
+      "image": "raw/images/products/Cotton/778962.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cotton» shows this photograph, titled «Stone Life Cotton 120X120 Matte 6mm - 778962»; it is the photograph of article 778962 («Cotton 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Cotton. Checked by build_florim.py."
+    },
+    {
+      "option": "Shell",
+      "image": "raw/images/products/Shell/778713.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Shell» shows this photograph, titled «Stone Life Shell 120X120 Matte 6mm - 778713»; it is the photograph of article 778713 («Shell 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Shell. Checked by build_florim.py."
+    },
+    {
+      "option": "Haze",
+      "image": "raw/images/products/Haze/778715.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Haze» shows this photograph, titled «Stone Life Hazelnut 120X120 Matte 6mm - 778715»; it is the photograph of article 778715 («Haze 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Haze. Checked by build_florim.py."
+    },
+    {
+      "option": "Graphit",
+      "image": "raw/images/products/Graphit/778714.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Graphit» shows this photograph, titled «Stone Life Graphite 120X120 Matte 6mm - 778714»; it is the photograph of article 778714 («Graphit 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Graphit. Checked by build_florim.py."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Stone Life - riv_shell_pav_haze.jpg",
+      "alt": {
+        "el": "Ξύλινος πάγκος με κουτιά χρώματος και πινέλα, με τον τοίχο σε Stone Life Shell 120x280 cm Matte και το δάπεδο σε Haze 120x280 cm Matte",
+        "en": "A wooden bench with paint tins and brushes, the wall in Stone Life Shell 120x280 cm Matte and the floor in Haze 120x280 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/page/Stone Life - riv_cotton_pav Graphit orizz.jpg",
+      "alt": {
+        "el": "Χρυσό τραπεζάκι με μαύρη τσαγιέρα και στοιβαγμένα μπολ μπροστά σε τοίχο Stone Life με ανάγλυφο σχέδιο",
+        "en": "A gold side table with a black teapot and stacked bowls before a Stone Life wall in relief"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/page/shell_pav_riv orizz.jpg",
+      "alt": {
+        "el": "Δύο γυάλινα μπουκάλια και ποτήρια σε λευκή μεταλλική βάση μπροστά σε τοίχο Stone Life",
+        "en": "Two glass bottles and glasses on a white wire stand before a Stone Life wall"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Rivista_Stone Life.pdf",
+      "label": {
+        "el": "Κατάλογος Stone Life",
+        "en": "Stone Life catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Stone Life (αγγλικά)",
+        "en": "Stone Life technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, STONE LIFE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)",
+      "en": "Florim, STONE LIFE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "field": "label",
+        "printed": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "use": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "note": "PDF page 2 prints the flatness row's label in Italian, PDF page 1 in English, each between the orthogonality and the surface-quality rows under ISO 10545-2: one row, shown under the English label."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2403 - STONE LIFE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2403 - STONE LIFE - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2403 - STONE LIFE - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Blocks": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Cubes": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Sketch": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Stone Life Cotton Blocks 33,5X37 Matte 6mm - 779344»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Stone Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Shell 120x280 cm (778707) and Haze 120x280 cm (778709). The head's photograph (the page's cover) and the band's (beside the page's text) have no list in the page data, so their alt texts name the collection only; their file names read «riv_cotton_pav Graphit orizz» and «shell_pav_riv orizz».",
+    "No use is stated: the collection's catalogue (Rivista_Stone Life.pdf) prints no captions of where the tiles are laid, and the page prints none.",
+    "No material is stated: the page data and the catalogue's code tables (PDF pages 20 to 26) print «Fine porcelain stoneware», the technical sheet «Glazed Porcelain Stoneware» (group BIa GL) on both its pages, 6 mm and 9 mm.",
+    "The 80x80 cm tiles (782615 to 782618) are not in the catalogue, which predates them: the page data is their only source, and it prints no photograph of them.",
+    "The page data prints the inch size of the four Blocks decors (779344 to 779347) from the cm digits without the comma, «131⁷⁄₈″x14 ⁹⁄₁₆″»; the catalogue prints 33,5x37 cm (PDF page 26). The record shows the cm size as printed and no inch size, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website».",
+    "The technical table is the sheet's (STONE LIFE - Technical Features), in three columns: 6 mm MATTE, 9 mm MATTE and GRIP. Its 9 mm page prints the flatness row's label in Italian and its 6 mm page in English, shown as one row under the English label. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm MATTE, 9 mm GRIP; pendulum test slipperiness: 6 mm MATTE)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/STONE-LIFE/contact.jpg and each choice at 500 to 640 px. Card «riv_shell_pav_haze» (portrait; Florim's list names Shell and Haze 120x280 cm, and the file name places them: «riv» the wall, «pav» the floor); hero the page's cover and band the photograph beside the page's text (both 4096×2304, 1.78), neither listed by Florim: their alt texts name the collection only.",
+    "Look: stone («Loosely inspired by Burgundy limestone»).",
+    "Cross-check: 48 of 52 codes printed with their colour and size; the other four are the 80x80 cm tiles, which the catalogue does not print (unknown). A surface check found no disagreement. A production check: the catalogue's headings agree with the page (fine porcelain stoneware), the sheet does not (unknown).",
+    "Uses: the catalogue's text has no role captions, and the tool collected none; applications stays empty.",
+    "Blank cells: the skeleton's blanks for the flatness rows are removed, the Italian and English rows being one (technical.fixes)."
+  ]
+}

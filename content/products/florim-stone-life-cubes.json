@@ -1,0 +1,196 @@
+{
+  "id": "florim-stone-life-cubes",
+  "slug": "florim-stone-life-cubes",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stone Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/Rivista_Stone Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a9e6dc39-7f94-41ac-b8f4-54b1a0dd387a/pdf/Rivista_Stone%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7280250-fc9a-49d4-9226-bbc534e33702/pdf/2403%20-%20STONE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stone Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/LEED Stone Life (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e2664488-26a2-43bc-8678-3d4bfbc40816/pdf/LEED%20Stone%20Life%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stone Life 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/LEED Stone Life (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a475aee-c0e9-44e9-b0b3-4fcdda4b397a/pdf/LEED%20Stone%20Life%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stone-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Cubes",
+  "brand": "florim",
+  "collection": "florim-stone-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 6,
+      "codes": {
+        "cotton": "779339",
+        "graphit": "779342",
+        "haze": "779341",
+        "shell": "779340"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "swatch": "/media/florim/stone-life/778962.webp",
+      "status": "documented",
+      "note": {
+        "el": "779339",
+        "en": "779339"
+      },
+      "image": 0
+    },
+    {
+      "id": "graphit",
+      "name": "Graphit",
+      "swatch": "/media/florim/stone-life/778714.webp",
+      "status": "documented",
+      "note": {
+        "el": "779342",
+        "en": "779342"
+      },
+      "image": 1
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "swatch": "/media/florim/stone-life/778715.webp",
+      "status": "documented",
+      "note": {
+        "el": "779341",
+        "en": "779341"
+      },
+      "image": 2
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "swatch": "/media/florim/stone-life/778713.webp",
+      "status": "documented",
+      "note": {
+        "el": "779340",
+        "en": "779340"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-stone-life-cubes/779339.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Cubes Cotton, διακοσμητικό",
+        "en": "Cubes Cotton, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stone-life-cubes/779342.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Cubes Graphit, διακοσμητικό",
+        "en": "Cubes Graphit, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stone-life-cubes/779341.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Cubes Haze, διακοσμητικό",
+        "en": "Cubes Haze, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stone-life-cubes/779340.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Cubes Shell, διακοσμητικό",
+        "en": "Cubes Shell, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-stone-life-cubes/779339.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Cubes Cotton, διακοσμητικό",
+        "en": "Cubes Cotton, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

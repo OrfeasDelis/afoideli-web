@@ -1,0 +1,160 @@
+{
+  "id": "florim-stone-life-step",
+  "slug": "florim-stone-life-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stone Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/Rivista_Stone Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a9e6dc39-7f94-41ac-b8f4-54b1a0dd387a/pdf/Rivista_Stone%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/2403 - STONE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7280250-fc9a-49d4-9226-bbc534e33702/pdf/2403%20-%20STONE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stone Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/LEED Stone Life (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e2664488-26a2-43bc-8678-3d4bfbc40816/pdf/LEED%20Stone%20Life%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stone Life 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE-LIFE/raw/documents/LEED Stone Life (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a475aee-c0e9-44e9-b0b3-4fcdda4b397a/pdf/LEED%20Stone%20Life%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stone-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-stone-life",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "cotton": "779090",
+        "graphit": "779087",
+        "haze": "779088",
+        "shell": "779089"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "swatch": "/media/florim/stone-life/778962.webp",
+      "status": "documented",
+      "note": {
+        "el": "779090",
+        "en": "779090"
+      }
+    },
+    {
+      "id": "graphit",
+      "name": "Graphit",
+      "swatch": "/media/florim/stone-life/778714.webp",
+      "status": "documented",
+      "note": {
+        "el": "779087",
+        "en": "779087"
+      }
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "swatch": "/media/florim/stone-life/778715.webp",
+      "status": "documented",
+      "note": {
+        "el": "779088",
+        "en": "779088"
+      }
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "swatch": "/media/florim/stone-life/778713.webp",
+      "status": "documented",
+      "note": {
+        "el": "779089",
+        "en": "779089"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-stone-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-stone-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
