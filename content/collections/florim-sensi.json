@@ -1,0 +1,1442 @@
+{
+  "id": "florim-sensi",
+  "slug": "florim-sensi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Sensi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Cat_Sensi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7240371-fa4f-4a82-a4ba-f62661593109/pdf/Cat_Sensi.pdf",
+      "page": "PDF pages 11, 18, 36, 48, 58",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Sensi - Laying instructions - mosaics, document (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/posa mosaico sensi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa0c0a12-e9b2-48be-b04e-2210110ebf97/pdf/posa%20mosaico%20sensi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/2247 - SENSI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/312d9b0d-92be-46e5-989e-dd9b44aa7a9c/pdf/2247%20-%20SENSI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Sensi, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Sensi (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3ad69d5a-f3eb-4851-9f67-5d5212a7a519/pdf/Sensi%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Sensi Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Sensi (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/65f366c5-1a5f-412e-a485-388b6d699c2e/pdf/Sensi%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Sensi Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Leed Letter Sensi 20 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a581a10-d080-427f-a9c2-6a87810e0106/pdf/Leed%20Letter%20Sensi%2020%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No look of the site's list is named: the page and the catalogue speak of earth, natural soils, mineral essences and sands, and name no stone, concrete or other look.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's terrace Taupe Sand 60x120 cm Grip (768396, 20 mm), the card's bedroom Taupe Sand 120x120 cm Matte (768569). No setting photograph is wide enough for the tile page's band (the widest is 1.52 times as wide as tall), so the record has no band photograph. Several setting photographs are filed under names that differ from Florim's list for them (as «… dust brown fossil white 120x240», which the list names White Fossil 80x80 cm and Brown Dust 60x120 cm); none of those is used.",
+    "Uses read on the catalogue, whose captions print no colon (per/SENSI/readings.json, checked against its text): floor (PDF page 11), wall (PDF page 18), outdoor floor and pool (PDF page 58), facade (PDF page 48, as wall and outdoor) and bar counter (PDF page 36, as worktop).",
+    "The catalogue writes the colours the other way round («dust white» for White Dust); the record keeps the colour list's names. Its special-pieces tables label every 9 mm piece «matte», where the page prints the Sand pieces in Grip: those fifteen are withheld (their notes say so).",
+    "The mosaic (Mosaico, 30x30 cm sheets, 3 mm) is made of recycled glass, as the page's text says; the page data prints no production type for it, so the key fact names the porcelain stoneware only.",
+    "The page data prints the two Idrogetto decors (771227, 771231) as 69,8x44,9 cm with the inch size «274 ¹³⁄₁₆″x176¾″», the same figures read without their decimal comma (698x449 cm); the catalogue's drawing of the decor (Cat_Sensi.pdf, PDF page 111) prints 69,8 cm and 44,9 cm and no inch size. The record shows the cm size and no inch size, by the owner's word of 6 December on Florim's inch sizes («Go on, i dont care about inches at all to be honest in the website»). The same page prints that the decor's colours and surfaces can be chosen in any combination; its two photographs show one combination each.",
+    "The five 60x60 cm 20 mm Grip tiles (785010 to 785014) print no photograph: their finishes show none.",
+    "The technical table is the sheet's (SENSI - Technical Features), in eight columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances, printed on the 6 mm page only), and a cell printed «-» is shown so. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "770974 is not shown: the page data prints «Skirting Brown Sand - Grip» (SENSI BROWN SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 108) prints the code in its «sand brown» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770966 is not shown: the page data prints «Skirting Grey Sand - Grip» (SENSI GREY SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand grey» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770962 is not shown: the page data prints «Skirting Ivory Sand - Grip» (SENSI IVORY SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand ivory» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770970 is not shown: the page data prints «Skirting Taupe Sand - Grip» (SENSI TAUPE SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand taupe» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770958 is not shown: the page data prints «Skirting White Sand - Grip» (SENSI WHITE SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand white» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "771014 is not shown: the page data prints «L Element Brown Sand - Grip» (SENSI BROWN SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 108) prints the code in its «sand brown» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "771006 is not shown: the page data prints «L Element Grey Sand - Grip» (SENSI GREY SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand grey» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "771002 is not shown: the page data prints «L Element Ivory Sand - Grip» (SENSI IVORY SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand ivory» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "771010 is not shown: the page data prints «L Element Taupe Sand - Grip» (SENSI TAUPE SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand taupe» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770998 is not shown: the page data prints «L Element White Sand - Grip» (SENSI WHITE SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand white» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770994 is not shown: the page data prints «Step Brown Sand - Grip» (SENSI BROWN SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 108) prints the code in its «sand brown» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770986 is not shown: the page data prints «Step Grey Sand - Grip» (SENSI GREY SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand grey» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770982 is not shown: the page data prints «Step Ivory Sand - Grip» (SENSI IVORY SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand ivory» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770990 is not shown: the page data prints «Step Taupe Sand - Grip» (SENSI TAUPE SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand taupe» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "770978 is not shown: the page data prints «Step White Sand - Grip» (SENSI WHITE SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand white» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Sensi collection page (en): the summary from the third paragraph («Sensi surprises the touch and the sight with pleasant neutral tones … a decorative concept inspired by non-color and the graininess of the earth.») and the articles' production type (fine porcelain stoneware); the intro is the last paragraph and the first sentence of the fifth, as printed) and awaits the owner's review."
+  ],
+  "name": "Sensi",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο σε ουδέτερους τόνους, εμπνευσμένο από το μη χρώμα και την κοκκώδη υφή της γης.",
+    "en": "Fine porcelain stoneware in neutral tones, inspired by non-color and the graininess of the earth."
+  },
+  "intro": {
+    "el": "Η Sensi διερευνά τη σχέση ανάμεσα στο υλικό, το χρώμα και το φως, με επιφάνειες που διαφέρουν στην αφή και στην όψη. Η συλλογή συμπληρώνεται από ένα διακοσμητικό ψηφιδωτό από ανακυκλωμένο γυαλί, που προέρχεται από παλιές οθόνες τηλεοράσεων και υπολογιστών.",
+    "en": "Sensi explores the relationship between material, colour and light through surfaces characterised by different tactile and visual perceptions. The Sensi collection is also enriched with a decorative mosaic made using recycled glass sourced from discarded TV and computer monitors."
+  },
+  "facts": [
+    {
+      "el": "20 χρώματα",
+      "en": "20 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Matteo Thun & Partners"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 40x80 cm · 80x80 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white-dust",
+      "name": "White Dust",
+      "swatch": "/media/florim/sensi/768551-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-lithos",
+      "name": "White Lithos",
+      "swatch": "/media/florim/sensi/768571-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-sand",
+      "name": "White Sand",
+      "swatch": "/media/florim/sensi/768566-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-fossil",
+      "name": "White Fossil",
+      "swatch": "/media/florim/sensi/768552-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ivory-dust",
+      "name": "Ivory Dust",
+      "swatch": "/media/florim/sensi/768553-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ivory-lithos",
+      "name": "Ivory Lithos",
+      "swatch": "/media/florim/sensi/768572-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ivory-sand",
+      "name": "Ivory Sand",
+      "swatch": "/media/florim/sensi/768567-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ivory-fossil",
+      "name": "Ivory Fossil",
+      "swatch": "/media/florim/sensi/768554-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe-dust",
+      "name": "Taupe Dust",
+      "swatch": "/media/florim/sensi/768557-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe-lithos",
+      "name": "Taupe Lithos",
+      "swatch": "/media/florim/sensi/768574-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe-sand",
+      "name": "Taupe Sand",
+      "swatch": "/media/florim/sensi/768569-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe-fossil",
+      "name": "Taupe Fossil",
+      "swatch": "/media/florim/sensi/768558-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-dust",
+      "name": "Grey Dust",
+      "swatch": "/media/florim/sensi/768555-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-lithos",
+      "name": "Grey Lithos",
+      "swatch": "/media/florim/sensi/768573-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-sand",
+      "name": "Grey Sand",
+      "swatch": "/media/florim/sensi/768568-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-fossil",
+      "name": "Grey Fossil",
+      "swatch": "/media/florim/sensi/768556-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brown-dust",
+      "name": "Brown Dust",
+      "swatch": "/media/florim/sensi/768559-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brown-lithos",
+      "name": "Brown Lithos",
+      "swatch": "/media/florim/sensi/768575-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brown-sand",
+      "name": "Brown Sand",
+      "swatch": "/media/florim/sensi/768570-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brown-fossil",
+      "name": "Brown Fossil",
+      "swatch": "/media/florim/sensi/768560-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "white-dust": "768601",
+          "ivory-dust": "768603",
+          "taupe-dust": "768607",
+          "grey-dust": "768605",
+          "brown-dust": "768609",
+          "white-fossil": "768602",
+          "ivory-fossil": "768604",
+          "taupe-fossil": "768608",
+          "grey-fossil": "768606",
+          "brown-fossil": "768610"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-dust": "768576",
+          "ivory-dust": "768578",
+          "taupe-dust": "768582",
+          "grey-dust": "768580",
+          "brown-dust": "768584",
+          "white-sand": "768591",
+          "ivory-sand": "768592",
+          "taupe-sand": "768594",
+          "grey-sand": "768593",
+          "brown-sand": "768595",
+          "white-fossil": "768577",
+          "ivory-fossil": "768579",
+          "taupe-fossil": "768583",
+          "grey-fossil": "768581",
+          "brown-fossil": "768585"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-dust": "768551",
+          "ivory-dust": "768553",
+          "taupe-dust": "768557",
+          "grey-dust": "768555",
+          "brown-dust": "768559",
+          "white-sand": "768566",
+          "ivory-sand": "768567",
+          "taupe-sand": "768569",
+          "grey-sand": "768568",
+          "brown-sand": "768570",
+          "white-fossil": "768552",
+          "ivory-fossil": "768554",
+          "taupe-fossil": "768558",
+          "grey-fossil": "768556",
+          "brown-fossil": "768560"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-dust": "768616",
+          "ivory-dust": "768618",
+          "taupe-dust": "768622",
+          "grey-dust": "768620",
+          "brown-dust": "768624",
+          "white-sand": "768631",
+          "ivory-sand": "768632",
+          "taupe-sand": "768634",
+          "grey-sand": "768633",
+          "brown-sand": "768635",
+          "white-fossil": "768617",
+          "ivory-fossil": "768619",
+          "taupe-fossil": "768623",
+          "grey-fossil": "768621",
+          "brown-fossil": "768625"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-dust": "768290",
+          "ivory-dust": "768295",
+          "taupe-dust": "768318",
+          "grey-dust": "768300",
+          "brown-dust": "768324",
+          "white-fossil": "768293",
+          "ivory-fossil": "768298",
+          "taupe-fossil": "768322",
+          "grey-fossil": "768316",
+          "brown-fossil": "768327"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-dust": "768329",
+          "ivory-dust": "768334",
+          "taupe-dust": "768344",
+          "grey-dust": "768339",
+          "brown-dust": "768349",
+          "white-fossil": "768332",
+          "ivory-fossil": "768337",
+          "taupe-fossil": "768347",
+          "grey-fossil": "768342",
+          "brown-fossil": "768353"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-dust": "768356",
+          "ivory-dust": "768361",
+          "taupe-dust": "768371",
+          "grey-dust": "768366",
+          "brown-dust": "768376",
+          "white-fossil": "768359",
+          "ivory-fossil": "768364",
+          "taupe-fossil": "768374",
+          "grey-fossil": "768370",
+          "brown-fossil": "768379"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "white-lithos": "768611",
+          "ivory-lithos": "768612",
+          "taupe-lithos": "768614",
+          "grey-lithos": "768613",
+          "brown-lithos": "768615"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-lithos": "768596",
+          "ivory-lithos": "768597",
+          "taupe-lithos": "768599",
+          "grey-lithos": "768598",
+          "brown-lithos": "768600"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-lithos": "768571",
+          "ivory-lithos": "768572",
+          "taupe-lithos": "768574",
+          "grey-lithos": "768573",
+          "brown-lithos": "768575"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-lithos": "768636",
+          "ivory-lithos": "768637",
+          "taupe-lithos": "768639",
+          "grey-lithos": "768638",
+          "brown-lithos": "768640"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-lithos": "768292",
+          "ivory-lithos": "768297",
+          "taupe-lithos": "768321",
+          "grey-lithos": "768315",
+          "brown-lithos": "768326"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-lithos": "768358",
+          "ivory-lithos": "768363",
+          "taupe-lithos": "768373",
+          "grey-lithos": "768368",
+          "brown-lithos": "768378"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-lithos": "768331",
+          "ivory-lithos": "768336",
+          "taupe-lithos": "768346",
+          "grey-lithos": "768341",
+          "brown-lithos": "768352"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-sand": "768586",
+          "ivory-sand": "768587",
+          "taupe-sand": "768589",
+          "grey-sand": "768588",
+          "brown-sand": "768590"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-sand": "768561",
+          "ivory-sand": "768562",
+          "taupe-sand": "768564",
+          "grey-sand": "768563",
+          "brown-sand": "768565"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-sand": "768626",
+          "ivory-sand": "768627",
+          "taupe-sand": "768629",
+          "grey-sand": "768628",
+          "brown-sand": "768630"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-fossil": "768294",
+          "ivory-fossil": "768299",
+          "taupe-fossil": "768323",
+          "grey-fossil": "768317",
+          "brown-fossil": "768328"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-fossil": "768333",
+          "ivory-fossil": "768338",
+          "taupe-fossil": "768348",
+          "grey-fossil": "768343",
+          "brown-fossil": "768354"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-fossil": "768360",
+          "ivory-fossil": "768365",
+          "taupe-fossil": "768375",
+          "grey-fossil": "768369",
+          "brown-fossil": "768380"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sand": "768291",
+          "ivory-sand": "768296",
+          "taupe-sand": "768319",
+          "grey-sand": "768312",
+          "brown-sand": "768325"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sand": "768357",
+          "ivory-sand": "768362",
+          "taupe-sand": "768372",
+          "grey-sand": "768367",
+          "brown-sand": "768377"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sand": "768330",
+          "ivory-sand": "768335",
+          "taupe-sand": "768345",
+          "grey-sand": "768340",
+          "brown-sand": "768350"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "white-sand": "768393",
+          "ivory-sand": "768394",
+          "taupe-sand": "768396",
+          "grey-sand": "768395",
+          "brown-sand": "768397"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "white-sand": "785010",
+          "ivory-sand": "785011",
+          "taupe-sand": "785013",
+          "grey-sand": "785012",
+          "brown-sand": "785014"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white-dust": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768551-01.webp",
+        "swatch": "/media/florim/sensi/768551-01.webp"
+      }
+    },
+    "white-lithos": {
+      "matte-r10": {
+        "src": "/media/florim/sensi/768571-01.webp",
+        "swatch": "/media/florim/sensi/768571-01.webp"
+      }
+    },
+    "white-sand": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768566-01.webp",
+        "swatch": "/media/florim/sensi/768566-01.webp"
+      }
+    },
+    "white-fossil": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768552-01.webp",
+        "swatch": "/media/florim/sensi/768552-01.webp"
+      }
+    },
+    "ivory-dust": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768553-01.webp",
+        "swatch": "/media/florim/sensi/768553-01.webp"
+      }
+    },
+    "ivory-lithos": {
+      "matte-r10": {
+        "src": "/media/florim/sensi/768572-01.webp",
+        "swatch": "/media/florim/sensi/768572-01.webp"
+      }
+    },
+    "ivory-sand": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768567-01.webp",
+        "swatch": "/media/florim/sensi/768567-01.webp"
+      }
+    },
+    "ivory-fossil": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768554-01.webp",
+        "swatch": "/media/florim/sensi/768554-01.webp"
+      }
+    },
+    "taupe-dust": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768557-01.webp",
+        "swatch": "/media/florim/sensi/768557-01.webp"
+      }
+    },
+    "taupe-lithos": {
+      "matte-r10": {
+        "src": "/media/florim/sensi/768574-01.webp",
+        "swatch": "/media/florim/sensi/768574-01.webp"
+      }
+    },
+    "taupe-sand": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768569-01.webp",
+        "swatch": "/media/florim/sensi/768569-01.webp"
+      }
+    },
+    "taupe-fossil": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768558-01.webp",
+        "swatch": "/media/florim/sensi/768558-01.webp"
+      }
+    },
+    "grey-dust": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768555-01.webp",
+        "swatch": "/media/florim/sensi/768555-01.webp"
+      }
+    },
+    "grey-lithos": {
+      "matte-r10": {
+        "src": "/media/florim/sensi/768573-01.webp",
+        "swatch": "/media/florim/sensi/768573-01.webp"
+      }
+    },
+    "grey-sand": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768568-01.webp",
+        "swatch": "/media/florim/sensi/768568-01.webp"
+      }
+    },
+    "grey-fossil": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768556-01.webp",
+        "swatch": "/media/florim/sensi/768556-01.webp"
+      }
+    },
+    "brown-dust": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768559-01.webp",
+        "swatch": "/media/florim/sensi/768559-01.webp"
+      }
+    },
+    "brown-lithos": {
+      "matte-r10": {
+        "src": "/media/florim/sensi/768575-01.webp",
+        "swatch": "/media/florim/sensi/768575-01.webp"
+      }
+    },
+    "brown-sand": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768570-01.webp",
+        "swatch": "/media/florim/sensi/768570-01.webp"
+      }
+    },
+    "brown-fossil": {
+      "matte-r9": {
+        "src": "/media/florim/sensi/768560-01.webp",
+        "swatch": "/media/florim/sensi/768560-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor",
+    "pool",
+    "worktop"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/sensi/servizio-4-amb-6-sand-taupe-120x120.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Υπνοδωμάτιο με διπλό κρεβάτι με γκρι ριχτάρι, ξύλινο γραφείο και καρέκλα και παράθυρο προς δασωμένο λόφο, με δάπεδο Sensi Taupe Sand 120x120 cm Matte",
+        "en": "A bedroom with a double bed under a grey throw, a wooden desk and chair and a window onto a wooded hill, the floor in Sensi Taupe Sand 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/sensi/amb-4-sand-taupe-60x120.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Βεράντα με υπερυψωμένο σκαλί δίπλα σε πισίνα υπερχείλισης, ελαιόδεντρα και ξερολιθιά, στρωμένη με Sensi Taupe Sand 60x120 cm Grip",
+        "en": "A terrace with a raised step beside an infinity pool, olive trees and a dry-stone wall, paved in Sensi Taupe Sand 60x120 cm Grip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE (R9)",
+      "6 mm MATTE (R10)",
+      "6 mm MATTE PTV",
+      "9 mm MATTE (R9)",
+      "9 mm MATTE (R10)",
+      "9 mm MATTE PTV",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, SENSI - Technical Features: σελίδα 1, 6 mm (MATTE (R9), MATTE (R10), MATTE PTV)· σελίδα 2, 9 mm (MATTE (R9), MATTE (R10), MATTE PTV, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, SENSI - Technical Features: page 1, 6 mm (MATTE (R9), MATTE (R10), MATTE PTV); page 2, 9 mm (MATTE (R9), MATTE (R10), MATTE PTV, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Sensi",
+        "en": "Sensi catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Sensi (αγγλικά)",
+        "en": "Sensi technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
