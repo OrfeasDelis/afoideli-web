@@ -1,0 +1,114 @@
+{
+  "id": "florim-sensivenezia-checkerboard-module",
+  "slug": "florim-sensivenezia-checkerboard-module",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiVenezia - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSIVENEZIA/raw/documents/11_2026_catalogo-venezia.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/26323286-0dd6-4422-a69e-e5eb6a0d4741/pdf/11_2026_catalogo-venezia.pdf",
+      "page": "PDF page 48",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSIVENEZIA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSIVENEZIA/raw/documents/2602 - EN - SENSIVENEZIA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b31db5f5-95cc-4d55-ad80-46485382893a/pdf/2602%20-%20EN%20-%20SENSIVENEZIA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensivenezia",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Checkerboard Module»). The rows of «Checkerboard module» print no colour of the collection as the colour list writes it: each title names its row by «Checkerboard Module» (collection page data, e.g. «Checkerboard Module - Matte Soft», code 793607).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Checkerboard module",
+  "brand": "florim",
+  "collection": "florim-sensivenezia",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "checkerboard-module": "793607"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "checkerboard-module",
+      "name": "Checkerboard Module",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "793607",
+        "en": "793607"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Matte Soft"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-sensivenezia-checkerboard-module/sensivenezia-composizione-modulo-venezia.webp",
+      "width": 768,
+      "height": 1523,
+      "alt": {
+        "el": "Checkerboard module Checkerboard Module, διακοσμητικό",
+        "en": "Checkerboard module Checkerboard Module, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-sensivenezia-checkerboard-module/sensivenezia-composizione-modulo-venezia.webp",
+      "width": 768,
+      "height": 1523,
+      "alt": {
+        "el": "Checkerboard module Checkerboard Module, διακοσμητικό",
+        "en": "Checkerboard module Checkerboard Module, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
