@@ -1,0 +1,207 @@
+{
+  "id": "wow-design-stardust-stardust-pebbles",
+  "slug": "wow-design-stardust-stardust-pebbles",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, STARDUST, catalogue (PDF)",
+      "file": "scraping/WOW/STARDUST/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Catalogo-Stardust-baja.pdf",
+      "page": "PDF pages 2, 4, 17, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, STARDUST PACKING, packing list (PDF)",
+      "file": "scraping/WOW/STARDUST/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/STARDUST_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/stardust/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Stardust Pebbles",
+  "brand": "wow-design",
+  "collection": "wow-design-stardust",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6\"x6\"",
+      "thickness": 8.5,
+      "codes": {
+        "ivory": "126391",
+        "nero": "126394",
+        "cotto": "126392",
+        "ocean": "125796",
+        "teal": "126393"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/wow-design/stardust/126395-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "126391",
+        "en": "126391"
+      },
+      "image": 0
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "swatch": "/media/wow-design/stardust/126399-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "126394",
+        "en": "126394"
+      },
+      "image": 1
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/stardust/126396-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "126392",
+        "en": "126392"
+      },
+      "image": 2
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "swatch": "/media/wow-design/stardust/126398-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "125796",
+        "en": "125796"
+      },
+      "image": 3
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": "/media/wow-design/stardust/126397-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "126393",
+        "en": "126393"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-stardust-stardust-pebbles/126391-2.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Stardust Pebbles Ivory, διακοσμητικό",
+        "en": "Stardust Pebbles Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-stardust-stardust-pebbles/126394-2.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Stardust Pebbles Nero, διακοσμητικό",
+        "en": "Stardust Pebbles Nero, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-stardust-stardust-pebbles/126392-2.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Stardust Pebbles Cotto, διακοσμητικό",
+        "en": "Stardust Pebbles Cotto, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-stardust-stardust-pebbles/125796-5.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Stardust Pebbles Ocean, διακοσμητικό",
+        "en": "Stardust Pebbles Ocean, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-stardust-stardust-pebbles/126393.webp",
+      "width": 900,
+      "height": 901,
+      "alt": {
+        "el": "Stardust Pebbles Teal, διακοσμητικό",
+        "en": "Stardust Pebbles Teal, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-stardust-stardust-pebbles/126391-2.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Stardust Pebbles Ivory, διακοσμητικό",
+        "en": "Stardust Pebbles Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

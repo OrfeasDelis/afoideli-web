@@ -28,6 +28,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/stardust/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -80,7 +85,7 @@
       {
         "name": null,
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -122,7 +127,7 @@
         "family": "Stardust Pebbles",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "126391",
@@ -143,7 +148,7 @@
         "family": "Stardust Pebbles",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "126394",
@@ -164,7 +169,7 @@
         "family": "Stardust Pebbles",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "126392",
@@ -185,7 +190,7 @@
         "family": "Stardust Pebbles",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "125796",
@@ -206,7 +211,7 @@
         "family": "Stardust Pebbles",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "126393",
@@ -223,7 +228,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4: Ivory; PEI 3: Cotto & Teal; PEI 2: Nero & Ocean",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R10 / CLASS 2; DCOF >0,42",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V2",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=18"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -758,7 +836,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/Catalogo-Stardust-baja.pdf",
-        "title": null,
+        "title": "STARDUST",
         "kind": "catalogue",
         "pages": 21,
         "textFile": "documents/text/catalogue.txt",
@@ -1210,6 +1288,12 @@
           "printed": "Stardust            15x15 cm         22        10,39 kg     0,482 m2         100         48,200 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=17",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [],
@@ -1223,6 +1307,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «STARDUST» (PDF page 1) and the packing sheet's «STARDUST PACKING»; the thickness, 8,5 mm, in the technical table's Dimensional Features (PDF page 18, catalogue page 33), while the one technical drawing, headed «STARDUST» (PDF page 19, catalogue page 34), prints 10 mm (0.39 in): the catalogue contradicts itself, and the record takes the table's figure and flags the conflict. Stardust Pebbles has no drawing of its own; both rows share the size 15x15 cm.",
+    "Technical table: PDF page 18, «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the specification and the norm as printed; a norm printed on two lines («UNE-EN ISO» over «10545-2:1998») read as one norm, the non-slip row's two norms («DIN 51130:2014», «ANSI A137.1:2012») joined by «; »; the cells printed on several lines (modulus, PEI, non-slip) joined by «; »; the subscript of «Eb» and the superscript of «N/mm2» written inline; «8,5 mm+/- 5 %» as printed; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells.",
+    "Features: the bold line above the table, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 18), as printed («whith»). The line under each block of the sizes page (PDF page 4), «Each colour has 50 different patterns which are randomly mixed within the box» under «STARDUST» and «… 30 different patterns …» under «STARDUST PEBBLES», is stated in the sidecar's facts, each led by its block's name.",
+    "Cites: PDF page 2 (the catalogue's introduction, which the copy quotes), page 4 (sizes and colours: «STARDUST 15x15 cm / 6”x6”» and «STARDUST PEBBLES 15x15 cm / 6”x6”», each in Ivory, Nero, Cotto, Ocean, Teal, with W18 and W25), page 17 (the card's bathroom, «Stardust Pebbles Ocean / Stardust Pebbles Ivory», and the hero's breakfast corner, «Stardust Cotto / Stardust Pebbles Ivory») and page 19 (the drawing's 10 mm; a QR code for «the latest packing information»; «07. PRICE CODE»: W18 Stardust, W25 Stardust Pebbles)."
   ]
 }
