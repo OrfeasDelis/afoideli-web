@@ -1,0 +1,3029 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+  },
+  "collection": {
+    "name": "Artifact",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Rustic value revamped for a contemporary vibe",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "lang": "en",
+        "text": "The simple look of trowelled concrete crafted by skilled hands.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "lang": "en",
+        "text": "Its aesthetic impact, worn and imperfect, expresses a strong naturalness that allows it to harmonize with the wide chromatic range, consisting of neutral colors and enhanced by shading effects that range from cooler to warmer tones.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "lang": "en",
+        "text": "The collection offers various thicknesses and finishes for interior and exterior anti-slip surfaces. The shaded concrete graphic is available in many neutral tones, ranging from white to charcoal, passing through greys and beiges.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Aged_White",
+        "code": null,
+        "swatch": "raw/images/products/Aged_White/760603_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/artifact/aged_white",
+        "previewTitle": "Artifact Aged_White 60X120 Naturale 760603",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Worn_Sand",
+        "code": null,
+        "swatch": "raw/images/products/Worn_Sand/760604_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/artifact/worn_sand",
+        "previewTitle": "Artifact Worn_Sand 60X120 Naturale 760604",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Used_Grey",
+        "code": null,
+        "swatch": "raw/images/products/Used_Grey/760605_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/artifact/used_grey",
+        "previewTitle": "Artifact Used_Grey 60X120 Naturale 760605",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Vintage_Taupe",
+        "code": null,
+        "swatch": "raw/images/products/Vintage_Taupe/760607_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/artifact/vintage_taupe",
+        "previewTitle": "Artifact Vintage_Taupe 60X120 Naturale 760607",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Worked_Charcoal",
+        "code": null,
+        "swatch": "raw/images/products/Worked_Charcoal/760608_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/artifact/worked_charcoal",
+        "previewTitle": "Artifact Worked_Charcoal 60X120 Naturale 760608",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R10",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Grip - R12",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "80x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Aged_White",
+          "Worn_Sand",
+          "Used_Grey",
+          "Vintage_Taupe",
+          "Worked_Charcoal"
+        ],
+        "codes": {
+          "Aged_White": "760615",
+          "Worn_Sand": "760616",
+          "Used_Grey": "760617",
+          "Vintage_Taupe": "760619",
+          "Worked_Charcoal": "760620"
+        },
+        "sizeInch": [
+          "31¹⁄₂″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Aged_White",
+          "Worn_Sand",
+          "Used_Grey",
+          "Vintage_Taupe",
+          "Worked_Charcoal"
+        ],
+        "codes": {
+          "Aged_White": "760603",
+          "Worn_Sand": "760604",
+          "Used_Grey": "760605",
+          "Vintage_Taupe": "760607",
+          "Worked_Charcoal": "760608"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Aged_White",
+          "Worn_Sand",
+          "Used_Grey",
+          "Vintage_Taupe",
+          "Worked_Charcoal"
+        ],
+        "codes": {
+          "Aged_White": "760621",
+          "Worn_Sand": "760622",
+          "Used_Grey": "760623",
+          "Vintage_Taupe": "760625",
+          "Worked_Charcoal": "760626"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Aged_White",
+          "Worn_Sand",
+          "Used_Grey",
+          "Vintage_Taupe",
+          "Worked_Charcoal"
+        ],
+        "codes": {
+          "Aged_White": "760627",
+          "Worn_Sand": "760628",
+          "Used_Grey": "760629",
+          "Vintage_Taupe": "760631",
+          "Worked_Charcoal": "760632"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R12"
+        ],
+        "colours": [
+          "Aged_White",
+          "Worn_Sand",
+          "Used_Grey",
+          "Vintage_Taupe",
+          "Worked_Charcoal"
+        ],
+        "codes": {
+          "Aged_White": "760634",
+          "Worn_Sand": "760635",
+          "Used_Grey": "760636",
+          "Vintage_Taupe": "760638",
+          "Worked_Charcoal": "760639"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Worn_Sand"
+        ],
+        "codes": {
+          "Worn_Sand": "762769"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Mosaic 3D Aged_White - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged_White",
+        "code": "760909",
+        "image": "raw/images/decors/760909_dec_2x.jpg",
+        "articleName": "Aged_White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic 3D Used_Grey - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Used_Grey",
+        "code": "760930",
+        "image": "raw/images/decors/760930_dec_2x.jpg",
+        "articleName": "Used_Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic 3D Vintage_Taupe - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Vintage_Taupe",
+        "code": "760932",
+        "image": "raw/images/decors/760932_dec_2x.jpg",
+        "articleName": "Vintage_Taupe",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic 3D Worked_Charcoal - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Worked_Charcoal",
+        "code": "760933",
+        "image": "raw/images/decors/760933_dec_2x.jpg",
+        "articleName": "Worked_Charcoal",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic 3D Worn_Sand - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Worn_Sand",
+        "code": "760929",
+        "image": "raw/images/decors/760929_dec_2x.jpg",
+        "articleName": "Worn_Sand",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Staggered Strip Module Aged_White - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged_White",
+        "code": "760906",
+        "image": "raw/images/decors/760906.jpg",
+        "articleName": "Aged_White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Staggered Strip Module Used_Grey - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Used_Grey",
+        "code": "760925",
+        "image": "raw/images/decors/760925.jpg",
+        "articleName": "Used_Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Staggered Strip Module Vintage_Taupe - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Vintage_Taupe",
+        "code": "760927",
+        "image": "raw/images/decors/760927.jpg",
+        "articleName": "Vintage_Taupe",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Staggered Strip Module Worked_Charcoal - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Worked_Charcoal",
+        "code": "760928",
+        "image": "raw/images/decors/760928.jpg",
+        "articleName": "Worked_Charcoal",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Staggered Strip Module Worn_Sand - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Worn_Sand",
+        "code": "760924",
+        "image": "raw/images/decors/760924.jpg",
+        "articleName": "Worn_Sand",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic Aged_White - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged_White",
+        "code": "760908",
+        "image": "raw/images/decors/760908.jpg",
+        "articleName": "Aged_White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic Used_Grey - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Used_Grey",
+        "code": "760920",
+        "image": "raw/images/decors/760920.jpg",
+        "articleName": "Used_Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic Vintage_Taupe - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Vintage_Taupe",
+        "code": "760922",
+        "image": "raw/images/decors/760922.jpg",
+        "articleName": "Vintage_Taupe",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic Worked_Charcoal - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Worked_Charcoal",
+        "code": "760923",
+        "image": "raw/images/decors/760923.jpg",
+        "articleName": "Worked_Charcoal",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Mosaic Worn_Sand - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Worn_Sand",
+        "code": "760919",
+        "image": "raw/images/decors/760919.jpg",
+        "articleName": "Worn_Sand",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Skirting Aged White - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Aged_White",
+        "code": "760911",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "ARTIFACT WHITE AGED MAT BS 4,6X60",
+        "description": "Battiscopa Aged White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Skirting Used Grey - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Used_Grey",
+        "code": "760915",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "ARTIFACT GREY USED MAT BS 4,6X60",
+        "description": "Battiscopa Used Grey Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Skirting Vintage Taupe - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Vintage_Taupe",
+        "code": "760917",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "ARTIFACT TAUPE VINTAGE MAT BS 4,6X60",
+        "description": "Battiscopa Vintage Taupe Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Skirting Worked Charcoal - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Worked_Charcoal",
+        "code": "760918",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "ARTIFACT CHARCOAL BLAC WKD MAT BS 4,6X60",
+        "description": "Battiscopa Worked Charcoal Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "name": "Skirting Worn Sand - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Worn_Sand",
+        "code": "760914",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "ARTIFACT SAND WORN MAT BS 4,6X60",
+        "description": "Battiscopa Worn Sand Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to surface abrasion",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Aged White Class 4 | Worn Sand Class 4 | Used Grey Class 4 | Vintage Taupe Class 4 | Worked Charcoal Class 2",
+        "norm": "ISO 10545-7",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Crazing resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-11",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LB",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R12 (27° < α ≤ 35°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2170 - EN - ARTIFACT - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [
+      {
+        "text": "floor (catalogue captions, PDF pages 9, 11 and 15)",
+        "sourceUrl": "Cat_Artifact.pdf#page=9"
+      },
+      {
+        "text": "wall (catalogue captions, PDF page 13)",
+        "sourceUrl": "Cat_Artifact.pdf#page=13"
+      },
+      {
+        "text": "Direct installation on grass (Cat_Artifact.pdf, PDF page 23)",
+        "sourceUrl": "Cat_Artifact.pdf#page=23"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Aged_White/760603_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cba26cb8-fb44-4369-aea1-fd561386cba8/image/760603_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White 60X120 Naturale 760603",
+        "codes": [
+          "760603"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worn_Sand/760604_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/edd7688a-d76e-43cc-aa91-46edb639df1c/image/760604_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand 60X120 Naturale 760604",
+        "codes": [
+          "760604"
+        ]
+      },
+      {
+        "file": "raw/images/products/Used_Grey/760605_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b0bcfc4-4e70-401d-9956-0fc84e04aae9/image/760605_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey 60X120 Naturale 760605",
+        "codes": [
+          "760605"
+        ]
+      },
+      {
+        "file": "raw/images/products/Vintage_Taupe/760607_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a0db0c5e-6556-455d-aafe-a646ebf57743/image/760607_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe 60X120 Naturale 760607",
+        "codes": [
+          "760607"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worked_Charcoal/760608_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd0439ee-0476-49f2-8bb3-518e2365e05a/image/760608_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal 60X120 Naturale 760608"
+      },
+      {
+        "file": "raw/images/products/Aged_White/760627_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9c01f27-018d-4500-85a3-4b7c2d8dac7d/image/760627_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White 30X60 Naturale 760627",
+        "codes": [
+          "760627"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged_White/760615_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ccf6fd9-3425-47d7-bfae-5af712f16d99/image/760615_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White 80X80 Naturale 760615 faccia 6",
+        "codes": [
+          "760615"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged_White/760634_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/027e94d7-bb63-43cf-a464-18012538dd2d/image/760634_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White 30X60 Grip 760634",
+        "codes": [
+          "760634"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged_White/760621_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a02cb1b9-f832-47f5-aaef-d816bc5274d5/image/760621_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White 60X60 Naturale 760621",
+        "codes": [
+          "760621"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worn_Sand/762769_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b3c51299-a9c2-4b21-91ee-72dbdbe2db4d/image/762769_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand 60X60 Grip - 762769 faccia 6",
+        "codes": [
+          "762769"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worn_Sand/760622_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc457605-589f-4c97-ac9a-e5f05b466737/image/760622_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand 60X60 Naturale 760622",
+        "codes": [
+          "760622"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worn_Sand/760616_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/57c50834-d62f-4b60-a199-c2da4ad6fa1c/image/760616_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand 80X80 Naturale 760616",
+        "codes": [
+          "760616"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worn_Sand/760635_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/032549e6-bd93-456b-b2df-f2d6fdec97d4/image/760635_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand 30X60 Grip 760635",
+        "codes": [
+          "760635"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worn_Sand/760628_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/39ab7d26-14d9-4a4b-b45d-96dafba28d5f/image/760628_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand 30X60 Naturale 760628 faccia 6",
+        "codes": [
+          "760628"
+        ]
+      },
+      {
+        "file": "raw/images/products/Used_Grey/760629_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ca68166a-e4e2-4620-ad9b-d8146ed00fd4/image/760629_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey 30X60 Naturale 760629",
+        "codes": [
+          "760629"
+        ]
+      },
+      {
+        "file": "raw/images/products/Used_Grey/760617_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76e0f775-1d51-49ad-a42a-50d85eb3923e/image/760617_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey 80X80 Naturale 760617 faccia 6",
+        "codes": [
+          "760617"
+        ]
+      },
+      {
+        "file": "raw/images/products/Used_Grey/760623_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/86f1a071-c80f-4ea3-833a-d912e986f06d/image/760623_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey 60X60 Naturale 760623",
+        "codes": [
+          "760623"
+        ]
+      },
+      {
+        "file": "raw/images/products/Used_Grey/760636_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d965e739-c417-46e8-8343-5e1ab85136b9/image/760636_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey 30X60 Grip 760636",
+        "codes": [
+          "760636"
+        ]
+      },
+      {
+        "file": "raw/images/products/Vintage_Taupe/760625_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c71e7d9d-dc13-4e8d-89f2-ee80632a2aa7/image/760625_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe 60X60 Naturale 760625",
+        "codes": [
+          "760625"
+        ]
+      },
+      {
+        "file": "raw/images/products/Vintage_Taupe/760638_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f45fd4a3-3675-468a-a359-ab23fd443ace/image/760638_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe 30X60 Grip 760638",
+        "codes": [
+          "760638"
+        ]
+      },
+      {
+        "file": "raw/images/products/Vintage_Taupe/760631_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a7e71458-8efd-485c-b0bc-5526931a6aee/image/760631_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe 30X60 Naturale 760631 faccia 6",
+        "codes": [
+          "760631"
+        ]
+      },
+      {
+        "file": "raw/images/products/Vintage_Taupe/760619_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8a2adae9-1cfa-4640-8f20-bccc65424605/image/760619_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe 80X80 Naturale 760619",
+        "codes": [
+          "760619"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worked_Charcoal/760632_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4bb657a6-9883-4b30-a3ac-03b4049a3c53/image/760632_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal 30X60 Naturale 760632",
+        "codes": [
+          "760632"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worked_Charcoal/760626_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f43c979-ab37-4a4f-8f0d-208439c59eb2/image/760626_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal 60X60 Naturale 760626",
+        "codes": [
+          "760626"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worked_Charcoal/760608_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3e4d580a-e9a6-40b7-82a4-1556cebdb4b0/image/760608_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal 60X120 Naturale 760608 faccia 6",
+        "codes": [
+          "760608"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worked_Charcoal/760620_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a35aeeb-8318-47cb-8d33-4206458d4a7f/image/760620_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal 80X80 Naturale 760620",
+        "codes": [
+          "760620"
+        ]
+      },
+      {
+        "file": "raw/images/products/Worked_Charcoal/760639_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f005a26d-9a8d-48ea-a151-99da6801c2bd/image/760639_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal 30X60 Grip 760639",
+        "codes": [
+          "760639"
+        ]
+      },
+      {
+        "file": "raw/images/decors/760909_dec_2x.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/452ef2ce-937a-4cf2-bcb5-29a384501f20/image/760909_dec_2x.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact mosaico 3d_5x5-30x30 aged_white - 760909",
+        "codes": [
+          "760909"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/760930_dec_2x.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/be4172b7-7b38-419a-a3bd-ce69ba376068/image/760930_dec_2x.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact mosaico 3d_5x5-30x30 used_grey - 760930",
+        "codes": [
+          "760930"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/760932_dec_2x.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f785dfc-5c53-4ad8-a2a2-edfd1ded4ae5/image/760932_dec_2x.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact mosaico 3d_5x5-30x30 vintage_taupe - 760932",
+        "codes": [
+          "760932"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/760933_dec_2x.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/68c68d3d-17d6-4d4a-a57b-3bc8cc1525c2/image/760933_dec_2x.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact mosaico 3d_5x5-30x30 worked_charcoal - 760933",
+        "codes": [
+          "760933"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/760929_dec_2x.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7215af18-35b6-4276-b3e3-63302a4aa4a8/image/760929_dec_2x.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact mosaico 3d_5x5-30x30 worn_sand - 760929",
+        "codes": [
+          "760929"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/760906.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f358eeb-291f-4811-8a2f-c6b08c345fcc/image/760906.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White Modulo Listello Sfalsato-21X40 Naturale 760906",
+        "codes": [
+          "760906"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/760925.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e19249c1-5b9d-474c-8848-58f459ac7a01/image/760925.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey Modulo Listello Sfalsato-21X40 Naturale 760925",
+        "codes": [
+          "760925"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/760927.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c24bbc91-ba9d-426c-995b-f53606179e74/image/760927.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe Modulo Listello Sfalsato-21X40 Naturale 760927",
+        "codes": [
+          "760927"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/760928.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b27a830a-0d1f-492b-9cc3-581e7da615fb/image/760928.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal Modulo Listello Sfalsato-21X40 Naturale 760928",
+        "codes": [
+          "760928"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/760924.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/db8fa818-ae3d-45fa-b27b-47d6cc050261/image/760924.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand Modulo Listello Sfalsato-21X40 Naturale 760924",
+        "codes": [
+          "760924"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/760908.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a066efa2-586f-42bc-ad6d-2871856effad/image/760908.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Aged_White Mosaico_3X3-30X30 Naturale 760908",
+        "codes": [
+          "760908"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/760920.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1550bcc3-2d10-433b-996e-4edca882dd56/image/760920.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Used_Grey Mosaico_3X3-30X30 Naturale 760920",
+        "codes": [
+          "760920"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/760922.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1dcdcca8-300a-4e62-9e1c-49fafb93fe8c/image/760922.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Vintage_Taupe Mosaico_3X3-30X30 Naturale 760922",
+        "codes": [
+          "760922"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/760923.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1a12c49-6f09-4c4f-a74f-fa27bbd0e945/image/760923.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worked_Charcoal Mosaico_3X3-30X30 Naturale 760923",
+        "codes": [
+          "760923"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/760919.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1e87699f-5fb1-4587-a1f5-9d153f5e825f/image/760919.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact Worn_Sand Mosaico_3X3-30X30 Naturale 760919",
+        "codes": [
+          "760919"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "760911",
+          "760915",
+          "760917",
+          "760918",
+          "760914"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/settings/001_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9a589501-27b4-427a-be22-0cdee027ce7d/image/001_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 07",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM AGED_WHITE 80X80 RET",
+            "description": "Aged_White",
+            "surface": "Matte",
+            "code": null
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/004_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/be4f5b7a-f247-4edb-9370-fbdc3f5b6351/image/004_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM VINT_TAUPE 60X120 RET",
+            "description": "Vintage_Taupe",
+            "surface": "Matte",
+            "code": "760607"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/005_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5e798a68-29df-4891-86e7-5c603fa9e9b6/image/005_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM VINT_TAUPE 60X60 RET",
+            "description": "Vintage_Taupe",
+            "surface": "Matte",
+            "code": "760625"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/002_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5da6b8c5-cc47-4bb8-9010-acdd925e44ec/image/002_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM WORN_SAND 60X60 RET",
+            "description": "Worn_Sand",
+            "surface": "Matte",
+            "code": "760622"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/003_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c993cfa-9ad2-4f92-b220-ca5da73ac84b/image/003_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM USED_GREY 60X120 RET",
+            "description": "Used_Grey",
+            "surface": "Matte",
+            "code": "760605"
+          },
+          {
+            "kind": "decor",
+            "name": "ARTIFACT USED_GREY LIST SFAL 21X40",
+            "description": "Modulo Listello Sfalsato Used_Grey",
+            "surface": "Matte",
+            "code": "760925"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/artifact.vintage.taupe.60x120.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9a1fcdba-3f0c-455f-b092-8a3048e8a9fb/image/artifact.vintage.taupe.60x120.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Artifact - 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM USED_GREY NAT 30X60 RE",
+            "description": "Used_Grey",
+            "surface": "Matte",
+            "code": "760629"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/006_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c6c141e-634c-4972-b79a-0367f17e03de/image/006_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "ARTIFACT OF CERIM WORK_CHARC 80X80 RET",
+            "description": "Worked_Charcoal",
+            "surface": "Matte",
+            "code": "760620"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/page/01_2170_001_amb_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed4f8220-fbb5-4365-ad3f-b6a09f8e965b/image/01_2170_001_amb_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Artifact - ambientata 01",
+        "note": "beside the page's text"
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_Artifact.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7754df70-85a6-4274-a2f1-af7b649a79a0/pdf/Cat_Artifact.pdf",
+        "title": "Artifact - Catalog",
+        "kind": "catalogue",
+        "pages": 31,
+        "textFile": "raw/documents/text/Cat_Artifact.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "file": "raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/668f52de-475c-4c05-b34d-c6210e971f97/pdf/2170%20-%20EN%20-%20ARTIFACT%20-%20Technical%20Features.pdf",
+        "title": "ARTIFACT - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/2170 - EN - ARTIFACT - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "file": "raw/documents/Artifact.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9b88286-0b1b-4216-9503-831d0e847863/pdf/Artifact.pdf",
+        "title": "LEED Artifact",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Artifact.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      },
+      {
+        "file": "raw/documents/Artifact (20 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3fbf1d9c-15d2-4f20-a7f1-6a23263f7a5c/pdf/Artifact%20%2820%20mm%29.pdf",
+        "title": "LEED Artifact Outdoor (20 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Artifact (20 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/artifact"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "2170",
+    "articles": [
+      {
+        "code": "760627",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged_White",
+        "title": "Aged_White 30x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM AGED_WHITE NAT 30X60 R",
+        "description": "Aged_White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9c01f27-018d-4500-85a3-4b7c2d8dac7d/image/760627_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760615",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged_White",
+        "title": "Aged_White 80x80 cm - Matte",
+        "name": "ARTIFACT OF CERIM AGED_WHITE 80X80 RET",
+        "description": "Aged_White",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ccf6fd9-3425-47d7-bfae-5af712f16d99/image/760615_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760603",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged_White",
+        "title": "Aged_White 60x120 cm - Matte",
+        "name": "ARTIFACT OF CERIM AGED_WHITE 60X120 RET",
+        "description": "Aged_White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cba26cb8-fb44-4369-aea1-fd561386cba8/image/760603_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760634",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged_White",
+        "title": "Aged_White 30x60 cm - Grip",
+        "name": "ARTIFACT OF CERIM AGED_WHITE GRIP30X60 R",
+        "description": "Aged_White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R12",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/027e94d7-bb63-43cf-a464-18012538dd2d/image/760634_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760621",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged_White",
+        "title": "Aged_White 60x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM AGED_WHITE 60X60 RET",
+        "description": "Aged_White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a02cb1b9-f832-47f5-aaef-d816bc5274d5/image/760621_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "762769",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worn_Sand",
+        "title": "Worn_Sand 60x60 cm - Grip",
+        "name": "ARTIFACT O.C.WORN_SAND GRIP 20MM60X60RET",
+        "description": "Worn_Sand",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b3c51299-a9c2-4b21-91ee-72dbdbe2db4d/image/762769_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760622",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worn_Sand",
+        "title": "Worn_Sand 60x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORN_SAND 60X60 RET",
+        "description": "Worn_Sand",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc457605-589f-4c97-ac9a-e5f05b466737/image/760622_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760604",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worn_Sand",
+        "title": "Worn_Sand 60x120 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORN_SAND 60X120 RET",
+        "description": "Worn_Sand",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/edd7688a-d76e-43cc-aa91-46edb639df1c/image/760604_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760616",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worn_Sand",
+        "title": "Worn_Sand 80x80 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORN_SAND 80X80 RET",
+        "description": "Worn_Sand",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/57c50834-d62f-4b60-a199-c2da4ad6fa1c/image/760616_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760635",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worn_Sand",
+        "title": "Worn_Sand 30x60 cm - Grip",
+        "name": "ARTIFACT OF CERIM WO_SAND GRIP 30X60 RET",
+        "description": "Worn_Sand",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R12",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/032549e6-bd93-456b-b2df-f2d6fdec97d4/image/760635_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760628",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worn_Sand",
+        "title": "Worn_Sand 30x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM WOR_SAND NAT 30X60 RET",
+        "description": "Worn_Sand",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/39ab7d26-14d9-4a4b-b45d-96dafba28d5f/image/760628_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760629",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Used_Grey",
+        "title": "Used_Grey 30x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM USED_GREY NAT 30X60 RE",
+        "description": "Used_Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ca68166a-e4e2-4620-ad9b-d8146ed00fd4/image/760629_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760605",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Used_Grey",
+        "title": "Used_Grey 60x120 cm - Matte",
+        "name": "ARTIFACT OF CERIM USED_GREY 60X120 RET",
+        "description": "Used_Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b0bcfc4-4e70-401d-9956-0fc84e04aae9/image/760605_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760617",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Used_Grey",
+        "title": "Used_Grey 80x80 cm - Matte",
+        "name": "ARTIFACT OF CERIM USED_GREY 80X80 RET",
+        "description": "Used_Grey",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76e0f775-1d51-49ad-a42a-50d85eb3923e/image/760617_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760623",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Used_Grey",
+        "title": "Used_Grey 60x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM USED_GREY 60X60 RET",
+        "description": "Used_Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/86f1a071-c80f-4ea3-833a-d912e986f06d/image/760623_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760636",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Used_Grey",
+        "title": "Used_Grey 30x60 cm - Grip",
+        "name": "ARTIFACT OF CERIM USED_GREY GRIP 30X60 R",
+        "description": "Used_Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R12",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d965e739-c417-46e8-8343-5e1ab85136b9/image/760636_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760625",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Vintage_Taupe",
+        "title": "Vintage_Taupe 60x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM VINT_TAUPE 60X60 RET",
+        "description": "Vintage_Taupe",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c71e7d9d-dc13-4e8d-89f2-ee80632a2aa7/image/760625_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760607",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Vintage_Taupe",
+        "title": "Vintage_Taupe 60x120 cm - Matte",
+        "name": "ARTIFACT OF CERIM VINT_TAUPE 60X120 RET",
+        "description": "Vintage_Taupe",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a0db0c5e-6556-455d-aafe-a646ebf57743/image/760607_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760638",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Vintage_Taupe",
+        "title": "Vintage_Taupe 30x60 cm - Grip",
+        "name": "ARTIFACT OF CERIM VINT_TAUPE GRIP30X60 R",
+        "description": "Vintage_Taupe",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R12",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f45fd4a3-3675-468a-a359-ab23fd443ace/image/760638_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760631",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Vintage_Taupe",
+        "title": "Vintage_Taupe 30x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM VINT_TAUPE NAT 30X60 R",
+        "description": "Vintage_Taupe",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a7e71458-8efd-485c-b0bc-5526931a6aee/image/760631_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760619",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Vintage_Taupe",
+        "title": "Vintage_Taupe 80x80 cm - Matte",
+        "name": "ARTIFACT OF CERIM VINT_TAUPE 80X80 RET",
+        "description": "Vintage_Taupe",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8a2adae9-1cfa-4640-8f20-bccc65424605/image/760619_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760632",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worked_Charcoal",
+        "title": "Worked_Charcoal 30x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORK_CHARC NAT 30X60 R",
+        "description": "Worked_Charcoal",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4bb657a6-9883-4b30-a3ac-03b4049a3c53/image/760632_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760626",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worked_Charcoal",
+        "title": "Worked_Charcoal 60x60 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORK_CHARC 60X60 RET",
+        "description": "Worked_Charcoal",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f43c979-ab37-4a4f-8f0d-208439c59eb2/image/760626_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760608",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worked_Charcoal",
+        "title": "Worked_Charcoal 60x120 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORK_CHARC 60X120 RET",
+        "description": "Worked_Charcoal",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3e4d580a-e9a6-40b7-82a4-1556cebdb4b0/image/760608_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760620",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worked_Charcoal",
+        "title": "Worked_Charcoal 80x80 cm - Matte",
+        "name": "ARTIFACT OF CERIM WORK_CHARC 80X80 RET",
+        "description": "Worked_Charcoal",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a35aeeb-8318-47cb-8d33-4206458d4a7f/image/760620_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760639",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Worked_Charcoal",
+        "title": "Worked_Charcoal 30x60 cm - Grip",
+        "name": "ARTIFACT OF CERIM WORK_CHARC GRIP30X60 R",
+        "description": "Worked_Charcoal",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R12",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f005a26d-9a8d-48ea-a151-99da6801c2bd/image/760639_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "760909",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Aged_White",
+        "title": "Mosaic 3D Aged_White - Matte",
+        "name": "Aged_White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/452ef2ce-937a-4cf2-bcb5-29a384501f20/image/760909_dec_2x.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760930",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Used_Grey",
+        "title": "Mosaic 3D Used_Grey - Matte",
+        "name": "Used_Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/be4172b7-7b38-419a-a3bd-ce69ba376068/image/760930_dec_2x.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760932",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Vintage_Taupe",
+        "title": "Mosaic 3D Vintage_Taupe - Matte",
+        "name": "Vintage_Taupe",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f785dfc-5c53-4ad8-a2a2-edfd1ded4ae5/image/760932_dec_2x.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760933",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Worked_Charcoal",
+        "title": "Mosaic 3D Worked_Charcoal - Matte",
+        "name": "Worked_Charcoal",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/68c68d3d-17d6-4d4a-a57b-3bc8cc1525c2/image/760933_dec_2x.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760929",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Worn_Sand",
+        "title": "Mosaic 3D Worn_Sand - Matte",
+        "name": "Worn_Sand",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7215af18-35b6-4276-b3e3-63302a4aa4a8/image/760929_dec_2x.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760906",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Aged_White",
+        "title": "Staggered Strip Module Aged_White - Matte",
+        "name": "Aged_White",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f358eeb-291f-4811-8a2f-c6b08c345fcc/image/760906.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760925",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Used_Grey",
+        "title": "Staggered Strip Module Used_Grey - Matte",
+        "name": "Used_Grey",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e19249c1-5b9d-474c-8848-58f459ac7a01/image/760925.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760927",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Vintage_Taupe",
+        "title": "Staggered Strip Module Vintage_Taupe - Matte",
+        "name": "Vintage_Taupe",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c24bbc91-ba9d-426c-995b-f53606179e74/image/760927.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760928",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Worked_Charcoal",
+        "title": "Staggered Strip Module Worked_Charcoal - Matte",
+        "name": "Worked_Charcoal",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b27a830a-0d1f-492b-9cc3-581e7da615fb/image/760928.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760924",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Worn_Sand",
+        "title": "Staggered Strip Module Worn_Sand - Matte",
+        "name": "Worn_Sand",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/db8fa818-ae3d-45fa-b27b-47d6cc050261/image/760924.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760908",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Aged_White",
+        "title": "Mosaic Aged_White - Matte",
+        "name": "Aged_White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a066efa2-586f-42bc-ad6d-2871856effad/image/760908.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760920",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Used_Grey",
+        "title": "Mosaic Used_Grey - Matte",
+        "name": "Used_Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1550bcc3-2d10-433b-996e-4edca882dd56/image/760920.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760922",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Vintage_Taupe",
+        "title": "Mosaic Vintage_Taupe - Matte",
+        "name": "Vintage_Taupe",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1dcdcca8-300a-4e62-9e1c-49fafb93fe8c/image/760922.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760923",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Worked_Charcoal",
+        "title": "Mosaic Worked_Charcoal - Matte",
+        "name": "Worked_Charcoal",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1a12c49-6f09-4c4f-a74f-fa27bbd0e945/image/760923.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760919",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Worn_Sand",
+        "title": "Mosaic Worn_Sand - Matte",
+        "name": "Worn_Sand",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1e87699f-5fb1-4587-a1f5-9d153f5e825f/image/760919.jpg",
+        "faces": 1
+      },
+      {
+        "code": "760911",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Aged_White",
+        "title": "Skirting Aged White - Matte Naturale",
+        "name": "ARTIFACT WHITE AGED MAT BS 4,6X60",
+        "description": "Battiscopa Aged White Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "760915",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Used_Grey",
+        "title": "Skirting Used Grey - Matte Naturale",
+        "name": "ARTIFACT GREY USED MAT BS 4,6X60",
+        "description": "Battiscopa Used Grey Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "760917",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Vintage_Taupe",
+        "title": "Skirting Vintage Taupe - Matte Naturale",
+        "name": "ARTIFACT TAUPE VINTAGE MAT BS 4,6X60",
+        "description": "Battiscopa Vintage Taupe Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "760918",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Worked_Charcoal",
+        "title": "Skirting Worked Charcoal - Matte Naturale",
+        "name": "ARTIFACT CHARCOAL BLAC WKD MAT BS 4,6X60",
+        "description": "Battiscopa Worked Charcoal Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "760914",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Worn_Sand",
+        "title": "Skirting Worn Sand - Matte Naturale",
+        "name": "ARTIFACT SAND WORN MAT BS 4,6X60",
+        "description": "Battiscopa Worn Sand Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+        "page": 1,
+        "title": "ARTIFACT / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "MATTE",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2170 - EN - ARTIFACT - Technical Features.pdf",
+        "page": 2,
+        "title": "ARTIFACT / FLORIM",
+        "thickness": "20 mm",
+        "inch": "3/4\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13fdbb8b-84ac-4c1f-b6b5-07eb7f7bb7e1/pdf/CON-001-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Outdoor (20 mm)",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf48cc21-5cb5-49a1-aae3-ea169a297948/pdf/1299_003_REV3_outdoorMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_003_REV3_outdoorMO.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "QB UPEC - FLORIM - Mordano (IT)",
+        "url": "https://database.cstb.fr/fr-fr/CertificateDetails/QB32-662a3df32a53f60eba940609?id=66911d72b808f1d347260b08"
+      },
+      {
+        "kind": "certification",
+        "title": "QB Wallpec - FLORIM - Mordano (IT)",
+        "url": "https://database.cstb.fr/fr-FR/CertificateDetails/QB50-6690e44db808f1d347260a3c?id=669f4be76a05d43fd05656ea"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c2f-ec4e-70bf-acaf-c18d42b87afb; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2170 - EN - ARTIFACT - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}
