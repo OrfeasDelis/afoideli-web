@@ -1,27 +1,50 @@
 {
   "slug": "wow-design-pottery",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με έντονες υφές και λιτά, απλά διακοσμητικά, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles with thick textures and austere, simple decorations, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Εμπνευσμένη από τη χειροτεχνία και από το κομμάτι της ιαπωνικής κουλτούρας που είναι αγκυρωμένο στην κεραμική, η οποία ανέδειξε τις ιδιότητες και τις φυσικές μορφές του πηλού. Καλλιτεχνική καθαρότητα, προτίμηση στα λιγότερο επεξεργασμένα φυσικά υλικά και μια παρθένα φρεσκάδα.",
+      "en": "Inspired in Crafts and the part of the Japanese culture anchored in Pottery, that emphasized the properties and natural forms of clay. Artistic purity, a taste for less treated natural materials and pristine freshness."
     },
-    "source": "TODO",
+    "source": "WOW, catalogue POTTERY and Pottery collection page (en): the summary from the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls») and its introduction («Thick textures, austere and simple decorations», PDF page 2); the intro is the introduction's first two sentences as printed (PDF page 2; the page prints the first), spelling corrected: «porperties» → «properties».",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "4 χρώματα",
       "en": "4 colours"
+    },
+    {
+      "el": "Δάπεδα, ντουζιέρες και πισίνα: εκτός από Gold",
+      "en": "Floors, showers and pool: except Gold"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Matt": "Ματ",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "PEI 2: Graphite; PEI 3: Grey; PEI 3: Natural; Gold (No comply)": "PEI 2: Graphite· PEI 3: Grey· PEI 3: Natural· Gold (δεν συμμορφώνεται)",
+    "GHA; Gold (No comply)": "GHA· Gold (δεν συμμορφώνεται)",
+    "R10 / CLASS 1; DCOF >0,42; (only Pottery and Pottery Square)": "R10 / CLASS 1· DCOF >0,42· (μόνο Pottery και Pottery Square)",
+    "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm+/- 5 %; 148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %": "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm+/- 5 %· 148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -100,18 +123,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/1-41.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Νιπτήρας σε έπιπλο με ψάθινες πόρτες, μπροστά σε τοίχο από πλακάκια Pottery Natural και Gold και Cosmic Natural σε κάθετη τοποθέτηση",
+        "en": "A washbasin on a cabinet with cane doors, in front of a wall of Pottery Natural and Gold and Cosmic Natural tiles laid upright"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/2-44.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπαρ με καμπύλη πρόσοψη επενδυμένη με πλακάκια Pottery Grey και Cosmic Grey σε κάθετη τοποθέτηση, και πλακάκια Pottery Square Natural στον τοίχο και στο δάπεδο",
+        "en": "A bar whose curved front is clad in Pottery Grey and Cosmic Grey tiles laid upright, with Pottery Square Natural tiles on the wall and floor"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/Pottery-NORM-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Pottery και Cosmic σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Pottery and Cosmic tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -120,15 +151,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Pottery",
+        "en": "Pottery catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Pottery",
+        "en": "Pottery packing"
       }
     }
   ],
@@ -136,12 +167,12 @@
     "by": "family",
     "types": {
       "Cosmic": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       },
       "Cosmic Square": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -179,15 +210,65 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2020 Tendencias Cerámicas).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The thickness is in conflict within the catalogue (the record's flag): 8,5 mm in its technical table (PDF page 12), 10 mm in its drawings (PDF page 13); the page prints none.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every colour and size the cards print, and no other, and prints no finish: the «MATT» of every card is the page's. Gold is printed in the 5x15 cm size only.",
+    "The uses table prints «Anti-Slip (DCOF)» «<0.42 Cosmic» and «>0.53 Pottery»; the catalogue prints «R10 / CLASS 1» and «DCOF >0,42» «(only Pottery and Pottery Square)» (PDF page 12): the record shows the catalogue's row as printed and not the page's figures.",
+    "The uses table also marks «Showers & Steam S.» (except Gold), for which the site has no use.",
+    "The photographs print no captions on the page; the hero's bar is printed in the catalogue (PDF page 6) with the caption «Pottery Grey / Cosmic Grey / Pottery Square Natural» and the card's washbasin (PDF page 7) with «Pottery Natural & Gold / Cosmic Natural», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints no row for Pottery Gold; the catalogue's packing table does (PDF page 13). The cards' references (W25, W18, WS6, W27, W21) are printed on no packing sheet, and this catalogue prints no price-code table.",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small', 'brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look of the site's tile sub-categories; Pottery is a matt porcelain tile after Japanese pottery, with Cosmic's patterned decors. The owner decides.",
+    "Thickness: the catalogue prints 8,5 mm in its table and 10 mm in its drawings; the record takes the table's (the value its own technical table shows) and flags the conflict (CLAUDE.md: a source that contradicts itself is flagged; the record is not published until it is settled, nor its Cosmic products, which reference it).",
+    "Facts: 4 colours as the page's «4 COLOURS» and the catalogue's sizes page (PDF page 4) print them; the uses table's «Except Gold», printed under Indoor Floor, Outdoor Floor, Showers & Steam S. and Pool, in the page's words. No floor caveat is printed.",
+    "Copy: from the catalogue's introduction (PDF page 2), «porperties» corrected; «Refined and serene colours.» left out as praise.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Decor types: Cosmic and Cosmic Square are patterned tiles, «Different patterns randomly mixed within the box» (PDF page 4): «Decor» (Διακοσμητικό).",
+    "Media seen 2026-12-06 in a contact sheet of the 14 settings and the head's photograph, then each choice at 800 px: hero 2-44.jpg (a bar, square 2000 px, the catalogue's cover photograph and PDF page 6, captioned), card 1-41.jpg (a washbasin wall, square 2000 px, PDF page 7, captioned), wide Pottery-NORM-scaled.jpg (the page's opening photograph, 2560×1440: the band). Every settings photograph is square.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take GLOSSARY.md's Greek; «(No comply)» and «(only Pottery and Pottery Square)» their own (glossary-e.md); names, classes and figures as printed.",
+    "Cross-check (per/POTTERY/crosscheck.json): 13 of 13 codes' series, colour and size printed together on the catalogue's PDF page 4. No code is printed in the catalogue.",
+    "Option images: Natural, Grey and Graphite take their Pottery Square card's photograph, Gold its 5x15 card's (the skeleton's choice, the largest of each colour's cards), seen in a contact sheet: each shows its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "flags": [
+    "The catalogue prints two thicknesses for the same tiles: 8,5 mm (± 5 %) in its technical table's Dimensional Features for the 5x15 and 15x15 cm shapes (PDF page 12) and 10 mm / 0.39” in its technical drawings «POTTERY» and «POTTERY SQUARE» (PDF page 13); the page prints none. The record shows the table's 8,5 mm, for every size row and the Cosmic decors, until the maker says which is right."
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος POTTERY, σελίδα PDF 12 (σελίδα 21 του καταλόγου)",
+      "en": "WOW, catalogue POTTERY, PDF page 12 (catalogue page 21)"
+    },
+    "columns": [
+      {
+        "heading": "POTTERY",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain body",
+        "note": "The row prints «-» in both its cells beside the «P» icon; the record's material line states the body."
+      }
+    ]
+  }
 }
