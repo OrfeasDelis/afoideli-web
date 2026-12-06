@@ -1,0 +1,356 @@
+{
+  "id": "wow-design-halo",
+  "slug": "wow-design-halo",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, HALO, catalogue (PDF)",
+      "file": "scraping/WOW/HALO/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/HALO-CAT.pdf",
+      "page": "PDF pages 2, 4, 7, 14, 16, 17",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, HALO PACKING, packing list (PDF)",
+      "file": "scraping/WOW/HALO/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/HALO_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/halo/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 18); no year of design is printed (the catalogue is ©2024 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of every size row is the catalogue's (PDF page 17, the technical drawings «HALO XXL», «HALO M» and «HALO S»); the technical table's Dimensional Features (PDF page 16) print length and width only.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every colour and size the cards print, and no other, and no finish word: the finish «MATT» is the cards'.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 14) beside a close view of its floor captioned «Halo XXL Noon 94,2% / Halo S Dawn 5,8%», and the hero's bedroom on the spread of PDF page 7 captioned «Halo XXL Midday Sand 94,2% / Roots S White Gloss 5,8% / Wall: Fayenza & Fayenza Square Deep White (Fayenza Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W25) are printed on no packing sheet: the catalogue prints W25 as each model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's, and «Middday Sand» in the PEI row; both are shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Halo collection page (en) and catalogue HALO: the summary from the second block's second paragraph («The colored material embedded in each tile») and the catalogue's technical features (PDF page 16, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls»); the intro is the second block's first two paragraphs, printed also in the catalogue's introduction (PDF page 2): the first without its opening «From the purest and most vibrant forms of stone,», the second's first sentence without «unparalleled»; corrected: the comma in «embedded in each tile, highlights») and awaits the owner's review."
+  ],
+  "name": "Halo",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με έγχρωμο υλικό ενσωματωμένο σε κάθε πλακάκι, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with colored material embedded in each tile, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Halo ενώνει τη δύναμη της φύσης με την καινοτομία στον σχεδιασμό. Το έγχρωμο υλικό που είναι ενσωματωμένο σε κάθε πλακάκι αναδεικνύει τον πλούτο της φυσικής παλέτας και θυμίζει τις αλλαγές στις αποχρώσεις του ουρανού από την αυγή ως το σούρουπο.",
+    "en": "Halo is a collection that merges the strength of nature with design innovation. The colored material embedded in each tile highlights the richness of the natural palette, reminiscent of the changing hues of the sky from dawn to nightfall."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "44x44 cm / 17.2\"x17.2\" · 11x22 cm / 4.3\"x8.6\" · 11x11 cm / 4.3\"x4.3\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "midday-sand",
+      "name": "Midday Sand",
+      "swatch": "/media/wow-design/halo/132949-11x11-sand.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "swatch": "/media/wow-design/halo/132945-11x11-dawn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "noon",
+      "name": "Noon",
+      "swatch": "/media/wow-design/halo/132946-11x11-noon.webp",
+      "status": "documented"
+    },
+    {
+      "id": "night",
+      "name": "Night",
+      "swatch": "/media/wow-design/halo/132947-11xx11-night.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Halo XXL: 44x44 cm / 17.2\"x17.2\"",
+        "thickness": 10,
+        "codes": {
+          "midday-sand": "132944",
+          "dawn": "132940",
+          "noon": "132941",
+          "night": "132942"
+        }
+      },
+      {
+        "format": "Halo M: 11x22 cm / 4.3\"x8.6\"",
+        "thickness": 10,
+        "codes": {
+          "midday-sand": "132954",
+          "dawn": "132950",
+          "noon": "132951",
+          "night": "132952"
+        }
+      },
+      {
+        "format": "Halo S: 11x11 cm / 4.3\"x4.3\"",
+        "thickness": 10,
+        "codes": {
+          "midday-sand": "132949",
+          "dawn": "132945",
+          "noon": "132946",
+          "night": "132947"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/halo/0007-amb14-noon-44x44-dawn-11x11-2.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα κάτω από καμάρες και φυτά σε εσωτερικό αίθριο, με δάπεδο από μεγάλα πλακάκια Halo XXL Noon και μικρά ένθετα Halo S Dawn",
+        "en": "A bathroom with a freestanding bath under arches and plants in an inner courtyard, its floor in large Halo XXL Noon tiles with small Halo S Dawn insets"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/halo/0001-amb17-sand-44x44-roots-white-gloss-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Υπνοδωμάτιο με τοξωτές ξύλινες πόρτες προς έναν διάδρομο, με δάπεδο από μεγάλα πλακάκια Halo XXL Midday Sand και μικρά λευκά ένθετα Roots S White Gloss, και πλακάκια Fayenza Deep White στον τοίχο πίσω από το κρεβάτι",
+        "en": "A bedroom with arched wooden doors onto a corridor, its floor in large Halo XXL Midday Sand tiles with small Roots S White Gloss insets, and Fayenza Deep White tiles on the wall behind the bed"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/halo/halo-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Halo σε τέσσερα χρώματα, σε διάφορα μεγέθη και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Halo tiles in four colours, in several sizes and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "HALO"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος HALO, σελίδα PDF 16 (σελίδα 28 του καταλόγου)",
+      "en": "WOW, catalogue HALO, PDF page 16 (catalogue page 28)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm; 110,0 mm +/- 0,9 mm x 222,0 mm +/- 1,3 mm; 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 3: Dawn, Noon & Middday Sand; PEI 2: Night"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          "R10 / CLASS 2 / DCOF >0,42"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Halo",
+        "en": "Halo catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Halo",
+        "en": "Halo packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
