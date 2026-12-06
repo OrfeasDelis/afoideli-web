@@ -1,0 +1,467 @@
+{
+  "id": "florim-archeologie",
+  "slug": "florim-archeologie",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Archeologie - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/CEDIT_libro-autore-ARCHEOLOGIE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/75e9fad2-ca8b-493e-89a7-f680193b348c/pdf/CEDIT_libro-autore-ARCHEOLOGIE_2021.pdf",
+      "page": "PDF page 48",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, ARCHEOLOGIE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/2088 - ARCHEOLOGIE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/edc3127e-9ef8-4279-abbf-2dcdb2a446af/pdf/2088%20-%20ARCHEOLOGIE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Archeologie, certificate (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/Leed Letter Archeologie.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/249ce7b6-61a8-4d02-86d0-171da291896c/pdf/Leed%20Letter%20Archeologie.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/archeologie",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page names Franco Guerzoni as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Archeologie's author's book) on its size table, PDF page 48, with the colour and size the page gives it; read on the rendered page, since the table prints the sizes as column heads.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 48), whose legend prints «Wall application» and «Floor application»: it marks Archeologie Bianco and Grigio for wall and floor and the four decors (Archeologie A to D) for the wall only.",
+    "The technical table is the sheet's (ARCHEOLOGIE - Technical Features: one 6 mm page, one column).",
+    "The page's texts carry stray markup («<scribe-shadow>»), which the build strips; the words are the page's.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Archeologie Bianco 60x120 and 120x120 cm (752549, 752547) and Archeologie A, C and D (752554, 753902, 753903); the head's room Archeologie Grigio 120x120 cm (752546) and Archeologie A to D (752554, 753901, 753902, 753903).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Archeologie collection page (en): the summary from its first heading («Battered surfaces. Stripped fresco look.»), the colour list, the decor rows and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph, its two sentences as printed) and awaits the owner's review."
+  ],
+  "name": "Archeologie",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "artistic",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με φθαρμένες επιφάνειες και όψη αποκολλημένης τοιχογραφίας, σε δύο απλά χρώματα και τέσσερα διακοσμητικά.",
+    "en": "Fine porcelain stoneware with battered surfaces and a stripped fresco look, in two plain colours and four decors."
+  },
+  "intro": {
+    "el": "Τα έργα τέχνης μπορούν να τεθούν στην υπηρεσία της διακόσμησης, επιτρέποντας τη δημιουργία πραγματικών μεγάλων ζωγραφικών «περιβαλλόντων». Στη συλλογή «Archeologie», οι επιφάνειες από γρες πορσελανάτο αποκτούν την υπόσταση ενός νέου, εξαιρετικού χώρου, στον οποίο ο δημιουργός μεταφέρει και αποθέτει ορισμένα βασικά στοιχεία της προσωπικής του καλλιτεχνικής ποιητικής, αναπτύσσοντας μια σειρά σύγχρονων επενδύσεων με την όψη μιας χρωματισμένης επιφάνειας προορισμένης να αντέξει στον χρόνο και να γίνει μνήμη.",
+    "en": "Works of art can be placed at the service of decoration, allowing the construction of true large pictorial \"environments\". In the \"Archeologie\" collection, the porcelain stoneware surfaces take on the consistency of a new, extraordinary space in which the author transfers and deposits a few key traits from his personal artistic poetry, developing a range of modern coverings that have the appearance of a coloured surface destined to survive the tests of time and become a memory."
+  },
+  "facts": [
+    {
+      "el": "2 χρώματα",
+      "en": "2 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Franco Guerzoni"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "archeologie-bianco",
+      "name": "Archeologie Bianco",
+      "swatch": "/media/florim/archeologie/752547.webp",
+      "status": "documented"
+    },
+    {
+      "id": "archeologie-grigio",
+      "name": "Archeologie Grigio",
+      "swatch": "/media/florim/archeologie/752546.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "archeologie-bianco": "752438",
+          "archeologie-grigio": "752133"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "archeologie-bianco": "752547",
+          "archeologie-grigio": "752546"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "archeologie-bianco": "752549",
+          "archeologie-grigio": "752548"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "archeologie-bianco": {
+      "matte": {
+        "src": "/media/florim/archeologie/752547.webp",
+        "swatch": "/media/florim/archeologie/752547.webp"
+      }
+    },
+    "archeologie-grigio": {
+      "matte": {
+        "src": "/media/florim/archeologie/752546.webp",
+        "swatch": "/media/florim/archeologie/752546.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/archeologie/2088-009.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Μπάνιο με μπανιέρα επενδυμένη με ξύλο, τζάκι και νιπτήρα κάτω από δύο στρογγυλούς καθρέφτες, ο τοίχος σε Archeologie A, C και D 120x240 cm, το δάπεδο σε Archeologie Bianco 120x120 και 60x120 cm Matte",
+        "en": "A bathroom with a wood-clad bath, a fireplace and a washbasin under two round mirrors, the wall in Archeologie A, C and D 120x240 cm, the floor in Archeologie Bianco 120x120 and 60x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/archeologie/2088-001.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Δωμάτιο με δερμάτινη πολυθρόνα και ανοιχτά ράφια, ο τοίχος σε Archeologie A, B, C και D 120x240 cm, το δάπεδο σε Archeologie Grigio 120x120 cm Matte",
+        "en": "A room with a leather armchair and open shelving, the wall in Archeologie A, B, C and D 120x240 cm, the floor in Archeologie Grigio 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm"
+    ],
+    "source": {
+      "el": "Florim, ARCHEOLOGIE - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, ARCHEOLOGIE - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Archeologie",
+        "en": "Archeologie catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Archeologie (αγγλικά)",
+        "en": "Archeologie technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "florim-archeologie-decoro",
+  "slug": "florim-archeologie-decoro",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Archeologie - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/CEDIT_libro-autore-ARCHEOLOGIE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/75e9fad2-ca8b-493e-89a7-f680193b348c/pdf/CEDIT_libro-autore-ARCHEOLOGIE_2021.pdf",
+      "page": "PDF page 48",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, ARCHEOLOGIE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/2088 - ARCHEOLOGIE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/edc3127e-9ef8-4279-abbf-2dcdb2a446af/pdf/2088%20-%20ARCHEOLOGIE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Archeologie, certificate (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/Leed Letter Archeologie.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/249ce7b6-61a8-4d02-86d0-171da291896c/pdf/Leed%20Letter%20Archeologie.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/archeologie",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («A», «B», «C», «D»). The rows of «Decoro» print no colour of the collection as the colour list writes it: each title names its row by «A», «B», «C», «D» (collection page data, e.g. «Archeologie A - Matte», code 752554).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro",
+  "brand": "florim",
+  "collection": "florim-archeologie",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "a": "752554",
+        "b": "753901",
+        "c": "753902",
+        "d": "753903"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "a",
+      "name": "A",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752554",
+        "en": "752554"
+      },
+      "image": 0
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753901",
+        "en": "753901"
+      },
+      "image": 1
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753902",
+        "en": "753902"
+      },
+      "image": 2
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "753903",
+        "en": "753903"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x240"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-archeologie-decoro/752554-a.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro A, διακοσμητικό",
+        "en": "Decoro A, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-archeologie-decoro/753901-b.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro B, διακοσμητικό",
+        "en": "Decoro B, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-archeologie-decoro/753902-c.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro C, διακοσμητικό",
+        "en": "Decoro C, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-archeologie-decoro/753903-d.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro D, διακοσμητικό",
+        "en": "Decoro D, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-archeologie-decoro/752554-a.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro A, διακοσμητικό",
+        "en": "Decoro A, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
