@@ -1,0 +1,753 @@
+{
+  "id": "florim-plimatech",
+  "slug": "florim-plimatech",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Plimatech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/pdf.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0092e975-ee7e-41c6-8bda-15558db493d4/pdf/pdf.pdf",
+      "page": "PDF pages 7, 9, 44, 89",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, PLIMATECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/2374 - PLIMATECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e61feea-a995-46d4-bd06-055acaf23f3a/pdf/2374%20-%20PLIMATECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Plimatech, certificate (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/Plimatech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3db18933-2eff-4df0-9f5e-bb73bc666d85/pdf/Plimatech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Plimatech Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/Plimatech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e5f1c54-23ff-4326-ad9e-6008f18ebe3d/pdf/Plimatech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/plimatech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Plimatech.",
+    "Hive (776709, the collection's only Hive row) is withheld, so the record has no Hive product: the page data prints it «30x34,5», the catalogue «30x34» cm (PDF pages 44, 45, 47 and 88). The page data's inch size for it, «11 ¹³⁄₁₆″x135 ¹³⁄₁₆″», is computed from the digits without the comma (the fault batch b found); no inch size is shown on the site (the owner, 2026-12-06 21:50: \"i dont care about inches at all to be honest in the website\").",
+    "Plimawhite/01 160x320 cm 6 mm (777636) is printed by the page data only: the catalogue's code table (PDF page 75) prints Plimawhite/01 at 6 mm in 120x280, 120x240, 120x120 and 60x120 cm.",
+    "Uses: wall and floor as the catalogue's captions print them; outdoor floor from the catalogue's «PLIMATECH OUTDOOR» page (PDF page 89), which prints the 2 cm slab's direct installation on grass, over gravel, on a screed or on feet; the caption «shower» (PDF page 44) adds none. The catalogue's «aflroocrh:», «aflrocorh:» and «awralcl:» are its «floor:» and «wall:» captions run into the page's edge title, «desk:» (PDF page 51) a desk in Plimagray/02, a colour this page does not list, and «und breite:» (PDF page 92) the German «Länge und Breite» of its technical table.",
+    "The technical table is the sheet's (PLIMATECH - Technical Features), one column per page and result column; a cell is empty where its page prints no such row (release of hazardous substances on the 9 and 20 mm pages, high concentrations of acids and alkali on the 6 and 9 mm pages). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23). The 9 and 20 mm pages print their breaking strength under the label «(thickness < 7.5 mm)», shown as printed.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's washbasin Plimawhite/02 120x280 cm Matte PTV (776412), the card's armchairs Plimawhite/01 120x280 cm Matte PTV (776410). Florim's list for the head also names the withheld Hive, which its alt text does not name.",
+    "No setting photograph is at least 1.75 times as wide as tall (1.50 at most), so the page has no band.",
+    "776709 (Hive Plimawhite/02 - Matte PTV) is not shown: the page data prints its size «30x34,5» (and its inch size from the digits without the comma, «11 ¹³⁄₁₆″x135 ¹³⁄₁₆″»), while the catalogue prints the hexagon «30x34» cm, 11 4/5″x13 2/5″, in its code table (pdf.pdf, PDF page 88) and its captions (PDF pages 44, 45 and 47), as Florim's own list for the cover photograph does («PLIMAWHITE/02 6MM HIVE 30X34»); it waits for Florim's answer.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Plimatech collection page (en): the summary from the second paragraph («… comes from high up in the Martell Valley of the Alto Adige region») and the third («Modeled on a variety of granite called Plima …», «porcelain stoneware»); the intro is the third paragraph without «innumerable» and with «the stone» for «a highly sought-after stone», and the fifth paragraph as printed) and awaits the owner's review."
+  ],
+  "name": "Plimatech",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο με πρότυπο τον γρανίτη Plima από την κοιλάδα Martell του Άλτο Άντιτζε.",
+    "en": "Porcelain stoneware modeled on Plima granite from the Martell Valley of the Alto Adige region."
+  },
+  "intro": {
+    "el": "Με πρότυπο μια ποικιλία γρανίτη που ονομάζεται Plima, η συλλογή συνδυάζει τα τεχνικά και αισθητικά πλεονεκτήματα του γρες πορσελανάτου με τη φυσική όψη και αίσθηση της πέτρας. Η αισθητική ποικιλομορφία που χαρακτηρίζει τη φυσική πέτρα αποδίδεται στη συλλογή μέσα από διαφορετικές γραφικές παραλλαγές.",
+    "en": "Modeled on a variety of granite called Plima, this collection combines the technical and design advantages of porcelain stoneware with the natural look and feel of the stone. The aesthetic heterogeneity characteristic of natural stone is captured in the collection through different graphic variants."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "plimawhite-01",
+      "name": "Plimawhite/01",
+      "swatch": "/media/florim/plimatech/776558-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plimawhite-02",
+      "name": "Plimawhite/02",
+      "swatch": "/media/florim/plimatech/776559-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plimawhite-03",
+      "name": "Plimawhite/03",
+      "swatch": "/media/florim/plimatech/776560-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "plimawhite-01": "777636"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "plimawhite-01": "776410",
+          "plimawhite-02": "776412",
+          "plimawhite-03": "776413"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "plimawhite-01": "776549",
+          "plimawhite-02": "776550",
+          "plimawhite-03": "776551"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "plimawhite-01": "776558",
+          "plimawhite-02": "776559",
+          "plimawhite-03": "776560"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "plimawhite-01": "776577",
+          "plimawhite-02": "776578",
+          "plimawhite-03": "776579"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "plimawhite-01": "776566",
+          "plimawhite-02": "776569",
+          "plimawhite-03": "776570"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "plimawhite-01": "776506",
+          "plimawhite-02": "776507",
+          "plimawhite-03": "776508"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "plimawhite-01": "776496",
+          "plimawhite-02": "776497",
+          "plimawhite-03": "776498"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "plimawhite-01": "776658",
+          "plimawhite-02": "776659",
+          "plimawhite-03": "776660"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "plimawhite-02": "776401"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "plimawhite-01": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/plimatech/776558-01.webp",
+        "swatch": "/media/florim/plimatech/776558-01.webp"
+      }
+    },
+    "plimawhite-02": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/plimatech/776559-01.webp",
+        "swatch": "/media/florim/plimatech/776559-01.webp"
+      }
+    },
+    "plimawhite-03": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/plimatech/776560-01.webp",
+        "swatch": "/media/florim/plimatech/776560-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/plimatech/plimatech-c1-plimawhite-01-120x280.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Δύο πολυθρόνες και χαμηλό τραπέζι μπροστά σε τοίχο από μεγάλες πλάκες, ο τοίχος σε Plimatech Plimawhite/01 120x280 cm Matte PTV",
+        "en": "Two armchairs and a low table before a wall of large slabs, the wall in Plimatech Plimawhite/01 120x280 cm Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/plimatech/plimatech-d3-plimawhite-02-120x280-decoro-esagono-white-02.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Κρεμαστός πάγκος με δύο νιπτήρες κάτω από μακρύ καθρέφτη, με Plimatech Plimawhite/02 120x280 cm Matte PTV",
+        "en": "A floating washbasin shelf with two basins below a long mirror, with Plimatech Plimawhite/02 120x280 cm Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE PTV",
+      "9 mm MATTE PTV",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, PLIMATECH - Technical Features: σελίδα 1, 6 mm (MATTE PTV)· σελίδα 2, 9 mm (MATTE PTV, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, PLIMATECH - Technical Features: page 1, 6 mm (MATTE PTV); page 2, 9 mm (MATTE PTV, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Plimatech",
+        "en": "Plimatech catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Plimatech (αγγλικά)",
+        "en": "Plimatech technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

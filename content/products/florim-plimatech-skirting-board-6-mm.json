@@ -1,0 +1,150 @@
+{
+  "id": "florim-plimatech-skirting-board-6-mm",
+  "slug": "florim-plimatech-skirting-board-6-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Plimatech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/pdf.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0092e975-ee7e-41c6-8bda-15558db493d4/pdf/pdf.pdf",
+      "page": "PDF pages 7, 9, 44, 89",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, PLIMATECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/2374 - PLIMATECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e61feea-a995-46d4-bd06-055acaf23f3a/pdf/2374%20-%20PLIMATECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Plimatech, certificate (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/Plimatech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3db18933-2eff-4df0-9f5e-bb73bc666d85/pdf/Plimatech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Plimatech Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/PLIMATECH/raw/documents/Plimatech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e5f1c54-23ff-4326-ad9e-6008f18ebe3d/pdf/Plimatech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/plimatech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 6 mm",
+  "brand": "florim",
+  "collection": "florim-plimatech",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "plimawhite-01": "776695",
+        "plimawhite-02": "776698",
+        "plimawhite-03": "776701"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "plimawhite-01",
+      "name": "Plimawhite/01",
+      "swatch": "/media/florim/plimatech/776558-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776695",
+        "en": "776695"
+      }
+    },
+    {
+      "id": "plimawhite-02",
+      "name": "Plimawhite/02",
+      "swatch": "/media/florim/plimatech/776559-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776698",
+        "en": "776698"
+      }
+    },
+    {
+      "id": "plimawhite-03",
+      "name": "Plimawhite/03",
+      "swatch": "/media/florim/plimatech/776560-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776701",
+        "en": "776701"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/plimatech/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/plimatech/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
