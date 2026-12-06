@@ -38,7 +38,7 @@ describe("a decor row the sidecar unties from the photograph it is printed with"
 
     const { products, pictures } = tile(COLLECTED, sidecar(UNTIED));
     const [riga] = products;
-    expect(riga?.finishes.map((finish) => [finish.note.en, finish.image])).toEqual([
+    expect(riga?.finishes.map((finish) => [finish.note?.en, finish.image])).toEqual([
       ["TR01", 0],
       ["TR02", undefined],
       ["TR03", 1],
