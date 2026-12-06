@@ -1,27 +1,54 @@
 {
   "slug": "wow-design-pure",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο σε πέντε αντιδραστικά σμάλτα και στα ματ Chalk και Sand, για τοίχους, δάπεδα και πάγκους.",
+      "en": "Porcelain tiles in five reactive glazes and the matt Chalk and Sand, for walls, floors and countertops."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Τα πέντε αντιδραστικά σμάλτα της συλλογής Pure προσφέρουν το βάθος, τις αποχρώσεις και τον οπτικό πλούτο των παραδοσιακών αντιδραστικών σμάλτων, χωρίς όμως μόλυβδο στη σύνθεσή τους. Η συλλογή εισάγει ένα νέο τραπεζοειδές σχήμα, που προσκαλεί σε πειραματισμό με διαφορετικά μοτίβα τοποθέτησης.",
+      "en": "Pure's five reactive glazes offer the depth, nuances and visual richness of traditional reactive glazes, but without lead in their formulation. The collection introduces a new trapezoidal format that invites experimentation with different laying patterns."
     },
-    "source": "TODO",
+    "source": "WOW, Pure collection page (en) and catalogue Pure: the summary from the page's PRODUCT line («PORCELAIN BODY»), its paragraph («Its five reactive glazes»), the catalogue's introduction (PDF page 2, «Chalk and Sand, with their matte finishes») and the catalogue's captions' roles (wall, floor, countertop); the intro's first sentence is the page's paragraph (also PDF page 2), «Its» read «Pure's» and «introduce an important innovation,» trimmed, the second the catalogue's introduction (PDF page 2)",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "7 χρώματα",
       "en": "7 colours"
+    },
+    {
+      "el": "Quartz, Amber, Jasper, Emerald και Sapphire: λόγω της χειροποίητης φύσης και της πολυπλοκότητας αυτών των σμάλτων, μπορεί να υπάρχουν διαφορές στον τόνο, στην υφή και στο φινίρισμα της επιφάνειας ανάμεσα στα κομμάτια· τα αντιδραστικά σμάλτα δεν περιέχουν μόλυβδο.",
+      "en": "Quartz, Amber, Jasper, Emerald and Sapphire: due to the artisanal nature and complexity of these glazes, variations in tone, texture and surface finish may occur between pieces; the reactive glazes used are lead-free."
+    },
+    {
+      "el": "Δάπεδα: τα δάπεδα των φωτογραφιών του καταλόγου είναι σε Chalk Matt και Sand Matt· η αντιολισθηρότητα CLASS 2 / DCOF > 0,42 εξαιρεί τα γυαλιστερά και τα Comb.",
+      "en": "Floors: the catalogue's floors are in Chalk Matt and Sand Matt; its non-slip value CLASS 2 / DCOF > 0,42 excepts the gloss colours and Comb."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Gloss": "Γυαλιστερό",
+    "Matt": "Ματ",
+    "MATT": "Ματ",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Minimum 35 N/mm²; Individual Minimum 32 N/mm²": "Ελάχιστο 35 N/mm²· ατομικό ελάχιστο 32 N/mm²",
+    "CLASS 2; DCOF > 0,42; Except Gloss & Comb": "CLASS 2· DCOF > 0,42· εκτός από τα γυαλιστερά και τα Comb"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -78,7 +105,26 @@
       "proof": "Collection page: the card of the group «Pure Square» that prints «Pure Square» and «Sand», 15x15cm / 6”x6”, MATT, code 142675, shows this photograph of its tile above those lines."
     }
   ],
-  "applications": [],
+  "applications": [
+    {
+      "from": "Wall: Pure Jasper (catalogue)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor: Pure Square Sand Matt (catalogue)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Countertop: Pure Sand Matt (catalogue)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
   "formatGroups": [
     "small",
     "brick"
@@ -86,18 +132,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb09_amber-y-chalk-copia.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με κρεμαστό ξύλινο έπιπλο νιπτήρα, με κάθετα πλακάκια Pure Amber και Pure Comb Amber στο κάτω μέρος του τοίχου και πλακάκια Pure Square Chalk Matt στο δάπεδο",
+        "en": "A bathroom with a wall-hung wooden vanity, with upright Pure Amber and Pure Comb Amber tiles on the lower wall and Pure Square Chalk Matt tiles on the floor"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Amb02_emerald-y-sand-copia-scaled.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με ελεύθερη μπανιέρα μπροστά σε τοίχο με καρό από τραπεζοειδή πλακάκια Pure Nexo Sand Matt και Emerald, και πλακάκια Pure Square Sand Matt στο δάπεδο",
+        "en": "A bathroom with a freestanding bath before a wall laid in a check of trapezoidal Pure Nexo Sand Matt and Emerald tiles, with Pure Square Sand Matt tiles on the floor"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/PURE_PANELES_PANELES_WEB-1-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Pure σε διάφορα χρώματα, σχήματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Pure tiles in several colours, shapes and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -106,8 +160,8 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Pure",
+        "en": "Pure catalogue"
       }
     }
   ],
@@ -115,38 +169,16 @@
     "by": "family",
     "types": {
       "Pure Comb": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλακάκι",
+        "en": "Tile"
       },
       "Pure Nexo": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλακάκι",
+        "en": "Tile"
       }
     },
     "imageMode": "isolated",
     "proof": "Each card on the collection page prints its own photograph above its series, colour, size, finish and code; collected.json ties each decor row to that card's photograph (the card's <img>, saved under images/products/), checked by build_wow.py."
-  },
-  "products": {
-    "imageMode": "isolated",
-    "specs": {
-      "COLOURS": {
-        "leaveOut": "TODO"
-      },
-      "FINISHES": {
-        "key": "surface",
-        "label": {
-          "el": "Φινίρισμα",
-          "en": "Finish"
-        }
-      },
-      "SIZES": {
-        "key": "nominalSize",
-        "label": {
-          "el": "Μέγεθος",
-          "en": "Size"
-        }
-      }
-    }
   },
   "leftOut": {
     "collection.heading": "The page's characteristics block as printed (PRODUCT, COLOURS, FINISHES, SIZES): the record states the sizes and finishes from the cards, the body and counts in its facts.",
@@ -181,15 +213,97 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of Pure, Pure Nexo and Pure Square and the 9 mm of Pure Comb are the catalogue's (PDF page 20, Dimensional Features; PDF page 21, the technical drawings «PURE», «PURE NEXO» and «PURE COMB»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every series, size and colour the cards print, the matt colours as «Chalk Matt» and «Sand Matt», and marks the five reactive glazes with an asterisk.",
+    "The page prints no uses table: the record's uses are the catalogue's captions' roles, «Wall:» (PDF page 5), «Floor:» (PDF page 6) and «Countertop:» (PDF page 16). The catalogue's technical page prints «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 20); no caption names an outdoor use, and the record states none.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 12) captioned «Pure Amber 49,5% / Pure Comb Amber 49,5% / Stick Chalk 1% (Accent Collection) / Floor: Pure Square Chalk Matt», and the hero's bathroom (PDF page 13) captioned «Pure Nexo Sand Matt 50% & Emerald 50% / Floor: Pure Square Sand Matt», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The page offers no packing sheet: the catalogue prints a QR code for the packing information (PDF page 20). The cards' references (W26, W28, W30, W18, WS3) are the catalogue's price codes of PURE, PURE COMB, PURE NEXO, PURE SQUARE and PURE ROUNDED EDGE (PDF page 20, «08. PRICE CODE / CÓDIGO DE TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
-    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
+    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: each colour's card), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small', 'brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: a porcelain tile in reactive glazes and two matt colours, naming none of the site's looks.",
+    "Facts: 7 colours, as the page's characteristics block prints «7 COLOURS»: the five reactive glazes («Its five reactive glazes») and the matt Chalk and Sand; the warning printed under the asterisked colours (PDF page 4), trimmed to its tone-variation and lead-free sentences; and the floors: the page has no uses table, every floor the catalogue's captions name is Chalk Matt or Sand Matt, and its non-slip row excepts «Gloss & Comb» (PDF page 20), so the fact says both (reported).",
+    "Uses from the catalogue (no uses table on the page): wall, floor and worktop, from the captions' roles (readings, applications); no outdoor use, though the technical page's line names exterior floors and walls for the porcelain body (the brief maps captions and uses pages only).",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Product types: Pure Comb and Pure Nexo «Tile» (builder a's word, glossary-a.md): Comb is the 5x15 tile with a ridged face (9 mm), Nexo the «new trapezoidal format» (PDF page 2); neither source calls them decors, 3D or relief.",
+    "Media seen 2026-12-06 in a contact sheet of the 20 settings and the page's three photographs, then each choice at 900 px: card Amb09_amber-y-chalk-copia.jpg (bathroom, 960×960; the catalogue's PDF page 12 prints it captioned «Pure Amber 49,5% / Pure Comb Amber 49,5% / Stick Chalk 1% (Accent Collection) / Floor: Pure Square Chalk Matt»), hero Amb02_emerald-y-sand-copia-scaled.jpg (bathroom, 2560×2560, beside the head; PDF page 13 prints it captioned, with an arrow towards it, «Pure Nexo Sand Matt 50% & Emerald 50% / Floor: Pure Square Sand Matt»), wide PURE_PANELES_PANELES_WEB-1-scaled.jpg (the head's photograph, 2560×1440). Most settings are 960 px square; no other is shown.",
+    "Downloads: the catalogue only; the page offers no packing sheet.",
+    "Technical table: one column headed by the catalogue's title as its cover prints it («Pure»); «Pass», the modulus cell (superscript «N/mm²», a string of its own) and the non-slip cell take the glossary's Greek (glossary-c.md); the PEI cell prints colour names.",
+    "Cross-check (per/PURE/crosscheck.json): 21 of 21 codes' colour, size and series printed together on the catalogue's PDF page 4; the catalogue prints no code.",
+    "Option images: each colour's picture is its own card's photograph (the skeleton's choice: the Pure 5x15 cards for the five glazes, the Pure Square cards for Chalk and Sand), seen 2026-12-06: each shows its colour.",
+    "The piece «Pure Rounded Edge»: type «Rounded Edge», batch b's Greek; its colours conflict (card «All colours», catalogue «Available in Sand Matt & Chalk Matt.»), so COLOURS is left out and both go to its unknown (reported); the catalogue's «1.2”x6”» beside «1,1x15 cm» is an inch misprint against the card's 0.43\".",
+    "The piece's photograph is the card's images/page/RoundedEdge_15.jpg (a pale rounded strip, the same file name as Yōko's trim photograph); its alt is written in products.items."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος Pure, σελίδα PDF 20 (σελίδα 36 του καταλόγου)",
+      "en": "WOW, catalogue Pure, PDF page 20 (catalogue page 36)"
+    },
+    "columns": [
+      {
+        "heading": "Pure",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain body",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "specs": {
+      "COLOURS": {
+        "leaveOut": "The card prints «All colours» where a tile's colour stands; the catalogue prints «Available in Sand Matt & Chalk Matt.» (PDF page 4): the sources disagree, and the record names no colour for the piece (its unknown gives both)."
+      },
+      "FINISHES": {
+        "key": "surface",
+        "label": {
+          "el": "Φινίρισμα",
+          "en": "Finish"
+        }
+      },
+      "SIZES": {
+        "key": "nominalSize",
+        "label": {
+          "el": "Μέγεθος",
+          "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Pure Rounded Edge": {
+        "alts": {
+          "images/page/RoundedEdge_15.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα Pure: μια λεπτή στρογγυλεμένη λωρίδα, σε λευκό φόντο",
+            "en": "A Pure Rounded Edge trim: a slim rounded strip, on a white ground"
+          }
+        },
+        "unknown": [
+          "Its colours: the card prints «All colours», the catalogue «Available in Sand Matt & Chalk Matt.» (PDF page 4); the record states neither until the maker confirms.",
+          "The catalogue prints its size «1,1x15 cm / 1.2”x6”» (PDF page 4) and draws it 148 mm long and 11 mm across (PDF page 21); the record shows the card's «1,1x15cm / 0.43\"x6\"»."
+        ]
+      }
+    }
+  }
 }
