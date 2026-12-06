@@ -32,7 +32,7 @@
     "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 4) captioned «Melange Lake 20%, Lake Talc 20%, Talc 20%, Talc Rose 20% & Rose 20%», and the hero's lounge (PDF page 9) captioned «Melange Rose 25%, Talc Rose 25% & Talc 50%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W12) are printed on no packing sheet: the catalogue prints W12 as the model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»), and the record shows no price data.",
     "The «Installation» and «Pieces» ZIP files are not collected.",
-    "The catalogue prints the modulus row's cells as «Thinkness ≤ 7,5 mm mínimo 15 N/mm²» and «Thinkness > 7,5 mm mínimo 12 N/mm²»; they are shown as printed.",
+    "The catalogue prints the modulus row's cells as «Thinkness ≤ 7,5 mm mínimo 15 N/mm2» and «Thinkness > 7,5 mm mínimo 12 N/mm2» («Thinkness» as printed, the Spanish «mínimo» and a raised 2 in the unit); they are shown as printed, the 2 written inline as in every WOW record.",
     "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Melange collection page (en) and catalogue MELANGE: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the second block's paragraph, printed also in the catalogue's introduction (PDF page 2): «Discover the new ceramic collection, where colors intertwine in a rainbow of perfect transitions.», «Discover the new» and «perfect» trimmed; the intro is the paragraph's second and third sentences, «is a work of art celebrating» trimmed to «celebrates») and awaits the owner's review."
   ],
   "name": "Melange",
@@ -280,7 +280,7 @@
         },
         "norm": "UNE-EN ISO 10545-4:2012",
         "values": [
-          "Thinkness ≤ 7,5 mm mínimo 15 N/mm²; Thinkness > 7,5 mm mínimo 12 N/mm²"
+          "Thinkness ≤ 7,5 mm mínimo 15 N/mm2; Thinkness > 7,5 mm mínimo 12 N/mm2"
         ]
       },
       {

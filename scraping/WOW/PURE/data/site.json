@@ -46,7 +46,7 @@
     "Non-slip value": "Αντιολισθηρότητα",
     "Tone variation": "Διαφοροποίηση απόχρωσης",
     "Pass": "Επιτυχής",
-    "Minimum 35 N/mm²; Individual Minimum 32 N/mm²": "Ελάχιστο 35 N/mm²· ατομικό ελάχιστο 32 N/mm²",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
     "CLASS 2; DCOF > 0,42; Except Gloss & Comb": "CLASS 2· DCOF > 0,42· εκτός από τα γυαλιστερά και τα Comb"
   },
   "surfaces": [
@@ -234,7 +234,7 @@
     "Product types: Pure Comb and Pure Nexo «Tile» (builder a's word, glossary-a.md): Comb is the 5x15 tile with a ridged face (9 mm), Nexo the «new trapezoidal format» (PDF page 2); neither source calls them decors, 3D or relief.",
     "Media seen 2026-12-06 in a contact sheet of the 20 settings and the page's three photographs, then each choice at 900 px: card Amb09_amber-y-chalk-copia.jpg (bathroom, 960×960; the catalogue's PDF page 12 prints it captioned «Pure Amber 49,5% / Pure Comb Amber 49,5% / Stick Chalk 1% (Accent Collection) / Floor: Pure Square Chalk Matt»), hero Amb02_emerald-y-sand-copia-scaled.jpg (bathroom, 2560×2560, beside the head; PDF page 13 prints it captioned, with an arrow towards it, «Pure Nexo Sand Matt 50% & Emerald 50% / Floor: Pure Square Sand Matt»), wide PURE_PANELES_PANELES_WEB-1-scaled.jpg (the head's photograph, 2560×1440). Most settings are 960 px square; no other is shown.",
     "Downloads: the catalogue only; the page offers no packing sheet.",
-    "Technical table: one column headed by the catalogue's title as its cover prints it («Pure»); «Pass», the modulus cell (superscript «N/mm²», a string of its own) and the non-slip cell take the glossary's Greek (glossary-c.md); the PEI cell prints colour names.",
+    "Technical table: one column headed by the catalogue's title as its cover prints it («Pure»); «Pass», the modulus cell (its raised 2 written inline, «N/mm2», as GLOSSARY.md writes it: integration of 6 Dec) and the non-slip cell take the glossary's Greek (glossary-c.md); the PEI cell prints colour names.",
     "Cross-check (per/PURE/crosscheck.json): 21 of 21 codes' colour, size and series printed together on the catalogue's PDF page 4; the catalogue prints no code.",
     "Option images: each colour's picture is its own card's photograph (the skeleton's choice: the Pure 5x15 cards for the five glazes, the Pure Square cards for Chalk and Sand), seen 2026-12-06: each shows its colour.",
     "The piece «Pure Rounded Edge»: type «Rounded Edge», batch b's Greek; its colours conflict (card «All colours», catalogue «Available in Sand Matt & Chalk Matt.»), so COLOURS is left out and both go to its unknown (reported); the catalogue's «1.2”x6”» beside «1,1x15 cm» is an inch misprint against the card's 0.43\".",
