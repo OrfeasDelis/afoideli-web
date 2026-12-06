@@ -1,0 +1,330 @@
+{
+  "id": "wow-design-fayenza",
+  "slug": "wow-design-fayenza",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, FAYENZA, catalogue (PDF)",
+      "file": "scraping/WOW/FAYENZA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-FAYENZA.pdf",
+      "page": "PDF pages 2, 4, 6, 9, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, FAYENZA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/FAYENZA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/FAYENZA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/fayenza/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2022 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness, and the catalogue's technical table prints the faces only («(W 124 mm +/- 0,5% x 124 mm +/- 0,5%) GL», PDF page 18): the 10 mm of the size rows and the 11,5 mm of Fayenza Belt (10 mm at its body, 11,5 mm over its ribs) are the drawings' (PDF page 19).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 6) with the caption «Fayenza Square Coral / Fayenza Rounded Edge Coral», and the hero's, the catalogue's cover photograph, (PDF page 9) with «Fayenza Mineral Grey - 50% / Fayenza Square Mineral Grey - 50%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W18, W14, W21, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 18, «Price code»).",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Fayenza collection page (en) and catalogue FAYENZA: the summary from the catalogue's technical features (PDF page 18, «DRY-PRESSED CERAMIC TILES»), the page's PRODUCT line «WHITE BODY», its paragraph («cristaline glazes»), the cards' GLOSS and the uses table (Indoor Wall); the intro is the paragraph's second sentence (also the catalogue's introduction, PDF page 2), its «our» (the maker's voice) read «WOW's»; spelling corrected: «cristaline» → «crystalline»; the rest of the paragraph («to express our vision of tiles excellence», «iconic glazings») is left out.) and awaits the owner's review."
+  ],
+  "name": "Fayenza",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, με κρυσταλλικά γυαλιστερά σμάλτα, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white-body ceramic tiles in crystalline gloss glazes, for indoor walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Fayenza είναι η πιο διαφανής δημιουργία της WOW και αναδεικνύει τη ρευστότητα και την ομορφιά των κρυσταλλικών σμαλτών.",
+    "en": "Fayenza is WOW's more translucid creation, showcasing the fluidity and beauty of crystalline glazes."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "6.2x12.5 cm / 2.5\"x5\" · 12.5x12.5 cm / 5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "deep-white",
+      "name": "Deep White",
+      "swatch": "/media/wow-design/fayenza/126991-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "greige",
+      "name": "Greige",
+      "swatch": "/media/wow-design/fayenza/126992-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "swatch": "/media/wow-design/fayenza/127924-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mineral-grey",
+      "name": "Mineral Grey",
+      "swatch": "/media/wow-design/fayenza/126993-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "/media/wow-design/fayenza/126994-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "peacock-blue",
+      "name": "Peacock Blue",
+      "swatch": "/media/wow-design/fayenza/126995-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "royal-green",
+      "name": "Royal Green",
+      "swatch": "/media/wow-design/fayenza/126996-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "/media/wow-design/fayenza/127925-2.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "6.2x12.5 cm / 2.5\"x5\"",
+        "thickness": 10,
+        "codes": {
+          "deep-white": "126997",
+          "greige": "126998",
+          "fern": "127936",
+          "mineral-grey": "126999",
+          "coral": "127000",
+          "peacock-blue": "127001",
+          "royal-green": "127002",
+          "ebony": "127937"
+        }
+      },
+      {
+        "format": "Fayenza Square: 12.5x12.5 cm / 5\"x5\"",
+        "thickness": 10,
+        "codes": {
+          "deep-white": "126991",
+          "greige": "126992",
+          "fern": "127924",
+          "mineral-grey": "126993",
+          "coral": "126994",
+          "peacock-blue": "126995",
+          "royal-green": "126996",
+          "ebony": "127925"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/fayenza/11-7.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με ντουζιέρα, με πλακάκια Fayenza Square Coral ως τη μέση του τοίχου και τελείωμα Fayenza Rounded Edge Coral, με γυάλινο διαχωριστικό, στρογγυλό καθρέφτη και νιπτήρα σε μεταλλική βάση",
+        "en": "A shower room tiled to mid-height in Fayenza Square Coral and edged with Fayenza Rounded Edge Coral, with a glass screen, a round mirror and a basin on a metal stand"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/fayenza/1-7.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Δερμάτινος πάγκος με μαξιλάρια πλάτης μπροστά σε τοίχο με πλακάκια Fayenza και Fayenza Square Mineral Grey τοποθετημένα μαζί, κάτω από ένα φωτιστικό τοίχου",
+        "en": "A leather bench with back cushions against a wall of Fayenza and Fayenza Square Mineral Grey tiles laid together, under a wall light"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/fayenza/fayenza-norm-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα χρώματα και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση",
+        "en": "Panels of tiles in several colours and laying patterns standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "FAYENZA"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος FAYENZA, σελίδα PDF 18 (σελίδα 33 του καταλόγου)",
+      "en": "WOW, catalogue FAYENZA, PDF page 18 (catalogue page 33)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "(W 124 mm +/- 0,5% x 124 mm +/- 0,5%) GL; (W 61,5 mm +/- 0,75 mm x 124 mm +/- 0,5%) GL"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 15 N/mm2· ατομικό ελάχιστο 12 N/mm2",
+            "en": "Minimum 15 N/mm2; Individual Minimum 12 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Fayenza",
+        "en": "Fayenza catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Fayenza",
+        "en": "Fayenza packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
