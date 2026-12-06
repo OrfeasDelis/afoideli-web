@@ -1,0 +1,3688 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+  },
+  "collection": {
+    "name": "Wooden Tile",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Delicate Nordic atmospheres meet the recovery of contrasts",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "lang": "en",
+        "text": "Neutral colors with a delicate design of Nordic inspiration.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "lang": "en",
+        "text": "Wooden Tile creates spaces and relaxing atmospheres where the details, with their natural simplicity, are the undisputed protagonists.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "lang": "en",
+        "text": "The lighter tones favor timeless styles, offering a soft light, while the pronounced finishes of the darker tones stand out to impart a bold style, playing with combinations of simple geometric lines and new chromatic effects.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "lang": "en",
+        "text": "Ogni luogo si trasforma in uno spazio raffinato capace di raccontare storie ed emozioni.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "Every place transforms into a refined space capable of telling stories and emotions.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Wooden White",
+        "code": null,
+        "swatch": "raw/images/products/Wooden White/741873_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/wooden-tile/wooden-white",
+        "previewTitle": "Wooden Tile Wooden White 20X120 Matte 741873",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Wooden Almond",
+        "code": null,
+        "swatch": "raw/images/products/Wooden Almond/741875_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/wooden-tile/wooden-almond",
+        "previewTitle": "Wooden Tile Wooden Almond 20X120 Matte 741875",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Wooden Gray",
+        "code": null,
+        "swatch": "raw/images/products/Wooden Gray/741874_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/wooden-tile/wooden-gray",
+        "previewTitle": "Wooden Tile Wooden Gray 20X120 Matte 741874",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Wooden Walnut",
+        "code": null,
+        "swatch": "raw/images/products/Wooden Walnut/741876_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/wooden-tile/wooden-walnut",
+        "previewTitle": "Wooden Tile Wooden Walnut 20X120 Matte 741876",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Wooden Brown",
+        "code": null,
+        "swatch": "raw/images/products/Wooden Brown/741877_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/wooden-tile/wooden-brown",
+        "previewTitle": "Wooden Tile Wooden Brown 20X120 Matte 741877",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R10",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Matte - R9",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Grip - R11",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "26,5x180 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Wooden White",
+          "Wooden Gray",
+          "Wooden Brown"
+        ],
+        "codes": {
+          "Wooden White": "741863",
+          "Wooden Gray": "741864",
+          "Wooden Brown": "741867"
+        },
+        "sizeInch": [
+          "104 ⁵⁄₁₆″x70⁷⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": null,
+        "size": "26,5x180 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte"
+        ],
+        "colours": [
+          "Wooden Almond"
+        ],
+        "codes": {
+          "Wooden Almond": "741865"
+        },
+        "sizeInch": [
+          "104 ⁵⁄₁₆″x70⁷⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": null,
+        "size": "26,5x180 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Wooden Walnut"
+        ],
+        "codes": {
+          "Wooden Walnut": "741866"
+        },
+        "sizeInch": [
+          "104 ⁵⁄₁₆″x70⁷⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": null,
+        "size": "20x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "Wooden White",
+          "Wooden Almond",
+          "Wooden Gray",
+          "Wooden Brown"
+        ],
+        "codes": {
+          "Wooden White": "741873",
+          "Wooden Almond": "741875",
+          "Wooden Gray": "741874",
+          "Wooden Brown": "741877"
+        },
+        "sizeInch": [
+          "7⁷⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": null,
+        "size": "20x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11"
+        ],
+        "colours": [
+          "Wooden White",
+          "Wooden Almond",
+          "Wooden Gray",
+          "Wooden Walnut",
+          "Wooden Brown"
+        ],
+        "codes": {
+          "Wooden White": "742719",
+          "Wooden Almond": "742721",
+          "Wooden Gray": "742720",
+          "Wooden Walnut": "742722",
+          "Wooden Brown": "742723"
+        },
+        "sizeInch": [
+          "7⁷⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": null,
+        "size": "20x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Wooden Walnut"
+        ],
+        "codes": {
+          "Wooden Walnut": "741876"
+        },
+        "sizeInch": [
+          "7⁷⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Decor Decor Wooden Almond - Matte",
+        "title": "Decor Decor Wooden Almond - Matte",
+        "family": "Decoro Decor",
+        "kind": "decor",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Wooden Almond",
+        "code": "741895",
+        "image": "raw/images/decors/741895.jpg",
+        "articleName": "Wooden Almond",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Decor Decor Wooden Brown - Matte",
+        "title": "Decor Decor Wooden Brown - Matte",
+        "family": "Decoro Decor",
+        "kind": "decor",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Wooden Brown",
+        "code": "741897",
+        "image": "raw/images/decors/741897.jpg",
+        "articleName": "Wooden Brown",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Decor Decor Wooden Gray - Matte",
+        "title": "Decor Decor Wooden Gray - Matte",
+        "family": "Decoro Decor",
+        "kind": "decor",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Wooden Gray",
+        "code": "741894",
+        "image": "raw/images/decors/741894.jpg",
+        "articleName": "Wooden Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Decor Decor Wooden Walnut - Matte",
+        "title": "Decor Decor Wooden Walnut - Matte",
+        "family": "Decoro Decor",
+        "kind": "decor",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R9",
+        "colour": "Wooden Walnut",
+        "code": "741896",
+        "image": "raw/images/decors/741896.jpg",
+        "articleName": "Wooden Walnut",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Decor Decor Wooden White - Matte",
+        "title": "Decor Decor Wooden White - Matte",
+        "family": "Decoro Decor",
+        "kind": "decor",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - R10",
+        "colour": "Wooden White",
+        "code": "741893",
+        "image": "raw/images/decors/741893.jpg",
+        "articleName": "Wooden White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic Wooden Almond - Matte",
+        "title": "Mosaic Wooden Almond - Matte",
+        "family": "Mosaico 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Almond",
+        "code": "741930",
+        "image": "raw/images/decors/741930.jpg",
+        "articleName": "Wooden Almond",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic Wooden Brown - Matte",
+        "title": "Mosaic Wooden Brown - Matte",
+        "family": "Mosaico 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Brown",
+        "code": "741932",
+        "image": "raw/images/decors/741932.jpg",
+        "articleName": "Wooden Brown",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic Wooden Gray - Matte",
+        "title": "Mosaic Wooden Gray - Matte",
+        "family": "Mosaico 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Gray",
+        "code": "741929",
+        "image": "raw/images/decors/741929.jpg",
+        "articleName": "Wooden Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic Wooden Walnut - Matte",
+        "title": "Mosaic Wooden Walnut - Matte",
+        "family": "Mosaico 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Walnut",
+        "code": "741931",
+        "image": "raw/images/decors/741931.jpg",
+        "articleName": "Wooden Walnut",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic Wooden White - Matte",
+        "title": "Mosaic Wooden White - Matte",
+        "family": "Mosaico 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden White",
+        "code": "741928",
+        "image": "raw/images/decors/741928.jpg",
+        "articleName": "Wooden White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Staggered Strip Module Wooden Almond - Matte",
+        "title": "Staggered Strip Module Wooden Almond - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Almond",
+        "code": "742062",
+        "image": "raw/images/decors/742062.jpg",
+        "articleName": "Wooden Almond",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Staggered Strip Module Wooden Brown - Matte",
+        "title": "Staggered Strip Module Wooden Brown - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Brown",
+        "code": "742064",
+        "image": "raw/images/decors/742064.jpg",
+        "articleName": "Wooden Brown",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Staggered Strip Module Wooden Gray - Matte",
+        "title": "Staggered Strip Module Wooden Gray - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Gray",
+        "code": "742061",
+        "image": "raw/images/decors/742061.jpg",
+        "articleName": "Wooden Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Staggered Strip Module Wooden Walnut - Matte",
+        "title": "Staggered Strip Module Wooden Walnut - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Walnut",
+        "code": "742063",
+        "image": "raw/images/decors/742063.jpg",
+        "articleName": "Wooden Walnut",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Staggered Strip Module Wooden White - Matte",
+        "title": "Staggered Strip Module Wooden White - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden White",
+        "code": "742060",
+        "image": "raw/images/decors/742060.jpg",
+        "articleName": "Wooden White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic 3D Inclinato Wooden Almond - Matte",
+        "title": "Mosaic 3D Inclinato Wooden Almond - Matte",
+        "family": "Mosaico 3D inclinato 6x6",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Almond",
+        "code": "742057",
+        "image": "raw/images/decors/742057.jpg",
+        "articleName": "Wooden Almond",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic 3D Inclinato Wooden Brown - Matte",
+        "title": "Mosaic 3D Inclinato Wooden Brown - Matte",
+        "family": "Mosaico 3D inclinato 6x6",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Brown",
+        "code": "742059",
+        "image": "raw/images/decors/742059.jpg",
+        "articleName": "Wooden Brown",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic 3D Inclinato Wooden Gray - Matte",
+        "title": "Mosaic 3D Inclinato Wooden Gray - Matte",
+        "family": "Mosaico 3D inclinato 6x6",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Gray",
+        "code": "742056",
+        "image": "raw/images/decors/742056.jpg",
+        "articleName": "Wooden Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic 3D Inclinato Wooden Walnut - Matte",
+        "title": "Mosaic 3D Inclinato Wooden Walnut - Matte",
+        "family": "Mosaico 3D inclinato 6x6",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden Walnut",
+        "code": "742058",
+        "image": "raw/images/decors/742058.jpg",
+        "articleName": "Wooden Walnut",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Mosaic 3D Inclinato Wooden White - Matte",
+        "title": "Mosaic 3D Inclinato Wooden White - Matte",
+        "family": "Mosaico 3D inclinato 6x6",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Wooden White",
+        "code": "742055",
+        "image": "raw/images/decors/742055.jpg",
+        "articleName": "Wooden White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Skirting Wooden Almond - Matte Naturale",
+        "title": "Skirting Wooden Almond - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Almond",
+        "code": "745612",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WOODEN ALMOND MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Almond Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Skirting Wooden Brown - Matte Naturale",
+        "title": "Skirting Wooden Brown - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Brown",
+        "code": "745613",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WOODEN BROWN MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Brown Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Skirting Wooden Gray - Matte Naturale",
+        "title": "Skirting Wooden Gray - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Gray",
+        "code": "745614",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WOODEN GRAY MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Skirting Wooden Walnut - Matte Naturale",
+        "title": "Skirting Wooden Walnut - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Walnut",
+        "code": "745615",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WOODEN WALNUT MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Walnut Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Skirting Wooden White - Matte Naturale",
+        "title": "Skirting Wooden White - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden White",
+        "code": "745616",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WOODEN WHITE MAT BS 4,6X60",
+        "description": "Battiscopa Wooden White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "L Element Wooden Almond - Matte Naturale",
+        "title": "L Element Wooden Almond - Matte Naturale",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Almond",
+        "code": "741905",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WOODEN ALMOND MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Almond Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "L Element Wooden Brown - Matte Naturale",
+        "title": "L Element Wooden Brown - Matte Naturale",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Brown",
+        "code": "741907",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WOODEN BROWN MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Brown Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "L Element Wooden Gray - Matte Naturale",
+        "title": "L Element Wooden Gray - Matte Naturale",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Gray",
+        "code": "741904",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WOODEN GRAY MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "L Element Wooden Walnut - Matte Naturale",
+        "title": "L Element Wooden Walnut - Matte Naturale",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Walnut",
+        "code": "741906",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WOODEN WALNUT MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Walnut Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "L Element Wooden White - Matte Naturale",
+        "title": "L Element Wooden White - Matte Naturale",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden White",
+        "code": "741903",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WOODEN WHITE MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Left Corner Step Wooden Almond - Matte Naturale",
+        "title": "Left Corner Step Wooden Almond - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Almond",
+        "code": "741920",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "WOODEN ALMOND SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Almond Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Left Corner Step Wooden Brown - Matte Naturale",
+        "title": "Left Corner Step Wooden Brown - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Brown",
+        "code": "741922",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "WOODEN BROWN SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Brown Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Left Corner Step Wooden Gray - Matte Naturale",
+        "title": "Left Corner Step Wooden Gray - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Gray",
+        "code": "741919",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "WOODEN GRAY SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Left Corner Step Wooden Walnut - Matte Naturale",
+        "title": "Left Corner Step Wooden Walnut - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Walnut",
+        "code": "741921",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "WOODEN WALNUT SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Walnut Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Left Corner Step Wooden White - Matte Naturale",
+        "title": "Left Corner Step Wooden White - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden White",
+        "code": "741918",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "WOODEN WHITE SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Right Corner Step Wooden Almond - Matte Naturale",
+        "title": "Right Corner Step Wooden Almond - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Almond",
+        "code": "741915",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "WOODEN ALMOND DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Almond Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Right Corner Step Wooden Brown - Matte Naturale",
+        "title": "Right Corner Step Wooden Brown - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Brown",
+        "code": "741917",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "WOODEN BROWN DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Brown Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Right Corner Step Wooden Gray - Matte Naturale",
+        "title": "Right Corner Step Wooden Gray - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Gray",
+        "code": "741914",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "WOODEN GRAY DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Right Corner Step Wooden Walnut - Matte Naturale",
+        "title": "Right Corner Step Wooden Walnut - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Walnut",
+        "code": "741916",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "WOODEN WALNUT DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Walnut Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Right Corner Step Wooden White - Matte Naturale",
+        "title": "Right Corner Step Wooden White - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden White",
+        "code": "741913",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "WOODEN WHITE DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Step Wooden Almond - Matte Naturale",
+        "title": "Step Wooden Almond - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Almond",
+        "code": "741910",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WOODEN ALMOND MAT GR 33X120",
+        "description": "Gradino Wooden Almond Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Step Wooden Brown - Matte Naturale",
+        "title": "Step Wooden Brown - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Brown",
+        "code": "741912",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WOODEN BROWN MAT GR 33X120",
+        "description": "Gradino Wooden Brown Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Step Wooden Gray - Matte Naturale",
+        "title": "Step Wooden Gray - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Gray",
+        "code": "741909",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WOODEN GRAY MAT GR 33X120",
+        "description": "Gradino Wooden Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "name": "Step Wooden Walnut - Matte Naturale",
+        "title": "Step Wooden Walnut - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Wooden Walnut",
+        "code": "741911",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WOODEN WALNUT MAT GR 33X120",
+        "description": "Gradino Wooden Walnut Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE (Wooden Walnut, Wooden Brown)",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)"
+        ],
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class A (12° ≤ α < 18°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1753 - EN - WOODEN TILE - Technical Features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "floor (catalogue captions, PDF pages 13, 15, 17, 33, 35, 37, 39, 41 and 43)",
+        "sourceUrl": "cat_wooden_tile_of_cdc.pdf#page=13"
+      },
+      {
+        "text": "wall (catalogue captions, PDF pages 13, 15, 17, 33, 35, 37, 39 and 43)",
+        "sourceUrl": "cat_wooden_tile_of_cdc.pdf#page=13"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Wooden White/741873_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ea690aff-8cc9-4610-a10e-336423969d59/image/741873_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White 20X120 Matte 741873"
+      },
+      {
+        "file": "raw/images/products/Wooden Almond/741875_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6c0c3e87-4663-43ea-b054-9f40e99af67b/image/741875_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond 20X120 Matte 741875"
+      },
+      {
+        "file": "raw/images/products/Wooden Gray/741874_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e32b4e3e-49d6-40d7-9c40-ad2adf83bb25/image/741874_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray 20X120 Matte 741874"
+      },
+      {
+        "file": "raw/images/products/Wooden Walnut/741876_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f8e1be34-3c84-4a22-a58f-46a462fe14ad/image/741876_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut 20X120 Matte 741876"
+      },
+      {
+        "file": "raw/images/products/Wooden Brown/741877_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e4bbb528-81ee-43b2-ae8e-02185ef442c0/image/741877_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown 20X120 Matte 741877"
+      },
+      {
+        "file": "raw/images/products/Wooden White/741873_48.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/96524bb0-463d-4340-9b65-28a8a801ca4e/image/741873_48.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White 20X120 Matte 741873 faccia 48",
+        "codes": [
+          "741873"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden White/742719.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31784ee2-dc5d-4289-b1bc-74b199d7b232/image/742719.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White 20X120 Strutturata 742719",
+        "codes": [
+          "742719"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden White/741863_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/18f15d07-25cc-4af5-a7bd-b618e8938004/image/741863_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White 26,5X180 Matte 741863",
+        "codes": [
+          "741863"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Almond/741875_48.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35a6003a-7fb5-491a-ba6d-486eebf489e4/image/741875_48.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond 20X120 Matte 741875 faccia 48",
+        "codes": [
+          "741875"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Almond/741865_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/283f614f-7623-456d-8846-796721ab4d72/image/741865_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond 26,5X180 Matte 741865",
+        "codes": [
+          "741865"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Almond/742721.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/57f2ee33-98e5-400a-8ea2-5343fb3d107c/image/742721.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond 20X120 Strutturata 742721",
+        "codes": [
+          "742721"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Gray/741874_48.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd7265af-ebf4-4c30-bdda-9b87bf47139b/image/741874_48.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray 20X120 Matte 741874 faccia 48",
+        "codes": [
+          "741874"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Gray/741864_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62c8b4b5-3457-47ca-b700-93b2a9e6e834/image/741864_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray 26,5X180 Matte 741864",
+        "codes": [
+          "741864"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Gray/742720.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df001cbb-9c13-4f49-9955-a65479f92809/image/742720.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray 20X120 Strutturata 742720",
+        "codes": [
+          "742720"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Walnut/742722.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e3dfa49-8ba5-4aeb-94a7-c70f7dafecb6/image/742722.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut 20X120 Strutturata 742722",
+        "codes": [
+          "742722"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Walnut/741866_05.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9205ab3f-cb78-4955-9485-f7dea2090058/image/741866_05.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut 26,5X180 Matte 741866 faccia 5",
+        "codes": [
+          "741866"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Walnut/741876_54.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ce6482e-d550-44cd-9a66-49a81937f773/image/741876_54.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut 20X120 Matte 741876 faccia 54",
+        "codes": [
+          "741876"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Brown/742723.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a83de54d-22e1-498c-b94d-96416eb45ed8/image/742723.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown 20X120 Strutturata 742723",
+        "codes": [
+          "742723"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Brown/741877_12.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2d6e0f24-89c6-43b5-869a-9fa16d8bff50/image/741877_12.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown 20X120 Matte 741877 faccia 12",
+        "codes": [
+          "741877"
+        ]
+      },
+      {
+        "file": "raw/images/products/Wooden Brown/741867_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f118d16f-537a-44e0-a049-e384fe16597c/image/741867_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown 26,5X180 Matte 741867",
+        "codes": [
+          "741867"
+        ]
+      },
+      {
+        "file": "raw/images/decors/741895.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7cf0d5c-2d6a-4f18-8de3-85f421aec5ea/image/741895.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond 80X80 Matte 741895",
+        "codes": [
+          "741895"
+        ],
+        "family": "Decoro Decor"
+      },
+      {
+        "file": "raw/images/decors/741897.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a0df3b6-b086-4bcd-8af1-73bbf441c322/image/741897.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown 80X80 Matte 741897",
+        "codes": [
+          "741897"
+        ],
+        "family": "Decoro Decor"
+      },
+      {
+        "file": "raw/images/decors/741894.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3e3ffdf8-8cc4-4574-9867-917e9e501ea1/image/741894.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray 80X80 Matte 741894",
+        "codes": [
+          "741894"
+        ],
+        "family": "Decoro Decor"
+      },
+      {
+        "file": "raw/images/decors/741896.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c031bd0-10c6-4672-9bc6-9f62b9367265/image/741896.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut 80X80 Matte 741896",
+        "codes": [
+          "741896"
+        ],
+        "family": "Decoro Decor"
+      },
+      {
+        "file": "raw/images/decors/741893.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a9b01fe-a808-4afd-9bab-2a0994738f6d/image/741893.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White 80X80 Matte 741893",
+        "codes": [
+          "741893"
+        ],
+        "family": "Decoro Decor"
+      },
+      {
+        "file": "raw/images/decors/741930.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4d7cbe2-ac2e-43a1-96a4-19eb8aa36bf2/image/741930.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond Mosaico_5X5-30x30 Matte 741930",
+        "codes": [
+          "741930"
+        ],
+        "family": "Mosaico 5x5"
+      },
+      {
+        "file": "raw/images/decors/741932.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35f97cbf-3a42-49c0-8a82-cb99aad92ab5/image/741932.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown Mosaico_5X5-30x30 Matte 741932",
+        "codes": [
+          "741932"
+        ],
+        "family": "Mosaico 5x5"
+      },
+      {
+        "file": "raw/images/decors/741929.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9589be08-5f96-48d6-aac0-e70213754ffb/image/741929.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray Mosaico_5X5-30x30 Matte 741929",
+        "codes": [
+          "741929"
+        ],
+        "family": "Mosaico 5x5"
+      },
+      {
+        "file": "raw/images/decors/741931.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2c744320-37b4-4151-9655-ddf06fae03c6/image/741931.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut Mosaico_5X5-30x30 Matte 741931",
+        "codes": [
+          "741931"
+        ],
+        "family": "Mosaico 5x5"
+      },
+      {
+        "file": "raw/images/decors/741928.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e5e8cd8-0844-46d8-ad9d-c5d5b7349265/image/741928.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White Mosaico_5X5-30x30 Matte 741928",
+        "codes": [
+          "741928"
+        ],
+        "family": "Mosaico 5x5"
+      },
+      {
+        "file": "raw/images/decors/742062.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5e2b20fe-3f70-4b41-af1e-75c3d7a3f006/image/742062.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond Modulo Listello Sfalsato-20X60 Matte 742062",
+        "codes": [
+          "742062"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/742064.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc96e8aa-f57f-4a27-9eff-e385de0220ee/image/742064.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown Modulo Listello Sfalsato-20X60 Matte 742064",
+        "codes": [
+          "742064"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/742061.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8cce4fce-4397-47da-8ac8-ccad05b33513/image/742061.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray Modulo Listello Sfalsato-20X60 Matte 742061",
+        "codes": [
+          "742061"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/742063.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1d5c0f70-bed1-4d5a-a01c-74087611b75c/image/742063.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut Modulo Listello Sfalsato-20X60 Matte 742063",
+        "codes": [
+          "742063"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/742060.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4d89021a-9490-431c-83f5-de7d5dc6d730/image/742060.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White Modulo Listello Sfalsato-20X60 Matte 742060",
+        "codes": [
+          "742060"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/742057.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1be4001-f6d8-4a28-a6fe-ac34533d1aae/image/742057.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Almond Mosaico 3d Inclinato_6X6-30X30 Matte 742057",
+        "codes": [
+          "742057"
+        ],
+        "family": "Mosaico 3D inclinato 6x6"
+      },
+      {
+        "file": "raw/images/decors/742059.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b3eb5b6-4be6-4075-8a95-754f9393295f/image/742059.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Brown Mosaico 3d Inclinato_6X6-30X30 Matte 742059",
+        "codes": [
+          "742059"
+        ],
+        "family": "Mosaico 3D inclinato 6x6"
+      },
+      {
+        "file": "raw/images/decors/742056.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c3d0666-1922-4bc0-9255-93fa2f9ddfd9/image/742056.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Gray Mosaico 3d Inclinato_6X6-30X30 Matte 742056",
+        "codes": [
+          "742056"
+        ],
+        "family": "Mosaico 3D inclinato 6x6"
+      },
+      {
+        "file": "raw/images/decors/742058.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fa71d0c4-1536-4620-ad21-cee928d685e0/image/742058.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden Walnut Mosaico 3d Inclinato_6X6-30X30 Matte 742058",
+        "codes": [
+          "742058"
+        ],
+        "family": "Mosaico 3D inclinato 6x6"
+      },
+      {
+        "file": "raw/images/decors/742055.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aeac78ab-9a21-4b71-b295-f99a9c63b173/image/742055.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden Tile Wooden White Mosaico 3d Inclinato_6X6-30X30 Matte 742055",
+        "codes": [
+          "742055"
+        ],
+        "family": "Mosaico 3D inclinato 6x6"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "745612",
+          "745613",
+          "745614",
+          "745615",
+          "745616"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/special-pieces/elemento elle.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Imagen estilizada del elemento elle",
+        "codes": [
+          "741905",
+          "741907",
+          "741904",
+          "741906",
+          "741903"
+        ],
+        "family": "L-Shaped Element"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des linken Eckschritts",
+        "codes": [
+          "741920",
+          "741922",
+          "741919",
+          "741921",
+          "741918"
+        ],
+        "family": "Left Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo destra.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des rechten Eckschritts",
+        "codes": [
+          "741915",
+          "741917",
+          "741914",
+          "741916",
+          "741913"
+        ],
+        "family": "Right Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Стилизованное изображение шага",
+        "codes": [
+          "741910",
+          "741912",
+          "741909",
+          "741911"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/settings/02_1753_041_amb_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1f490a2f-56ff-42c1-9f83-c595dba39a7a/image/02_1753_041_amb_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 41",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN GRAY 26,5X180",
+            "description": "Wooden Gray",
+            "surface": "Matte",
+            "code": "741864"
+          },
+          {
+            "kind": "decor",
+            "name": "STONES 2.0 A.BRONZE MAT.LI.SF.3D 15X60",
+            "description": "Modulo Listello Sfalsato 3D Amani Bronze Matte",
+            "surface": "Matte",
+            "code": null
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/01_1753_040_amb_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f32a0962-0490-43d3-b330-50bf1e193727/image/01_1753_040_amb_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 40",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN GRAY 26,5X180",
+            "description": "Wooden Gray",
+            "surface": "Matte",
+            "code": "741864"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/03_1753_042_amb_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/44ca6abd-aabf-4a4e-829e-47fb996c8403/image/03_1753_042_amb_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 42",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN GRAY 26,5X180",
+            "description": "Wooden Gray",
+            "surface": "Matte",
+            "code": "741864"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/04_1753_043_amb_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/29fdef81-c19e-4495-a738-73237eb1161a/image/04_1753_043_amb_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 43",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN ALMOND 26,5X180 RET",
+            "description": "Wooden Almond",
+            "surface": "Matte",
+            "code": "741865"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/05_1753_044_amb_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c3293fd0-b76c-4d77-88e9-cbaa118f7026/image/05_1753_044_amb_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 44",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN ALMOND 26,5X180 RET",
+            "description": "Wooden Almond",
+            "surface": "Matte",
+            "code": "741865"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/07_1753_046_amb_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dea61556-cb7c-404b-b65b-f411e74a394b/image/07_1753_046_amb_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 46",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN ALMOND 26,5X180 RET",
+            "description": "Wooden Almond",
+            "surface": "Matte",
+            "code": "741865"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/08_1753_003_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/41b5a27b-730d-4779-a83e-75735ea2d362/image/08_1753_003_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN GRAY 26,5X180",
+            "description": "Wooden Gray",
+            "surface": "Matte",
+            "code": "741864"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/09_1753_005_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb876490-4d78-4d3c-bcd8-94f9fd8f2c03/image/09_1753_005_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN GRAY 26,5X180",
+            "description": "Wooden Gray",
+            "surface": "Matte",
+            "code": "741864"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/11_1753_016_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/500baa4f-2ca5-4396-927f-fd0ff137ca75/image/11_1753_016_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "decor",
+            "name": "WOODEN DECOR WALNUT 80X80",
+            "description": "Decoro Decor Wooden Walnut",
+            "surface": "Matte",
+            "code": "741896"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/12_1753_017_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/867cdd89-a704-421a-bf77-152d3957a226/image/12_1753_017_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "decor",
+            "name": "WOODEN DECOR WALNUT 80X80",
+            "description": "Decoro Decor Wooden Walnut",
+            "surface": "Matte",
+            "code": "741896"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/15_1753_025_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/004c8334-5634-45dd-9741-851160153367/image/15_1753_025_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 25",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN WALNUT 26,5X180",
+            "description": "Wooden Walnut",
+            "surface": "Matte",
+            "code": "741866"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/18_1753_031_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/08eab439-bdb7-408f-9347-a80dd88d2591/image/18_1753_031_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 31",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN BROWN 20X120",
+            "description": "Wooden Brown",
+            "surface": "Matte",
+            "code": "741877"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/19_1753_033_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f95adafc-31ca-41ad-a082-4816f06403a9/image/19_1753_033_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden-Tile - ambientata 33",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN BROWN 26,5X180",
+            "description": "Wooden Brown",
+            "surface": "Matte",
+            "code": "741867"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/20_1753_036_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fa597fdd-5d60-4ffa-9a03-d516ebc28c18/image/20_1753_036_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden-Tile - ambientata 36",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN BROWN 26,5X180",
+            "description": "Wooden Brown",
+            "surface": "Matte",
+            "code": "741867"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/02_1753_010_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/71af4941-5793-4d9a-a0f1-e5393bfe1f5f/image/02_1753_010_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden-Tile - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN WHITE 20X120",
+            "description": "Wooden White",
+            "surface": "Matte",
+            "code": "741873"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/06_1753_015_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0c241a1d-e774-489f-9f19-65bc5e83bb42/image/06_1753_015_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Wooden-Tile - ambientata 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN WALNUT 20X120 STRUTT",
+            "description": "Wooden Walnut",
+            "surface": "Grip",
+            "code": "742722"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/05_1753_013_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/552856ef-75d0-45bb-b5c0-ca4852744396/image/05_1753_013_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN WALNUT 20X120 STRUTT",
+            "description": "Wooden Walnut",
+            "surface": "Grip",
+            "code": "742722"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/04_1753_009_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/85c75200-7deb-4a59-9085-fc5aec894928/image/04_1753_009_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Wooden Tile - 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WOODEN WHITE 20X120",
+            "description": "Wooden White",
+            "surface": "Matte",
+            "code": "741873"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/cat_wooden_tile_of_cdc.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37a37967-4f4c-4acd-8b1a-07812671fea0/pdf/cat_wooden_tile_of_cdc.pdf",
+        "title": "Wooden Tile - Catalog",
+        "kind": "catalogue",
+        "pages": 71,
+        "textFile": "raw/documents/text/cat_wooden_tile_of_cdc.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "file": "raw/documents/1753 - EN - WOODEN TILE - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fcd3204-bf97-42c0-acb1-47846bab7342/pdf/1753%20-%20EN%20-%20WOODEN%20TILE%20-%20Technical%20Features.pdf",
+        "title": "WOODEN TILE - Technical Features",
+        "kind": "technical",
+        "pages": 1,
+        "textFile": "raw/documents/text/1753 - EN - WOODEN TILE - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      },
+      {
+        "file": "raw/documents/Wooden Tile.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87554872-8811-4c66-b8c5-9a9bb127cd2c/pdf/Wooden%20Tile.pdf",
+        "title": "LEED Wooden Tile",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Wooden Tile.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/wooden-tile"
+      }
+    ],
+    "brandLine": "Creative Design",
+    "code": "1753",
+    "articles": [
+      {
+        "code": "741873",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden White",
+        "title": "Wooden White 20x120 cm - Matte",
+        "name": "WOODEN WHITE 20X120",
+        "description": "Wooden White",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/96524bb0-463d-4340-9b65-28a8a801ca4e/image/741873_48.jpg",
+        "faces": 48
+      },
+      {
+        "code": "742719",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden White",
+        "title": "Wooden White 20x120 cm - Grip",
+        "name": "WOODEN WHITE 20X120 STRUTT",
+        "description": "Wooden White",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31784ee2-dc5d-4289-b1bc-74b199d7b232/image/742719.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741863",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden White",
+        "title": "Wooden White 265x180 cm - Matte",
+        "name": "WOODEN WHITE 26,5X180",
+        "description": "Wooden White",
+        "size": "26,5x180",
+        "sizeInch": "104 ⁵⁄₁₆″x70⁷⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/18f15d07-25cc-4af5-a7bd-b618e8938004/image/741863_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "741875",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Almond",
+        "title": "Wooden Almond 20x120 cm - Matte",
+        "name": "WOODEN ALMOND 20X120",
+        "description": "Wooden Almond",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35a6003a-7fb5-491a-ba6d-486eebf489e4/image/741875_48.jpg",
+        "faces": 48
+      },
+      {
+        "code": "741865",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Almond",
+        "title": "Wooden Almond 265x180 cm - Matte",
+        "name": "WOODEN ALMOND 26,5X180 RET",
+        "description": "Wooden Almond",
+        "size": "26,5x180",
+        "sizeInch": "104 ⁵⁄₁₆″x70⁷⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/283f614f-7623-456d-8846-796721ab4d72/image/741865_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "742721",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Almond",
+        "title": "Wooden Almond 20x120 cm - Grip",
+        "name": "WOODEN ALMOND 20X120 STRUTT",
+        "description": "Wooden Almond",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/57f2ee33-98e5-400a-8ea2-5343fb3d107c/image/742721.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741874",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Gray",
+        "title": "Wooden Gray 20x120 cm - Matte",
+        "name": "WOODEN GRAY 20X120",
+        "description": "Wooden Gray",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd7265af-ebf4-4c30-bdda-9b87bf47139b/image/741874_48.jpg",
+        "faces": 48
+      },
+      {
+        "code": "741864",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Gray",
+        "title": "Wooden Gray 265x180 cm - Matte",
+        "name": "WOODEN GRAY 26,5X180",
+        "description": "Wooden Gray",
+        "size": "26,5x180",
+        "sizeInch": "104 ⁵⁄₁₆″x70⁷⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62c8b4b5-3457-47ca-b700-93b2a9e6e834/image/741864_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "742720",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Gray",
+        "title": "Wooden Gray 20x120 cm - Grip",
+        "name": "WOODEN GRAY 20X120 STRUTT",
+        "description": "Wooden Gray",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df001cbb-9c13-4f49-9955-a65479f92809/image/742720.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742722",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Walnut",
+        "title": "Wooden Walnut 20x120 cm - Grip",
+        "name": "WOODEN WALNUT 20X120 STRUTT",
+        "description": "Wooden Walnut",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e3dfa49-8ba5-4aeb-94a7-c70f7dafecb6/image/742722.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741866",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Walnut",
+        "title": "Wooden Walnut 265x180 cm - Matte",
+        "name": "WOODEN WALNUT 26,5X180",
+        "description": "Wooden Walnut",
+        "size": "26,5x180",
+        "sizeInch": "104 ⁵⁄₁₆″x70⁷⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9205ab3f-cb78-4955-9485-f7dea2090058/image/741866_05.jpg",
+        "faces": 6
+      },
+      {
+        "code": "741876",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Walnut",
+        "title": "Wooden Walnut 20x120 cm - Matte",
+        "name": "WOODEN WALNUT 20X120",
+        "description": "Wooden Walnut",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ce6482e-d550-44cd-9a66-49a81937f773/image/741876_54.jpg",
+        "faces": 54
+      },
+      {
+        "code": "742723",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Brown",
+        "title": "Wooden Brown 20x120 cm - Grip",
+        "name": "WOODEN BROWN 20X120 STRUTT",
+        "description": "Wooden Brown",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a83de54d-22e1-498c-b94d-96416eb45ed8/image/742723.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741877",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Brown",
+        "title": "Wooden Brown 20x120 cm - Matte",
+        "name": "WOODEN BROWN 20X120",
+        "description": "Wooden Brown",
+        "size": "20x120",
+        "sizeInch": "7⁷⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2d6e0f24-89c6-43b5-869a-9fa16d8bff50/image/741877_12.jpg",
+        "faces": 51
+      },
+      {
+        "code": "741867",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Wooden Brown",
+        "title": "Wooden Brown 265x180 cm - Matte",
+        "name": "WOODEN BROWN 26,5X180",
+        "description": "Wooden Brown",
+        "size": "26,5x180",
+        "sizeInch": "104 ⁵⁄₁₆″x70⁷⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f118d16f-537a-44e0-a049-e384fe16597c/image/741867_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "741895",
+        "table": "Decors",
+        "family": "Decoro Decor",
+        "colour": "Wooden Almond",
+        "title": "Decor Decor Wooden Almond - Matte",
+        "name": "Wooden Almond",
+        "description": null,
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7cf0d5c-2d6a-4f18-8de3-85f421aec5ea/image/741895.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741897",
+        "table": "Decors",
+        "family": "Decoro Decor",
+        "colour": "Wooden Brown",
+        "title": "Decor Decor Wooden Brown - Matte",
+        "name": "Wooden Brown",
+        "description": null,
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a0df3b6-b086-4bcd-8af1-73bbf441c322/image/741897.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741894",
+        "table": "Decors",
+        "family": "Decoro Decor",
+        "colour": "Wooden Gray",
+        "title": "Decor Decor Wooden Gray - Matte",
+        "name": "Wooden Gray",
+        "description": null,
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3e3ffdf8-8cc4-4574-9867-917e9e501ea1/image/741894.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741896",
+        "table": "Decors",
+        "family": "Decoro Decor",
+        "colour": "Wooden Walnut",
+        "title": "Decor Decor Wooden Walnut - Matte",
+        "name": "Wooden Walnut",
+        "description": null,
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c031bd0-10c6-4672-9bc6-9f62b9367265/image/741896.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741893",
+        "table": "Decors",
+        "family": "Decoro Decor",
+        "colour": "Wooden White",
+        "title": "Decor Decor Wooden White - Matte",
+        "name": "Wooden White",
+        "description": null,
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a9b01fe-a808-4afd-9bab-2a0994738f6d/image/741893.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741930",
+        "table": "Decors",
+        "family": "Mosaico 5x5",
+        "colour": "Wooden Almond",
+        "title": "Mosaic Wooden Almond - Matte",
+        "name": "Wooden Almond",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4d7cbe2-ac2e-43a1-96a4-19eb8aa36bf2/image/741930.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741932",
+        "table": "Decors",
+        "family": "Mosaico 5x5",
+        "colour": "Wooden Brown",
+        "title": "Mosaic Wooden Brown - Matte",
+        "name": "Wooden Brown",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35f97cbf-3a42-49c0-8a82-cb99aad92ab5/image/741932.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741929",
+        "table": "Decors",
+        "family": "Mosaico 5x5",
+        "colour": "Wooden Gray",
+        "title": "Mosaic Wooden Gray - Matte",
+        "name": "Wooden Gray",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9589be08-5f96-48d6-aac0-e70213754ffb/image/741929.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741931",
+        "table": "Decors",
+        "family": "Mosaico 5x5",
+        "colour": "Wooden Walnut",
+        "title": "Mosaic Wooden Walnut - Matte",
+        "name": "Wooden Walnut",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2c744320-37b4-4151-9655-ddf06fae03c6/image/741931.jpg",
+        "faces": 1
+      },
+      {
+        "code": "741928",
+        "table": "Decors",
+        "family": "Mosaico 5x5",
+        "colour": "Wooden White",
+        "title": "Mosaic Wooden White - Matte",
+        "name": "Wooden White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e5e8cd8-0844-46d8-ad9d-c5d5b7349265/image/741928.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742062",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Wooden Almond",
+        "title": "Staggered Strip Module Wooden Almond - Matte",
+        "name": "Wooden Almond",
+        "description": null,
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5e2b20fe-3f70-4b41-af1e-75c3d7a3f006/image/742062.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742064",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Wooden Brown",
+        "title": "Staggered Strip Module Wooden Brown - Matte",
+        "name": "Wooden Brown",
+        "description": null,
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc96e8aa-f57f-4a27-9eff-e385de0220ee/image/742064.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742061",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Wooden Gray",
+        "title": "Staggered Strip Module Wooden Gray - Matte",
+        "name": "Wooden Gray",
+        "description": null,
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8cce4fce-4397-47da-8ac8-ccad05b33513/image/742061.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742063",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Wooden Walnut",
+        "title": "Staggered Strip Module Wooden Walnut - Matte",
+        "name": "Wooden Walnut",
+        "description": null,
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1d5c0f70-bed1-4d5a-a01c-74087611b75c/image/742063.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742060",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Wooden White",
+        "title": "Staggered Strip Module Wooden White - Matte",
+        "name": "Wooden White",
+        "description": null,
+        "size": "20x60",
+        "sizeInch": "7⁷⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4d89021a-9490-431c-83f5-de7d5dc6d730/image/742060.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742057",
+        "table": "Decors",
+        "family": "Mosaico 3D inclinato 6x6",
+        "colour": "Wooden Almond",
+        "title": "Mosaic 3D Inclinato Wooden Almond - Matte",
+        "name": "Wooden Almond",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1be4001-f6d8-4a28-a6fe-ac34533d1aae/image/742057.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742059",
+        "table": "Decors",
+        "family": "Mosaico 3D inclinato 6x6",
+        "colour": "Wooden Brown",
+        "title": "Mosaic 3D Inclinato Wooden Brown - Matte",
+        "name": "Wooden Brown",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b3eb5b6-4be6-4075-8a95-754f9393295f/image/742059.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742056",
+        "table": "Decors",
+        "family": "Mosaico 3D inclinato 6x6",
+        "colour": "Wooden Gray",
+        "title": "Mosaic 3D Inclinato Wooden Gray - Matte",
+        "name": "Wooden Gray",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c3d0666-1922-4bc0-9255-93fa2f9ddfd9/image/742056.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742058",
+        "table": "Decors",
+        "family": "Mosaico 3D inclinato 6x6",
+        "colour": "Wooden Walnut",
+        "title": "Mosaic 3D Inclinato Wooden Walnut - Matte",
+        "name": "Wooden Walnut",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fa71d0c4-1536-4620-ad21-cee928d685e0/image/742058.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742055",
+        "table": "Decors",
+        "family": "Mosaico 3D inclinato 6x6",
+        "colour": "Wooden White",
+        "title": "Mosaic 3D Inclinato Wooden White - Matte",
+        "name": "Wooden White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aeac78ab-9a21-4b71-b295-f99a9c63b173/image/742055.jpg",
+        "faces": 1
+      },
+      {
+        "code": "745612",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Wooden Almond",
+        "title": "Skirting Wooden Almond - Matte Naturale",
+        "name": "WOODEN ALMOND MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Almond Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745613",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Wooden Brown",
+        "title": "Skirting Wooden Brown - Matte Naturale",
+        "name": "WOODEN BROWN MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Brown Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745614",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Wooden Gray",
+        "title": "Skirting Wooden Gray - Matte Naturale",
+        "name": "WOODEN GRAY MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Gray Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745615",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Wooden Walnut",
+        "title": "Skirting Wooden Walnut - Matte Naturale",
+        "name": "WOODEN WALNUT MAT BS 4,6X60",
+        "description": "Battiscopa Wooden Walnut Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745616",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Wooden White",
+        "title": "Skirting Wooden White - Matte Naturale",
+        "name": "WOODEN WHITE MAT BS 4,6X60",
+        "description": "Battiscopa Wooden White Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "741905",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Wooden Almond",
+        "title": "L Element Wooden Almond - Matte Naturale",
+        "name": "WOODEN ALMOND MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Almond Matte Naturale",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "741907",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Wooden Brown",
+        "title": "L Element Wooden Brown - Matte Naturale",
+        "name": "WOODEN BROWN MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Brown Matte Naturale",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "741904",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Wooden Gray",
+        "title": "L Element Wooden Gray - Matte Naturale",
+        "name": "WOODEN GRAY MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Gray Matte Naturale",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "741906",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Wooden Walnut",
+        "title": "L Element Wooden Walnut - Matte Naturale",
+        "name": "WOODEN WALNUT MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden Walnut Matte Naturale",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "741903",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Wooden White",
+        "title": "L Element Wooden White - Matte Naturale",
+        "name": "WOODEN WHITE MAT ELLE 15X30X6",
+        "description": "Elemento Elle Wooden White Matte Naturale",
+        "size": "15x30x6",
+        "sizeInch": "5⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "741920",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Wooden Almond",
+        "title": "Left Corner Step Wooden Almond - Matte Naturale",
+        "name": "WOODEN ALMOND SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Almond Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "741922",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Wooden Brown",
+        "title": "Left Corner Step Wooden Brown - Matte Naturale",
+        "name": "WOODEN BROWN SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Brown Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "741919",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Wooden Gray",
+        "title": "Left Corner Step Wooden Gray - Matte Naturale",
+        "name": "WOODEN GRAY SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Gray Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "741921",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Wooden Walnut",
+        "title": "Left Corner Step Wooden Walnut - Matte Naturale",
+        "name": "WOODEN WALNUT SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden Walnut Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "741918",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Wooden White",
+        "title": "Left Corner Step Wooden White - Matte Naturale",
+        "name": "WOODEN WHITE SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Wooden White Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "741915",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Wooden Almond",
+        "title": "Right Corner Step Wooden Almond - Matte Naturale",
+        "name": "WOODEN ALMOND DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Almond Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "741917",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Wooden Brown",
+        "title": "Right Corner Step Wooden Brown - Matte Naturale",
+        "name": "WOODEN BROWN DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Brown Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "741914",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Wooden Gray",
+        "title": "Right Corner Step Wooden Gray - Matte Naturale",
+        "name": "WOODEN GRAY DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Gray Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "741916",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Wooden Walnut",
+        "title": "Right Corner Step Wooden Walnut - Matte Naturale",
+        "name": "WOODEN WALNUT DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden Walnut Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "741913",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Wooden White",
+        "title": "Right Corner Step Wooden White - Matte Naturale",
+        "name": "WOODEN WHITE DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Wooden White Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "741910",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Wooden Almond",
+        "title": "Step Wooden Almond - Matte Naturale",
+        "name": "WOODEN ALMOND MAT GR 33X120",
+        "description": "Gradino Wooden Almond Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "741912",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Wooden Brown",
+        "title": "Step Wooden Brown - Matte Naturale",
+        "name": "WOODEN BROWN MAT GR 33X120",
+        "description": "Gradino Wooden Brown Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "741909",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Wooden Gray",
+        "title": "Step Wooden Gray - Matte Naturale",
+        "name": "WOODEN GRAY MAT GR 33X120",
+        "description": "Gradino Wooden Gray Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "741911",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Wooden Walnut",
+        "title": "Step Wooden Walnut - Matte Naturale",
+        "name": "WOODEN WALNUT MAT GR 33X120",
+        "description": "Gradino Wooden Walnut Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/1753 - EN - WOODEN TILE - Technical Features.pdf",
+        "page": 1,
+        "title": "WOODEN TILE / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE (Wooden Walnut, Wooden Brown)",
+          "MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Creative Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/019c7863-6046-41e1-b6c7-5e26b25cf557/pdf/organizer%20Creative%20design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Creative design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Creative Design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9a1fe1b-01ec-4186-89ec-5b4cdcd490a0/pdf/CRE-001-en.pdf",
+        "saved": "_SHARED/raw/documents/CRE-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-a2b4-7406-b076-196b04b8e786; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 1753 - EN - WOODEN TILE - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}
