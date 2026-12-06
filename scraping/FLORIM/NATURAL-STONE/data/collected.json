@@ -1,0 +1,2671 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+  },
+  "collection": {
+    "name": "Natural Stone",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Slate from the Northern countries",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "lang": "en",
+        "text": "A story that comes from afar.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "lang": "en",
+        "text": "The power of nature becomes elegance thanks to attention to detail and a surprising simplicity. From the northern countries comes the inspiration of Natural stone.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "lang": "en",
+        "text": "Ancient slates come to life, revived in the harmony of sinuous colors.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "raw/images/products/White/752010_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/natural-stone/white",
+        "previewTitle": "Natural Stone White 60X60 Naturale 752010",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Cream",
+        "code": null,
+        "swatch": "raw/images/products/Cream/753003_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/natural-stone/cream",
+        "previewTitle": "Natural Stone Cream 60X60 Naturale 753003",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Fossil",
+        "code": null,
+        "swatch": "raw/images/products/Fossil/752011_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/natural-stone/fossil",
+        "previewTitle": "Natural Stone Fossil 60X60 Naturale 752011",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Mineral",
+        "code": null,
+        "swatch": "raw/images/products/Mineral/752012_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/natural-stone/mineral",
+        "previewTitle": "Natural Stone Mineral 60X60 Naturale 752012",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Coal",
+        "code": null,
+        "swatch": "raw/images/products/Coal/752013_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/natural-stone/coal",
+        "previewTitle": "Natural Stone Coal 60X60 Naturale 752013",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte PTV - R10 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Matte PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Cream",
+          "Fossil",
+          "Mineral",
+          "Coal"
+        ],
+        "codes": {
+          "White": "752006",
+          "Cream": "753000",
+          "Fossil": "752007",
+          "Mineral": "752008",
+          "Coal": "752009"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Cream",
+          "Fossil",
+          "Mineral",
+          "Coal"
+        ],
+        "codes": {
+          "White": "752010",
+          "Cream": "753003",
+          "Fossil": "752011",
+          "Mineral": "752012",
+          "Coal": "752013"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Cream",
+          "Fossil",
+          "Mineral",
+          "Coal"
+        ],
+        "codes": {
+          "White": "752019",
+          "Cream": "753005",
+          "Fossil": "752020",
+          "Mineral": "752021",
+          "Coal": "752022"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Cream",
+          "Fossil",
+          "Mineral",
+          "Coal"
+        ],
+        "codes": {
+          "White": "752014",
+          "Cream": "752997",
+          "Fossil": "752015",
+          "Mineral": "752016",
+          "Coal": "752018"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Cream",
+          "Fossil",
+          "Mineral",
+          "Coal"
+        ],
+        "codes": {
+          "White": "753277",
+          "Cream": "752150",
+          "Fossil": "752151",
+          "Mineral": "753278",
+          "Coal": "753279"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Staggered Strip Module Coal - Matte PTV",
+        "title": "Staggered Strip Module Coal - Matte PTV",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Coal",
+        "code": "753117",
+        "image": "raw/images/decors/753117.jpg",
+        "articleName": "Coal",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Staggered Strip Module Cream - Matte PTV",
+        "title": "Staggered Strip Module Cream - Matte PTV",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Cream",
+        "code": "753114",
+        "image": "raw/images/decors/753114.jpg",
+        "articleName": "Cream",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Staggered Strip Module Fossil - Matte PTV",
+        "title": "Staggered Strip Module Fossil - Matte PTV",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Fossil",
+        "code": "753115",
+        "image": "raw/images/decors/753115.jpg",
+        "articleName": "Fossil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Staggered Strip Module Mineral - Matte PTV",
+        "title": "Staggered Strip Module Mineral - Matte PTV",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Mineral",
+        "code": "753116",
+        "image": "raw/images/decors/753116.jpg",
+        "articleName": "Mineral",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Staggered Strip Module White - Matte PTV",
+        "title": "Staggered Strip Module White - Matte PTV",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "White",
+        "code": "753112",
+        "image": "raw/images/decors/753112.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Skirting Coal - Matte PTV",
+        "title": "Skirting Coal - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Coal",
+        "code": "753123",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "NATURAL ST COAL MPTV BS 4,6X60",
+        "description": "Battiscopa Coal Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Skirting Cream - Matte PTV",
+        "title": "Skirting Cream - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Cream",
+        "code": "753120",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "NATURAL ST CREAM MPTV BS 4,6X60",
+        "description": "Battiscopa Cream Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Skirting Fossil - Matte PTV",
+        "title": "Skirting Fossil - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Fossil",
+        "code": "753121",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "NATURAL ST FOSSIL MPTV BS 4,6X60",
+        "description": "Battiscopa Fossil Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Skirting Mineral - Matte PTV",
+        "title": "Skirting Mineral - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Mineral",
+        "code": "753122",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "NATURAL ST MINERAL MPTV BS 4,6X60",
+        "description": "Battiscopa Mineral Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "name": "Skirting White - Matte PTV",
+        "title": "Skirting White - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "White",
+        "code": "753118",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "NATURAL ST WHITE MPTV BS 4,6X60",
+        "description": "Battiscopa White Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to surface abrasion",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "White Class 4 | Cream Class 4 | Fossil Class 4 | Mineral Class 3 | Coal Class 3",
+        "norm": "ISO 10545-7",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Crazing resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-11",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE PTV",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE PTV",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 3",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2085 - NATURAL STONE - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [
+      {
+        "text": "floor (catalogue captions, PDF pages 6, 8, 12, 14, 17, 18, 20, 22, 24, 30 and 33)",
+        "sourceUrl": "cat_natural_stone.pdf#page=6"
+      },
+      {
+        "text": "wall (catalogue captions, PDF pages 10, 26, 29, 34, 37, 38 and 40)",
+        "sourceUrl": "cat_natural_stone.pdf#page=10"
+      },
+      {
+        "text": "Direct installation over gravel (cat_natural_stone.pdf, PDF page 49)",
+        "sourceUrl": "cat_natural_stone.pdf#page=49"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/White/752010_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6331e8d3-8d18-4f36-a3dc-f8aebd0782e5/image/752010_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone White 60X60 Naturale 752010",
+        "codes": [
+          "752010"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cream/753003_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36171888-8698-4427-ae0f-74d3bad7d490/image/753003_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream 60X60 Naturale 753003"
+      },
+      {
+        "file": "raw/images/products/Fossil/752011_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b711ae64-b4e4-442f-9599-ad630ad63336/image/752011_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Fossil 60X60 Naturale 752011",
+        "codes": [
+          "752011"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mineral/752012_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a6758144-e9d5-4aaf-89c2-2ff96a812aa3/image/752012_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Mineral 60X60 Naturale 752012",
+        "codes": [
+          "752012"
+        ]
+      },
+      {
+        "file": "raw/images/products/Coal/752013_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b49044e5-8df8-4574-9aa1-06bcb4f789fb/image/752013_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal 60X60 Naturale 752013"
+      },
+      {
+        "file": "raw/images/products/White/753277_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a3671ed1-c1ea-45be-b080-a0d1017eb3c1/image/753277_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone White 60x60 Bocciardata 753277 faccia 6",
+        "codes": [
+          "753277"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/752019_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/07d5c0e4-7af6-47f8-8619-783affd36668/image/752019_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone White 30X60 Grip 752019",
+        "codes": [
+          "752019"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/752014_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a649e610-e103-45b8-abaa-3274779d9272/image/752014_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone White 30X60 Naturale 752014",
+        "codes": [
+          "752014"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/752006_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/206ade4b-776a-4aca-9b4d-49d603610451/image/752006_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone White 60X120 Naturale 752006",
+        "codes": [
+          "752006"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cream/753005_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ef18fe59-0b2d-4fa8-b1ad-e0743713f2e0/image/753005_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream 30X60 Grip 753005",
+        "codes": [
+          "753005"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cream/752150_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeb9c1db-2358-49b4-8f93-cef64a122562/image/752150_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream 60X60 Bocciardata 752150",
+        "codes": [
+          "752150"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cream/753000_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/71ee3607-9e10-421b-a675-f00c19fb7456/image/753000_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream 60X120 Naturale 753000",
+        "codes": [
+          "753000"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cream/753003_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5b120160-f442-49fc-90b4-25a97f741ac9/image/753003_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream 60X60 Naturale 753003 faccia 6",
+        "codes": [
+          "753003"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cream/752997_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0cfd1af-97a0-454c-9d23-8f481b7de462/image/752997_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream 30X60 Naturale 752997",
+        "codes": [
+          "752997"
+        ]
+      },
+      {
+        "file": "raw/images/products/Fossil/752151_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d6df85da-c815-4527-8f6f-06d5fa397420/image/752151_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Fossil 60X60 Bocciardata 752151",
+        "codes": [
+          "752151"
+        ]
+      },
+      {
+        "file": "raw/images/products/Fossil/752020_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/44ae21a8-7196-4cba-9f07-0256f95ea35b/image/752020_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Fossil 30X60 Grip 752020",
+        "codes": [
+          "752020"
+        ]
+      },
+      {
+        "file": "raw/images/products/Fossil/752015.1.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1890aa3a-d2f5-4c5f-878e-2c247726de7e/image/752015.1.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Fossil 30X60 Naturale 752015",
+        "codes": [
+          "752015"
+        ]
+      },
+      {
+        "file": "raw/images/products/Fossil/752007_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c644f3b-edde-463f-bc23-7ab7aeec364b/image/752007_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Fossil 60X120 Naturale 752007",
+        "codes": [
+          "752007"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mineral/753278_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d12687ca-9a5e-4935-a287-e896937f81fb/image/753278_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Mineral 60X60 Bocciardata 753278 faccia 6",
+        "codes": [
+          "753278"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mineral/752021_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/becbd10e-4a85-4bf2-adf8-db2f8028411d/image/752021_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Mineral 30X60 Grip 752021",
+        "codes": [
+          "752021"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mineral/752016_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/54a29748-a644-4130-8e62-cdb49da2ecbb/image/752016_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Mineral 30X60 Naturale 752016",
+        "codes": [
+          "752016"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mineral/752008_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/75549a21-15fb-4716-af83-56fbd1a08256/image/752008_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Mineral 60X120 Naturale 752008",
+        "codes": [
+          "752008"
+        ]
+      },
+      {
+        "file": "raw/images/products/Coal/753279_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/040afa22-2405-4aab-89d6-c6303b026610/image/753279_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal 60X60 Bocciardata 753279 faccia 6",
+        "codes": [
+          "753279"
+        ]
+      },
+      {
+        "file": "raw/images/products/Coal/752022_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d8a4dd65-373b-4b4b-b991-67e4ce90200e/image/752022_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal 30X60 Grip 752022",
+        "codes": [
+          "752022"
+        ]
+      },
+      {
+        "file": "raw/images/products/Coal/752018_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ec94a68-12dc-43c7-ba4f-876e4336a907/image/752018_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal 30X60 Naturale 752018",
+        "codes": [
+          "752018"
+        ]
+      },
+      {
+        "file": "raw/images/products/Coal/752013_02.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f80222d-dbc1-4e46-8621-ce9c8278263c/image/752013_02.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal 60X60 Naturale 752013 faccia 2",
+        "codes": [
+          "752013"
+        ]
+      },
+      {
+        "file": "raw/images/products/Coal/752009_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaa4a581-a530-4f64-a90f-63197b762851/image/752009_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal 60X120 Naturale 752009",
+        "codes": [
+          "752009"
+        ]
+      },
+      {
+        "file": "raw/images/decors/753117.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3f9d4b0e-f4ce-41a2-a7b9-6dc570a6f78d/image/753117.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Coal Modulo Listello Sfalsato-21X40 Naturale 753117",
+        "codes": [
+          "753117"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/753114.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c4bcb76c-a162-4d95-97e9-f879b4c2f4fb/image/753114.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Cream Modulo Listello Sfalsato-21X40 Naturale 753114",
+        "codes": [
+          "753114"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/753115.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/afec07e6-fc7b-4774-ad6f-254df3e66cff/image/753115.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Fossil Modulo Listello Sfalsato-21X40 Naturale 753115",
+        "codes": [
+          "753115"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/753116.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/608d9dcc-dca3-4dc4-9f44-dd58ff1f19d6/image/753116.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone Mineral Modulo Listello Sfalsato-21X40 Naturale 753116",
+        "codes": [
+          "753116"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/753112.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21d56c2a-f2c8-41b4-847a-4b5e05ba8fbe/image/753112.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural Stone White Modulo Listello Sfalsato-21X40 Naturale 753112",
+        "codes": [
+          "753112"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Imagen estilizada de los rodapiés",
+        "codes": [
+          "753123",
+          "753120",
+          "753121",
+          "753122",
+          "753118"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/settings/2085_001.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/effd925f-14b0-4ea5-bf4e-4319bc2a9f21/image/2085_001.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 01",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM COAL 60X60 RET",
+            "description": "Coal",
+            "surface": "Matte PTV",
+            "code": "752013"
+          },
+          {
+            "kind": "decor",
+            "name": "NAT STON OF CE COAL MOD.LIST.SFAL 21X40",
+            "description": "Modulo Listello Sfalsato Coal",
+            "surface": "Matte PTV",
+            "code": "753117"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_002.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc757764-cc44-49d5-95b1-b9cb5354e0f5/image/2085_002.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM WHITE 30X60 RET",
+            "description": "White",
+            "surface": "Matte PTV",
+            "code": "752014"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_008.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ad383863-6396-4cbf-8620-a8ff62f2be96/image/2085_008.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM WHITE 60X60 RET",
+            "description": "White",
+            "surface": "Matte PTV",
+            "code": "752010"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_013.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/91c69ca0-8360-42a7-a364-a4a5009fa832/image/2085_013.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM WHITE 60X60 RET",
+            "description": "White",
+            "surface": "Matte PTV",
+            "code": "752010"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_003.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/288f6cd5-b244-4261-af05-d0ba9278560f/image/2085_003.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM MINERAL 60X120RET",
+            "description": "Mineral",
+            "surface": "Matte PTV",
+            "code": "752008"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_006.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37f0bd50-b8a9-42f6-9962-adcb8b30cbc2/image/2085_006.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM MINERAL 60X120RET",
+            "description": "Mineral",
+            "surface": "Matte PTV",
+            "code": "752008"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_014.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/070b3fba-b7b7-42a9-876a-ef40b16c0013/image/2085_014.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM FOSSIL 30X60 RET",
+            "description": "Fossil",
+            "surface": "Matte PTV",
+            "code": "752015"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_004.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/daaa0e4d-afc5-4d51-b205-6007d10b4f26/image/2085_004.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM CREAM 60X60 RET",
+            "description": "Cream",
+            "surface": "Matte PTV",
+            "code": "753003"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_012.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21495804-5382-479f-8b4f-5a0cf344e2dd/image/2085_012.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM MINERAL 60X120RET",
+            "description": "Mineral",
+            "surface": "Matte PTV",
+            "code": "752008"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_015.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2084ea08-243e-4e01-ac25-623c778d8dd4/image/2085_015.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM COAL 60X60 RET",
+            "description": "Coal",
+            "surface": "Matte PTV",
+            "code": "752013"
+          },
+          {
+            "kind": "decor",
+            "name": "NAT STON OF CE COAL MOD.LIST.SFAL 21X40",
+            "description": "Modulo Listello Sfalsato Coal",
+            "surface": "Matte PTV",
+            "code": "753117"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_010.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3835e1f0-aa4e-41ac-b8b6-45cea3a5716c/image/2085_010.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM COAL 60X120 RET",
+            "description": "Coal",
+            "surface": "Matte PTV",
+            "code": "752009"
+          },
+          {
+            "kind": "decor",
+            "name": "NAT STON OF CE COAL MOD.LIST.SFAL 21X40",
+            "description": "Modulo Listello Sfalsato Coal",
+            "surface": "Matte PTV",
+            "code": "753117"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_009.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/58dc0545-f03e-49de-a53c-50b43eb550a9/image/2085_009.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM CREAM 60X120 RET",
+            "description": "Cream",
+            "surface": "Matte PTV",
+            "code": "753000"
+          },
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM COAL 60X120 RET",
+            "description": "Coal",
+            "surface": "Matte PTV",
+            "code": "752009"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_007.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/09d548b6-79b1-4479-bc5b-d9b90daecc35/image/2085_007.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM CREAM 60X60 RET",
+            "description": "Cream",
+            "surface": "Matte PTV",
+            "code": "753003"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2085_011.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ccead931-989a-4127-94ed-0954a5496df2/image/2085_011.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Natural-Stone - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "NATURAL STONE OF CERIM MINERAL 60X120RET",
+            "description": "Mineral",
+            "surface": "Matte PTV",
+            "code": "752008"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/cat_natural_stone.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc7a2abb-af75-4b65-96d0-9581f2c66d4f/pdf/cat_natural_stone.pdf",
+        "title": "Natural Stone - Catalog",
+        "kind": "catalogue",
+        "pages": 54,
+        "textFile": "raw/documents/text/cat_natural_stone.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "file": "raw/documents/2085 - NATURAL STONE - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/64203b07-aeb6-49bb-adc7-2d680365233b/pdf/2085%20-%20NATURAL%20STONE%20-%20Technical%20Features.pdf",
+        "title": "NATURAL STONE - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/2085 - NATURAL STONE - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "file": "raw/documents/Natural Stone.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3beea889-3605-419b-a108-036b0337723e/pdf/Natural%20Stone.pdf",
+        "title": "LEED Natural Stone",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Natural Stone.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      },
+      {
+        "file": "raw/documents/Natural Stone (20 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/019fd01a-7829-4449-b00a-80df48e798d5/pdf/Natural%20Stone%20%2820%20mm%29.pdf",
+        "title": "LEED Natural Stone Outdoor (20mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Natural Stone (20 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/natural-stone"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "2085",
+    "articles": [
+      {
+        "code": "753277",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x60 cm - Grip",
+        "name": "NATURAL STONE WHITE BOC 20MM 60X60 RET",
+        "description": "White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a3671ed1-c1ea-45be-b080-a0d1017eb3c1/image/753277_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752019",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 30x60 cm - Grip",
+        "name": "NATURAL STONE WHITE GRIP 30X60 RET",
+        "description": "White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/07d5c0e4-7af6-47f8-8619-783affd36668/image/752019_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752014",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 30x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM WHITE 30X60 RET",
+        "description": "White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a649e610-e103-45b8-abaa-3274779d9272/image/752014_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752010",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM WHITE 60X60 RET",
+        "description": "White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6331e8d3-8d18-4f36-a3dc-f8aebd0782e5/image/752010_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752006",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x120 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM WHITE 60X120 RET",
+        "description": "White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/206ade4b-776a-4aca-9b4d-49d603610451/image/752006_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753005",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cream",
+        "title": "Cream 30x60 cm - Grip",
+        "name": "NATURAL STONE CREAM GRIP 30X60 RET",
+        "description": "Cream",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ef18fe59-0b2d-4fa8-b1ad-e0743713f2e0/image/753005_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752150",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cream",
+        "title": "Cream 60x60 cm - Grip",
+        "name": "NATURAL STONE CREAM BOC 20MM 60X60 RET",
+        "description": "Cream",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeb9c1db-2358-49b4-8f93-cef64a122562/image/752150_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753000",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cream",
+        "title": "Cream 60x120 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM CREAM 60X120 RET",
+        "description": "Cream",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/71ee3607-9e10-421b-a675-f00c19fb7456/image/753000_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753003",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cream",
+        "title": "Cream 60x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM CREAM 60X60 RET",
+        "description": "Cream",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5b120160-f442-49fc-90b4-25a97f741ac9/image/753003_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752997",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cream",
+        "title": "Cream 30x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM CREAM 30X60 RET",
+        "description": "Cream",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0cfd1af-97a0-454c-9d23-8f481b7de462/image/752997_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752151",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Fossil",
+        "title": "Fossil 60x60 cm - Grip",
+        "name": "NATURAL STONE FOSSIL BOC 20MM 60X60 RET",
+        "description": "Fossil",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d6df85da-c815-4527-8f6f-06d5fa397420/image/752151_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752020",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Fossil",
+        "title": "Fossil 30x60 cm - Grip",
+        "name": "NATURAL STONE FOSSIL GRIP 30X60 RET",
+        "description": "Fossil",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/44ae21a8-7196-4cba-9f07-0256f95ea35b/image/752020_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752015",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Fossil",
+        "title": "Fossil 30x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM FOSSIL 30X60 RET",
+        "description": "Fossil",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1890aa3a-d2f5-4c5f-878e-2c247726de7e/image/752015.1.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752007",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Fossil",
+        "title": "Fossil 60x120 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM FOSSIL 60X120 RET",
+        "description": "Fossil",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c644f3b-edde-463f-bc23-7ab7aeec364b/image/752007_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752011",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Fossil",
+        "title": "Fossil 60x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM FOSSIL 60X60 RET",
+        "description": "Fossil",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b711ae64-b4e4-442f-9599-ad630ad63336/image/752011_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753278",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mineral",
+        "title": "Mineral 60x60 cm - Grip",
+        "name": "NATURAL STONE MINER.BOC 20MM 60X60 RET",
+        "description": "Mineral",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d12687ca-9a5e-4935-a287-e896937f81fb/image/753278_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752021",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mineral",
+        "title": "Mineral 30x60 cm - Grip",
+        "name": "NATURAL STONE MINERAL GRIP 30X60 RET",
+        "description": "Mineral",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/becbd10e-4a85-4bf2-adf8-db2f8028411d/image/752021_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752016",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mineral",
+        "title": "Mineral 30x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM MINERAL 30X60 RET",
+        "description": "Mineral",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/54a29748-a644-4130-8e62-cdb49da2ecbb/image/752016_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752008",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mineral",
+        "title": "Mineral 60x120 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM MINERAL 60X120RET",
+        "description": "Mineral",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/75549a21-15fb-4716-af83-56fbd1a08256/image/752008_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752012",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mineral",
+        "title": "Mineral 60x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM MINERAL 60X60 RET",
+        "description": "Mineral",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a6758144-e9d5-4aaf-89c2-2ff96a812aa3/image/752012_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753279",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Coal",
+        "title": "Coal 60x60 cm - Grip",
+        "name": "NATURAL STONE COAL BOC 20MM 60X60 RET",
+        "description": "Coal",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/040afa22-2405-4aab-89d6-c6303b026610/image/753279_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752022",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Coal",
+        "title": "Coal 30x60 cm - Grip",
+        "name": "NATURAL STONE COAL GRIP 30X60 RET",
+        "description": "Coal",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d8a4dd65-373b-4b4b-b991-67e4ce90200e/image/752022_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752018",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Coal",
+        "title": "Coal 30x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM COAL 30X60 RET",
+        "description": "Coal",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ec94a68-12dc-43c7-ba4f-876e4336a907/image/752018_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752013",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Coal",
+        "title": "Coal 60x60 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM COAL 60X60 RET",
+        "description": "Coal",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f80222d-dbc1-4e46-8621-ce9c8278263c/image/752013_02.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752009",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Coal",
+        "title": "Coal 60x120 cm - Matte PTV",
+        "name": "NATURAL STONE OF CERIM COAL 60X120 RET",
+        "description": "Coal",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaa4a581-a530-4f64-a90f-63197b762851/image/752009_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753117",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Coal",
+        "title": "Staggered Strip Module Coal - Matte PTV",
+        "name": "Coal",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3f9d4b0e-f4ce-41a2-a7b9-6dc570a6f78d/image/753117.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753114",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Cream",
+        "title": "Staggered Strip Module Cream - Matte PTV",
+        "name": "Cream",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c4bcb76c-a162-4d95-97e9-f879b4c2f4fb/image/753114.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753115",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Fossil",
+        "title": "Staggered Strip Module Fossil - Matte PTV",
+        "name": "Fossil",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/afec07e6-fc7b-4774-ad6f-254df3e66cff/image/753115.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753116",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Mineral",
+        "title": "Staggered Strip Module Mineral - Matte PTV",
+        "name": "Mineral",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/608d9dcc-dca3-4dc4-9f44-dd58ff1f19d6/image/753116.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753112",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "White",
+        "title": "Staggered Strip Module White - Matte PTV",
+        "name": "White",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21d56c2a-f2c8-41b4-847a-4b5e05ba8fbe/image/753112.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753123",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Coal",
+        "title": "Skirting Coal - Matte PTV",
+        "name": "NATURAL ST COAL MPTV BS 4,6X60",
+        "description": "Battiscopa Coal Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "753120",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Cream",
+        "title": "Skirting Cream - Matte PTV",
+        "name": "NATURAL ST CREAM MPTV BS 4,6X60",
+        "description": "Battiscopa Cream Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "753121",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Fossil",
+        "title": "Skirting Fossil - Matte PTV",
+        "name": "NATURAL ST FOSSIL MPTV BS 4,6X60",
+        "description": "Battiscopa Fossil Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "753122",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Mineral",
+        "title": "Skirting Mineral - Matte PTV",
+        "name": "NATURAL ST MINERAL MPTV BS 4,6X60",
+        "description": "Battiscopa Mineral Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "753118",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "White",
+        "title": "Skirting White - Matte PTV",
+        "name": "NATURAL ST WHITE MPTV BS 4,6X60",
+        "description": "Battiscopa White Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2085 - NATURAL STONE - Technical Features.pdf",
+        "page": 1,
+        "title": "NATURAL STONE / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2085 - NATURAL STONE - Technical Features.pdf",
+        "page": 2,
+        "title": "NATURAL STONE / FLORIM",
+        "thickness": "20 mm",
+        "inch": "6/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13fdbb8b-84ac-4c1f-b6b5-07eb7f7bb7e1/pdf/CON-001-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Outdoor (20 mm)",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf48cc21-5cb5-49a1-aae3-ea169a297948/pdf/1299_003_REV3_outdoorMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_003_REV3_outdoorMO.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-62e5-7417-bee4-fe09b071ff57; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2085 - NATURAL STONE - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}
