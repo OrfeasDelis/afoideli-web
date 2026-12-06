@@ -65,17 +65,14 @@
         "golden-blend-satin": "767777",
         "golden-onyx-glossy": "767682",
         "golden-onyx-satin": "767686",
-        "golden-porphyry-matte-naturale": "767690",
         "silver-blend-glossy": "767684",
         "silver-blend-satin": "767688",
         "silver-onyx-glossy": "767683",
         "silver-onyx-satin": "767687",
-        "silver-porphyry-matte-naturale": "767691",
         "white-blend-glossy": "767776",
         "white-blend-satin": "767778",
         "white-onyx-glossy": "767681",
-        "white-onyx-satin": "767685",
-        "white-porphyry-matte-naturale": "767689"
+        "white-onyx-satin": "767685"
       }
     }
   ],
@@ -138,20 +135,6 @@
       }
     },
     {
-      "id": "golden-porphyry-matte-naturale",
-      "name": "Golden Porphyry",
-      "swatch": "/media/florim/onyxmore/765933-06.webp",
-      "status": "documented",
-      "note": {
-        "el": "767690",
-        "en": "767690"
-      },
-      "group": {
-        "el": "Ματ - Naturale",
-        "en": "Matte - Naturale"
-      }
-    },
-    {
       "id": "silver-blend-glossy",
       "name": "Silver Blend",
       "swatch": "/media/florim/onyxmore/765923-04.webp",
@@ -208,20 +191,6 @@
       }
     },
     {
-      "id": "silver-porphyry-matte-naturale",
-      "name": "Silver Porphyry",
-      "swatch": "/media/florim/onyxmore/765936-01.webp",
-      "status": "documented",
-      "note": {
-        "el": "767691",
-        "en": "767691"
-      },
-      "group": {
-        "el": "Ματ - Naturale",
-        "en": "Matte - Naturale"
-      }
-    },
-    {
       "id": "white-blend-glossy",
       "name": "White Blend",
       "swatch": "/media/florim/onyxmore/765915-02.webp",
@@ -275,20 +244,6 @@
       "group": {
         "el": "Σατινέ",
         "en": "Satin"
-      }
-    },
-    {
-      "id": "white-porphyry-matte-naturale",
-      "name": "White Porphyry",
-      "swatch": "/media/florim/onyxmore/765931-06.webp",
-      "status": "documented",
-      "note": {
-        "el": "767689",
-        "en": "767689"
-      },
-      "group": {
-        "el": "Ματ - Naturale",
-        "en": "Matte - Naturale"
       }
     }
   ],

@@ -497,5 +497,19 @@
     "Batch b, 2026-12-06: setting photographs seen on per/ONYXMORE/contact.jpg and each choice at 600 to 1000 px; hero 02_1894_002_sld.jpg (the page's cover; Florim's list names White Blend 120x240 cm, 765886), card 11_1894_011_sld.jpg (the list names Golden Onyx 120x240 cm and Golden Porphyry 120x120 cm, the onyx and the porphyry together, as the page describes the collection), in place of the skeleton's 01_1894_001_sld.jpg.",
     "Look: stone, from the page's «two very different stone materials» (onyx and porphyry).",
     "Uses: per/ONYXMORE/readings.json, the catalogue's outdoor page, verified against its text by build_florim.py. Cross-check: all 159 codes agree. Inch sizes: batch b's inchcheck.py finds none wrong."
+  ],
+  "withheld": [
+    {
+      "code": "767689",
+      "note": "767689 is not shown: the page prints «Skirting White Porphyry - Matte Naturale» (4,6x60, 9 mm, surface «Matte - Naturale»), while the catalogue's special-trims table (Cat_Onyx&More.pdf, PDF page 41) prints the White Porphyry skirting, 767689, as MATTE PTV. Withheld until the two agree on the surface."
+    },
+    {
+      "code": "767690",
+      "note": "767690 is not shown: the page prints «Skirting Golden Porphyry - Matte Naturale» (4,6x60, 9 mm, surface «Matte - Naturale»), while the catalogue's special-trims table (Cat_Onyx&More.pdf, PDF page 41) prints the Golden Porphyry skirting, 767690, as MATTE PTV. Withheld until the two agree on the surface."
+    },
+    {
+      "code": "767691",
+      "note": "767691 is not shown: the page prints «Skirting Silver Porphyry - Matte Naturale» (4,6x60, 9 mm, surface «Matte - Naturale»), while the catalogue's special-trims table (Cat_Onyx&More.pdf, PDF page 41) prints the Silver Porphyry skirting, 767691, as MATTE PTV. Withheld until the two agree on the surface."
+    }
   ]
 }
