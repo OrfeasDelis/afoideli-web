@@ -1,0 +1,471 @@
+{
+  "id": "wow-design-sweet-bars",
+  "slug": "wow-design-sweet-bars",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SWEET BARS, catalogue (PDF)",
+      "file": "scraping/WOW/SWEET-BARS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/10/SWEET-BARS-baja-1.pdf",
+      "page": "PDF pages 2, 4, 6, 8, 14, 17, 21, 22",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, SWEET BARS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SWEET-BARS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SWEET_BARS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/sweet-bars/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 24); no year of design is printed (the catalogue is ©2024 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10,5 mm of both sizes is the catalogue's (PDF page 21, the technical drawings «Porcelain Body» and «Ceramic Tiles (white body)»: 8,5 mm through the body, 10,5 mm over the bars); the technical tables' Dimensional Features (PDF page 22) print length and width only.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4, 6 and 8) print every colour, finish and size the cards print, and no other.",
+    "The page's characteristics block prints «23 COLOURS»: White and Teal are printed in both bodies, White Gloss and Teal Gloss in the porcelain body (11,6x11,6 cm) and White Matt and Teal Matt in the white body (12,5x25 cm). The record names each once, 21 colours, with every code in its own size row; White's and Teal's pictures are their porcelain cards' photographs.",
+    "The uses table also marks «Showers & Steam S.» for both bodies, for which the site has no use.",
+    "The uses table prints, for the porcelain body, «Anti-Slip (DCOF) >0,42 Matt» and «PEI 3 Biscuit, Tan»; the catalogue's tables print no non-slip or abrasion row, and the record shows neither.",
+    "The photographs print no captions on the page; the card's gelato bar is printed in the catalogue (PDF page 14) captioned «SB Tan Matt / SB Teal Gloss», and the hero's bathroom (PDF page 17) captioned «SB Fern», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W32, W41) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 21, «Price code - Código de tarifa»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files, the installation video and the page's video are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Sweet Bars collection page (en) and catalogue SWEET BARS: the summary from the page's PRODUCT line («PORCELAIN BODY», «WHITE BODY»), the uses tables' wall uses and the paragraph's second sentence; the intro is that sentence, printed also in the catalogue's introduction (PDF page 2), «Chic» and «rich» trimmed) and awaits the owner's review."
+  ],
+  "name": "Sweet Bars",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια με μπάρες, από πορσελανάτο και από λευκή μάζα, για τοίχους: ματ χρώματα, φρέσκα και ζωντανά διαφανή σμάλτα, γήινοι οργανικοί πηλοί και βαθιά ορυκτά.",
+    "en": "Bar tiles in porcelain body and white body for walls: matt colours, fresh and vibrant translucents, earthy organic clays and deep minerals."
+  },
+  "intro": {
+    "el": "Ματ χρώματα, φρέσκα και ζωντανά διαφανή σμάλτα, γήινοι οργανικοί πηλοί, βαθιά ορυκτά ή ακόμη και όλα μαζί, ενωμένα αρμονικά.",
+    "en": "Matt colours, fresh and vibrant translucents, earthy organic clays, deep minerals or even altogether fused in harmony."
+  },
+  "facts": [
+    {
+      "el": "21 χρώματα",
+      "en": "21 colours"
+    },
+    {
+      "el": "Πορσελανάτο: τοίχοι εσωτερικοί και εξωτερικοί, ντουζιέρες και πισίνες· δάπεδα εσωτερικά και εξωτερικά: μόνο Biscuit και Tan.",
+      "en": "Porcelain body: indoor and outdoor walls, showers and pools; indoor and outdoor floors: Biscuit – Tan only."
+    },
+    {
+      "el": "Λευκή μάζα: εσωτερικοί τοίχοι και ντουζιέρες.",
+      "en": "White body: indoor walls and showers."
+    },
+    {
+      "el": "Το μέγεθος του κομματιού μπορεί να διαφέρει ανάλογα με το χρώμα· η WOW δεν συνιστά συνθέσεις που αναμειγνύουν διαφορετικά χρώματα.",
+      "en": "The size of the piece may vary depending on the colour; WOW does not recommend compositions that mix different colours."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "11,6x11,6 cm / 4.6”x4.6” · 12,5x25 cm / 5”x10”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο / Λευκή μάζα",
+        "en": "Porcelain body / White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "swatch": "/media/wow-design/sweet-bars/128782.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tan",
+      "name": "Tan",
+      "swatch": "/media/wow-design/sweet-bars/128783.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/sweet-bars/128776.webp",
+      "status": "documented"
+    },
+    {
+      "id": "turques",
+      "name": "Turques",
+      "swatch": "/media/wow-design/sweet-bars/128777.webp",
+      "status": "documented"
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "swatch": "/media/wow-design/sweet-bars/128778.webp",
+      "status": "documented"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "/media/wow-design/sweet-bars/128779.webp",
+      "status": "documented"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": "/media/wow-design/sweet-bars/128780.webp",
+      "status": "documented"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "swatch": "/media/wow-design/sweet-bars/128781.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/sweet-bars/sand-scaled.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/sweet-bars/grey-2048x1042.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "swatch": "/media/wow-design/sweet-bars/blush-2048x1042.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/wow-design/sweet-bars/sage-2048x1042.webp",
+      "status": "documented"
+    },
+    {
+      "id": "berry",
+      "name": "Berry",
+      "swatch": "/media/wow-design/sweet-bars/berry-2048x1042.webp",
+      "status": "documented"
+    },
+    {
+      "id": "deep-white",
+      "name": "Deep White",
+      "swatch": "/media/wow-design/sweet-bars/white-2048x1031.webp",
+      "status": "documented"
+    },
+    {
+      "id": "greige",
+      "name": "Greige",
+      "swatch": "/media/wow-design/sweet-bars/greige-2048x1031.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mineral-grey",
+      "name": "Mineral Grey",
+      "swatch": "/media/wow-design/sweet-bars/mineral-grey-2048x1031.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "/media/wow-design/sweet-bars/coral-2048x1031.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "swatch": "/media/wow-design/sweet-bars/fern-scaled.webp",
+      "status": "documented"
+    },
+    {
+      "id": "royal-green",
+      "name": "Royal Green",
+      "swatch": "/media/wow-design/sweet-bars/royal-green-2048x1031.webp",
+      "status": "documented"
+    },
+    {
+      "id": "peacock-blue",
+      "name": "Peacock Blue",
+      "swatch": "/media/wow-design/sweet-bars/peacock-blue-2048x1031.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "/media/wow-design/sweet-bars/ebony-2048x1031.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        10.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Porcelain Body: 11,6x11,6 cm / 4.6”x4.6”",
+        "thickness": 10.5,
+        "codes": {
+          "biscuit": "130048",
+          "tan": "130049"
+        }
+      },
+      {
+        "format": "White Body Matt: 12,5x25 cm / 5”x10”",
+        "thickness": 10.5,
+        "codes": {
+          "white": "128690",
+          "sand": "128691",
+          "grey": "128692",
+          "blush": "128693",
+          "sage": "128694",
+          "teal": "128695",
+          "berry": "128696"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "Porcelain Body: 11,6x11,6 cm / 4.6”x4.6”",
+        "thickness": 10.5,
+        "codes": {
+          "white": "130050",
+          "turques": "130051",
+          "honey": "130052",
+          "olive": "130053",
+          "teal": "130054",
+          "indigo": "130055"
+        }
+      },
+      {
+        "format": "White Body Gloss: 12,5x25 cm / 5”x10”",
+        "thickness": 10.5,
+        "codes": {
+          "deep-white": "128697",
+          "greige": "128698",
+          "mineral-grey": "128699",
+          "coral": "128700",
+          "fern": "128701",
+          "royal-green": "128702",
+          "peacock-blue": "128703",
+          "ebony": "128704"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    10.5
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/sweet-bars/amb02.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Παγωτατζίδικο με πάγκο και σκαμπό, με πλακάκια SB Tan Matt στους τοίχους και SB Teal Gloss στην πρόσοψη του πάγκου",
+        "en": "An ice-cream bar with a counter and stools, with SB Tan Matt tiles on the walls and SB Teal Gloss tiles on the counter's front"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/sweet-bars/amb01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με επιτραπέζιο νιπτήρα σε ξύλινο έπιπλο και στρογγυλεμένο καθρέφτη, με κάθετα πλακάκια SB Fern στον τοίχο",
+        "en": "A bathroom with a countertop basin on a wooden vanity and a rounded mirror, with upright SB Fern tiles on the wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/sweet-bars/sb-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Sweet Bars σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Sweet Bars tiles in several colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Porcelain Body",
+      "White Body"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος SWEET BARS, σελίδα PDF 22 (σελίδες 40 και 41 του καταλόγου)",
+      "en": "WOW, catalogue SWEET BARS, PDF page 22 (catalogue pages 40 and 41)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "116 mm +/- 0,6% x 116 mm +/- 0,6%",
+          "125 mm +/- 0,75 mm x 250 mm +/- 0,75mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "≤ 0,5%",
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm²· ατομικό ελάχιστο 32 N/mm²",
+            "en": "Minimum 35 N/mm²; Individual Minimum 32 N/mm²"
+          },
+          "Thickness ≥ 7,5 mm mínimo 12 N/mm²; Thickness < 7,5 mm mínimo 15 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          },
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA",
+          "GA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          {
+            "el": "GHA (ματ και White Gloss)· GLB (γυαλιστερά)· GHB (γυαλιστερά)",
+            "en": "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)"
+          },
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5",
+          "5"
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Sweet Bars",
+        "en": "Sweet Bars catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Sweet Bars",
+        "en": "Sweet Bars packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

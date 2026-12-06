@@ -1,27 +1,50 @@
 {
   "slug": "wow-design-sweet-bars",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια με μπάρες, από πορσελανάτο και από λευκή μάζα, για τοίχους: ματ χρώματα, φρέσκα και ζωντανά διαφανή σμάλτα, γήινοι οργανικοί πηλοί και βαθιά ορυκτά.",
+      "en": "Bar tiles in porcelain body and white body for walls: matt colours, fresh and vibrant translucents, earthy organic clays and deep minerals."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Ματ χρώματα, φρέσκα και ζωντανά διαφανή σμάλτα, γήινοι οργανικοί πηλοί, βαθιά ορυκτά ή ακόμη και όλα μαζί, ενωμένα αρμονικά.",
+      "en": "Matt colours, fresh and vibrant translucents, earthy organic clays, deep minerals or even altogether fused in harmony."
     },
-    "source": "TODO",
+    "source": "WOW, Sweet Bars collection page (en) and catalogue SWEET BARS: the summary from the page's PRODUCT line («PORCELAIN BODY», «WHITE BODY»), the uses tables' wall uses and the paragraph's second sentence; the intro is that sentence, printed also in the catalogue's introduction (PDF page 2), «Chic» and «rich» trimmed",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "21 χρώματα",
       "en": "21 colours"
+    },
+    {
+      "el": "Πορσελανάτο: τοίχοι εσωτερικοί και εξωτερικοί, ντουζιέρες και πισίνες· δάπεδα εσωτερικά και εξωτερικά: μόνο Biscuit και Tan.",
+      "en": "Porcelain body: indoor and outdoor walls, showers and pools; indoor and outdoor floors: Biscuit – Tan only."
+    },
+    {
+      "el": "Λευκή μάζα: εσωτερικοί τοίχοι και ντουζιέρες.",
+      "en": "White body: indoor walls and showers."
+    },
+    {
+      "el": "Το μέγεθος του κομματιού μπορεί να διαφέρει ανάλογα με το χρώμα· η WOW δεν συνιστά συνθέσεις που αναμειγνύουν διαφορετικά χρώματα.",
+      "en": "The size of the piece may vary depending on the colour; WOW does not recommend compositions that mix different colours."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Minimum 35 N/mm²; Individual Minimum 32 N/mm²": "Ελάχιστο 35 N/mm²· ατομικό ελάχιστο 32 N/mm²",
+    "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)": "GHA (ματ και White Gloss)· GLB (γυαλιστερά)· GHB (γυαλιστερά)"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -217,18 +240,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb02.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Παγωτατζίδικο με πάγκο και σκαμπό, με πλακάκια SB Tan Matt στους τοίχους και SB Teal Gloss στην πρόσοψη του πάγκου",
+        "en": "An ice-cream bar with a counter and stools, with SB Tan Matt tiles on the walls and SB Teal Gloss tiles on the counter's front"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Amb01.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με επιτραπέζιο νιπτήρα σε ξύλινο έπιπλο και στρογγυλεμένο καθρέφτη, με κάθετα πλακάκια SB Fern στον τοίχο",
+        "en": "A bathroom with a countertop basin on a wooden vanity and a rounded mirror, with upright SB Fern tiles on the wall"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/SB-WEB-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Sweet Bars σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Sweet Bars tiles in several colours, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -237,15 +268,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Sweet Bars",
+        "en": "Sweet Bars catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Sweet Bars",
+        "en": "Sweet Bars packing"
       }
     }
   ],
@@ -274,15 +305,77 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 24); no year of design is printed (the catalogue is ©2024 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 10,5 mm of both sizes is the catalogue's (PDF page 21, the technical drawings «Porcelain Body» and «Ceramic Tiles (white body)»: 8,5 mm through the body, 10,5 mm over the bars); the technical tables' Dimensional Features (PDF page 22) print length and width only.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4, 6 and 8) print every colour, finish and size the cards print, and no other.",
+    "The page's characteristics block prints «23 COLOURS»: White and Teal are printed in both bodies, White Gloss and Teal Gloss in the porcelain body (11,6x11,6 cm) and White Matt and Teal Matt in the white body (12,5x25 cm). The record names each once, 21 colours, with every code in its own size row; White's and Teal's pictures are their porcelain cards' photographs.",
+    "The uses table also marks «Showers & Steam S.» for both bodies, for which the site has no use.",
+    "The uses table prints, for the porcelain body, «Anti-Slip (DCOF) >0,42 Matt» and «PEI 3 Biscuit, Tan»; the catalogue's tables print no non-slip or abrasion row, and the record shows neither.",
+    "The photographs print no captions on the page; the card's gelato bar is printed in the catalogue (PDF page 14) captioned «SB Tan Matt / SB Teal Gloss», and the hero's bathroom (PDF page 17) captioned «SB Fern», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W32, W41) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 21, «Price code - Código de tarifa»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files, the installation video and the page's video are not collected."
   ],
   "notes": [
-    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
+    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: each colour's card), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: glazed bars in two bodies, which the sources describe by colour («matt colours, translucents, clays, minerals»), naming none of the site's looks.",
+    "Facts: 21 colours, the names the record shows; the page's «23 COLOURS» counts White and Teal in each body (unknown). The uses, which the two bodies' tables mark differently, are stated per body: the porcelain table marks every use, its floors with «Biscuit – Tan only» (the page's words, an exception); the white-body table Indoor Wall and Showers & Steam S. The drawings' warning on the piece's size, trimmed to a fact.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», «WHITE BODY», one key fact with both values joined by « / » in the page's order (GLOSSARY.md).",
+    "Media seen 2026-12-06 in a contact sheet of the 27 settings and the head's photograph, then each choice at 900 px: card Amb02.jpg (gelato bar, square; the catalogue's PDF page 14 prints it captioned «SB Tan Matt / SB Teal Gloss»), hero Amb01.jpg (bathroom, square, beside the head; PDF page 17 prints it captioned «SB Fern»), wide SB-WEB-scaled.jpg (the head's photograph, 2560×1440). The newer outdoor settings (Amb25 to Amb29) are printed in no catalogue page, so no caption ties their colours; no other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: two columns, the catalogue's two tables, headed by the body each table's last row prints («Porcelain Body», «White Body»), each row read with its table in «sheet»; equal values span both; the chemical cell takes batch a's Greek (glossary-a.md, ABBEY-STONE, the same string), the modulus label batch b's.",
+    "Cross-check (per/SWEET-BARS/crosscheck.json): 23 of 23 codes' colour, finish and size printed together on the catalogue's PDF pages 4, 6 and 8 (and the price-code table, PDF page 21); the catalogue prints no code.",
+    "Option images: each colour's picture is its own card's photograph (the skeleton's choice), seen 2026-12-06: each shows its colour; White and Teal show their porcelain gloss cards (build remark: the filters print two swatches for each, the first kept)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο / Λευκή μάζα",
+        "en": "Porcelain body / White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος SWEET BARS, σελίδα PDF 22 (σελίδες 40 και 41 του καταλόγου)",
+      "en": "WOW, catalogue SWEET BARS, PDF page 22 (catalogue pages 40 and 41)"
+    },
+    "columns": [
+      {
+        "heading": "Porcelain Body",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "Porcelain Body"
+          ]
+        }
+      },
+      {
+        "heading": "White Body",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "White Body"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain Body",
+        "note": "The row prints «-» and no norm beside the body's icon; the column's heading and the record's material line state the body."
+      },
+      {
+        "label": "White Body",
+        "note": "The row prints «-» and no norm beside the body's icon; the column's heading and the record's material line state the body."
+      }
+    ]
+  }
 }
