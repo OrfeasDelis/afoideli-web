@@ -1,0 +1,288 @@
+{
+  "id": "wow-design-vestige-vestige-pixel",
+  "slug": "wow-design-vestige-vestige-pixel",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Vestige, catalogue (PDF)",
+      "file": "scraping/WOW/VESTIGE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/Catalogo-Vestige-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 11, 18, 30, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, VESTIGE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/VESTIGE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/VESTIGE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/vestige/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Vestige Pixel",
+  "brand": "wow-design",
+  "collection": "wow-design-vestige",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6”x6”",
+      "thickness": 8.5,
+      "codes": {
+        "carrara": "142005",
+        "arabescato": "142006",
+        "tivolino": "142007",
+        "bluette": "142008",
+        "brescia": "142009",
+        "sagano": "142010",
+        "calatorao": "142011",
+        "bluette-r11": "142000",
+        "sagano-r11": "142001"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "carrara",
+      "name": "Carrara",
+      "swatch": "/media/wow-design/vestige/139706-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142005",
+        "en": "142005"
+      },
+      "image": 0
+    },
+    {
+      "id": "arabescato",
+      "name": "Arabescato",
+      "swatch": "/media/wow-design/vestige/139708-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142006",
+        "en": "142006"
+      },
+      "image": 1
+    },
+    {
+      "id": "tivolino",
+      "name": "Tivolino",
+      "swatch": "/media/wow-design/vestige/139709-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142007",
+        "en": "142007"
+      },
+      "image": 2
+    },
+    {
+      "id": "bluette",
+      "name": "Bluette",
+      "swatch": "/media/wow-design/vestige/139711-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142008",
+        "en": "142008"
+      },
+      "image": 3
+    },
+    {
+      "id": "brescia",
+      "name": "Brescia",
+      "swatch": "/media/wow-design/vestige/139707-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "142009",
+        "en": "142009"
+      },
+      "image": 4
+    },
+    {
+      "id": "sagano",
+      "name": "Sagano",
+      "swatch": "/media/wow-design/vestige/139710-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142010",
+        "en": "142010"
+      },
+      "image": 5
+    },
+    {
+      "id": "calatorao",
+      "name": "Calatorao",
+      "swatch": "/media/wow-design/vestige/139712-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142011",
+        "en": "142011"
+      },
+      "image": 6
+    },
+    {
+      "id": "bluette-r11",
+      "name": "Bluette R11",
+      "swatch": "/media/wow-design/vestige/139711-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142000",
+        "en": "142000"
+      },
+      "image": 7
+    },
+    {
+      "id": "sagano-r11",
+      "name": "Sagano R11",
+      "swatch": "/media/wow-design/vestige/139710-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "142001",
+        "en": "142001"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6”x6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142005-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Carrara, ψηφιδωτό",
+        "en": "Vestige Pixel Carrara, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142006-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Arabescato, ψηφιδωτό",
+        "en": "Vestige Pixel Arabescato, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142007-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Tivolino, ψηφιδωτό",
+        "en": "Vestige Pixel Tivolino, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142000-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Bluette, ψηφιδωτό",
+        "en": "Vestige Pixel Bluette, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142009-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Brescia, ψηφιδωτό",
+        "en": "Vestige Pixel Brescia, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142001-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Sagano, ψηφιδωτό",
+        "en": "Vestige Pixel Sagano, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142011-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Calatorao, ψηφιδωτό",
+        "en": "Vestige Pixel Calatorao, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142000-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Bluette R11, ψηφιδωτό",
+        "en": "Vestige Pixel Bluette R11, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-vestige-vestige-pixel/142005-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Vestige Pixel Carrara, ψηφιδωτό",
+        "en": "Vestige Pixel Carrara, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
