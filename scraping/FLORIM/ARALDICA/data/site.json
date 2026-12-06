@@ -1,0 +1,327 @@
+{
+  "slug": "florim-araldica",
+  "category": "tiles",
+  "sub": "decorative",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μεγάλες πλάκες από γρες πορσελανάτο σε χρωματικό μείγμα εμπνευσμένο από το παραδοσιακό μαρμαρόχαρτο, με εραλδικά γραφικά, και το απλό Cemento.",
+      "en": "Large porcelain stoneware slabs in a chromatic mixture inspired by traditional marbled paper, with heraldic graphics, and the plain Cemento."
+    },
+    "intro": {
+      "el": "Στη μεγάλη κλίμακα της κεραμικής πλάκας επένδυσης τοίχου, οι οπτικές υφές που επεξεργάστηκε ο Pepe παίρνουν μια υπνωτική και συναρπαστική μορφή, ένα ποικίλο χρωματικό μείγμα εμπνευσμένο από το παραδοσιακό μαρμαρόχαρτο. Ορισμένες από τις λύσεις του Pepe αντιπαραθέτουν δύο διακριτά γραμμικά γραφικά με κέντρο τη γεωμετρία της πλάκας: τη μορφή ενός «θυρεού», ενός οικόσημου σαν σύνθετη ασπίδα που παραπέμπει στην εικονογραφία της εραλδικής, και το σχήμα μιας «κλεψύδρας», που προκύπτει από την αντιπαράθεση δύο ισοσκελών τριγώνων.",
+      "en": "On the macro-dimension of the large ceramic wall covering slab, the visual textures elaborated by Pepe take on a configuration that is hypnotic and fascinating, resembling a varied chromatic mixture inspired by traditional marbled paper. Some of the solutions designed by Pepe involve the juxtaposition of two distinct linear graphics centered on the geometry of the slab: the figure of a \"blazon\" - a coat of arms similar to a composite shield, alluding to the imagery of heraldry, and the shape of an \"hourglass,\" originating from the opposition of two isosceles triangles."
+    },
+    "source": "Florim, Araldica collection page (en): the summary from the third paragraph («… the large ceramic wall covering slab … a varied chromatic mixture inspired by traditional marbled paper»), the fourth («… alluding to the imagery of heraldry …») and the colour list (Cemento); the intro is the third and fourth paragraphs, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Ο κατάλογος προορίζει το Cemento και τις χαραγμένες πλάκες Cemento - Blasone για τοίχους και δάπεδα, τα Base με τα Blasone και Triangoli τους μόνο για τοίχους.",
+      "en": "The catalogue marks Cemento and its engraved Cemento - Blasone slabs for walls and floors, the Base colours with their Blasone and Triangoli for walls only."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Federico Pepe"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (Cemento) · διακοσμημένο γρες πορσελανάτο (Base)",
+        "en": "Fine porcelain stoneware (Cemento) · Decorated porcelain stoneware (Base)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Glossy": "Γυαλιστερή",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cemento",
+      "image": "raw/images/products/Cemento/763525_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cemento» shows this photograph, titled «Araldica Cemento 120X120 Naturale 763525»; it is the photograph of article 763525 («Cemento 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Cemento. Checked by build_florim.py."
+    },
+    {
+      "option": "Base Corallo",
+      "image": "raw/images/products/Base Corallo/763509_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Base Corallo» shows this photograph, titled «Araldica Base Corallo 120X240 Lucida 763509»; it is the photograph of article 763509 («Base Corallo 120x240 cm - Glossy»), the size table's 120x240 cm 6 mm Glossy code of Base Corallo. Checked by build_florim.py."
+    },
+    {
+      "option": "Base Grigio",
+      "image": "raw/images/products/Base Grigio/763508_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Base Grigio» shows this photograph, titled «Araldica Base Grigio 120X240 Lucida 763508»; it is the photograph of article 763508 («Base Grigio 120x240 cm - Glossy»), the size table's 120x240 cm 6 mm Glossy code of Base Grigio. Checked by build_florim.py."
+    },
+    {
+      "option": "Base Azzurro",
+      "image": "raw/images/products/Base Azzurro/763507_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Base Azzurro» shows this photograph, titled «Araldica Base Azzurro 120X240 Lucida 763507»; it is the photograph of article 763507 («Base Azzurro 120x240 cm - Glossy»), the size table's 120x240 cm 6 mm Glossy code of Base Azzurro. Checked by build_florim.py."
+    },
+    {
+      "option": "Base Blu",
+      "image": "raw/images/products/Base Blu/763506_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Base Blu» shows this photograph, titled «Araldica Base Blu 120X240 Lucida 763506»; it is the photograph of article 763506 («Base Blu 120x240 cm - Glossy»), the size table's 120x240 cm 6 mm Glossy code of Base Blu. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall application (CEDIT_libro-autore-ARALDICA_2021 - ok.pdf, PDF page 63)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor application (CEDIT_libro-autore-ARALDICA_2021 - ok.pdf, PDF page 63)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/1864_009.jpg",
+      "alt": {
+        "el": "Σοφίτα με πλίνθινες καμάρες, πάγκο κουζίνας, καναπέ και πολυθρόνα, ένας τοίχος σε Araldica Base Azzurro 120x240 cm Glossy με Blasone Azzurro, το δάπεδο σε Cemento 120x240 cm Matte",
+        "en": "A loft with brick arches, a kitchen counter, a sofa and an armchair, a wall in Araldica Base Azzurro 120x240 cm Glossy with Blasone Azzurro, the floor in Cemento 120x240 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/1864_001.jpg",
+      "alt": {
+        "el": "Εστιατόριο με κόκκινους καναπέδες και στρογγυλά τραπέζια, ο τοίχος σε Araldica Base Corallo 120x240 cm Glossy με Blasone Corallo και Triangoli Corallo, το δάπεδο σε Cemento 120x120 cm Matte",
+        "en": "A restaurant with red banquettes and round tables, the wall in Araldica Base Corallo 120x240 cm Glossy with Blasone Corallo and Triangoli Corallo, the floor in Cemento 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CEDIT_libro-autore-ARALDICA_2021 - ok.pdf",
+      "label": {
+        "el": "Κατάλογος Araldica",
+        "en": "Araldica catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1864 - EN - ARALDICA - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Araldica (αγγλικά)",
+        "en": "Araldica technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, ARALDICA - Technical Features: σελίδα 1, 6 mm (MATTE (Cemento))",
+      "en": "Florim, ARALDICA - Technical Features: page 1, 6 mm (MATTE (Cemento))"
+    },
+    "columns": [
+      {
+        "heading": "6 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (Cemento)"
+          ]
+        }
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Cemento Blasone": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Blasone": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Triangoli": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Araldica Cemento - Blasone Perla 120X240 Naturale 763522»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Cemento Blasone": {
+        "names": [
+          "Cemento - Blasone Perla",
+          "Cemento - Blasone Rosa",
+          "Cemento - Blasone Senape",
+          "Cemento - Blasone Smeraldo",
+          "Cemento - Blasone Zaffiro"
+        ],
+        "proof": "The rows of «Cemento Blasone» print no colour of the collection as the colour list writes it: each title names its row by «Cemento - Blasone Perla», «Cemento - Blasone Rosa», «Cemento - Blasone Senape», «Cemento - Blasone Smeraldo», «Cemento - Blasone Zaffiro» (collection page data, e.g. «Cemento - Blasone Perla - Matte», code 763522)."
+      },
+      "Blasone": {
+        "names": [
+          "Azzurro",
+          "Blu",
+          "Corallo",
+          "Grigio"
+        ],
+        "proof": "The rows of «Blasone» print no colour of the collection as the colour list writes it: each title names its row by «Azzurro», «Blu», «Corallo», «Grigio» (collection page data, e.g. «Blasone Azzurro - Glossy», code 763511)."
+      },
+      "Triangoli": {
+        "names": [
+          "Azzurro",
+          "Blu",
+          "Corallo",
+          "Grigio"
+        ],
+        "proof": "The rows of «Triangoli» print no colour of the collection as the colour list writes it: each title names its row by «Azzurro», «Blu», «Corallo», «Grigio» (collection page data, e.g. «Triangoli Azzurro - Glossy», code 763515)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Federico Pepe as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Araldica's author's book) on its size tables, PDF pages 58 (the Base colours, Blasone and Triangoli) and 63 (Cemento, the engraved Cemento - Blasone slabs and the skirting), with the colour, size and finish the page gives it; read on the rendered pages, since the tables print the sizes as column heads.",
+    "Uses: wall and floor from the catalogue's size tables (PDF pages 58 and 63), whose legend prints «Wall application» and «Floor application»: they mark Cemento and the Cemento - Blasone slabs for wall and floor, the Base colours, Blasone and Triangoli for the wall only.",
+    "The technical table is the sheet's (ARALDICA - Technical Features: one 6 mm page, one column). The sheet notes under its table, in Italian, that it applies to the colour Cemento only («La presenta scheda è applicabile solo al colore Cemento»): it prints no figures for the decorated Base colours. Its joint note is printed in Italian only and is not stated as a fact.",
+    "Florim's «Araldica - Warnings decors» sheet (avvertenze-decori_araldica.pdf, not offered as a download) says the decorated slabs may show irregularities in drawing and colour from slab to slab, which are not defects, and are to be cleaned with water or neutral soap only, never with abrasive substances.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's loft Base Azzurro 120x240 cm (763507), Cemento 120x240 cm (763523) and Blasone Azzurro (763511); the head's restaurant Base Corallo 120x240 cm (763509), Cemento 120x120 cm (763525), Blasone Corallo (763513) and Triangoli Corallo (763517)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm'], 'Decorated porcelain stoneware': ['6 mm']}.",
+    "Batch e, 2026-12-06: the 29 setting photographs seen on per/ARALDICA/contact.jpg and the two chosen at 700 px; hero the page's cover (1864_001.jpg, a restaurant), card 1864_009.jpg (a loft). No band: no setting photograph is at least 1.75 times as wide as tall (the widest are 1.50).",
+    "Batch e: the catalogue cross-check finds every code on the author's book's PDF pages 58 and 63 but pairs none with its size (rotated column heads); all 21 were read on the rendered pages and agree.",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key.",
+    "Batch e: look «decorative», from the page's «The manifest extroversion of decor»."
+  ]
+}
