@@ -1,0 +1,183 @@
+{
+  "id": "florim-trav3rse-life-wavy",
+  "slug": "florim-trav3rse-life-wavy",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Trav3rse - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TRAV3RSE-LIFE/raw/documents/Trav3rse-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4803056f-7cd9-4133-9187-d75ae423adb5/pdf/Trav3rse-cat-09-2026.pdf",
+      "page": "PDF pages 16, 26, 74",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TRAV3RSE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TRAV3RSE-LIFE/raw/documents/2603 - EN - TRAV3RSE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4c0093d3-2f24-4282-b51f-dcee1a512cac/pdf/2603%20-%20EN%20-%20TRAV3RSE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/trav3rse-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Bark Wavy», «Bone Wavy», «Flint Wavy», «Hay Wavy»). The rows of «Wavy» print no colour of the collection as the colour list writes it: each title names its row by «Bark Wavy», «Bone Wavy», «Flint Wavy», «Hay Wavy» (collection page data, e.g. «Bark Wavy - Canneté», code 792616).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Wavy",
+  "brand": "florim",
+  "collection": "florim-trav3rse-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 9,
+      "codes": {
+        "bark-wavy": "792616",
+        "bone-wavy": "792614",
+        "flint-wavy": "792617",
+        "hay-wavy": "792615"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bark-wavy",
+      "name": "Bark Wavy",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "792616",
+        "en": "792616"
+      },
+      "image": 0
+    },
+    {
+      "id": "bone-wavy",
+      "name": "Bone Wavy",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "792614",
+        "en": "792614"
+      },
+      "image": 1
+    },
+    {
+      "id": "flint-wavy",
+      "name": "Flint Wavy",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "792617",
+        "en": "792617"
+      },
+      "image": 2
+    },
+    {
+      "id": "hay-wavy",
+      "name": "Hay Wavy",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "792615",
+        "en": "792615"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Canneté"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-trav3rse-life-wavy/792616-bark-wavy-1.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Wavy Bark Wavy, διακοσμητικό",
+        "en": "Wavy Bark Wavy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-trav3rse-life-wavy/792614-bone-wavy-1.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Wavy Bone Wavy, διακοσμητικό",
+        "en": "Wavy Bone Wavy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-trav3rse-life-wavy/792617-flint-wavy-2.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Wavy Flint Wavy, διακοσμητικό",
+        "en": "Wavy Flint Wavy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-trav3rse-life-wavy/792615-hay-2.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Wavy Hay Wavy, διακοσμητικό",
+        "en": "Wavy Hay Wavy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-trav3rse-life-wavy/792616-bark-wavy-1.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Wavy Bark Wavy, διακοσμητικό",
+        "en": "Wavy Bark Wavy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
