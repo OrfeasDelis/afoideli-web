@@ -1,0 +1,553 @@
+{
+  "id": "florim-flowtech",
+  "slug": "florim-flowtech",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Flowtech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Cat_Flowtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8be953d3-c346-4bd4-ab31-cbd13030c8e8/pdf/Cat_Flowtech.pdf",
+      "page": "PDF pages 9, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, FLOWTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/2132 - FLOWTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32cb4651-4991-4c35-bf44-2e1af09f959d/pdf/2132%20-%20FLOWTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Flowtech Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Flowtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70728d88-a82b-437b-b9df-93cbc7453948/pdf/Flowtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Flowtech, certificate (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Flowtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fed23de9-d474-4239-a5c3-56918a95c31a/pdf/Flowtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/flowtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Flowtech.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Russet 120x240 cm Matte (756645), the head's loft Burnished 120x120 cm Matte (757063). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has none.",
+    "Uses: floor and wall as the catalogue's captions print them; the catalogue also captions a «volume» (PDF pages 18 and 19), a use the record does not name, and prints no outdoor page.",
+    "The technical table is the sheet's (FLOWTECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page, high concentrations of acids and alkali on the 6 mm page), and a «-» printed in a cell is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Flowtech collection page (en): the summary from the storytelling subtitle («Flowtech is the result of the study of metal and its evolutionary transformation.») and the articles' production type («Fine porcelain stoneware»); the intro is the paragraph «Flowtech porcelain stoneware slabs define the style …», its two sentences as printed) and awaits the owner's review."
+  ],
+  "name": "Flowtech",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "metal",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο από τη μελέτη του μετάλλου και της εξελικτικής του μεταμόρφωσης.",
+    "en": "Fine porcelain stoneware from the study of metal and its evolutionary transformation."
+  },
+  "intro": {
+    "el": "Οι πλάκες γρες πορσελανάτου Flowtech ορίζουν το ύφος δημόσιων και ιδιωτικών χώρων με μια αποφασιστικά βιομηχανική όψη. Η χαρακτηριστική αισθητική μιας επιλογής μετάλλων συνδυάζεται έτσι με όσα προσφέρει το γρες πορσελανάτο της Florim: δεν αλλοιώνεται με τον χρόνο και αντέχει στις καιρικές συνθήκες.",
+    "en": "Flowtech porcelain stoneware slabs define the style of public and private spaces through a decisive industrial look. The iconic aesthetics of a specific selection of metals are thus combined with the advantages of unalterability over time and resistance to climatic conditions, typical of porcelain stoneware made by Florim."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "russet",
+      "name": "Russet",
+      "swatch": "/media/florim/flowtech/757061-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aged-bronze",
+      "name": "Aged Bronze",
+      "swatch": "/media/florim/flowtech/757062-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "burnished",
+      "name": "Burnished",
+      "swatch": "/media/florim/flowtech/757063-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6,
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "russet": "757908",
+          "aged-bronze": "757909",
+          "burnished": "757910"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "russet": "756645",
+          "aged-bronze": "756646",
+          "burnished": "756647"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "russet": "757061",
+          "aged-bronze": "757062",
+          "burnished": "757063"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "russet": "757058",
+          "aged-bronze": "757059",
+          "burnished": "757060"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "russet": "757070",
+          "aged-bronze": "757071",
+          "burnished": "757072"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "russet": {
+      "matte-r9": {
+        "src": "/media/florim/flowtech/757061-01.webp",
+        "swatch": "/media/florim/flowtech/757061-01.webp"
+      }
+    },
+    "aged-bronze": {
+      "matte-r9": {
+        "src": "/media/florim/flowtech/757062-01.webp",
+        "swatch": "/media/florim/flowtech/757062-01.webp"
+      }
+    },
+    "burnished": {
+      "matte-r9": {
+        "src": "/media/florim/flowtech/757063-01.webp",
+        "swatch": "/media/florim/flowtech/757063-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/flowtech/007-amb.webp",
+      "width": 1166,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με δύο ψηλούς καθρέφτες πάνω από μακρύ πάγκο με επιτοίχιες βρύσες, σε Flowtech Russet 120x240 cm Ματ",
+        "en": "A bathroom with two tall mirrors above a long counter with wall taps, in Flowtech Russet 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/flowtech/001-amb.webp",
+      "width": 1600,
+      "height": 1157,
+      "alt": {
+        "el": "Λοφτ με τραπεζαρία μπροστά σε ψηλά παράθυρα με μεταλλικά κουφώματα και τοίχους από τούβλο, με πατάρι από πάνω, σε Flowtech Burnished 120x120 cm Ματ",
+        "en": "A loft with a dining table before tall steel-framed windows and brick walls, a mezzanine above, in Flowtech Burnished 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "9 mm MATTE"
+    ],
+    "source": {
+      "el": "Florim, FLOWTECH - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE)",
+      "en": "Florim, FLOWTECH - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R9 (6° < α ≤ 10°)"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Flowtech",
+        "en": "Flowtech catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Flowtech (αγγλικά)",
+        "en": "Flowtech technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
