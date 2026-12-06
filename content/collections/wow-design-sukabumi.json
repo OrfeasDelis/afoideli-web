@@ -1,0 +1,321 @@
+{
+  "id": "wow-design-sukabumi",
+  "slug": "wow-design-sukabumi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SUKABUMI | WELLNESS, catalogue (PDF)",
+      "file": "scraping/WOW/SUKABUMI/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/SUKABUMI-web-baja.pdf",
+      "page": "PDF pages 3, 4, 6, 10, 12, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, WELLNESS SUKABUMI PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SUKABUMI/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_SUKABUMI_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/sukabumi/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2026 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row and of Sukabumi Pixel is the catalogue's (PDF page 18, Dimensional Features; PDF page 19, the technical drawings «SUKABUMI» and «SUKABUMI PIXEL»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 6) prints every colour and size the cards print, Sukabumi 11x11 cm in White, Green, Blue and Graphite and Sukabumi Pixel 15x15 cm in White, Green and Blue, and no finish word; its PDF page 4 names a «specially formulated matt enamel» and a «non-slip surface R11 / Class 3 / DCOF > 0.60», which the cards' «MATT, R11 NON-SLIP (MATT)» matches.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's courtyard pool is printed in the catalogue (PDF page 12) captioned «Sukabumi Green», which its alt text follows; the hero (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W14, W18) are printed on no packing sheet: the catalogue prints them as the price codes of SUKABUMI and SUKABUMI PIXEL (PDF page 18, «05. PRICE CODE / CODIGO TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Sukabumi collection page (en) and catalogue SUKABUMI | WELLNESS: the summary from the page's PRODUCT line («PORCELAIN BODY») and the second block's first paragraph («conceived for aquatic spaces and lounging areas where water is the leading element»); the intro's first sentence is the catalogue's introduction (PDF page 3), «and purifying capabilities» and «and intrinsic beauty» trimmed, the second the second block's third paragraph (also PDF page 4)) and awaits the owner's review."
+  ],
+  "name": "Sukabumi",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο, σχεδιασμένα για χώρους με νερό και χώρους χαλάρωσης όπου το νερό έχει τον πρώτο ρόλο.",
+    "en": "Porcelain tiles conceived for aquatic spaces and lounging areas where water is the leading element."
+  },
+  "intro": {
+    "el": "Εμπνευσμένο από την πέτρα Sukabumi, που εκτιμάται για τη φυσική της αισθητική, κάθε πλακάκι αντανακλά την ισορροπία του φυσικού κόσμου. Η συλλογή έχει δημιουργηθεί με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση σε εσωτερικούς και εξωτερικούς χώρους.",
+    "en": "Inspired by the Sukabumi stone, valued for its natural aesthetic, each tile is a reflection of the equilibrium of the natural world. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11x11cm / 4.3\"x4.3\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/sukabumi/132915-sukabumi-white-300x300-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/sukabumi/132914-sukabumi-green.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "swatch": "/media/wow-design/sukabumi/132916-sukabumi-blue.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/sukabumi/132917-sukabumi-graphite.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt-r11-non-slip-matt",
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt-r11-non-slip-matt": [
+      {
+        "format": "11x11cm / 4.3\"x4.3\"",
+        "thickness": 8.5,
+        "codes": {
+          "white": "132915",
+          "green": "132914",
+          "blue": "132916",
+          "graphite": "132917"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/sukabumi/8-sukabumi-green-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Εσωτερική αυλή με ρηχή πισίνα και υπερυψωμένη ζαρντινιέρα, με πλακάκια Sukabumi Green στην πρόσοψη της ζαρντινιέρας, στον πυθμένα και στο σκαλί της πισίνας",
+        "en": "A courtyard with a shallow pool and a raised planter, with Sukabumi Green tiles on the planter's face, the pool's floor and its step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/sukabumi/sukabumi-0000-amb29-verde-cmyk.webp",
+      "width": 1600,
+      "height": 1065,
+      "alt": {
+        "el": "Εξωτερική πισίνα μπροστά σε τρεις λευκές καμπάνες με ξαπλώστρες, με πλακάκια Sukabumi στον πυθμένα, στο χείλος και στα σκαλιά",
+        "en": "An outdoor pool before three white cabanas with loungers, with Sukabumi tiles on its floor, its edge and the steps"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "SUKABUMI | WELLNESS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος SUKABUMI | WELLNESS, σελίδα PDF 18 (σελίδα 32 του καταλόγου)",
+      "en": "WOW, catalogue SUKABUMI | WELLNESS, PDF page 18 (catalogue page 32)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 35 N/mm²; ≥ 1300 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 2: Graphite; PEI 3: Green & Blue; PEI 4: White"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          "R11 / CLASS 3 / DCOF >0,60"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Sukabumi",
+        "en": "Sukabumi catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Sukabumi",
+        "en": "Sukabumi packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
