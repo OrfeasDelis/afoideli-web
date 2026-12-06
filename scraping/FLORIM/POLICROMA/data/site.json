@@ -275,7 +275,7 @@
           "Alpi",
           "Conifera"
         ],
-        "proof": "The rows of «Cornice 120x240» print no colour of the collection as the colour list writes it: each title names its row by «Alpi», «Conifera» (collection page data, e.g. «Cornice Alpi - Matte», code 764091)."
+        "proof": "The rows of «Cornice 120x240» print the colour list's names but for those whose titles print «Alpi», «Conifera», no colour of the collection as the colour list writes it, by which each of those names its row (collection page data, e.g. «Cornice Alpi - Matte», code 764091)."
       },
       "Cornice 120x120": {
         "names": [
@@ -283,7 +283,7 @@
           "Conifera",
           "Mattone"
         ],
-        "proof": "The rows of «Cornice 120x120» print no colour of the collection as the colour list writes it: each title names its row by «Alpi», «Conifera», «Mattone» (collection page data, e.g. «Cornice Alpi - Matte», code 764099)."
+        "proof": "The rows of «Cornice 120x120» print the colour list's names but for those whose titles print «Alpi», «Conifera», «Mattone», no colour of the collection as the colour list writes it, by which each of those names its row (collection page data, e.g. «Cornice Alpi - Matte», code 764099)."
       }
     }
   },
