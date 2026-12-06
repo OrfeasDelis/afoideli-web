@@ -1,0 +1,144 @@
+{
+  "id": "florim-les-origines-mosaic-3x3",
+  "slug": "florim-les-origines-mosaic-3x3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Les Origines - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Cat_Les Origines.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4ad259e-99f3-4fe8-ac18-cc3948c567b6/pdf/Cat_Les%20Origines.pdf",
+      "page": "PDF pages 7, 9, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LES ORIGINES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/2274 - LES ORIGINES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cd51e8e9-6ba1-4a66-ae74-93902007c2e5/pdf/2274%20-%20LES%20ORIGINES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/58021f7d-5ad1-4182-811a-30b5d010b791/pdf/Les%20Origines%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines, certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87eb75b3-5998-40a3-99c0-5f53f5c264f2/pdf/Les%20Origines%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/les-origines",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x3",
+  "brand": "florim",
+  "collection": "florim-les-origines",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "origines-argent": "770347",
+        "origines-blanc": "770349",
+        "origines-ombre-dor-e": "770348",
+        "origines-or": "770350"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "origines-argent",
+      "name": "Origines Argent",
+      "swatch": "/media/florim/les-origines/769959-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770347",
+        "en": "770347"
+      }
+    },
+    {
+      "id": "origines-blanc",
+      "name": "Origines Blanc",
+      "swatch": "/media/florim/les-origines/769961-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770349",
+        "en": "770349"
+      }
+    },
+    {
+      "id": "origines-ombre-dor-e",
+      "name": "Origines Ombre Dorée",
+      "swatch": "/media/florim/les-origines/769960-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770348",
+        "en": "770348"
+      }
+    },
+    {
+      "id": "origines-or",
+      "name": "Origines Or",
+      "swatch": "/media/florim/les-origines/769962-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770350",
+        "en": "770350"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Mix"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Mosaic 3x3, ψηφιδωτό",
+        "en": "Mosaic 3x3, mosaic"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

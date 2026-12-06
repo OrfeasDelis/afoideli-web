@@ -1,0 +1,228 @@
+{
+  "id": "florim-les-origines-skirting-board-9-mm",
+  "slug": "florim-les-origines-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Les Origines - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Cat_Les Origines.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4ad259e-99f3-4fe8-ac18-cc3948c567b6/pdf/Cat_Les%20Origines.pdf",
+      "page": "PDF pages 7, 9, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LES ORIGINES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/2274 - LES ORIGINES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cd51e8e9-6ba1-4a66-ae74-93902007c2e5/pdf/2274%20-%20LES%20ORIGINES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/58021f7d-5ad1-4182-811a-30b5d010b791/pdf/Les%20Origines%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines, certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87eb75b3-5998-40a3-99c0-5f53f5c264f2/pdf/Les%20Origines%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/les-origines",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Origines Ombre Doree»). The rows of «Skirting Board 9 mm» print the colour list's names but for Origines Ombre Dorée, whose titles print «Origines Ombre Doree», without the accent (collection page data, «Skirting Origines Ombre Doree - Glossy», code 770364): those finishes are named as their titles print them.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-les-origines",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "origines-argent-glossy": "770363",
+        "origines-argent-matte-naturale": "770359",
+        "origines-blanc-glossy": "770365",
+        "origines-blanc-matte-naturale": "770361",
+        "origines-ombre-doree-glossy": "770364",
+        "origines-ombre-doree-matte-naturale": "770360",
+        "origines-or-glossy": "770366",
+        "origines-or-matte-naturale": "770362"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "origines-argent-glossy",
+      "name": "Origines Argent",
+      "swatch": "/media/florim/les-origines/769959-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770363",
+        "en": "770363"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "origines-argent-matte-naturale",
+      "name": "Origines Argent",
+      "swatch": "/media/florim/les-origines/769959-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770359",
+        "en": "770359"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "origines-blanc-glossy",
+      "name": "Origines Blanc",
+      "swatch": "/media/florim/les-origines/769961-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770365",
+        "en": "770365"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "origines-blanc-matte-naturale",
+      "name": "Origines Blanc",
+      "swatch": "/media/florim/les-origines/769961-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770361",
+        "en": "770361"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "origines-ombre-doree-glossy",
+      "name": "Origines Ombre Doree",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "770364",
+        "en": "770364"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "origines-ombre-doree-matte-naturale",
+      "name": "Origines Ombre Doree",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "770360",
+        "en": "770360"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "origines-or-glossy",
+      "name": "Origines Or",
+      "swatch": "/media/florim/les-origines/769962-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770366",
+        "en": "770366"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "origines-or-matte-naturale",
+      "name": "Origines Or",
+      "swatch": "/media/florim/les-origines/769962-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770362",
+        "en": "770362"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/les-origines/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/les-origines/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
