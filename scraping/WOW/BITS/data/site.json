@@ -279,7 +279,8 @@
     "The photographs print no captions on the page; the hero's courtyard is printed in the catalogue (PDF page 12) with the caption «Bits Celadon Matt 12,5% & Cider Matt 12,5% / Bits Square Tundra Matt 75% / Wall: Bits Celadon Matt, Celadon Gloss / Bits Square Celadon Gloss» and the card's living room (PDF page 7) with «Bits Tundra Matt 25% & Kale Matt 75% / Wall: Bits Celadon Gloss & Tundra Gloss», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references in brackets (W26, W16, WS3) are WOW's price codes, not packing references: no packing sheet prints them, and the catalogue prints them in its price-code table («05. PRICE CODE», PDF page 14: BITS W26, BITS SQUARE W16, BITS EDGE WS3); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files are not collected.",
-    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The page's head prints Bits' size as «3,7x11,6 cm / 1.6”x4.6”»; its 19 cards of that size print «1.5”x4.6”», which the record shows."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
