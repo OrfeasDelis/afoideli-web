@@ -1,0 +1,484 @@
+{
+  "slug": "florim-biotech",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο με επιφάνειες εμπνευσμένες από την πέτρα, σε μεγάλα μεγέθη για αρχιτεκτονικά έργα.",
+      "en": "Fine porcelain stoneware with material surfaces inspired by stone, in large formats for architectural projects."
+    },
+    "intro": {
+      "el": "Biotech: υλικό και τεχνολογία για αρχιτεκτονικά έργα. Οι επιφάνειες, εμπνευσμένες από την πέτρα, ορίζουν την ταυτότητά της, συνδυάζοντας τεχνικές επεξεργασίας, δημιουργικότητα και βιομηχανική τεχνογνωσία.",
+      "en": "Biotech: material and technology for architectural projects. Material surfaces inspired by stone define its identity, combining processing techniques, creativity and industrial expertise."
+    },
+    "source": "Florim, Biotech collection page (en): the summary from the paragraph «Designed for architectural projects, Biotech offers a selection of large-format industrial stones …» («Material surfaces inspired by stone», «large-format», «architectural projects») and the articles' production type («Fine porcelain stoneware»); the intro is the storytelling subtitle («Biotech: material and technology for architectural projects.») and that paragraph's second sentence, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Mix": "Mix",
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Matte Soft": "Matte Soft",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 4": "Κλάση 4",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft - R9",
+      "id": "matte-soft-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Canneté - R10",
+      "id": "cannete-r10",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Crema Stone",
+      "image": "raw/images/products/Crema Stone/778793.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Crema Stone» shows this photograph, titled «Biotech Crema Stone 120X120 Matte 6mm - 778793»; it is the photograph of article 778793 («Crema Stone 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Crema Stone. Checked by build_florim.py."
+    },
+    {
+      "option": "Stonewood",
+      "image": "raw/images/products/Stonewood/779023.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Stonewood» shows this photograph, titled «Biotech Stonewood 120X120 Matte 6mm - 779023»; it is the photograph of article 779023 («Stonewood 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Stonewood. Checked by build_florim.py."
+    },
+    {
+      "option": "Lapis Greige",
+      "image": "raw/images/products/Lapis Greige/778794.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Lapis Greige» shows this photograph, titled «Biotech Lapis Greige 120X120 Matte 6mm - 778794»; it is the photograph of article 778794 («Lapis Greige 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Lapis Greige. Checked by build_florim.py."
+    },
+    {
+      "option": "Serizzo Stone",
+      "image": "raw/images/products/Serizzo Stone/778792.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Serizzo Stone» shows this photograph, titled «Biotech Serizzo 120X120 Matte 6mm - 778792»; it is the photograph of article 778792 («Serizzo Stone 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Serizzo Stone. Checked by build_florim.py."
+    },
+    {
+      "option": "Soap Stone",
+      "image": "raw/images/products/Soap Stone/778795.jpg",
+      "surfaces": [
+        "Matte Soft - R9"
+      ],
+      "proof": "Collection page data: the colour card «Soap Stone» shows this photograph, titled «Biotech Soap 120X120 Soft 6mm - 778795»; it is the photograph of article 778795 («Soap Stone 120x120 cm - Matte Soft»), the size table's 120x120 cm 6 mm Matte Soft - R9 code of Soap Stone. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 9, 13, 18, 19, 27, 29, 32, 33, 37, 41, 50 and 53)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall (catalogue captions, PDF pages 12, 13, 15, 18, 19, 23, 40, 43, 45 and 47)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "table top (catalogue captions, PDF pages 27 and 29)",
+      "as": [
+        "worktop"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Biotech (1).pdf, PDF page 63)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/ARC-Biotech-62-4_H_Crema Stone.jpg",
+      "alt": {
+        "el": "Καθιστικό με τζάκι και στοιβαγμένα ξύλα σε εσοχή του τοίχου, σε Biotech Crema Stone 120x120 cm Ματ",
+        "en": "A living room with a fireplace and stacked logs set into the wall, in Biotech Crema Stone 120x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/ARC-Biotech-29-1_F_Soap Stone_Serizzo.jpg",
+      "alt": {
+        "el": "Ενιαίο καθιστικό με σκούρους καναπέδες, έπιπλο τηλεόρασης και ξύλινες βιβλιοθήκες πίσω από τζαμαρίες, σε Biotech Serizzo Stone 120x280 cm Ματ και Soap Stone 120x240 cm Matte Soft",
+        "en": "An open living room with dark sofas, a television unit and wooden bookshelves behind glazed walls, in Biotech Serizzo Stone 120x280 cm Matte and Soap Stone 120x240 cm Matte Soft"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Biotech (1).pdf",
+      "label": {
+        "el": "Κατάλογος Biotech",
+        "en": "Biotech catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2404 - BIOTECH - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Biotech (αγγλικά)",
+        "en": "Biotech technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, BIOTECH - Technical Features: σελίδα 1, 6 mm (MATTE SOFT, MATTE)· σελίδα 2, 9 mm (MATTE SOFT, MATTE, CANNETÉ, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, BIOTECH - Technical Features: page 1, 6 mm (MATTE SOFT, MATTE); page 2, 9 mm (MATTE SOFT, MATTE, CANNETÉ, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm CANNETÉ",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "CANNETÉ"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SOFT",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm CANNETÉ",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 2 (9 mm CANNETÉ), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm MATTE SOFT",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 1 (6 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm MATTE",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm MATTE SOFT",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 1 (6 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm MATTE",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE SOFT",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 1 (6 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2404 - BIOTECH - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Touch": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Squares": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Herringbone 6 mm": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Herringbone 9 mm": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Biotech Crema Stone Touch 9mm - 779353»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "withheld": [
+    {
+      "code": "779357",
+      "note": "779357 is not shown: the page prints «Squares Soap Stone - Matte» (33,5x37, 6 mm, surface «Matte»), while the catalogue (Cat_Biotech (1).pdf, PDF page 60) prints the Squares in Soap Stone, 779357, as MATTE SOFT, the surface in which the page prints every other Soap Stone tile. Withheld until the two agree on the surface."
+    },
+    {
+      "code": "779583",
+      "note": "779583 is not shown: the page prints «Skirting Soap Stone - Matte Naturale» (4,6x120, 9 mm, surface «Matte - Naturale»), while the catalogue's special-trims table (Cat_Biotech (1).pdf, PDF page 61) prints the Soap Stone skirting, 779583, as MATTE SOFT. Withheld until the two agree on the surface."
+    },
+    {
+      "code": "779036",
+      "note": "779036 is not shown: the page prints «Step Stonewood - Matte Soft» (33x120x3, 9 mm, surface «Matte Soft»), while the catalogue's special-trims table (Cat_Biotech (1).pdf, PDF page 61) prints the Stonewood step, 779036, as MATTE. Withheld until the two agree on the surface."
+    }
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Biotech.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Crema Stone 120x120 cm Matte (778793), the head's living room Serizzo Stone 120x280 cm Matte (778772) and Soap Stone 120x240 cm Matte Soft (778790). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has none.",
+    "The page computes the inch sizes of the Squares (33,5x37 cm) and Herringbone (44,9x69,8 cm) pieces from the cm figures without their commas («131⁷⁄₈″x14 ⁹⁄₁₆″», «176³⁄₄″x274 ¹³⁄₁₆″», which would be 335x37 and 449x698 cm); the catalogue prints the cm sizes (PDF page 60: the Squares «33,5x37», and both Herringbone drawings «44,9 cm» by «69,8 cm»), and the record shows them. No inch size is shown. Not flagged, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website». The codes: 779356, 779357 (withheld for its surface), 779358 to 779363.",
+    "The page's surface «Smart In&Out - R11 + PTV» is the one its titles call «Grip» («Crema Stone 120x120 cm - Grip»), which the catalogue's code tables and the technical sheet print «GRIP»: the technical table's GRIP columns are that surface.",
+    "Uses: floor, wall and table top as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 63), which prints the 20 mm tile's direct installation on grass or over gravel. The catalogue also captions a kitchen island and a shelf (PDF pages 21 to 37), which the record's uses do not name.",
+    "The technical table is the sheet's (BIOTECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page; the dynamic coefficient of friction and the pendulum test on the 6 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm', '20 mm']}.",
+    "Batch a, 2026-12-06: setting photographs seen on per/BIOTECH/contact.jpg and each choice at full size, among those whose file name and Florim's list agree; card ARC-Biotech-62-4_H_Crema Stone.jpg, head the page's cover ARC-Biotech-29-1_F_Soap Stone_Serizzo.jpg; no band (no setting photograph reaches 1.75).",
+    "Inch sizes (orchestrator's rule of 22:40, amended on the owner's word of 21:50): the eight Squares and Herringbone codes print an inch size computed without the comma; the catalogue prints the same cm sizes (the Herringbone's in its two drawings, read at 400 dpi), so the cm sizes are shown with a non-blocking sentence in unknown. 779357 is withheld for its surface, not its size.",
+    "Withheld: 779357, the Squares in Soap Stone, «Matte» on the page and «MATTE SOFT» in the catalogue (PDF page 60). Cross-check otherwise: the six Herringbone codes are printed under «HERRINGBONE» with no size in the table, their size in the drawings.",
+    "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
+    "Uses: «outdoor» from per/BIOTECH/readings.json (PDF page 63, «Direct installation on grass»), verified by build_florim.py. Look: stone («industrial stones», «Material surfaces inspired by stone»).",
+    "Batch a, follow-up: a code-by-code surface check against the catalogue's table rows (each code's row read for its surface word, then the rendered page) found two more trims the catalogue prints in another surface than the page, on PDF page 61: the Soap Stone skirting 779583 (page «Matte - Naturale», catalogue «MATTE SOFT») and the Stonewood step 779036 (page «Matte Soft», catalogue «MATTE»); both withheld. The page's own article names agree with its surfaces («SOAP STONE MAT BS», «STONEWOOD SOFT GR»); the catalogue prints one surface per colour for both pieces."
+  ]
+}

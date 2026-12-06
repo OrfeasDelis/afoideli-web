@@ -1,0 +1,150 @@
+{
+  "id": "florim-bw-marble-step",
+  "slug": "florim-bw-marble-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, B&W_marble - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/Cat_B&W_Marble.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9092faaf-48c6-480e-b9c8-15a883be3de5/pdf/Cat_B%26W_Marble.pdf",
+      "page": "PDF pages 7, 9",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, B&W_MARBLE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/0193 - B&W_MARBLE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef1b1da-f3a8-47f9-8ced-46211659811f/pdf/0193%20-%20B%26W_MARBLE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5056cb42-436c-4f79-a9c9-ad84075ab13b/pdf/B%26W%20Marble%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble, certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3a9fb93e-b083-43fa-8bca-7a57e253946b/pdf/B%26W%20Marble%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/bw_marble",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-bw-marble",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "black": "767423",
+        "breach": "767426",
+        "white": "767422"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": "/media/florim/bw-marble/751188.webp",
+      "status": "documented",
+      "note": {
+        "el": "767423",
+        "en": "767423"
+      }
+    },
+    {
+      "id": "breach",
+      "name": "Breach",
+      "swatch": "/media/florim/bw-marble/765575-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767426",
+        "en": "767426"
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/bw-marble/751174.webp",
+      "status": "documented",
+      "note": {
+        "el": "767422",
+        "en": "767422"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-bw-marble-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-bw-marble-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

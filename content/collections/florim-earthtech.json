@@ -1,0 +1,954 @@
+{
+  "id": "florim-earthtech",
+  "slug": "florim-earthtech",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Earthtech/ - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Cat_Earthech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6dc1220c-8724-41f8-b72d-ecbe09fb5691/pdf/Cat_Earthech.pdf",
+      "page": "PDF pages 7, 9, 99",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EARTHTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/2294 - EARTHTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8cff5e4-c2f4-4a6b-beeb-6a0774a3f319/pdf/2294%20-%20EARTHTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e598ed2f-3c2f-45d5-81da-c24ded972467/pdf/Earthtech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d92b4ad-8d31-42d4-ba53-55aa1997ce80/pdf/Earthtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech, certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e5d8b26-2c69-483c-825a-45540a403479/pdf/Earthtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/earthtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Earthtech.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Fog_Flakes 120x120 cm (776943) and Desert_Ground 120x280 cm (771450), the band's station platform Pumice_Ground 60x60 cm (776977) and Pumice_Flakes 60x120 cm (776960).",
+    "The head's photograph, the page's cover «FLORIM - Earthtech - 00», is filed as pav.fog_ground_120x120_riv_outback_flakes.120x240_1.jpg (a floor in Fog_Ground 120x120, a wall in Outback_Flakes 120x240) while Florim's list for it names Outback_Flakes 120x240 cm (776930) and Desert_Ground 120x120 cm (777184): its alt text names the collection only until the two agree.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «EARTHTECH OUTDOOR» page (PDF page 99), which prints the 20 mm slab's direct installation on grass or over gravel, on a sand-cement screed and on fixed or adjustable feet.",
+    "The technical table is the sheet's (EARTHTECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm and 20 mm pages), and the 9 mm page's «-» for the glossy tile's slip rows is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The catalogue also prints «on demand» codes for the Fronds, Leaves and Twist decors in the other colours (PDF pages 90, 92, 94 and 96); the page does not print them, and the record does not show them.",
+    "772753 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772753 is piece 1), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772754 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772754 is piece 2), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772755 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772755 is piece 3), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772756 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772756 is piece 4), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772737 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772737 is piece 1), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772738 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772738 is piece 2), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772739 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772739 is piece 3), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772740 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772740 is piece 4), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772745 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772745 is piece 1), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772746 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772746 is piece 2), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772747 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772747 is piece 3), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772748 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772748 is piece 4), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece.",
+    "772716 is not shown: the page prints «Decor Twist - Matte PTV» (30x30, 9 mm, colour «Mix», surface «Matte PTV»), while the catalogue (Cat_Earthech.pdf, PDF page 96) prints the Twist decor 772716 as CARBON_FLAKES GLOSSY with PUMICE_FLAKES MATTE PTV, two finishes, one of them glossy. Withheld until the two agree on the decor's surface.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Earthtech collection page (en): the intro is the paragraph «Earthtech reinterprets earth as a material …», its two sentences as printed; the summary from the paragraph «Earthtech refers to a return to the origins of the Florim brand …» («a technical full-body product that blends surface and thickness, arising from the spontaneous mixing of small fragments and pigments of various shades») and the articles' production type («Fine porcelain stoneware»)) and awaits the owner's review."
+  ],
+  "name": "Earthtech",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Γρες πορσελανάτο ενιαίας μάζας, όπου επιφάνεια και πάχος γίνονται ένα, από μείγμα μικρών θραυσμάτων και χρωστικών σε διάφορες αποχρώσεις.",
+    "en": "Full-body porcelain stoneware that blends surface and thickness, from a mix of small fragments and pigments of various shades."
+  },
+  "intro": {
+    "el": "Η Earthtech επανερμηνεύει τη γη ως υλικό και στοιχείο σχεδιασμού, μέσα από τη σύγχρονη ματιά της Florim. Η βιομηχανική και τεχνολογική έρευνα δίνει μια συλλογή ενιαίας μάζας που συνδυάζει τον αισθητικό πειραματισμό με την τεχνική απόδοση.",
+    "en": "Earthtech reinterprets earth as a material and design element through Florim’s contemporary perspective. Industrial and technological research gives rise to a full-body collection that combines aesthetic experimentation with technical performance."
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "pumice-flakes",
+      "name": "Pumice_Flakes",
+      "swatch": "/media/florim/earthtech/776941-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "desert-flakes",
+      "name": "Desert_Flakes",
+      "swatch": "/media/florim/earthtech/776944-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fog-flakes",
+      "name": "Fog_Flakes",
+      "swatch": "/media/florim/earthtech/776943-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbon-flakes",
+      "name": "Carbon_Flakes",
+      "swatch": "/media/florim/earthtech/776945-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "savannah-flakes",
+      "name": "Savannah_Flakes",
+      "swatch": "/media/florim/earthtech/776940-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "outback-flakes",
+      "name": "Outback_Flakes",
+      "swatch": "/media/florim/earthtech/776942-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pumice-ground",
+      "name": "Pumice_Ground",
+      "swatch": "/media/florim/earthtech/771607-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "desert-ground",
+      "name": "Desert_Ground",
+      "swatch": "/media/florim/earthtech/771626-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fog-ground",
+      "name": "Fog_Ground",
+      "swatch": "/media/florim/earthtech/771627-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbon-ground",
+      "name": "Carbon_Ground",
+      "swatch": "/media/florim/earthtech/771628-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "savannah-ground",
+      "name": "Savannah_Ground",
+      "swatch": "/media/florim/earthtech/771629-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "outback-ground",
+      "name": "Outback_Ground",
+      "swatch": "/media/florim/earthtech/771630-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "pumice-ground": "771449",
+          "desert-ground": "771450",
+          "fog-ground": "771451",
+          "carbon-ground": "771452",
+          "savannah-ground": "771453",
+          "outback-ground": "771454"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "pumice-ground": "771459",
+          "desert-ground": "771462",
+          "fog-ground": "771463",
+          "carbon-ground": "771464",
+          "savannah-ground": "771465",
+          "outback-ground": "771466"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "pumice-ground": "771607",
+          "desert-ground": "771626",
+          "fog-ground": "771627",
+          "carbon-ground": "771628",
+          "savannah-ground": "771629",
+          "outback-ground": "771630"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "pumice-ground": "771631",
+          "desert-ground": "771632",
+          "fog-ground": "771633",
+          "carbon-ground": "771634",
+          "savannah-ground": "771635",
+          "outback-ground": "771636"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-flakes": "776929",
+          "desert-flakes": "776932",
+          "fog-flakes": "776931",
+          "carbon-flakes": "776933",
+          "savannah-flakes": "776928",
+          "outback-flakes": "776930"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-ground": "777189",
+          "pumice-flakes": "776941",
+          "desert-ground": "777184",
+          "desert-flakes": "776944",
+          "fog-ground": "777185",
+          "fog-flakes": "776943",
+          "carbon-ground": "777186",
+          "carbon-flakes": "776945",
+          "savannah-flakes": "776940",
+          "savannah-ground": "777187",
+          "outback-ground": "777188",
+          "outback-flakes": "776942"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-ground": "776958",
+          "pumice-flakes": "776960",
+          "desert-ground": "776953",
+          "desert-flakes": "776963",
+          "fog-ground": "776954",
+          "fog-flakes": "776962",
+          "carbon-ground": "776955",
+          "carbon-flakes": "776965",
+          "savannah-flakes": "776959",
+          "savannah-ground": "776956",
+          "outback-ground": "776957",
+          "outback-flakes": "776961"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-ground": "776977",
+          "pumice-flakes": "776979",
+          "desert-ground": "776972",
+          "desert-flakes": "776982",
+          "fog-ground": "776973",
+          "fog-flakes": "776981",
+          "carbon-ground": "776974",
+          "carbon-flakes": "776983",
+          "savannah-flakes": "776978",
+          "savannah-ground": "776975",
+          "outback-ground": "776976",
+          "outback-flakes": "776980"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-flakes": "776923",
+          "desert-flakes": "776926",
+          "fog-flakes": "776925",
+          "carbon-flakes": "776927",
+          "savannah-flakes": "776922",
+          "outback-flakes": "776924"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-flakes": "776935",
+          "desert-flakes": "776938",
+          "fog-flakes": "776937",
+          "carbon-flakes": "776939",
+          "savannah-flakes": "776934",
+          "outback-flakes": "776936"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-flakes": "776947",
+          "desert-flakes": "776951",
+          "fog-flakes": "776949",
+          "carbon-flakes": "776952",
+          "savannah-flakes": "776946",
+          "outback-flakes": "776948"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "pumice-flakes": "776967",
+          "desert-flakes": "776970",
+          "fog-flakes": "776969",
+          "carbon-flakes": "776971",
+          "savannah-flakes": "776966",
+          "outback-flakes": "776968"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "pumice-ground": "771805",
+          "desert-ground": "771806",
+          "fog-ground": "771807",
+          "carbon-ground": "771808"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "pumice-flakes": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/776941-01.webp",
+        "swatch": "/media/florim/earthtech/776941-01.webp"
+      }
+    },
+    "desert-flakes": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/776944-01.webp",
+        "swatch": "/media/florim/earthtech/776944-01.webp"
+      }
+    },
+    "fog-flakes": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/776943-01.webp",
+        "swatch": "/media/florim/earthtech/776943-01.webp"
+      }
+    },
+    "carbon-flakes": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/776945-01.webp",
+        "swatch": "/media/florim/earthtech/776945-01.webp"
+      }
+    },
+    "savannah-flakes": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/776940-01.webp",
+        "swatch": "/media/florim/earthtech/776940-01.webp"
+      }
+    },
+    "outback-flakes": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/776942-01.webp",
+        "swatch": "/media/florim/earthtech/776942-01.webp"
+      }
+    },
+    "pumice-ground": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/771607-01.webp",
+        "swatch": "/media/florim/earthtech/771607-01.webp"
+      }
+    },
+    "desert-ground": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/771626-01.webp",
+        "swatch": "/media/florim/earthtech/771626-01.webp"
+      }
+    },
+    "fog-ground": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/771627-01.webp",
+        "swatch": "/media/florim/earthtech/771627-01.webp"
+      }
+    },
+    "carbon-ground": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/771628-01.webp",
+        "swatch": "/media/florim/earthtech/771628-01.webp"
+      }
+    },
+    "savannah-ground": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/771629-01.webp",
+        "swatch": "/media/florim/earthtech/771629-01.webp"
+      }
+    },
+    "outback-ground": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/earthtech/771630-01.webp",
+        "swatch": "/media/florim/earthtech/771630-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/earthtech/19-2294-19-sld.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Πολυθρόνα με υποπόδιο κάτω από φωτιστικό δαπέδου με τόξο, δίπλα σε τζαμαρία, με περιοδικά στο δάπεδο, σε Earthtech Fog_Flakes 120x120 cm και Desert_Ground 120x280 cm, Ματ PTV",
+        "en": "A lounge chair and ottoman under an arc floor lamp beside a glazed wall, magazines on the floor, in Earthtech Fog_Flakes 120x120 cm and Desert_Ground 120x280 cm, Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/earthtech/pav-fog-ground-120x120-riv-outback-flakes-120x240-1.webp",
+      "width": 1600,
+      "height": 1202,
+      "alt": {
+        "el": "Χώρος με ξύλινα τραπέζια και πάγκους μπροστά σε γυάλινο διαχωριστικό και αιωρούμενη σκάλα, με δάπεδο και τοίχο σε Earthtech",
+        "en": "A room with wooden tables and benches before a glass partition and a floating staircase, the floor and wall in Earthtech"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/earthtech/01-2294-01-sld.webp",
+      "width": 1600,
+      "height": 907,
+      "alt": {
+        "el": "Αποβάθρα σταθμού με σειρές μεταλλικών καθισμάτων, χάρτη σε κορνίζα και οθόνες δρομολογίων, σε Earthtech Pumice_Ground 60x60 cm και Pumice_Flakes 60x120 cm, Ματ PTV",
+        "en": "A station platform with rows of metal seats, a framed map and timetable screens, in Earthtech Pumice_Ground 60x60 cm and Pumice_Flakes 60x120 cm, Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE PTV",
+      "9 mm GLOSSY",
+      "9 mm MATTE PTV",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, EARTHTECH - Technical Features: σελίδα 1, 6 mm (MATTE PTV)· σελίδα 2, 9 mm (GLOSSY, MATTE PTV)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, EARTHTECH - Technical Features: page 1, 6 mm (MATTE PTV); page 2, 9 mm (GLOSSY, MATTE PTV); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "≥ 0,60 wet",
+          "-",
+          "≥ 0,60 wet",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Earthtech",
+        "en": "Earthtech catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Earthtech (αγγλικά)",
+        "en": "Earthtech technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "florim-stontech40-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-stontech40-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stontech/4.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Cat_Stontech 4.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5b5c5c2-e6f7-47aa-9873-3857a6c4bba5/pdf/Cat_Stontech%204.pdf",
+      "page": "PDF pages 8, 9, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONTECH/4.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/1857 - STONTECH 4.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e06ac4ce-524c-4a4c-920b-970d73266b43/pdf/1857%20-%20STONTECH%204.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stontech/4.0, certificate (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Stontech 4.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9862938-76c6-44f2-b5af-2d160e87a3ed/pdf/Stontech%204.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stontech/4.0 Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Stontech 4.0 (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8c7d4de-4a55-4bf5-b35d-93e25642748e/pdf/Stontech%204.0%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stontech/4.0 Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Stontech 4.0 (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2268777e-41f9-48ec-915b-79a79ee250ec/pdf/Stontech%204.0%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stontech40",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-stontech40",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "stone-01-glossy": "761443",
+        "stone-01-matte": "761445",
+        "stone-02-matte": "761446"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "stone-01-glossy",
+      "name": "Stone_01",
+      "swatch": "/media/florim/stontech40/761512-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761443",
+        "en": "761443"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "stone-01-matte",
+      "name": "Stone_01",
+      "swatch": "/media/florim/stontech40/761512-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761445",
+        "en": "761445"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "stone-02-matte",
+      "name": "Stone_02",
+      "swatch": "/media/florim/stontech40/761515-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761446",
+        "en": "761446"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-stontech40-staggered-wall-module-magnum-7-5x15/761443.webp",
+      "width": 1600,
+      "height": 1363,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone_01 Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone_01 Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stontech40-staggered-wall-module-magnum-7-5x15/761445.webp",
+      "width": 1600,
+      "height": 1363,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone_01 Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone_01 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stontech40-staggered-wall-module-magnum-7-5x15/761446.webp",
+      "width": 1600,
+      "height": 1360,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone_02 Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone_02 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-stontech40-staggered-wall-module-magnum-7-5x15/761443.webp",
+      "width": 1600,
+      "height": 1363,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone_01 Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone_01 Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

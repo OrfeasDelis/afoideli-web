@@ -1,0 +1,4376 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+  },
+  "collection": {
+    "name": "Rawtech",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The worn look is the new distinctive character of cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "lang": "en",
+        "text": "Fine porcelain stoneware with a worn concrete effect.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "lang": "en",
+        "text": "Rawtech enriches the range of cement-inspired products, expressing an unmistakable style by combining captivating graphics with highly interesting technical performance.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "lang": "en",
+        "text": "Rawtech is fine porcelain stoneware with a worn, weathered concrete effect, where imperfection becomes the distinctive feature of a product with a markedly industrial character.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "lang": "en",
+        "text": "The contemporary color palette is developed on modular formats and surfaces resistant to the demands of the most complex construction applications, meeting the needs of sophisticated living with a contemporary taste.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "Due to the different production technologies, contiguous installation of products with different thickness may give a non-homogeneous result. For this reason we do not recommend this option.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Raw-White",
+        "code": null,
+        "swatch": "raw/images/products/Raw-White/752200_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/rawtech/raw-white",
+        "previewTitle": "Rawtech Raw-White 60X60 Naturale 752200",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Raw-Dust",
+        "code": null,
+        "swatch": "raw/images/products/Raw-Dust/752203_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/rawtech/raw-dust",
+        "previewTitle": "Rawtech Raw-Dust 60X60 Naturale 752203",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Raw-Mud",
+        "code": null,
+        "swatch": "raw/images/products/Raw-Mud/752202_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/rawtech/raw-mud",
+        "previewTitle": "Rawtech Raw-Mud 60X60 Naturale 752202",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Raw-Coal",
+        "code": null,
+        "swatch": "raw/images/products/Raw-Coal/752201_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/rawtech/raw-coal",
+        "previewTitle": "Rawtech Raw-Coal 60X60 Naturale 752201",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R9",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Matte - R10 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "120x240 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust"
+        ],
+        "codes": {
+          "Raw-White": "757825",
+          "Raw-Dust": "757826"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x94¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "120x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust"
+        ],
+        "codes": {
+          "Raw-White": "757821",
+          "Raw-Dust": "757822"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust"
+        ],
+        "codes": {
+          "Raw-White": "757817",
+          "Raw-Dust": "757818"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "752196",
+          "Raw-Dust": "752199",
+          "Raw-Mud": "752198",
+          "Raw-Coal": "752197"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "753922",
+          "Raw-Dust": "753924",
+          "Raw-Mud": "753923",
+          "Raw-Coal": "753925"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "752208",
+          "Raw-Dust": "752211",
+          "Raw-Mud": "752210",
+          "Raw-Coal": "752209"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "80x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "752188",
+          "Raw-Dust": "752191",
+          "Raw-Mud": "752190",
+          "Raw-Coal": "752189"
+        },
+        "sizeInch": [
+          "31¹⁄₂″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "752204",
+          "Raw-Dust": "752207",
+          "Raw-Mud": "752206",
+          "Raw-Coal": "752205"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "752200",
+          "Raw-Dust": "752203",
+          "Raw-Mud": "752202",
+          "Raw-Coal": "752201"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust"
+        ],
+        "codes": {
+          "Raw-White": "762773",
+          "Raw-Dust": "762774"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Raw-White",
+          "Raw-Dust",
+          "Raw-Mud",
+          "Raw-Coal"
+        ],
+        "codes": {
+          "Raw-White": "762732",
+          "Raw-Dust": "762735",
+          "Raw-Mud": "762734",
+          "Raw-Coal": "762733"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Staggered Strip Module Raw-Coal - Matte",
+        "title": "Staggered Strip Module Raw-Coal - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-Coal",
+        "code": "752213",
+        "image": "raw/images/decors/752213.jpg",
+        "articleName": "Raw-Coal",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Staggered Strip Module Raw-Dust - Matte",
+        "title": "Staggered Strip Module Raw-Dust - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-Dust",
+        "code": "752215",
+        "image": "raw/images/decors/752215.jpg",
+        "articleName": "Raw-Dust",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Staggered Strip Module Raw-Mud - Matte",
+        "title": "Staggered Strip Module Raw-Mud - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-Mud",
+        "code": "752214",
+        "image": "raw/images/decors/752214.jpg",
+        "articleName": "Raw-Mud",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Staggered Strip Module Raw-White - Matte",
+        "title": "Staggered Strip Module Raw-White - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-White",
+        "code": "752212",
+        "image": "raw/images/decors/752212.jpg",
+        "articleName": "Raw-White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Mosaic Raw-Coal - Matte",
+        "title": "Mosaic Raw-Coal - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-Coal",
+        "code": "753907",
+        "image": "raw/images/decors/753907.jpg",
+        "articleName": "Raw-Coal",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Mosaic Raw-Dust - Matte",
+        "title": "Mosaic Raw-Dust - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-Dust",
+        "code": "753906",
+        "image": "raw/images/decors/753906.jpg",
+        "articleName": "Raw-Dust",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Mosaic Raw-Mud - Matte",
+        "title": "Mosaic Raw-Mud - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-Mud",
+        "code": "753905",
+        "image": "raw/images/decors/753905.jpg",
+        "articleName": "Raw-Mud",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Mosaic Raw-White - Matte",
+        "title": "Mosaic Raw-White - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Raw-White",
+        "code": "753904",
+        "image": "raw/images/decors/753904.jpg",
+        "articleName": "Raw-White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Angolo Dx/Sx Raw Coal - Matte Naturale",
+        "title": "Step Angolo Dx/Sx Raw Coal - Matte Naturale",
+        "family": "Right/Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Coal",
+        "code": "754095",
+        "image": "raw/images/special-pieces/gradino angolo dxsx.png",
+        "articleName": "RAWTECH RAW COAL SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw Coal Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Angolo Dx/Sx Raw Dust - Matte Naturale",
+        "title": "Step Angolo Dx/Sx Raw Dust - Matte Naturale",
+        "family": "Right/Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Dust",
+        "code": "754094",
+        "image": "raw/images/special-pieces/gradino angolo dxsx.png",
+        "articleName": "RAWTECH RAW DUST SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw Dust Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Angolo Dx/Sx Raw Mud - Matte Naturale",
+        "title": "Step Angolo Dx/Sx Raw Mud - Matte Naturale",
+        "family": "Right/Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Mud",
+        "code": "754093",
+        "image": "raw/images/special-pieces/gradino angolo dxsx.png",
+        "articleName": "RAWTECH RAW MUD SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw Mud Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Angolo Dx/Sx Raw White - Matte Naturale",
+        "title": "Step Angolo Dx/Sx Raw White - Matte Naturale",
+        "family": "Right/Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-White",
+        "code": "754092",
+        "image": "raw/images/special-pieces/gradino angolo dxsx.png",
+        "articleName": "RAWTECH RAW WHITE SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Skirting Raw Coal - Matte Naturale",
+        "title": "Skirting Raw Coal - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Coal",
+        "code": "752217",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "RAWTECH RAW COAL MAT BS 4,6X60",
+        "description": "Battiscopa Raw Coal Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Skirting Raw Dust - Matte Naturale",
+        "title": "Skirting Raw Dust - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Dust",
+        "code": "752219",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "RAWTECH RAW DUST MAT BS 4,6X60",
+        "description": "Battiscopa Raw Dust Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Skirting Raw Mud - Matte Naturale",
+        "title": "Skirting Raw Mud - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Mud",
+        "code": "752218",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "RAWTECH RAW MUD MAT BS 4,6X60",
+        "description": "Battiscopa Raw Mud Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Skirting Raw White - Matte Naturale",
+        "title": "Skirting Raw White - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-White",
+        "code": "752216",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "RAWTECH RAW WHITE MAT BS 4,6X60",
+        "description": "Battiscopa Raw White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Raw Coal - Matte Naturale",
+        "title": "Step Raw Coal - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Coal",
+        "code": "753911",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "RAWTECH RAW COAL MAT GR 33X120",
+        "description": "Gradino Raw Coal Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Raw Dust - Matte Naturale",
+        "title": "Step Raw Dust - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Dust",
+        "code": "753910",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "RAWTECH RAW DUST MAT GR 33X120",
+        "description": "Gradino Raw Dust Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Raw Mud - Matte Naturale",
+        "title": "Step Raw Mud - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Mud",
+        "code": "753909",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "RAWTECH RAW MUD MAT GR 33X120",
+        "description": "Gradino Raw Mud Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Step Raw White - Matte Naturale",
+        "title": "Step Raw White - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-White",
+        "code": "753908",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "RAWTECH RAW WHITE MAT GR 33X120",
+        "description": "Gradino Raw White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Left Corner Step Raw Coal - Matte Naturale",
+        "title": "Left Corner Step Raw Coal - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Coal",
+        "code": "753919",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "RAWTECH RAW COAL SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw Coal Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Left Corner Step Raw Dust - Matte Naturale",
+        "title": "Left Corner Step Raw Dust - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Dust",
+        "code": "753918",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "RAWTECH RAW DUST SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw Dust Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Left Corner Step Raw Mud - Matte Naturale",
+        "title": "Left Corner Step Raw Mud - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Mud",
+        "code": "753917",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "RAWTECH RAW MUD SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw Mud Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Left Corner Step Raw White - Matte Naturale",
+        "title": "Left Corner Step Raw White - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-White",
+        "code": "753916",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "RAWTECH RAW WHITE SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Right Corner Step Raw Coal - Matte Naturale",
+        "title": "Right Corner Step Raw Coal - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Coal",
+        "code": "753915",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "RAWTECH RAW COAL DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw Coal Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Right Corner Step Raw Dust - Matte Naturale",
+        "title": "Right Corner Step Raw Dust - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Dust",
+        "code": "753914",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "RAWTECH RAW DUST DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw Dust Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Right Corner Step Raw Mud - Matte Naturale",
+        "title": "Right Corner Step Raw Mud - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-Mud",
+        "code": "753913",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "RAWTECH RAW MUD DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw Mud Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "name": "Right Corner Step Raw White - Matte Naturale",
+        "title": "Right Corner Step Raw White - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Raw-White",
+        "code": "753912",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "RAWTECH RAW WHITE DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 700",
+        "requirementMm": null,
+        "value": "Average value 1350 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Release of hazardous substances",
+        "class": null,
+        "requirement": "Declared value for GL surfaces intended for countertop applications",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class A (12° ≤ α < 18°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "1844 - RAWTECH - Technical Features.pdf#page=3"
+      }
+    ],
+    "applications": [
+      {
+        "text": "floor (catalogue captions, PDF pages 9, 15, 16, 23, 25, 31 and 35)",
+        "sourceUrl": "Cat_Rawtech.pdf#page=9"
+      },
+      {
+        "text": "Direct installation on grass (Cat_Rawtech.pdf, PDF page 43)",
+        "sourceUrl": "Cat_Rawtech.pdf#page=43"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Raw-White/752200_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d7e5d5d-3afe-4aa0-9e49-c7ba96f6d880/image/752200_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 60X60 Naturale 752200",
+        "codes": [
+          "752200"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/752203_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/823404fd-8586-405d-8f4a-11c2832ae967/image/752203_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X60 Naturale 752203"
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/752202_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ab937e99-2a28-4a05-9fa2-5771aaf14e96/image/752202_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 60X60 Naturale 752202",
+        "codes": [
+          "752202"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/752201_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e8ac38f-0ac3-4b71-beeb-1c800037aaf2/image/752201_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 60X60 Naturale 752201",
+        "codes": [
+          "752201"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/762773_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/33110c20-098b-4c2f-9f6d-517b16cc2e45/image/762773_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 60X120 Strutturata - 762773 faccia 6",
+        "codes": [
+          "762773"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/762732_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9399085-6251-4fe3-9106-bd299eede3a4/image/762732_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 60X60 Strutturata - 762732 faccia 6",
+        "codes": [
+          "762732"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/753922_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/294c6a68-63c9-4a23-b6d2-c6b2854d64b3/image/753922_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 60X60 Strutturata 753922 faccia 6",
+        "codes": [
+          "753922"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/752188_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e74bb820-72c8-47cc-a972-dfb32faac133/image/752188_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 80X80 Naturale 752188",
+        "codes": [
+          "752188"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/752208_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/07cec38f-a8e1-461f-9874-42fbbb6d0258/image/752208_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 30X60 Strutturata 752208",
+        "codes": [
+          "752208"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/752204_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3440885a-b7dc-4798-9f01-aabcceb5a978/image/752204_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 30X60 Naturale 752204",
+        "codes": [
+          "752204"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/752196_14.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaefd3ab-b409-43f4-92e1-38ac5cb791a6/image/752196_14.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 60X120 Naturale 752196 faccia 14",
+        "codes": [
+          "752196"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/757821_22.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ddc8e2d-027b-4fb7-9c95-d15f2b6ee1cf/image/757821_22.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 120X120 Naturale 757821 faccia 22",
+        "codes": [
+          "757821"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/757825_11.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24ec53ee-af65-4af1-b8c4-01e4f91bd8b4/image/757825_11.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 120X240 Naturale 757825 faccia 11",
+        "codes": [
+          "757825"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-White/757817_44.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e7b33dbc-9e9b-463a-ac54-57560b0ebc9e/image/757817_44.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White 60X120 Naturale 757817 faccia 44",
+        "codes": [
+          "757817"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/762774_05.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed1c5ec9-735d-4e30-8e7a-0b299886b513/image/762774_05.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X120 Strutturata - 762774 faccia 5",
+        "codes": [
+          "762774"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/762735_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13dd942f-8998-43d7-a521-582de4e985cd/image/762735_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X60 Strutturata - 762735 faccia 6",
+        "codes": [
+          "762735"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/757818_44.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1cc2015-825d-4c83-a79d-a0e174b1e9af/image/757818_44.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X120 Naturale 757818 faccia 44",
+        "codes": [
+          "757818"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/757826_11.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f8a67e2d-47bb-4d16-b729-6d5e1376fa75/image/757826_11.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 120X240 Naturale 757826 faccia 11",
+        "codes": [
+          "757826"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/757822_22.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c0ba60f4-ee83-48f4-a44a-27266a0dd696/image/757822_22.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 120X120 Naturale 757822 faccia 22",
+        "codes": [
+          "757822"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/753924_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a0e054cf-0a17-419f-a900-75c893dc1ee6/image/753924_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X60 Strutturata 753924 faccia 6",
+        "codes": [
+          "753924"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/752211_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2ae8159d-4561-4830-9c2e-97f361b181a6/image/752211_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 30X60 Strutturata 752211",
+        "codes": [
+          "752211"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/752199_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a8c4b649-7485-43cc-93eb-52039bed323e/image/752199_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X120 Naturale 752199",
+        "codes": [
+          "752199"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/752203_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3e4a670c-c55b-402d-8e34-37e5a7c1b76d/image/752203_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 60X60 Naturale 752203 faccia 6",
+        "codes": [
+          "752203"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/752207_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d69ea393-6f8f-4e9e-9ca0-ab0c79843422/image/752207_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 30X60 Naturale 752207",
+        "codes": [
+          "752207"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Dust/752191_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d09d4aab-b394-4657-b67d-c678ad704d45/image/752191_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust 80X80 Naturale 752191",
+        "codes": [
+          "752191"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/762734_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f70a489a-ffe1-4b52-886e-bba39577bb87/image/762734_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 60X60 Strutturata - 762734 faccia 6",
+        "codes": [
+          "762734"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/753923_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/81aa8b6d-d6ea-4a40-8a3d-cf9dbcbf0a88/image/753923_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 60X60 Strutturata 753923 faccia 6",
+        "codes": [
+          "753923"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/752206_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a80bce3c-d2db-47e5-bf6e-7f80078f8454/image/752206_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 30X60 Naturale 752206",
+        "codes": [
+          "752206"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/752210_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc9940ae-732d-4dd4-a052-b415831a5c37/image/752210_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 30X60 Strutturata 752210",
+        "codes": [
+          "752210"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/752198_05.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3dd8eb6b-5b54-4afe-b95e-0f7567bd167b/image/752198_05.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 60X120 Naturale 752198 faccia 5",
+        "codes": [
+          "752198"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Mud/752190_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7010dc29-02f8-4de2-bce7-e86804dacc81/image/752190_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud 80X80 Naturale 752190",
+        "codes": [
+          "752190"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/762733_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35b1a528-8456-4d16-b2f1-3ecb8d871081/image/762733_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 60X60 Strutturata - 762733 faccia 6",
+        "codes": [
+          "762733"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/753925_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ab7a798b-8d28-44e2-ba81-ee2ee1e65438/image/753925_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 60X60 Strutturata 753925 faccia 6",
+        "codes": [
+          "753925"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/752209_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc16710e-7c90-40c8-a477-2f42df283d6f/image/752209_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 30X60 Strutturata 752209",
+        "codes": [
+          "752209"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/752189_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32bdc599-7092-45c2-8f05-58e708e678de/image/752189_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 80X80 Naturale 752189",
+        "codes": [
+          "752189"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/752205_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d326286-1490-4deb-9268-08eaa44b69d7/image/752205_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 30X60 Naturale 752205",
+        "codes": [
+          "752205"
+        ]
+      },
+      {
+        "file": "raw/images/products/Raw-Coal/752197_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1c972981-eaaf-490c-bb0d-402f362421bc/image/752197_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal 60X120 Naturale 752197",
+        "codes": [
+          "752197"
+        ]
+      },
+      {
+        "file": "raw/images/decors/752213.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9eff602e-3669-4219-9280-a6733e65bb93/image/752213.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal Modulo Listello Sfalsato-21X40 Naturale 752213",
+        "codes": [
+          "752213"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/752215.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20057649-d9cd-4ca9-9e88-3cc7f3f0a877/image/752215.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust Modulo Listello Sfalsato-21X40 Naturale 752215",
+        "codes": [
+          "752215"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/752214.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/663fe4c5-f897-4661-8dcf-cad27d6d3261/image/752214.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud Modulo Listello Sfalsato-21X40 Naturale 752214",
+        "codes": [
+          "752214"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/752212.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/15a0b9da-1c5f-4e02-9edb-3eee2b6f1ad8/image/752212.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White Modulo Listello Sfalsato-21X40 Naturale 752212",
+        "codes": [
+          "752212"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/753907.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0bea31e1-d1c2-447c-93fd-1b9147d99e50/image/753907.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Coal Mosaico_3X3-30X30 Naturale 753907",
+        "codes": [
+          "753907"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/753906.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a580779-4505-4a7f-a279-abd8fc8a5a64/image/753906.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Dust Mosaico_3X3-30X30 Naturale 753906",
+        "codes": [
+          "753906"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/753905.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b6fa2699-e3cd-481f-a967-62854f18dd3d/image/753905.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-Mud Mosaico_3X3-30X30 Naturale 753905",
+        "codes": [
+          "753905"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/753904.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5fe53028-855c-48cf-ba70-23dd97075b5a/image/753904.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech Raw-White Mosaico_3X3-30X30 Naturale 753904",
+        "codes": [
+          "753904"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo dxsx.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a67c4468-2e7e-4293-9708-e12a6a301828/image/gradino%20angolo%20dxsx.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild der rechten Ecke der Stufe",
+        "codes": [
+          "754095",
+          "754094",
+          "754093",
+          "754092"
+        ],
+        "family": "Right/Left Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "752217",
+          "752219",
+          "752218",
+          "752216"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Стилизованное изображение шага",
+        "codes": [
+          "753911",
+          "753910",
+          "753909",
+          "753908"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des linken Eckschritts",
+        "codes": [
+          "753919",
+          "753918",
+          "753917",
+          "753916"
+        ],
+        "family": "Left Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo destra.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des rechten Eckschritts",
+        "codes": [
+          "753915",
+          "753914",
+          "753913",
+          "753912"
+        ],
+        "family": "Right Corner Step"
+      },
+      {
+        "file": "raw/images/settings/1844_019.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c6fc3b65-ad12-4141-8fb7-de86fb78dfc0/image/1844_019.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 19",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE STRUTTURATO 30X60 RET",
+            "description": "Raw-White",
+            "surface": "Grip",
+            "code": "752208"
+          },
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_023.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bf22367b-9022-4bae-bf07-132005af709b/image/1844_023.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 23",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752196"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_018.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3166ab82-c10a-47c2-88ee-0a2f71a005ad/image/1844_018.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 18",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 80X80 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752188"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_017.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d19c4499-b797-475f-a47b-4fa58998c193/image/1844_017.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 80X80 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752188"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_020.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/19e9a35d-269a-4155-9a3f-4261c9a13629/image/1844_020.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 20",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE STRUTTURATO 30X60 RET",
+            "description": "Raw-White",
+            "surface": "Grip",
+            "code": "752208"
+          },
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_003.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/96e572b4-a5a1-47c4-a3c6-5dccc7b775c4/image/1844_003.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-DUST NAT 60X60 RET",
+            "description": "Raw-Dust",
+            "surface": "Matte",
+            "code": "752203"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_007.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70a1213c-b877-4723-80aa-826785e077cf/image/1844_007.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-DUST NAT 60X60 RET",
+            "description": "Raw-Dust",
+            "surface": "Matte",
+            "code": "752203"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_010.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e59723d7-9ef3-4c0b-be94-0000269a8768/image/1844_010.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE STRUTTURATO 30X60 RET",
+            "description": "Raw-White",
+            "surface": "Grip",
+            "code": "752208"
+          },
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_011.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e78e8cb-1b0f-41e6-b737-b1c40f126fa3/image/1844_011.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_014.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/df248874-96ae-4700-8508-221a14cdcdec/image/1844_014.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-COAL NAT 80X80 RET",
+            "description": "Raw-Coal",
+            "surface": "Matte",
+            "code": "752189"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_013.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebc879ac-9203-4c7c-98e7-59235c39cb0f/image/1844_013.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-COAL NAT 80X80 RET",
+            "description": "Raw-Coal",
+            "surface": "Matte",
+            "code": "752189"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_024.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e826f9d-19ec-4b52-81a6-f9643e375044/image/1844_024.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 24",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752196"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_025.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/46750ae8-1a3b-4959-aa0a-eeafe7c602bc/image/1844_025.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 25",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752196"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_026.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9999b90-8f55-4f77-ba7d-19deb550c919/image/1844_026.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 26",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752196"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_021.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/91cddda3-9b28-45f7-85c9-c50a2b497469/image/1844_021.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 21",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752196"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_008.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/54d02f09-3e8f-47fb-8437-cb26ea76ede0/image/1844_008.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-DUST NAT 80X80 RET",
+            "description": "Raw-Dust",
+            "surface": "Matte",
+            "code": "752191"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_001.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87f4e19e-6601-430b-a2e3-a90eca5eb6b3/image/1844_001.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 01",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-DUST NAT 80X80 RET",
+            "description": "Raw-Dust",
+            "surface": "Matte",
+            "code": "752191"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_004.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c4318545-b302-4e36-8785-a1249f783ff7/image/1844_004.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-DUST NAT 60X60 RET",
+            "description": "Raw-Dust",
+            "surface": "Matte",
+            "code": "752203"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_009.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f076ea1b-729f-44d0-8131-0df71a83823e/image/1844_009.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE STRUTTURATO 30X60 RET",
+            "description": "Raw-White",
+            "surface": "Grip",
+            "code": "752208"
+          },
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_015.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/79f20612-9005-41cb-9201-422da549f725/image/1844_015.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_016.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/33ca9901-8b48-4b17-aee9-d31bff407806/image/1844_016.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+            "description": "Raw-Mud",
+            "surface": "Matte",
+            "code": "752198"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1844_022.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2ff203e1-10a9-45e4-9eda-0f4b1a061848/image/1844_022.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Rawtech - ambientata 27",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+            "description": "Raw-White",
+            "surface": "Matte",
+            "code": "752196"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_Rawtech.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/256c119b-1dd3-443d-8ec6-3c5f6580d155/pdf/Cat_Rawtech.pdf",
+        "title": "Rawtech - Catalog",
+        "kind": "catalogue",
+        "pages": 51,
+        "textFile": "raw/documents/text/Cat_Rawtech.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "file": "raw/documents/1844 - RAWTECH - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebbd5307-a69a-4954-a791-f0f03fa73b76/pdf/1844%20-%20RAWTECH%20-%20Technical%20Features.pdf",
+        "title": "RAWTECH - Technical Features",
+        "kind": "technical",
+        "pages": 3,
+        "textFile": "raw/documents/text/1844 - RAWTECH - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "file": "raw/documents/Rawtech (Magnum).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9679b3ad-fff2-4a86-aed9-f05762fc97e0/pdf/Rawtech%20%28Magnum%29.pdf",
+        "title": "LEED Rawtech Magnum (6 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Rawtech (Magnum).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "file": "raw/documents/Rawtech.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9272faba-3e06-4c8a-83c6-9e5016d74c99/pdf/Rawtech.pdf",
+        "title": "LEED Rawtech",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Rawtech.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      },
+      {
+        "file": "raw/documents/Rawtech (20 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a2bca030-cc5d-4d7e-8f53-43d62cb0bf17/pdf/Rawtech%20%2820%20mm%29.pdf",
+        "title": "LEED Rawtech Outdoor (20 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Rawtech (20 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/rawtech"
+      }
+    ],
+    "brandLine": "Architectural Design",
+    "code": "1844",
+    "articles": [
+      {
+        "code": "762773",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 60x120 cm - Grip",
+        "name": "RAWTECH RAW-WHITE STR 20MM 60X120 RET",
+        "description": "Raw-White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/33110c20-098b-4c2f-9f6d-517b16cc2e45/image/762773_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "762732",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 60x60 cm - Grip",
+        "name": "RAWTECH RAW-WHITE STR 20MM 60X60 RET",
+        "description": "Raw-White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9399085-6251-4fe3-9106-bd299eede3a4/image/762732_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753922",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 60x60 cm - Grip",
+        "name": "RAWTECH RAW-WHITE STRUTTURATO 60X60 RET",
+        "description": "Raw-White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/294c6a68-63c9-4a23-b6d2-c6b2854d64b3/image/753922_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752188",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 80x80 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT 80X80 RET",
+        "description": "Raw-White",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e74bb820-72c8-47cc-a972-dfb32faac133/image/752188_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752208",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 30x60 cm - Grip",
+        "name": "RAWTECH RAW-WHITE STRUTTURATO 30X60 RET",
+        "description": "Raw-White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/07cec38f-a8e1-461f-9874-42fbbb6d0258/image/752208_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752204",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 30x60 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT 30X60 RET",
+        "description": "Raw-White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3440885a-b7dc-4798-9f01-aabcceb5a978/image/752204_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752196",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 60x120 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT 60X120 RET",
+        "description": "Raw-White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaefd3ab-b409-43f4-92e1-38ac5cb791a6/image/752196_14.jpg",
+        "faces": 26
+      },
+      {
+        "code": "752200",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 60x60 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT 60X60 RET",
+        "description": "Raw-White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d7e5d5d-3afe-4aa0-9e49-c7ba96f6d880/image/752200_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "757821",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 120x120 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT.6MM 120X120 RET",
+        "description": "Raw-White",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ddc8e2d-027b-4fb7-9c95-d15f2b6ee1cf/image/757821_22.jpg",
+        "faces": 22
+      },
+      {
+        "code": "757825",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 120x240 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT.6MM 120X240 RET",
+        "description": "Raw-White",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24ec53ee-af65-4af1-b8c4-01e4f91bd8b4/image/757825_11.jpg",
+        "faces": 11
+      },
+      {
+        "code": "757817",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-White",
+        "title": "Raw-White 60x120 cm - Matte",
+        "name": "RAWTECH RAW-WHITE NAT.6MM 60X120 RET",
+        "description": "Raw-White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e7b33dbc-9e9b-463a-ac54-57560b0ebc9e/image/757817_44.jpg",
+        "faces": 44
+      },
+      {
+        "code": "762774",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 60x120 cm - Grip",
+        "name": "RAWTECH RAW-DUST STR 20MM 60X120 RET",
+        "description": "Raw-Dust",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed1c5ec9-735d-4e30-8e7a-0b299886b513/image/762774_05.jpg",
+        "faces": 6
+      },
+      {
+        "code": "762735",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 60x60 cm - Grip",
+        "name": "RAWTECH RAW-DUST STR 20MM 60X60 RET",
+        "description": "Raw-Dust",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13dd942f-8998-43d7-a521-582de4e985cd/image/762735_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "757818",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 60x120 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT.6MM 60X120 RET",
+        "description": "Raw-Dust",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1cc2015-825d-4c83-a79d-a0e174b1e9af/image/757818_44.jpg",
+        "faces": 44
+      },
+      {
+        "code": "757826",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 120x240 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT.6MM 120X240 RET",
+        "description": "Raw-Dust",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f8a67e2d-47bb-4d16-b729-6d5e1376fa75/image/757826_11.jpg",
+        "faces": 11
+      },
+      {
+        "code": "757822",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 120x120 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT.6MM 120X120 RET",
+        "description": "Raw-Dust",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c0ba60f4-ee83-48f4-a44a-27266a0dd696/image/757822_22.jpg",
+        "faces": 22
+      },
+      {
+        "code": "753924",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 60x60 cm - Grip",
+        "name": "RAWTECH RAW-DUST STRUTTURATO 60X60 RET",
+        "description": "Raw-Dust",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a0e054cf-0a17-419f-a900-75c893dc1ee6/image/753924_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752211",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 30x60 cm - Grip",
+        "name": "RAWTECH RAW-DUST STRUTTURATO 30X60 RET",
+        "description": "Raw-Dust",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2ae8159d-4561-4830-9c2e-97f361b181a6/image/752211_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752199",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 60x120 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT 60X120 RET",
+        "description": "Raw-Dust",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a8c4b649-7485-43cc-93eb-52039bed323e/image/752199_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752203",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 60x60 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT 60X60 RET",
+        "description": "Raw-Dust",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3e4a670c-c55b-402d-8e34-37e5a7c1b76d/image/752203_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752207",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 30x60 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT 30X60 RET",
+        "description": "Raw-Dust",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d69ea393-6f8f-4e9e-9ca0-ab0c79843422/image/752207_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752191",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Dust",
+        "title": "Raw-Dust 80x80 cm - Matte",
+        "name": "RAWTECH RAW-DUST NAT 80X80 RET",
+        "description": "Raw-Dust",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d09d4aab-b394-4657-b67d-c678ad704d45/image/752191_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "762734",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 60x60 cm - Grip",
+        "name": "RAWTECH RAW-MUD  STR 20MM 60X60 RET",
+        "description": "Raw-Mud",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f70a489a-ffe1-4b52-886e-bba39577bb87/image/762734_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753923",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 60x60 cm - Grip",
+        "name": "RAWTECH RAW-MUD STRUTTURATO 60X60 RET",
+        "description": "Raw-Mud",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/81aa8b6d-d6ea-4a40-8a3d-cf9dbcbf0a88/image/753923_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752206",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 30x60 cm - Matte",
+        "name": "RAWTECH RAW-MUD NAT 30X60 RET",
+        "description": "Raw-Mud",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a80bce3c-d2db-47e5-bf6e-7f80078f8454/image/752206_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752210",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 30x60 cm - Grip",
+        "name": "RAWTECH RAW-MUD STRUTTURATO 30X60 RET",
+        "description": "Raw-Mud",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc9940ae-732d-4dd4-a052-b415831a5c37/image/752210_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752198",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 60x120 cm - Matte",
+        "name": "RAWTECH RAW-MUD NAT 60X120 RET",
+        "description": "Raw-Mud",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3dd8eb6b-5b54-4afe-b95e-0f7567bd167b/image/752198_05.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752202",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 60x60 cm - Matte",
+        "name": "RAWTECH RAW-MUD NAT 60X60 RET",
+        "description": "Raw-Mud",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ab937e99-2a28-4a05-9fa2-5771aaf14e96/image/752202_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752190",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Mud",
+        "title": "Raw-Mud 80x80 cm - Matte",
+        "name": "RAWTECH RAW-MUD NAT 80X80 RET",
+        "description": "Raw-Mud",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7010dc29-02f8-4de2-bce7-e86804dacc81/image/752190_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "762733",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 60x60 cm - Grip",
+        "name": "RAWTECH RAW-COAL  STR 20MM 60X60 RET",
+        "description": "Raw-Coal",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/35b1a528-8456-4d16-b2f1-3ecb8d871081/image/762733_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "753925",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 60x60 cm - Grip",
+        "name": "RAWTECH RAW-COAL STRUTTURATO 60X60 RET",
+        "description": "Raw-Coal",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ab7a798b-8d28-44e2-ba81-ee2ee1e65438/image/753925_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752209",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 30x60 cm - Grip",
+        "name": "RAWTECH RAW-COAL STRUTTURATO 30X60 RET",
+        "description": "Raw-Coal",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc16710e-7c90-40c8-a477-2f42df283d6f/image/752209_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752189",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 80x80 cm - Matte",
+        "name": "RAWTECH RAW-COAL NAT 80X80 RET",
+        "description": "Raw-Coal",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32bdc599-7092-45c2-8f05-58e708e678de/image/752189_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752205",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 30x60 cm - Matte",
+        "name": "RAWTECH RAW-COAL NAT 30X60 RET",
+        "description": "Raw-Coal",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d326286-1490-4deb-9268-08eaa44b69d7/image/752205_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752201",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 60x60 cm - Matte",
+        "name": "RAWTECH RAW-COAL NAT 60X60 RET",
+        "description": "Raw-Coal",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e8ac38f-0ac3-4b71-beeb-1c800037aaf2/image/752201_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752197",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Raw-Coal",
+        "title": "Raw-Coal 60x120 cm - Matte",
+        "name": "RAWTECH RAW-COAL NAT 60X120 RET",
+        "description": "Raw-Coal",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1c972981-eaaf-490c-bb0d-402f362421bc/image/752197_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "752213",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Raw-Coal",
+        "title": "Staggered Strip Module Raw-Coal - Matte",
+        "name": "Raw-Coal",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9eff602e-3669-4219-9280-a6733e65bb93/image/752213.jpg",
+        "faces": 1
+      },
+      {
+        "code": "752215",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Raw-Dust",
+        "title": "Staggered Strip Module Raw-Dust - Matte",
+        "name": "Raw-Dust",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20057649-d9cd-4ca9-9e88-3cc7f3f0a877/image/752215.jpg",
+        "faces": 1
+      },
+      {
+        "code": "752214",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Raw-Mud",
+        "title": "Staggered Strip Module Raw-Mud - Matte",
+        "name": "Raw-Mud",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/663fe4c5-f897-4661-8dcf-cad27d6d3261/image/752214.jpg",
+        "faces": 1
+      },
+      {
+        "code": "752212",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Raw-White",
+        "title": "Staggered Strip Module Raw-White - Matte",
+        "name": "Raw-White",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/15a0b9da-1c5f-4e02-9edb-3eee2b6f1ad8/image/752212.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753907",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Raw-Coal",
+        "title": "Mosaic Raw-Coal - Matte",
+        "name": "Raw-Coal",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0bea31e1-d1c2-447c-93fd-1b9147d99e50/image/753907.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753906",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Raw-Dust",
+        "title": "Mosaic Raw-Dust - Matte",
+        "name": "Raw-Dust",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a580779-4505-4a7f-a279-abd8fc8a5a64/image/753906.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753905",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Raw-Mud",
+        "title": "Mosaic Raw-Mud - Matte",
+        "name": "Raw-Mud",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b6fa2699-e3cd-481f-a967-62854f18dd3d/image/753905.jpg",
+        "faces": 1
+      },
+      {
+        "code": "753904",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Raw-White",
+        "title": "Mosaic Raw-White - Matte",
+        "name": "Raw-White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5fe53028-855c-48cf-ba70-23dd97075b5a/image/753904.jpg",
+        "faces": 1
+      },
+      {
+        "code": "754095",
+        "table": "Special pieces",
+        "family": "Right/Left Corner Step",
+        "colour": "Raw-Coal",
+        "title": "Step Angolo Dx/Sx Raw Coal - Matte Naturale",
+        "name": "RAWTECH RAW COAL SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw Coal Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a67c4468-2e7e-4293-9708-e12a6a301828/image/gradino%20angolo%20dxsx.png",
+        "faces": 1
+      },
+      {
+        "code": "754094",
+        "table": "Special pieces",
+        "family": "Right/Left Corner Step",
+        "colour": "Raw-Dust",
+        "title": "Step Angolo Dx/Sx Raw Dust - Matte Naturale",
+        "name": "RAWTECH RAW DUST SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw Dust Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a67c4468-2e7e-4293-9708-e12a6a301828/image/gradino%20angolo%20dxsx.png",
+        "faces": 1
+      },
+      {
+        "code": "754093",
+        "table": "Special pieces",
+        "family": "Right/Left Corner Step",
+        "colour": "Raw-Mud",
+        "title": "Step Angolo Dx/Sx Raw Mud - Matte Naturale",
+        "name": "RAWTECH RAW MUD SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw Mud Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a67c4468-2e7e-4293-9708-e12a6a301828/image/gradino%20angolo%20dxsx.png",
+        "faces": 1
+      },
+      {
+        "code": "754092",
+        "table": "Special pieces",
+        "family": "Right/Left Corner Step",
+        "colour": "Raw-White",
+        "title": "Step Angolo Dx/Sx Raw White - Matte Naturale",
+        "name": "RAWTECH RAW WHITE SX+DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Dx/Sx Raw White Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a67c4468-2e7e-4293-9708-e12a6a301828/image/gradino%20angolo%20dxsx.png",
+        "faces": 1
+      },
+      {
+        "code": "752217",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Raw-Coal",
+        "title": "Skirting Raw Coal - Matte Naturale",
+        "name": "RAWTECH RAW COAL MAT BS 4,6X60",
+        "description": "Battiscopa Raw Coal Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "752219",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Raw-Dust",
+        "title": "Skirting Raw Dust - Matte Naturale",
+        "name": "RAWTECH RAW DUST MAT BS 4,6X60",
+        "description": "Battiscopa Raw Dust Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "752218",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Raw-Mud",
+        "title": "Skirting Raw Mud - Matte Naturale",
+        "name": "RAWTECH RAW MUD MAT BS 4,6X60",
+        "description": "Battiscopa Raw Mud Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "752216",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Raw-White",
+        "title": "Skirting Raw White - Matte Naturale",
+        "name": "RAWTECH RAW WHITE MAT BS 4,6X60",
+        "description": "Battiscopa Raw White Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "753911",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Raw-Coal",
+        "title": "Step Raw Coal - Matte Naturale",
+        "name": "RAWTECH RAW COAL MAT GR 33X120",
+        "description": "Gradino Raw Coal Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "753910",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Raw-Dust",
+        "title": "Step Raw Dust - Matte Naturale",
+        "name": "RAWTECH RAW DUST MAT GR 33X120",
+        "description": "Gradino Raw Dust Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "753909",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Raw-Mud",
+        "title": "Step Raw Mud - Matte Naturale",
+        "name": "RAWTECH RAW MUD MAT GR 33X120",
+        "description": "Gradino Raw Mud Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "753908",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Raw-White",
+        "title": "Step Raw White - Matte Naturale",
+        "name": "RAWTECH RAW WHITE MAT GR 33X120",
+        "description": "Gradino Raw White Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "753919",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Raw-Coal",
+        "title": "Left Corner Step Raw Coal - Matte Naturale",
+        "name": "RAWTECH RAW COAL SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw Coal Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "753918",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Raw-Dust",
+        "title": "Left Corner Step Raw Dust - Matte Naturale",
+        "name": "RAWTECH RAW DUST SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw Dust Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "753917",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Raw-Mud",
+        "title": "Left Corner Step Raw Mud - Matte Naturale",
+        "name": "RAWTECH RAW MUD SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw Mud Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "753916",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Raw-White",
+        "title": "Left Corner Step Raw White - Matte Naturale",
+        "name": "RAWTECH RAW WHITE SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Raw White Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "753915",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Raw-Coal",
+        "title": "Right Corner Step Raw Coal - Matte Naturale",
+        "name": "RAWTECH RAW COAL DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw Coal Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "753914",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Raw-Dust",
+        "title": "Right Corner Step Raw Dust - Matte Naturale",
+        "name": "RAWTECH RAW DUST DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw Dust Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "753913",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Raw-Mud",
+        "title": "Right Corner Step Raw Mud - Matte Naturale",
+        "name": "RAWTECH RAW MUD DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw Mud Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "753912",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Raw-White",
+        "title": "Right Corner Step Raw White - Matte Naturale",
+        "name": "RAWTECH RAW WHITE DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Raw White Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/1844 - RAWTECH - Technical Features.pdf",
+        "page": 1,
+        "title": "RAWTECH / FLORIM",
+        "thickness": "6 mm",
+        "inch": "2/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/1844 - RAWTECH - Technical Features.pdf",
+        "page": 2,
+        "title": "RAWTECH / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/1844 - RAWTECH - Technical Features.pdf",
+        "page": 3,
+        "title": "RAWTECH / FLORIM",
+        "thickness": "20 mm",
+        "inch": "6/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Magnum Oversize - general catalog extra-large sizes",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9572d952-37d8-49ca-99c5-08db202d1cd7/pdf/generale%20magnum%202026.pdf",
+        "saved": "_SHARED/raw/documents/generale magnum 2026.pdf"
+      },
+      {
+        "title": "Architectural Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/49bba858-3041-41fe-b264-a5b67f8be9b3/pdf/organizer%20Architectural%20design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Architectural design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "Magnum Oversize - Instructions manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d21f85dc-73ee-46d5-9b49-a30bfb1324e2/pdf/Florim%20Magnum%20Oversize%20Instructions%20manual.pdf",
+        "saved": "_SHARED/raw/documents/Florim Magnum Oversize Instructions manual.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dbdbe12f-e421-4aaf-8a0d-7f41e3713e76/pdf/ARC-003-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-003-en.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ff45a33b-bb69-445f-890b-219b1391068e/pdf/ARC-001-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Outdoor (20 mm)",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf48cc21-5cb5-49a1-aae3-ea169a297948/pdf/1299_003_REV3_outdoorMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_003_REV3_outdoorMO.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "QB UPEC - FLORIM - Fiorano (IT)",
+        "url": "https://database.cstb.fr/fr-fr/CertificateDetails/QB32-62d8ec9ff57486db7a8f5302?id=651d899e256899b8ce067102"
+      },
+      {
+        "kind": "certification",
+        "title": "QB Wallpec - FLORIM - Fiorano (IT)",
+        "url": "https://database.cstb.fr/fr-fr/CertificateDetails/QB50-62c28c216161f6c154775d6d?id=669f4be86a05d43fd05656eb"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Magnum Compasso d'oro",
+        "logo": "https://www.florim.com/media/filer_public/38/3f/383f144d-02fa-4bd6-a481-45b45f6e7a5e/premio-magnum-compasso-doro.png"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-60f1-741e-a4cc-055fe5cf7548; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 1844 - RAWTECH - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

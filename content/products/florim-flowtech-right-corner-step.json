@@ -1,0 +1,150 @@
+{
+  "id": "florim-flowtech-right-corner-step",
+  "slug": "florim-flowtech-right-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Flowtech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Cat_Flowtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8be953d3-c346-4bd4-ab31-cbd13030c8e8/pdf/Cat_Flowtech.pdf",
+      "page": "PDF pages 9, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, FLOWTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/2132 - FLOWTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32cb4651-4991-4c35-bf44-2e1af09f959d/pdf/2132%20-%20FLOWTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Flowtech Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Flowtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70728d88-a82b-437b-b9df-93cbc7453948/pdf/Flowtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Flowtech, certificate (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Flowtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fed23de9-d474-4239-a5c3-56918a95c31a/pdf/Flowtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/flowtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Right Corner Step",
+  "brand": "florim",
+  "collection": "florim-flowtech",
+  "category": "tiles",
+  "type": {
+    "el": "Δεξί γωνιακό σκαλοπάτι",
+    "en": "Right corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "aged-bronze": "758220",
+        "burnished": "758221",
+        "russet": "758219"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aged-bronze",
+      "name": "Aged Bronze",
+      "swatch": "/media/florim/flowtech/757062-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "758220",
+        "en": "758220"
+      }
+    },
+    {
+      "id": "burnished",
+      "name": "Burnished",
+      "swatch": "/media/florim/flowtech/757063-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "758221",
+        "en": "758221"
+      }
+    },
+    {
+      "id": "russet",
+      "name": "Russet",
+      "swatch": "/media/florim/flowtech/757061-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "758219",
+        "en": "758219"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-flowtech-right-corner-step/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-flowtech-right-corner-step/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

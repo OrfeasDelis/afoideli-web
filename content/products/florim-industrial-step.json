@@ -1,0 +1,293 @@
+{
+  "id": "florim-industrial-step",
+  "slug": "florim-industrial-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Industrial - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/03_2026_CATALOGO Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ebe35e6-517a-4b2b-bc7a-533ccb91e2e7/pdf/03_2026_CATALOGO%20Industrial.pdf",
+      "page": "PDF pages 7, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, INDUSTRIAL - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/1714 - INDUSTRIAL - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f5b7121-d647-4d52-8f2c-f10fa0d6994d/pdf/1714%20-%20INDUSTRIAL%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43db18c3-3aec-4d85-bcda-6b57b8fd878e/pdf/Industrial%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial, certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/50e03eee-ae52-41e1-88d3-3e03fd04f7c1/pdf/Industrial.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d6af854-2662-44fb-b1dc-7f57c70e4749/pdf/Industrial%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/industrial",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-industrial",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "ivory-matte-naturale": "739142",
+        "ivory-matte-soft": "739160",
+        "moka-matte-naturale": "739146",
+        "moka-matte-soft": "739164",
+        "plomb-matte-naturale": "739147",
+        "plomb-matte-soft": "739165",
+        "sage-matte-naturale": "739143",
+        "sage-matte-soft": "739161",
+        "steel-matte-naturale": "739144",
+        "steel-matte-soft": "739162",
+        "taupe-matte-naturale": "739145",
+        "taupe-matte-soft": "739163"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ivory-matte-naturale",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739142",
+        "en": "739142"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "ivory-matte-soft",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739160",
+        "en": "739160"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "moka-matte-naturale",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739146",
+        "en": "739146"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "moka-matte-soft",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739164",
+        "en": "739164"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "plomb-matte-naturale",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739147",
+        "en": "739147"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "plomb-matte-soft",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739165",
+        "en": "739165"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "sage-matte-naturale",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739143",
+        "en": "739143"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "sage-matte-soft",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739161",
+        "en": "739161"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "steel-matte-naturale",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739144",
+        "en": "739144"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "steel-matte-soft",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739162",
+        "en": "739162"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "taupe-matte-naturale",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739145",
+        "en": "739145"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "taupe-matte-soft",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739163",
+        "en": "739163"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-industrial-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-industrial-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

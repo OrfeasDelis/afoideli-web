@@ -1,0 +1,2830 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+  },
+  "collection": {
+    "name": "Flowtech",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Strength and innovation blend in the icon of industrial style",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "lang": "en",
+        "text": "Flowtech is the result of the study of metal and its evolutionary transformation.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "lang": "en",
+        "text": "Flowtech porcelain stoneware slabs define the style of public and private spaces through a decisive industrial look. The iconic aesthetics of a specific selection of metals are thus combined with the advantages of unalterability over time and resistance to climatic conditions, typical of porcelain stoneware made by Florim.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "lang": "en",
+        "text": "The attention to detail and the perfect color balance of the proposed variants, combined with the wide range of formats, express with determination the architectural versatility of the collection that meets the needs of professionals with design solutions suitable for all application contexts.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Russet",
+        "code": null,
+        "swatch": "raw/images/products/Russet/757061_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/flowtech/russet",
+        "previewTitle": "Flowtech Russet 120X120 Naturale 757061",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Aged Bronze",
+        "code": null,
+        "swatch": "raw/images/products/Aged Bronze/757062_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/flowtech/aged-bronze",
+        "previewTitle": "Flowtech Aged Bronze 120X120 Naturale 757062",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Burnished",
+        "code": null,
+        "swatch": "raw/images/products/Burnished/757063_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/flowtech/burnished",
+        "previewTitle": "Flowtech Burnished 120X120 Naturale 757063",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R9",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Russet",
+          "Aged Bronze",
+          "Burnished"
+        ],
+        "codes": {
+          "Russet": "757908",
+          "Aged Bronze": "757909",
+          "Burnished": "757910"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": null,
+        "size": "120x240 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Russet",
+          "Aged Bronze",
+          "Burnished"
+        ],
+        "codes": {
+          "Russet": "756645",
+          "Aged Bronze": "756646",
+          "Burnished": "756647"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x94¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": null,
+        "size": "120x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Russet",
+          "Aged Bronze",
+          "Burnished"
+        ],
+        "codes": {
+          "Russet": "757061",
+          "Aged Bronze": "757062",
+          "Burnished": "757063"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Russet",
+          "Aged Bronze",
+          "Burnished"
+        ],
+        "codes": {
+          "Russet": "757058",
+          "Aged Bronze": "757059",
+          "Burnished": "757060"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Russet",
+          "Aged Bronze",
+          "Burnished"
+        ],
+        "codes": {
+          "Russet": "757070",
+          "Aged Bronze": "757071",
+          "Burnished": "757072"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Mosaic Magnum Aged Bronze - Matte",
+        "title": "Mosaic Magnum Aged Bronze - Matte",
+        "family": "Mosaico magnum 1,5x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged Bronze",
+        "code": "756628",
+        "image": "raw/images/decors/756628.jpg",
+        "articleName": "Aged Bronze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Mosaic Magnum Burnished - Matte",
+        "title": "Mosaic Magnum Burnished - Matte",
+        "family": "Mosaico magnum 1,5x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Burnished",
+        "code": "756629",
+        "image": "raw/images/decors/756629.jpg",
+        "articleName": "Burnished",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Mosaic Magnum Russet - Matte",
+        "title": "Mosaic Magnum Russet - Matte",
+        "family": "Mosaico magnum 1,5x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Russet",
+        "code": "756627",
+        "image": "raw/images/decors/756627.jpg",
+        "articleName": "Russet",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Mosaic Magnum Aged Bronze - Matte",
+        "title": "Mosaic Magnum Aged Bronze - Matte",
+        "family": "Mosaico magnum 7,5x7,5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged Bronze",
+        "code": "756625",
+        "image": "raw/images/decors/756625.jpg",
+        "articleName": "Aged Bronze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Mosaic Magnum Burnished - Matte",
+        "title": "Mosaic Magnum Burnished - Matte",
+        "family": "Mosaico magnum 7,5x7,5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Burnished",
+        "code": "756626",
+        "image": "raw/images/decors/756626.jpg",
+        "articleName": "Burnished",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Mosaic Magnum Russet - Matte",
+        "title": "Mosaic Magnum Russet - Matte",
+        "family": "Mosaico magnum 7,5x7,5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Russet",
+        "code": "756624",
+        "image": "raw/images/decors/756624.jpg",
+        "articleName": "Russet",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Staggered Brick Module Magnum Aged Bronze - Matte",
+        "title": "Staggered Brick Module Magnum Aged Bronze - Matte",
+        "family": "Staggered wall module Magnum 7,5x15",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged Bronze",
+        "code": "756622",
+        "image": "raw/images/decors/756622.jpg",
+        "articleName": "Aged Bronze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Staggered Brick Module Magnum Burnished - Matte",
+        "title": "Staggered Brick Module Magnum Burnished - Matte",
+        "family": "Staggered wall module Magnum 7,5x15",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Burnished",
+        "code": "756623",
+        "image": "raw/images/decors/756623.jpg",
+        "articleName": "Burnished",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Staggered Brick Module Magnum Russet - Matte",
+        "title": "Staggered Brick Module Magnum Russet - Matte",
+        "family": "Staggered wall module Magnum 7,5x15",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Russet",
+        "code": "756621",
+        "image": "raw/images/decors/756621.jpg",
+        "articleName": "Russet",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Staggered Strip Module Aged Bronze - Matte",
+        "title": "Staggered Strip Module Aged Bronze - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Aged Bronze",
+        "code": "756616",
+        "image": "raw/images/decors/756616.jpg",
+        "articleName": "Aged Bronze",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Staggered Strip Module Burnished - Matte",
+        "title": "Staggered Strip Module Burnished - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Burnished",
+        "code": "756617",
+        "image": "raw/images/decors/756617.jpg",
+        "articleName": "Burnished",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Staggered Strip Module Russet - Matte",
+        "title": "Staggered Strip Module Russet - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Russet",
+        "code": "756615",
+        "image": "raw/images/decors/756615.jpg",
+        "articleName": "Russet",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Skirting Aged Bronze - Matte Naturale",
+        "title": "Skirting Aged Bronze - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Aged Bronze",
+        "code": "756631",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "FLOWTECH AGED BRONZE MAT BS 4,6X60 6MM",
+        "description": "Battiscopa Aged Bronze Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Skirting Burnished - Matte Naturale",
+        "title": "Skirting Burnished - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Burnished",
+        "code": "756632",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "FLOWTECH BURNISHED MAT BS 4,6X60 6MM",
+        "description": "Battiscopa Burnished Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Skirting Russet - Matte Naturale",
+        "title": "Skirting Russet - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Russet",
+        "code": "756630",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "FLOWTECH RUSSET MAT BS 4,6X60 6MM",
+        "description": "Battiscopa Russet Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Right Corner Step Aged Bronze - Matte Naturale",
+        "title": "Right Corner Step Aged Bronze - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Aged Bronze",
+        "code": "758220",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "FLOWTECH AGED BRONZE DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Aged Bronze Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Right Corner Step Burnished - Matte Naturale",
+        "title": "Right Corner Step Burnished - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Burnished",
+        "code": "758221",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "FLOWTECH BURNISHED DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Burnished Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Right Corner Step Russet - Matte Naturale",
+        "title": "Right Corner Step Russet - Matte Naturale",
+        "family": "Right Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Russet",
+        "code": "758219",
+        "image": "raw/images/special-pieces/gradino angolo destra.png",
+        "articleName": "FLOWTECH RUSSET DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Russet Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Left Corner Step Aged Bronze - Matte Naturale",
+        "title": "Left Corner Step Aged Bronze - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Aged Bronze",
+        "code": "758223",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "FLOWTECH AGED BRONZE SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Aged Bronze Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Left Corner Step Burnished - Matte Naturale",
+        "title": "Left Corner Step Burnished - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Burnished",
+        "code": "758224",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "FLOWTECH BURNISHED SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Burnished Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Left Corner Step Russet - Matte Naturale",
+        "title": "Left Corner Step Russet - Matte Naturale",
+        "family": "Left Corner Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Russet",
+        "code": "758222",
+        "image": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "articleName": "FLOWTECH RUSSET SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Russet Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Step Aged Bronze - Matte Naturale",
+        "title": "Step Aged Bronze - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Aged Bronze",
+        "code": "758217",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "FLOWTECH AGED BRONZE MAT GR 33X120",
+        "description": "Gradino Aged Bronze Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Step Burnished - Matte Naturale",
+        "title": "Step Burnished - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Burnished",
+        "code": "758218",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "FLOWTECH BURNISHED MAT GR 33X120",
+        "description": "Gradino Burnished Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "name": "Step Russet - Matte Naturale",
+        "title": "Step Russet - Matte Naturale",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Russet",
+        "code": "758216",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "FLOWTECH RUSSET MAT GR 33X120",
+        "description": "Gradino Russet Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 700",
+        "requirementMm": null,
+        "value": "Average value 1350 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LB",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Release of hazardous substances",
+        "class": null,
+        "requirement": "Declared value for GL surfaces intended for countertop applications",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2132 - FLOWTECH - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [
+      {
+        "text": "wall (catalogue captions, PDF pages 9, 15 and 21)",
+        "sourceUrl": "Cat_Flowtech.pdf#page=9"
+      },
+      {
+        "text": "floor (catalogue captions, PDF pages 13, 19, 21 and 25)",
+        "sourceUrl": "Cat_Flowtech.pdf#page=13"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Russet/757061_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c650f010-2945-415f-9c10-97ceee207e86/image/757061_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet 120X120 Naturale 757061"
+      },
+      {
+        "file": "raw/images/products/Aged Bronze/757062_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2c3044c1-3195-4d7f-a0e2-9b302ae14747/image/757062_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze 120X120 Naturale 757062"
+      },
+      {
+        "file": "raw/images/products/Burnished/757063_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ccc96b69-f0bd-4326-ab2b-691b2e47f6dc/image/757063_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished 120X120 Naturale 757063"
+      },
+      {
+        "file": "raw/images/products/Russet/757908_08.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62361ffd-6722-447d-a32b-3630f3dd77f9/image/757908_08.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet 160X320 Naturale 757908 faccia 8",
+        "codes": [
+          "757908"
+        ]
+      },
+      {
+        "file": "raw/images/products/Russet/757058_32.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8405493-78a0-498b-93e2-8bfc19f00e55/image/757058_32.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet 60X120 Naturale 757058 faccia 32",
+        "codes": [
+          "757058"
+        ]
+      },
+      {
+        "file": "raw/images/products/Russet/757061_16.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/00ccd280-226e-4e22-b3f0-2f7967345bb2/image/757061_16.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet 120X120 Naturale 757061 faccia 16",
+        "codes": [
+          "757061"
+        ]
+      },
+      {
+        "file": "raw/images/products/Russet/757070_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/072d1887-1f03-4e5b-8125-bc9d74d5a629/image/757070_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet 60X120 Naturale 757070",
+        "codes": [
+          "757070"
+        ]
+      },
+      {
+        "file": "raw/images/products/Russet/756645_08.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1139c529-ec15-4ba5-803c-cc7e6f24fb05/image/756645_08.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet 120X240 Naturale 756645 faccia 8",
+        "codes": [
+          "756645"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged Bronze/757909_07.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb2bbd14-fabb-4d07-8be2-86c4595bf684/image/757909_07.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze 160X320 Naturale 757909 faccia 7",
+        "codes": [
+          "757909"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged Bronze/757062_02.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4974d426-dd17-404c-978e-1d5e3a000d37/image/757062_02.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze 120X120 Naturale 757062 faccia 2",
+        "codes": [
+          "757062"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged Bronze/757071_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6786314a-97ae-4faf-a2f6-fa6d29b4cd78/image/757071_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze 60X120 Naturale 757071",
+        "codes": [
+          "757071"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged Bronze/757059_28.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/04ed9e27-d0f8-41c5-b6c8-0e138fd763f8/image/757059_28.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze 60X120 Naturale 757059 faccia 28",
+        "codes": [
+          "757059"
+        ]
+      },
+      {
+        "file": "raw/images/products/Aged Bronze/756646_07.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eafb1477-90a3-4fcf-b0da-e3cf2ba5d0c0/image/756646_07.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze 120X240 Naturale 756646 faccia 7",
+        "codes": [
+          "756646"
+        ]
+      },
+      {
+        "file": "raw/images/products/Burnished/757910_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af5e189f-396b-4bd0-bf3f-ebf9b19b3a09/image/757910_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished 160X320 Naturale 757910 faccia 6",
+        "codes": [
+          "757910"
+        ]
+      },
+      {
+        "file": "raw/images/products/Burnished/757060_24.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/07e04fe2-f7ed-425f-aa61-b8d93f714902/image/757060_24.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished 60X120 Naturale 757060 faccia 24",
+        "codes": [
+          "757060"
+        ]
+      },
+      {
+        "file": "raw/images/products/Burnished/757072_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/883bc915-a18c-4363-863e-8fc13626ad0a/image/757072_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished 60X120 Naturale 757072",
+        "codes": [
+          "757072"
+        ]
+      },
+      {
+        "file": "raw/images/products/Burnished/757063_08.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/093e764d-e2b5-4d84-b869-f3c4f143022e/image/757063_08.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished 120X120 Naturale 757063 faccia 8",
+        "codes": [
+          "757063"
+        ]
+      },
+      {
+        "file": "raw/images/products/Burnished/756647_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/acc95a82-e69b-488f-8c76-d1df7bab6de2/image/756647_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished 120X240 Naturale 756647 faccia 6",
+        "codes": [
+          "756647"
+        ]
+      },
+      {
+        "file": "raw/images/decors/756628.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb69594a-520f-41fe-98b2-35298e0f99b1/image/756628.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze Mosaico_1,5X3-30X30 Naturale 756628",
+        "codes": [
+          "756628"
+        ],
+        "family": "Mosaico magnum 1,5x3"
+      },
+      {
+        "file": "raw/images/decors/756629.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7bbd2d9e-900b-4c30-975d-6f860fbee07a/image/756629.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished Mosaico_1,5X3-30X30 Naturale 756629",
+        "codes": [
+          "756629"
+        ],
+        "family": "Mosaico magnum 1,5x3"
+      },
+      {
+        "file": "raw/images/decors/756627.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f3c71c6-10c5-4600-b812-0f406afb80a1/image/756627.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet Mosaico_1,5X3-30X30 Naturale 756627",
+        "codes": [
+          "756627"
+        ],
+        "family": "Mosaico magnum 1,5x3"
+      },
+      {
+        "file": "raw/images/decors/756625.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3df10fd4-2f2f-48b6-9007-b134f9029e86/image/756625.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze Mosaico_7,5X7,5-30X30 Naturale 756625",
+        "codes": [
+          "756625"
+        ],
+        "family": "Mosaico magnum 7,5x7,5"
+      },
+      {
+        "file": "raw/images/decors/756626.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/867c1928-84ac-446f-9f48-cb69fe23dab1/image/756626.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished Mosaico_7,5X7,5-30X30 Naturale 756626",
+        "codes": [
+          "756626"
+        ],
+        "family": "Mosaico magnum 7,5x7,5"
+      },
+      {
+        "file": "raw/images/decors/756624.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7031fbc7-6a0e-4b87-bdde-6ffe20a705b9/image/756624.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet Mosaico_7,5X7,5-30X30 Naturale 756624",
+        "codes": [
+          "756624"
+        ],
+        "family": "Mosaico magnum 7,5x7,5"
+      },
+      {
+        "file": "raw/images/decors/756622.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c1f4f42c-1969-4c11-aec1-6e07306c02ab/image/756622.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze Modulo Muretto Sfalsato_7,5X15-30X30 Naturale 756622",
+        "codes": [
+          "756622"
+        ],
+        "family": "Staggered wall module Magnum 7,5x15"
+      },
+      {
+        "file": "raw/images/decors/756623.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e6475746-24c0-4589-8076-745776682c6e/image/756623.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished Modulo Muretto Sfalsato_7,5X15-30X30 Naturale 756623",
+        "codes": [
+          "756623"
+        ],
+        "family": "Staggered wall module Magnum 7,5x15"
+      },
+      {
+        "file": "raw/images/decors/756621.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5d678df0-7093-4c02-9e7f-6ed787145ffd/image/756621.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet Modulo Muretto Sfalsato_7,5X15-30X30 Naturale 756621",
+        "codes": [
+          "756621"
+        ],
+        "family": "Staggered wall module Magnum 7,5x15"
+      },
+      {
+        "file": "raw/images/decors/756616.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f7b632e8-e279-4210-a208-1f1c56d30f66/image/756616.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Aged Bronze Modulo Listello Sfalsato-21X40 Naturale 756616",
+        "codes": [
+          "756616"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/756617.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dff6ec3f-bc90-4abc-b98f-195d321de450/image/756617.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Burnished Modulo Listello Sfalsato-21X40 Naturale 756617",
+        "codes": [
+          "756617"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/756615.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/420348c5-92f5-44c1-9400-712dffbfa822/image/756615.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech Russet Modulo Listello Sfalsato-21X40 Naturale 756615",
+        "codes": [
+          "756615"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "756631",
+          "756632",
+          "756630"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo destra.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des rechten Eckschritts",
+        "codes": [
+          "758220",
+          "758221",
+          "758219"
+        ],
+        "family": "Right Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo sinistro.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des linken Eckschritts",
+        "codes": [
+          "758223",
+          "758224",
+          "758222"
+        ],
+        "family": "Left Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Стилизованное изображение шага",
+        "codes": [
+          "758217",
+          "758218",
+          "758216"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/settings/001_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/09a97df2-c1ce-4b8e-99ff-b36c1f1e8b1c/image/001_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 02",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH BURNISHED NAT.6MM 120X120 RET",
+            "description": "Burnished",
+            "surface": "Matte",
+            "code": "757063"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/021_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3ab1742d-c17e-4151-8106-ecb8844ae036/image/021_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 21",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/003_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/735fc66b-e143-455a-bb7f-aeed020a083f/image/003_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/012_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bbe40f6b-0a91-459f-a47c-b0bbb52ca3a6/image/012_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/009_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/18d188db-5f77-47f1-bcd7-d61e0ec7009d/image/009_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH BURNISHED NAT.6MM 120X120 RET",
+            "description": "Burnished",
+            "surface": "Matte",
+            "code": "757063"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/016_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e7d11ed1-6367-4a62-b95c-66772361a0fe/image/016_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/020_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5df8ae4-d655-4ca4-8273-383f2e3f0f14/image/020_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 20",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/019_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36196cc7-62e2-4768-8fb6-aaba3e7f3d26/image/019_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 19",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/011_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89bf8307-07fa-4486-acbf-d0fec4ad377e/image/011_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH BURNISHED NAT.6MM 120X120 RET",
+            "description": "Burnished",
+            "surface": "Matte",
+            "code": "757063"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/006_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/01252700-af26-4ebd-86b6-54cfef67ea7f/image/006_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X120 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "757062"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/010_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed23baac-09db-4d87-a5c6-f8c755ea2d00/image/010_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/017_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f82de6a7-27f6-4dd0-ab0a-5d00283fb7a8/image/017_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+            "description": "Aged Bronze",
+            "surface": "Matte",
+            "code": "756646"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/005_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/01dccebf-2926-4ed4-870e-052e3ec06ee4/image/005_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH RUSSET NAT.6MM 120X240 RET",
+            "description": "Russet",
+            "surface": "Matte",
+            "code": "756645"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/008_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/020f935f-424b-4f89-b6ea-4f770fb5811c/image/008_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH RUSSET NAT.6MM 120X240 RET",
+            "description": "Russet",
+            "surface": "Matte",
+            "code": "756645"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/007_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a9eb6aa1-b2b3-4775-9f8b-2e1945451872/image/007_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Flowtech - ambientata 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "FLOWTECH RUSSET NAT.6MM 120X240 RET",
+            "description": "Russet",
+            "surface": "Matte",
+            "code": "756645"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_Flowtech.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8be953d3-c346-4bd4-ab31-cbd13030c8e8/pdf/Cat_Flowtech.pdf",
+        "title": "Flowtech - Catalog",
+        "kind": "catalogue",
+        "pages": 39,
+        "textFile": "raw/documents/text/Cat_Flowtech.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "file": "raw/documents/2132 - FLOWTECH - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32cb4651-4991-4c35-bf44-2e1af09f959d/pdf/2132%20-%20FLOWTECH%20-%20Technical%20Features.pdf",
+        "title": "FLOWTECH - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/2132 - FLOWTECH - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "file": "raw/documents/Flowtech (Magnum).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70728d88-a82b-437b-b9df-93cbc7453948/pdf/Flowtech%20%28Magnum%29.pdf",
+        "title": "LEED Flowtech Magnum (6 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Flowtech (Magnum).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      },
+      {
+        "file": "raw/documents/Flowtech.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fed23de9-d474-4239-a5c3-56918a95c31a/pdf/Flowtech.pdf",
+        "title": "LEED Flowtech",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Flowtech.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/flowtech"
+      }
+    ],
+    "brandLine": "Architectural Design",
+    "code": "2132",
+    "articles": [
+      {
+        "code": "757908",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Russet",
+        "title": "Russet 160x320 cm - Matte",
+        "name": "FLOWTECH RUSSET NAT.6MM 160X320 RET",
+        "description": "Russet",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62361ffd-6722-447d-a32b-3630f3dd77f9/image/757908_08.jpg",
+        "faces": 8
+      },
+      {
+        "code": "757058",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Russet",
+        "title": "Russet 60x120 cm - Matte",
+        "name": "FLOWTECH RUSSET NAT.6MM 60X120RET",
+        "description": "Russet",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8405493-78a0-498b-93e2-8bfc19f00e55/image/757058_32.jpg",
+        "faces": 32
+      },
+      {
+        "code": "757061",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Russet",
+        "title": "Russet 120x120 cm - Matte",
+        "name": "FLOWTECH RUSSET NAT.6MM 120X120 RET",
+        "description": "Russet",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/00ccd280-226e-4e22-b3f0-2f7967345bb2/image/757061_16.jpg",
+        "faces": 16
+      },
+      {
+        "code": "757070",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Russet",
+        "title": "Russet 60x120 cm - Matte",
+        "name": "FLOWTECH RUSSET NAT.60X120 RET",
+        "description": "Russet",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/072d1887-1f03-4e5b-8125-bc9d74d5a629/image/757070_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "756645",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Russet",
+        "title": "Russet 120x240 cm - Matte",
+        "name": "FLOWTECH RUSSET NAT.6MM 120X240 RET",
+        "description": "Russet",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1139c529-ec15-4ba5-803c-cc7e6f24fb05/image/756645_08.jpg",
+        "faces": 8
+      },
+      {
+        "code": "757909",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged Bronze",
+        "title": "Aged Bronze 160x320 cm - Matte",
+        "name": "FLOWTECH AGED BRONZE NAT.6MM 160X320 RET",
+        "description": "Aged Bronze",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb2bbd14-fabb-4d07-8be2-86c4595bf684/image/757909_07.jpg",
+        "faces": 7
+      },
+      {
+        "code": "757062",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged Bronze",
+        "title": "Aged Bronze 120x120 cm - Matte",
+        "name": "FLOWTECH AGED BRONZE NAT.6MM 120X120 RET",
+        "description": "Aged Bronze",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4974d426-dd17-404c-978e-1d5e3a000d37/image/757062_02.jpg",
+        "faces": 14
+      },
+      {
+        "code": "757071",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged Bronze",
+        "title": "Aged Bronze 60x120 cm - Matte",
+        "name": "FLOWTECH AGED BRONZE NAT.60X120 RET",
+        "description": "Aged Bronze",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6786314a-97ae-4faf-a2f6-fa6d29b4cd78/image/757071_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "757059",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged Bronze",
+        "title": "Aged Bronze 60x120 cm - Matte",
+        "name": "FLOWTECH AGED BRONZE NAT.6MM 60X120 RET",
+        "description": "Aged Bronze",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/04ed9e27-d0f8-41c5-b6c8-0e138fd763f8/image/757059_28.jpg",
+        "faces": 28
+      },
+      {
+        "code": "756646",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Aged Bronze",
+        "title": "Aged Bronze 120x240 cm - Matte",
+        "name": "FLOWTECH AGED BRONZE NAT.6MM 120X240 RET",
+        "description": "Aged Bronze",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eafb1477-90a3-4fcf-b0da-e3cf2ba5d0c0/image/756646_07.jpg",
+        "faces": 7
+      },
+      {
+        "code": "757910",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Burnished",
+        "title": "Burnished 160x320 cm - Matte",
+        "name": "FLOWTECH BURNISHED NAT.6MM 160X320 RET",
+        "description": "Burnished",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af5e189f-396b-4bd0-bf3f-ebf9b19b3a09/image/757910_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "757060",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Burnished",
+        "title": "Burnished 60x120 cm - Matte",
+        "name": "FLOWTECH BURNISHED NAT.6MM 60X120 RET",
+        "description": "Burnished",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/07e04fe2-f7ed-425f-aa61-b8d93f714902/image/757060_24.jpg",
+        "faces": 24
+      },
+      {
+        "code": "757072",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Burnished",
+        "title": "Burnished 60x120 cm - Matte",
+        "name": "FLOWTECH BURNISHED NAT.60X120 RET",
+        "description": "Burnished",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/883bc915-a18c-4363-863e-8fc13626ad0a/image/757072_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "757063",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Burnished",
+        "title": "Burnished 120x120 cm - Matte",
+        "name": "FLOWTECH BURNISHED NAT.6MM 120X120 RET",
+        "description": "Burnished",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/093e764d-e2b5-4d84-b869-f3c4f143022e/image/757063_08.jpg",
+        "faces": 12
+      },
+      {
+        "code": "756647",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Burnished",
+        "title": "Burnished 120x240 cm - Matte",
+        "name": "FLOWTECH BURNISHED NAT.6MM 120X240 RET",
+        "description": "Burnished",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/acc95a82-e69b-488f-8c76-d1df7bab6de2/image/756647_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "756628",
+        "table": "Decors",
+        "family": "Mosaico magnum 1,5x3",
+        "colour": "Aged Bronze",
+        "title": "Mosaic Magnum Aged Bronze - Matte",
+        "name": "Aged Bronze",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb69594a-520f-41fe-98b2-35298e0f99b1/image/756628.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756629",
+        "table": "Decors",
+        "family": "Mosaico magnum 1,5x3",
+        "colour": "Burnished",
+        "title": "Mosaic Magnum Burnished - Matte",
+        "name": "Burnished",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7bbd2d9e-900b-4c30-975d-6f860fbee07a/image/756629.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756627",
+        "table": "Decors",
+        "family": "Mosaico magnum 1,5x3",
+        "colour": "Russet",
+        "title": "Mosaic Magnum Russet - Matte",
+        "name": "Russet",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f3c71c6-10c5-4600-b812-0f406afb80a1/image/756627.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756625",
+        "table": "Decors",
+        "family": "Mosaico magnum 7,5x7,5",
+        "colour": "Aged Bronze",
+        "title": "Mosaic Magnum Aged Bronze - Matte",
+        "name": "Aged Bronze",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3df10fd4-2f2f-48b6-9007-b134f9029e86/image/756625.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756626",
+        "table": "Decors",
+        "family": "Mosaico magnum 7,5x7,5",
+        "colour": "Burnished",
+        "title": "Mosaic Magnum Burnished - Matte",
+        "name": "Burnished",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/867c1928-84ac-446f-9f48-cb69fe23dab1/image/756626.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756624",
+        "table": "Decors",
+        "family": "Mosaico magnum 7,5x7,5",
+        "colour": "Russet",
+        "title": "Mosaic Magnum Russet - Matte",
+        "name": "Russet",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7031fbc7-6a0e-4b87-bdde-6ffe20a705b9/image/756624.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756622",
+        "table": "Decors",
+        "family": "Staggered wall module Magnum 7,5x15",
+        "colour": "Aged Bronze",
+        "title": "Staggered Brick Module Magnum Aged Bronze - Matte",
+        "name": "Aged Bronze",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c1f4f42c-1969-4c11-aec1-6e07306c02ab/image/756622.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756623",
+        "table": "Decors",
+        "family": "Staggered wall module Magnum 7,5x15",
+        "colour": "Burnished",
+        "title": "Staggered Brick Module Magnum Burnished - Matte",
+        "name": "Burnished",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e6475746-24c0-4589-8076-745776682c6e/image/756623.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756621",
+        "table": "Decors",
+        "family": "Staggered wall module Magnum 7,5x15",
+        "colour": "Russet",
+        "title": "Staggered Brick Module Magnum Russet - Matte",
+        "name": "Russet",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5d678df0-7093-4c02-9e7f-6ed787145ffd/image/756621.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756616",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Aged Bronze",
+        "title": "Staggered Strip Module Aged Bronze - Matte",
+        "name": "Aged Bronze",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f7b632e8-e279-4210-a208-1f1c56d30f66/image/756616.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756617",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Burnished",
+        "title": "Staggered Strip Module Burnished - Matte",
+        "name": "Burnished",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dff6ec3f-bc90-4abc-b98f-195d321de450/image/756617.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756615",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Russet",
+        "title": "Staggered Strip Module Russet - Matte",
+        "name": "Russet",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/420348c5-92f5-44c1-9400-712dffbfa822/image/756615.jpg",
+        "faces": 1
+      },
+      {
+        "code": "756631",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Aged Bronze",
+        "title": "Skirting Aged Bronze - Matte Naturale",
+        "name": "FLOWTECH AGED BRONZE MAT BS 4,6X60 6MM",
+        "description": "Battiscopa Aged Bronze Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "756632",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Burnished",
+        "title": "Skirting Burnished - Matte Naturale",
+        "name": "FLOWTECH BURNISHED MAT BS 4,6X60 6MM",
+        "description": "Battiscopa Burnished Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "756630",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Russet",
+        "title": "Skirting Russet - Matte Naturale",
+        "name": "FLOWTECH RUSSET MAT BS 4,6X60 6MM",
+        "description": "Battiscopa Russet Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "758220",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Aged Bronze",
+        "title": "Right Corner Step Aged Bronze - Matte Naturale",
+        "name": "FLOWTECH AGED BRONZE DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Aged Bronze Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "758221",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Burnished",
+        "title": "Right Corner Step Burnished - Matte Naturale",
+        "name": "FLOWTECH BURNISHED DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Burnished Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "758219",
+        "table": "Special pieces",
+        "family": "Right Corner Step",
+        "colour": "Russet",
+        "title": "Right Corner Step Russet - Matte Naturale",
+        "name": "FLOWTECH RUSSET DX MAT GR AN 33X120",
+        "description": "Gradino Angolo Destro Russet Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b5ba074-6ab0-45c1-8dfe-7a0e1153b896/image/gradino%20angolo%20destra.png",
+        "faces": 1
+      },
+      {
+        "code": "758223",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Aged Bronze",
+        "title": "Left Corner Step Aged Bronze - Matte Naturale",
+        "name": "FLOWTECH AGED BRONZE SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Aged Bronze Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "758224",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Burnished",
+        "title": "Left Corner Step Burnished - Matte Naturale",
+        "name": "FLOWTECH BURNISHED SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Burnished Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "758222",
+        "table": "Special pieces",
+        "family": "Left Corner Step",
+        "colour": "Russet",
+        "title": "Left Corner Step Russet - Matte Naturale",
+        "name": "FLOWTECH RUSSET SX MAT GR AN 33X120",
+        "description": "Gradino Angolo Sinistro Russet Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5139196-a3e2-4ddc-a613-798507d906ae/image/gradino%20angolo%20sinistro.png",
+        "faces": 1
+      },
+      {
+        "code": "758217",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Aged Bronze",
+        "title": "Step Aged Bronze - Matte Naturale",
+        "name": "FLOWTECH AGED BRONZE MAT GR 33X120",
+        "description": "Gradino Aged Bronze Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "758218",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Burnished",
+        "title": "Step Burnished - Matte Naturale",
+        "name": "FLOWTECH BURNISHED MAT GR 33X120",
+        "description": "Gradino Burnished Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "758216",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Russet",
+        "title": "Step Russet - Matte Naturale",
+        "name": "FLOWTECH RUSSET MAT GR 33X120",
+        "description": "Gradino Russet Matte Naturale",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2132 - FLOWTECH - Technical Features.pdf",
+        "page": 1,
+        "title": "FLOWTECH / FLORIM",
+        "thickness": "6 mm",
+        "inch": "2/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2132 - FLOWTECH - Technical Features.pdf",
+        "page": 2,
+        "title": "FLOWTECH / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Architectural Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/49bba858-3041-41fe-b264-a5b67f8be9b3/pdf/organizer%20Architectural%20design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Architectural design 2026.pdf"
+      },
+      {
+        "title": "Magnum Oversize - general catalog extra-large sizes",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9572d952-37d8-49ca-99c5-08db202d1cd7/pdf/generale%20magnum%202026.pdf",
+        "saved": "_SHARED/raw/documents/generale magnum 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "Magnum Oversize - Instructions manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d21f85dc-73ee-46d5-9b49-a30bfb1324e2/pdf/Florim%20Magnum%20Oversize%20Instructions%20manual.pdf",
+        "saved": "_SHARED/raw/documents/Florim Magnum Oversize Instructions manual.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dbdbe12f-e421-4aaf-8a0d-7f41e3713e76/pdf/ARC-003-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-003-en.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ff45a33b-bb69-445f-890b-219b1391068e/pdf/ARC-001-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "QB UPEC - FLORIM - Fiorano (IT)",
+        "url": "https://database.cstb.fr/fr-fr/CertificateDetails/QB32-62d8ec9ff57486db7a8f5302?id=651d899e256899b8ce067102"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Magnum Compasso d'oro",
+        "logo": "https://www.florim.com/media/filer_public/38/3f/383f144d-02fa-4bd6-a481-45b45f6e7a5e/premio-magnum-compasso-doro.png"
+      },
+      {
+        "name": "Wallpaper",
+        "logo": "https://www.florim.com/media/filer_public/9c/b1/9cb12cf4-8349-4238-87c9-406a1e3012cf/premio-wallpaper.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-0d6a-75c0-bbf9-bf385e2f0055; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2132 - FLOWTECH - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

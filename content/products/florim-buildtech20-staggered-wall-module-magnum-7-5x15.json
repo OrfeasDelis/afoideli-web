@@ -1,0 +1,209 @@
+{
+  "id": "florim-buildtech20-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-buildtech20-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Buildtech/2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Cat_Buildtech .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/95eb99bc-50f8-4ae5-b498-8cc843d7931e/pdf/Cat_Buildtech%20.pdf",
+      "page": "PDF pages 7, 31, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, BUILDTECH-2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/1827 - BUILDTECH-2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/63257bb2-1017-428e-b15a-7fac4b4e6bdd/pdf/1827%20-%20BUILDTECH-2.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c657b11a-bf02-403b-87f5-af08853ecbcd/pdf/Buildtech%202.0%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/79ffe41e-f1ce-4dac-83a5-9e8ee1c4b24b/pdf/Buildtech%202.0%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Magnum (6 mm) - Bold Colors, certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (6 mm) Bold Colors.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa7871dd-fe6f-4407-ab16-6db890233f9e/pdf/Buildtech%202.0%20%286%20mm%29%20Bold%20Colors.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d75b08f6-1782-45af-9072-3b0663ca9965/pdf/Buildtech%202.0%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/buildtech20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-buildtech20",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "build-bone-ce": "767557",
+        "build-coal-ce": "767559",
+        "build-mud-ce": "767558",
+        "build-white-ce": "767556"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "build-bone-ce",
+      "name": "Build Bone CE",
+      "swatch": "/media/florim/buildtech20/766118-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767557",
+        "en": "767557"
+      },
+      "image": 0
+    },
+    {
+      "id": "build-coal-ce",
+      "name": "Build Coal CE",
+      "swatch": "/media/florim/buildtech20/766120-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767559",
+        "en": "767559"
+      },
+      "image": 1
+    },
+    {
+      "id": "build-mud-ce",
+      "name": "Build Mud CE",
+      "swatch": "/media/florim/buildtech20/766119-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767558",
+        "en": "767558"
+      },
+      "image": 2
+    },
+    {
+      "id": "build-white-ce",
+      "name": "Build White CE",
+      "swatch": "/media/florim/buildtech20/766116-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767556",
+        "en": "767556"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/buildtech20/767512.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Build Bone CE, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Build Bone CE, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/buildtech20/767518.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Build Coal CE, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Build Coal CE, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/buildtech20/767517.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Build Mud CE, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Build Mud CE, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/buildtech20/767511.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Build White CE, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Build White CE, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/buildtech20/767512.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Build Bone CE, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Build Bone CE, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

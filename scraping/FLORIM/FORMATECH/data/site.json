@@ -1,0 +1,451 @@
+{
+  "slug": "florim-formatech",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο που ερμηνεύει τρία αρχέτυπα υλικά: το τσιμέντο, το μέταλλο και τον σοβά.",
+      "en": "Fine porcelain stoneware interpreting three material archetypes: concrete, metal and plaster."
+    },
+    "intro": {
+      "el": "Η Formatech γεννιέται από την επιθυμία να διερευνηθεί πώς οι κεραμικές επιφάνειες μπορούν να αποδώσουν με αυστηρότητα και ευαισθησία την ουσία πρωτογενών υλικών όπως το τσιμέντο, το μέταλλο και ο σοβάς, αποκαθιστώντας την τυπική τους αλήθεια σε μια διάσταση προσιτή και διαρκή. Το αποτέλεσμα είναι μια συλλογή που ερμηνεύει τρία αρχέτυπα υλικά, το καθένα αποτυπωμένο σε ένα συγκεκριμένο στάδιο του κύκλου ζωής του.",
+      "en": "Formatech stems from the desire to investigate how ceramic surfaces can rigorously and sensitively convey the essence of raw elements such as concrete, metal, and plaster, restoring their formal truth in a dimension that is both accessible and enduring. The result is a collection that interprets three material archetypes, each portrayed at a specific stage of its lifecycle."
+    },
+    "source": "Florim, Formatech collection page (en): the summary from the paragraphs «Formatech stems from the desire to investigate …» («raw elements such as concrete, metal, and plaster») and «The result is a collection that interprets three material archetypes …», and the articles' production type («Fine porcelain stoneware»); the intro is the first of those paragraphs and the second's first sentence, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "14 χρώματα",
+      "en": "14 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 5": "Κλάση 5",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Forge 01",
+      "image": "raw/images/products/Forge 01/785744.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Forge 01» shows this photograph, titled «Formatech Forge 01 120x280 Matte 6mm»; it is the photograph of article 785744 («Forge 01 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R9 code of Forge 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Forge 02",
+      "image": "raw/images/products/Forge 02/785745.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Forge 02» shows this photograph, titled «Formatech Forge 02 120x280 Matte 6mm»; it is the photograph of article 785745 («Forge 02 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R9 code of Forge 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Forge 03",
+      "image": "raw/images/products/Forge 03/785746.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Forge 03» shows this photograph, titled «Formatech Forge 03 120x280 Matte 6mm»; it is the photograph of article 785746 («Forge 03 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R9 code of Forge 03. Checked by build_florim.py."
+    },
+    {
+      "option": "Cure 01",
+      "image": "raw/images/products/Cure 01/785273.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cure 01» shows this photograph, titled «Formatech Cure 01 120x120 Matte 9mm»; it is the photograph of article 785273 («Cure 01 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cure 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Cure 02",
+      "image": "raw/images/products/Cure 02/785274.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cure 02» shows this photograph, titled «Formatech Cure 02 120x120 Matte 9mm»; it is the photograph of article 785274 («Cure 02 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cure 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Cure 03",
+      "image": "raw/images/products/Cure 03/785275.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cure 03» shows this photograph, titled «Formatech Cure 03 120x120 Matte 9mm»; it is the photograph of article 785275 («Cure 03 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cure 03. Checked by build_florim.py."
+    },
+    {
+      "option": "Cure 04",
+      "image": "raw/images/products/Cure 04/785276.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cure 04» shows this photograph, titled «Formatech Cure 04 120x120 Matte 9mm»; it is the photograph of article 785276 («Cure 04 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cure 04. Checked by build_florim.py."
+    },
+    {
+      "option": "Cure 05",
+      "image": "raw/images/products/Cure 05/785277.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cure 05» shows this photograph, titled «Formatech Cure 05 120x120 Matte 9mm»; it is the photograph of article 785277 («Cure 05 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cure 05. Checked by build_florim.py."
+    },
+    {
+      "option": "Cure 06",
+      "image": "raw/images/products/Cure 06/785278.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cure 06» shows this photograph, titled «Formatech Cure 06 120x120 Matte 9mm»; it is the photograph of article 785278 («Cure 06 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cure 06. Checked by build_florim.py."
+    },
+    {
+      "option": "Cast 01",
+      "image": "raw/images/products/Cast 01/785358.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cast 01» shows this photograph, titled «Formatech Cast 01 120x120 Matte 9mm»; it is the photograph of article 785358 («Cast 01 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cast 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Cast 02",
+      "image": "raw/images/products/Cast 02/785360.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cast 02» shows this photograph, titled «Formatech Cast 02 120x120 Matte 9mm»; it is the photograph of article 785360 («Cast 02 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cast 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Cast 03",
+      "image": "raw/images/products/Cast 03/785361.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cast 03» shows this photograph, titled «Formatech Cast 03 120x120 Matte 9mm»; it is the photograph of article 785361 («Cast 03 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cast 03. Checked by build_florim.py."
+    },
+    {
+      "option": "Cast 04",
+      "image": "raw/images/products/Cast 04/785362.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cast 04» shows this photograph, titled «Formatech Cast 04 120x120 Matte 9mm»; it is the photograph of article 785362 («Cast 04 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cast 04. Checked by build_florim.py."
+    },
+    {
+      "option": "Cast 05",
+      "image": "raw/images/products/Cast 05/785363.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Cast 05» shows this photograph, titled «Formatech Cast 05 120x120 Matte 9mm»; it is the photograph of article 785363 («Cast 05 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Cast 05. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF pages 10, 18, 24, 26, 28, 32, 46 and 48)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall (catalogue captions, PDF pages 22, 24, 26, 28, 37, 40, 42, 44, 46, 51 and 52)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_ FORMATECH.pdf, PDF page 70)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/D3_Cure 01 120x240_Cast 05 60x120.jpg",
+      "alt": {
+        "el": "Μπάνιο με μακρύ πάγκο νιπτήρα και δύο επιτοίχιες βρύσες ανάμεσα σε καθρέφτες, σε Formatech Cast 05 60x120 cm και Cure 01 120x240 cm, Ματ",
+        "en": "A bathroom with a long washbasin counter and two wall taps between mirrored panels, in Formatech Cast 05 60x120 cm and Cure 01 120x240 cm, Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/H2_Cure 04 120x120_forge 02_Cure 01 120x240.jpg",
+      "alt": {
+        "el": "Ενιαία κουζίνα και καθιστικό με πράσινη νησίδα, χαμηλούς καναπέδες και τζαμαρίες προς κήπο με πισίνα, σε Formatech Forge 02 120x280 cm και Cure 04 120x120 cm, Ματ",
+        "en": "An open kitchen and living room with a green island, low sofas and glazed walls onto a garden with a pool, in Formatech Forge 02 120x280 cm and Cure 04 120x120 cm, Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_ FORMATECH.pdf",
+      "label": {
+        "el": "Κατάλογος Formatech",
+        "en": "Formatech catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2583 - FORMATECH - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Formatech (αγγλικά)",
+        "en": "Formatech technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, FORMATECH - Technical Features: σελίδα 1, 6 mm (MATTE (Forge), MATTE (Cure))· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, FORMATECH - Technical Features: page 1, 6 mm (MATTE (Forge), MATTE (Cure)); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE (Forge)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (Forge)"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE (Cure)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (Cure)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2583 - FORMATECH - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2583 - FORMATECH - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2583 - FORMATECH - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE (Forge)",
+        "note": "2583 - FORMATECH - Technical Features.pdf, PDF page 1 (6 mm MATTE (Forge)), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE (Cure)",
+        "note": "2583 - FORMATECH - Technical Features.pdf, PDF page 1 (6 mm MATTE (Cure)), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code, collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Cast 05 60x120 cm (785368) and Cure 01 120x240 cm (785738), the head's room Forge 02 120x280 cm (785745) and Cure 04 120x120 cm (785276). The head's file name also names Cure 01 120x240, which Florim's list for it does not. The page's cover is its only setting photograph wide enough for the tile page's band (1.75), and it is the head, so the record has no band.",
+    "No look is named: the page names three («raw elements such as concrete, metal, and plaster», «three material archetypes») without tying them to the colour groups Forge, Cure and Cast, and a record holds one look.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 70), which prints the 20 mm tile's direct installation on grass or over gravel. The catalogue also captions a kitchen island (PDF page 48), which the record's uses do not name.",
+    "The page's surface «Smart In&Out - R11 + PTV» is the one its titles call «Grip» («Cure 01 60x120 cm - Grip»), which the catalogue's code tables and the technical sheet print «GRIP»: the technical table's GRIP columns are that surface. The 6 mm page prints its Matte in two columns, «MATTE (Forge)» and «MATTE (Cure)», the page's 6 mm Matte - R9 (Forge) and Matte - R10 (Cure).",
+    "The technical table is the sheet's (FORMATECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page, the pendulum test on the 6 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The page's line «A meditation on material truth. A collection that preserves the traces of time, the marks of tools, the patina that tells the story of lived experience. A manifesto of design honesty.» is a statement of intent, not a fact the record shows."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm', '20 mm']}.",
+    "Batch a, 2026-12-06: setting photographs seen on per/FORMATECH/contact.jpg and each choice at full size; card D3_Cure 01 120x240_Cast 05 60x120.jpg (file name and Florim's list agree), head the page's cover H2_… (4096x2339, 1.75: the only band-wide photograph; kept as the head, as the recipe proposes, so no band).",
+    "Checks: the catalogue prints all 143 codes with their colour and size, under the thickness and on the surface row the page gives them (thickcheck.py, surfcheck.py, which reads «Smart In&Out» as the titles' Grip); the inch sizes give the cm sizes.",
+    "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
+    "Uses: «outdoor» from per/FORMATECH/readings.json (PDF page 70, «Direct installation on grass»), verified by build_florim.py. The designer (Gensler) is the page data's, shown by the digest from collected.json."
+  ]
+}

@@ -1,0 +1,3923 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+  },
+  "collection": {
+    "name": "Walks/1.0",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The natural appearance of quartzite at the service of design",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "lang": "en",
+        "text": "Walks/1.0 offers an unconventional simplicity.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "lang": "en",
+        "text": "Walks/1.0 reinterprets the aesthetics of quartzite, an extremely resistant type of metamorphic rock, often split-faced, and widely used in various areas of construction and the refractory industry.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "lang": "en",
+        "text": "Made from fine porcelain stoneware with high slip resistance, Walks/1.0 comes in a range of colors and multiple formats, perfect for use even in the most complex design contexts, such as swimming pools and wellness areas.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "lang": "en",
+        "text": "The naturalness of the surface and the materiality of the split-face effect are expertly combined with the richness of graphics, colors, and textures to interpret interior architecture and exterior spaces that communicate with each other and the surrounding landscape.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "raw/images/products/White/728750_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/walks10/white",
+        "previewTitle": "Walks/1.0 White 60X60 Soft 728750",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Beige",
+        "code": null,
+        "swatch": "raw/images/products/Beige/728753_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/walks10/beige",
+        "previewTitle": "Walks/1.0 Beige 60X60 Soft 728753",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Gray",
+        "code": null,
+        "swatch": "raw/images/products/Gray/728752.1.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/walks10/gray",
+        "previewTitle": "Walks/1.0 Gray 60X60 Soft 728752",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Black",
+        "code": null,
+        "swatch": "raw/images/products/Black/728754_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/walks10/black",
+        "previewTitle": "Walks/1.0 Black 60X60 Soft 728754",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Grip - R11",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Matte Soft - R9",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Grip",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Matte Soft",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "742827",
+          "Beige": "742829",
+          "Gray": "742828",
+          "Black": "742830"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Soft - R9"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "742831",
+          "Beige": "742833",
+          "Gray": "742832",
+          "Black": "742834"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "728746",
+          "Beige": "728748",
+          "Gray": "728747",
+          "Black": "728749"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Soft - R9"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "728750",
+          "Beige": "728753",
+          "Gray": "728752",
+          "Black": "728754"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "40x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "728722",
+          "Beige": "728724",
+          "Gray": "728723",
+          "Black": "728725"
+        },
+        "sizeInch": [
+          "15³⁄₄″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "40x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Soft - R9"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "728726",
+          "Beige": "728728",
+          "Gray": "728727",
+          "Black": "728729"
+        },
+        "sizeInch": [
+          "15³⁄₄″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "728755",
+          "Beige": "728757",
+          "Gray": "728756",
+          "Black": "728758"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Soft - R9"
+        ],
+        "colours": [
+          "White",
+          "Beige",
+          "Gray",
+          "Black"
+        ],
+        "codes": {
+          "White": "728759",
+          "Beige": "728761",
+          "Gray": "728760",
+          "Black": "728762"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Gray"
+        ],
+        "codes": {
+          "White": "740558",
+          "Gray": "740559"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": null,
+        "size": "40x120 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "White",
+          "Gray"
+        ],
+        "codes": {
+          "White": "740560",
+          "Gray": "740561"
+        },
+        "sizeInch": [
+          "15³⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Staggered Strip Module Beige - Grip",
+        "title": "Staggered Strip Module Beige - Grip",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Beige",
+        "code": "728781",
+        "image": "raw/images/decors/728781.jpg",
+        "articleName": "Beige",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module Beige - Matte Soft",
+        "title": "Staggered Strip Module Beige - Matte Soft",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "Beige",
+        "code": "729496",
+        "image": "raw/images/decors/729496.jpg",
+        "articleName": "Beige",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module Black - Grip",
+        "title": "Staggered Strip Module Black - Grip",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Black",
+        "code": "728783",
+        "image": "raw/images/decors/728783.jpg",
+        "articleName": "Black",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module Black - Matte Soft",
+        "title": "Staggered Strip Module Black - Matte Soft",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "Black",
+        "code": "729500",
+        "image": "raw/images/decors/729500.jpg",
+        "articleName": "Black",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module Gray - Grip",
+        "title": "Staggered Strip Module Gray - Grip",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Gray",
+        "code": "728782",
+        "image": "raw/images/decors/728782.jpg",
+        "articleName": "Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module Gray - Matte Soft",
+        "title": "Staggered Strip Module Gray - Matte Soft",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "Gray",
+        "code": "729498",
+        "image": "raw/images/decors/729498.jpg",
+        "articleName": "Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module White - Grip",
+        "title": "Staggered Strip Module White - Grip",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "White",
+        "code": "728780",
+        "image": "raw/images/decors/728780.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Staggered Strip Module White - Matte Soft",
+        "title": "Staggered Strip Module White - Matte Soft",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "White",
+        "code": "729495",
+        "image": "raw/images/decors/729495.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Mosaic Beige - Grip",
+        "title": "Mosaic Beige - Grip",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Beige",
+        "code": "728798",
+        "image": "raw/images/decors/728798.jpg",
+        "articleName": "Beige",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Mosaic Black - Grip",
+        "title": "Mosaic Black - Grip",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Black",
+        "code": "728800",
+        "image": "raw/images/decors/728800.jpg",
+        "articleName": "Black",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Mosaic Gray - Grip",
+        "title": "Mosaic Gray - Grip",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Gray",
+        "code": "728799",
+        "image": "raw/images/decors/728799.jpg",
+        "articleName": "Gray",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Mosaic White - Grip",
+        "title": "Mosaic White - Grip",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "White",
+        "code": "728797",
+        "image": "raw/images/decors/728797.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "L Element Beige - Grip",
+        "title": "L Element Beige - Grip",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Beige",
+        "code": "728804",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WALKS 1.0 BEIGE MAT ELLE 20X30X6",
+        "description": "Elemento Elle Beige Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "L Element Black - Grip",
+        "title": "L Element Black - Grip",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Black",
+        "code": "728806",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WALKS 1.0 BLACK MAT ELLE 20X30X6",
+        "description": "Elemento Elle Black Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "L Element Gray - Grip",
+        "title": "L Element Gray - Grip",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Gray",
+        "code": "728805",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WALKS 1.0 GRAY MAT ELLE 20X30X6",
+        "description": "Elemento Elle Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "L Element White - Grip",
+        "title": "L Element White - Grip",
+        "family": "L-Shaped Element",
+        "kind": "special",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "White",
+        "code": "728801",
+        "image": "raw/images/special-pieces/elemento elle.png",
+        "articleName": "WALKS 1.0 WHITE MAT ELLE 20X30X6",
+        "description": "Elemento Elle White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Angolo Beige - Grip",
+        "title": "Step Angolo Beige - Grip",
+        "family": "Corner Step",
+        "kind": "special",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Beige",
+        "code": "728790",
+        "image": "raw/images/special-pieces/gradino angolo.png",
+        "articleName": "WALKS 1.0 BEIGE MAT GR AN 33X33",
+        "description": "Gradino Angolo Beige Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Angolo Black - Grip",
+        "title": "Step Angolo Black - Grip",
+        "family": "Corner Step",
+        "kind": "special",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Black",
+        "code": "728792",
+        "image": "raw/images/special-pieces/gradino angolo.png",
+        "articleName": "WALKS 1.0 BLACK MAT GR AN 33X33",
+        "description": "Gradino Angolo Black Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Angolo Gray - Grip",
+        "title": "Step Angolo Gray - Grip",
+        "family": "Corner Step",
+        "kind": "special",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Gray",
+        "code": "728791",
+        "image": "raw/images/special-pieces/gradino angolo.png",
+        "articleName": "WALKS 1.0 GRAY MAT GR AN 33X33",
+        "description": "Gradino Angolo Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Angolo White - Grip",
+        "title": "Step Angolo White - Grip",
+        "family": "Corner Step",
+        "kind": "special",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "White",
+        "code": "728788",
+        "image": "raw/images/special-pieces/gradino angolo.png",
+        "articleName": "WALKS 1.0 WHITE MAT GR AN 33X33",
+        "description": "Gradino Angolo White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Beige - Grip",
+        "title": "Step Beige - Grip",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Beige",
+        "code": "728785",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WALKS 1.0 BEIGE MAT GR 33X60",
+        "description": "Gradino Beige Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Black - Grip",
+        "title": "Step Black - Grip",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Black",
+        "code": "728787",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WALKS 1.0 BLACK MAT GR 33X60",
+        "description": "Gradino Black Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step Gray - Grip",
+        "title": "Step Gray - Grip",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "Gray",
+        "code": "728786",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WALKS 1.0 GRAY MAT GR 33X60",
+        "description": "Gradino Gray Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Step White - Grip",
+        "title": "Step White - Grip",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Grip",
+        "colour": "White",
+        "code": "728784",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "WALKS 1.0 WHITE MAT GR 33X60",
+        "description": "Gradino White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Skirting Beige - Matte Soft",
+        "title": "Skirting Beige - Matte Soft",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "Beige",
+        "code": "745560",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WALKS 1.0 BEIGE SOFT BS 4,6X60",
+        "description": "Battiscopa Beige Matte Soft",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Skirting Black - Matte Soft",
+        "title": "Skirting Black - Matte Soft",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "Black",
+        "code": "745562",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WALKS 1.0 BLACK SOFT BS 4,6X60",
+        "description": "Battiscopa Black Matte Soft",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Skirting Gray - Matte Soft",
+        "title": "Skirting Gray - Matte Soft",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "Gray",
+        "code": "745561",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WALKS 1.0 GRAY SOFT BS 4,6X60",
+        "description": "Battiscopa Gray Matte Soft",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "name": "Skirting White - Matte Soft",
+        "title": "Skirting White - Matte Soft",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte Soft",
+        "colour": "White",
+        "code": "745559",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "WALKS 1.0 WHITE SOFT BS 4,6X60",
+        "description": "Battiscopa White Matte Soft",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE SOFT",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "METODO BCRA",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE SOFT",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE SOFT",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "1589 - WALKS 1.0 - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [
+      {
+        "text": "floor (catalogue captions, PDF pages 9, 10, 12, 18, 22, 23, 24, 28 and 30)",
+        "sourceUrl": "cat_walks.pdf#page=9"
+      },
+      {
+        "text": "outdoor # 2 CM (cat_walks.pdf, PDF page 36)",
+        "sourceUrl": "cat_walks.pdf#page=36"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/White/728750_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43339984-459a-4ff7-9b75-c31a4542136d/image/728750_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 60X60 Soft 728750",
+        "codes": [
+          "728750"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/728753_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ddebcb9b-bb61-4529-a699-0a1204c91506/image/728753_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 60X60 Soft 728753",
+        "codes": [
+          "728753"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/728752.1.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d213929d-cda3-4116-b699-bc65bd07c5f2/image/728752.1.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 60X60 Soft 728752",
+        "codes": [
+          "728752"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/728754_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/638a65e3-85cf-48f5-a401-9f5118801b03/image/728754_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 60X60 Soft 728754",
+        "codes": [
+          "728754"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/742827.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3130bc6a-3986-4ecf-ac34-af2bd6658bef/image/742827.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 60X120 Naturale 742827",
+        "codes": [
+          "742827"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/728746_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/81c0e6c0-b092-42f7-8545-6999028705e8/image/728746_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 60X60 Naturale 728746",
+        "codes": [
+          "728746"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/728755.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8f1d98a3-2c2d-4cd4-97e3-a3762c1fbbc2/image/728755.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 30X60 Naturale 728755",
+        "codes": [
+          "728755"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/728722_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/521fa827-c2f4-449a-86d6-8d8f2029e724/image/728722_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 40X80 Naturale 728722",
+        "codes": [
+          "728722"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/742831.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4353f231-bb4e-4b14-b0de-e4576432cd26/image/742831.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 60X120 Soft 742831",
+        "codes": [
+          "742831"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/728726_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fad8496a-0aa9-4697-84fb-267b8c1cc03a/image/728726_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 40X80 Soft 728726",
+        "codes": [
+          "728726"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/728759.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/27164f4d-ba88-4037-b1c2-575f9e6182a3/image/728759.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 30X60 Soft 728759",
+        "codes": [
+          "728759"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/740560_10.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c74566fb-317a-4334-8a89-b8a05fa8a93a/image/740560_10.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 40X120 Naturale 740560 faccia 10",
+        "codes": [
+          "740560"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/740558_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d05fc41b-655f-462b-b2ee-0211d04e145e/image/740558_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White 60X60 Naturale 740558",
+        "codes": [
+          "740558"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/742829.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/db1286c9-20f2-4894-9f1f-fc73446b14be/image/742829.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 60X120 Naturale 742829",
+        "codes": [
+          "742829"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/728724.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ca7ab073-654f-477f-bffc-75554ab98b63/image/728724.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 40X80 Naturale 728724",
+        "codes": [
+          "728724"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/728748_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9c3712cd-31f6-4cba-8660-41a8b2af52b9/image/728748_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 60X60 Naturale 728748",
+        "codes": [
+          "728748"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/728757.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9ec748d1-e86b-470e-b7f3-be63b3d143b2/image/728757.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 30X60 Naturale 728757",
+        "codes": [
+          "728757"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/742833.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d356cb6c-86c4-44bb-a204-3ca24545d60a/image/742833.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 60X120 Soft 742833",
+        "codes": [
+          "742833"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/728761.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2b6cb9a6-8ba7-4949-9439-d124d94ae514/image/728761.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 30X60 Soft 728761",
+        "codes": [
+          "728761"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/728728_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f5306608-a2df-409a-861f-9617bf40a1d5/image/728728_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige 40X80 Soft 728728",
+        "codes": [
+          "728728"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/742828.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aef0270a-06bf-4931-a42b-92f7caedd6f6/image/742828.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 60X120 Naturale 742828",
+        "codes": [
+          "742828"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/728756.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6951711-584a-47c0-b83e-67cd13ac0cc6/image/728756.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 30X60 Naturale 728756",
+        "codes": [
+          "728756"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/728747.1.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a2782058-91e8-4322-a204-ea4ebc8db405/image/728747.1.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 60X60 Naturale 728747",
+        "codes": [
+          "728747"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/728723_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae9ccab2-d7b7-4cbe-a672-29d70381ea8d/image/728723_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 40X80 Naturale 728723",
+        "codes": [
+          "728723"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/742832.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10487bc0-247d-4f3a-8ab2-5d8379660598/image/742832.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 60X120 Soft 742832",
+        "codes": [
+          "742832"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/728727_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d978e269-be12-455c-9c26-34cb4badfba5/image/728727_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 40X80 Soft 728727",
+        "codes": [
+          "728727"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/728760.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7aa3948a-9bdf-41c4-b53b-5492699c99c9/image/728760.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 30X60 Soft 728760",
+        "codes": [
+          "728760"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/740561_15.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc4f97f3-15f1-470d-8312-7eee0e962a92/image/740561_15.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 40X120 Naturale 740561 faccia 15",
+        "codes": [
+          "740561"
+        ]
+      },
+      {
+        "file": "raw/images/products/Gray/740559_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5776560-8651-43ec-bb90-25b9c0cf8961/image/740559_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray 60X60 Naturale 740559",
+        "codes": [
+          "740559"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/742830.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/957ef83e-596c-4229-a139-3ba5c4e0111a/image/742830.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 60X120 Naturale 742830",
+        "codes": [
+          "742830"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/728758.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/29a8fecc-9440-42b0-9870-e0c03f2a0880/image/728758.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 30X60 Naturale 728758",
+        "codes": [
+          "728758"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/728749_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76d86a1f-571e-4396-8177-a8f9ca79df04/image/728749_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 60X60 Naturale 728749",
+        "codes": [
+          "728749"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/728725.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/27a2d8f9-eb54-4bb8-a6ff-dd572e0e513b/image/728725.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 40X80 Naturale 728725",
+        "codes": [
+          "728725"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/742834.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e51e5a63-da57-4cff-84b5-94c2ba2febd0/image/742834.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 60X120 Soft 742834",
+        "codes": [
+          "742834"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/728762.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/80521d07-66ee-40a0-ad42-4f011318608b/image/728762.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 30X60 Soft 728762",
+        "codes": [
+          "728762"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black/728729_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52a0a2a6-c30c-4f54-ab27-15f4c526038a/image/728729_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black 40X80 Soft 728729",
+        "codes": [
+          "728729"
+        ]
+      },
+      {
+        "file": "raw/images/decors/728781.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/71f6c3b8-9164-4ed9-a504-6da80efec91e/image/728781.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige Modulo Listello Sfalsato-21X40 Naturale 728781",
+        "codes": [
+          "728781"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/729496.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d83ca5f5-308e-4dc7-ba96-ad1b2daf5559/image/729496.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige Modulo Listello Sfalsato-21X40 Soft 729496",
+        "codes": [
+          "729496"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/728783.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f31635d-8c02-498c-83b3-b63e2d1f8781/image/728783.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black Modulo Listello Sfalsato-21X40 Naturale 728783",
+        "codes": [
+          "728783"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/729500.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56db3a86-ba58-42a6-b34f-cfe88000bc00/image/729500.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black Modulo Listello Sfalsato-21X40 Soft 729500",
+        "codes": [
+          "729500"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/728782.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f2057a5d-c9f2-40ea-9145-feb70d9d8e72/image/728782.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray Modulo Listello Sfalsato-21X40 Naturale 728782",
+        "codes": [
+          "728782"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/729498.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e914d34e-92aa-4ebb-94be-45346187f321/image/729498.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray Modulo Listello Sfalsato-21X40 Soft 729498",
+        "codes": [
+          "729498"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/728780.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06fabdf1-9c53-46ac-83de-5266b757926e/image/728780.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White Modulo Listello Sfalsato-21X40 Naturale 728780",
+        "codes": [
+          "728780"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/729495.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89bd4133-1c40-4370-b90c-c2e8e76edf80/image/729495.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White Modulo Listello Sfalsato-21X40 Soft 729495",
+        "codes": [
+          "729495"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/728798.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/489bcd70-a4d5-4332-8e94-c2835af5573c/image/728798.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Beige Mosaico_3X3-30X30 Naturale 728798",
+        "codes": [
+          "728798"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/728800.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e11941c4-6d8b-4b16-a0d0-f54abbacd3dc/image/728800.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Black Mosaico_3X3-30X30 Naturale 728800",
+        "codes": [
+          "728800"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/728799.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b58a4cb5-b718-40a9-bc80-848da53f824e/image/728799.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 Gray Mosaico_3X3-30X30 Naturale 728799",
+        "codes": [
+          "728799"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/728797.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/44f8548c-cbbb-4a15-93ec-763c244e19b8/image/728797.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks/1.0 White Mosaico_3X3-30X30 Naturale 728797",
+        "codes": [
+          "728797"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/special-pieces/elemento elle.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild des Elle Elements",
+        "codes": [
+          "728804",
+          "728806",
+          "728805",
+          "728801"
+        ],
+        "family": "L-Shaped Element"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino angolo.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ae7ce10-e09a-49dc-8a0b-a739078c45b7/image/gradino%20angolo.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild der Eckstufe",
+        "codes": [
+          "728790",
+          "728792",
+          "728791",
+          "728788"
+        ],
+        "family": "Corner Step"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Stufenbild",
+        "codes": [
+          "728785",
+          "728787",
+          "728786",
+          "728784"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Imagen estilizada de los rodapiés",
+        "codes": [
+          "745560",
+          "745562",
+          "745561",
+          "745559"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/settings/001_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/55375f12-3146-4885-ba3b-bff91a1745c3/image/001_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 01",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE NAT.60X120 RETT",
+            "description": "White",
+            "surface": "Grip",
+            "code": "742827"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/006_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/baca3762-5315-4e64-b64b-aac397394308/image/006_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE SOFT 60X60 RETT",
+            "description": "White",
+            "surface": "Matte Soft",
+            "code": "728750"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/015_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a802e95-0d92-4280-a324-e56ce038d2fb/image/015_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE 20 MM 40X120 RET",
+            "description": "White",
+            "surface": "Grip",
+            "code": "740560"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/012_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c98e484-ed57-47a1-8a35-2008412b0a74/image/012_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 12",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 BLACK 60X60 RETT",
+            "description": "Black",
+            "surface": "Grip",
+            "code": "728749"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/010_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/042fe46d-1777-40ae-ab8b-0cc694c7078e/image/010_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 GRAY 40X80 RETT",
+            "description": "Gray",
+            "surface": "Grip",
+            "code": "728723"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/011_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7a7c4411-2a4f-4da3-8705-9b04c198c2bb/image/011_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 GRAY 40X80 RETT",
+            "description": "Gray",
+            "surface": "Grip",
+            "code": "728723"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/007_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2b0b34c8-c2dc-49f5-a262-fce0872dfc07/image/007_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 BEIGE 60X60 RETT",
+            "description": "Beige",
+            "surface": "Grip",
+            "code": "728748"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/003_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d45520e-1601-4772-b9d6-0ba92397e9d0/image/003_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE SOFT 60X60 RETT",
+            "description": "White",
+            "surface": "Matte Soft",
+            "code": "728750"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/008_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a04e854-e3dc-4754-8332-877e8e63a165/image/008_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 BEIGE 30X60 RETT",
+            "description": "Beige",
+            "surface": "Grip",
+            "code": "728757"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/002_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3be52998-d5df-45b0-8c2b-a607664f57fb/image/002_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE 20 MM 60X60 RET",
+            "description": "White",
+            "surface": "Grip",
+            "code": "740558"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/11_1589_017_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a85581a1-0ebb-4862-ad34-cf8ea127a91b/image/11_1589_017_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE 20 MM 40X120 RET",
+            "description": "White",
+            "surface": "Grip",
+            "code": "740560"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/004_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7c2289c-4769-425b-b9ee-311e356d9359/image/004_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE SOFT 60X60 RETT",
+            "description": "White",
+            "surface": "Matte Soft",
+            "code": "728750"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/005_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/66c88cc6-2ae2-4287-95c3-cb2e2d0830ed/image/005_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 GRAY 40X80 RETT",
+            "description": "Gray",
+            "surface": "Grip",
+            "code": "728723"
+          },
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE SOFT 60X60 RETT",
+            "description": "White",
+            "surface": "Matte Soft",
+            "code": "728750"
+          },
+          {
+            "kind": "decor",
+            "name": "WALKS 1.0 GRAY MODULO LIST.SFALS. 21X40",
+            "description": "Modulo Listello Sfalsato Gray Naturale",
+            "surface": "Grip",
+            "code": "728782"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/009_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f4eda65b-e12d-468f-887a-f3e8d18a02b0/image/009_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 GRAY 40X80 RETT",
+            "description": "Gray",
+            "surface": "Grip",
+            "code": "728723"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/013_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/502e7b1c-0b36-49ed-9861-ec8472ce7dbd/image/013_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 BLACK 60X60 RETT",
+            "description": "Black",
+            "surface": "Grip",
+            "code": "728749"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/017_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b40a737c-4c94-46f4-96b9-7ee8be65de90/image/017_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Walks1-0 - ambientata 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "WALKS 1.0 WHITE 20 MM 40X120 RET",
+            "description": "White",
+            "surface": "Grip",
+            "code": "740560"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/cat_walks.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1c4b5c8-2353-4bb2-8ad2-d6942215bdd8/pdf/cat_walks.pdf",
+        "title": "Walks/1.0 - Catalog",
+        "kind": "catalogue",
+        "pages": 39,
+        "textFile": "raw/documents/text/cat_walks.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "file": "raw/documents/1589 - WALKS 1.0 - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ae27e83-b4bf-4d85-b8cc-20569f6a0b74/pdf/1589%20-%20WALKS%201.0%20-%20Technical%20Features.pdf",
+        "title": "WALKS/1.0 - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/1589 - WALKS 1.0 - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      },
+      {
+        "file": "raw/documents/Walks 1.0.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a543be0d-a2cf-4c04-a94f-28208e27e3e6/pdf/Walks%201.0.pdf",
+        "title": "LEED Walks/1.0",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Walks 1.0.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/walks10"
+      }
+    ],
+    "brandLine": "Architectural Design",
+    "code": "1589",
+    "articles": [
+      {
+        "code": "742827",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x120 cm - Grip",
+        "name": "WALKS 1.0 WHITE NAT.60X120 RETT",
+        "description": "White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3130bc6a-3986-4ecf-ac34-af2bd6658bef/image/742827.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728746",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x60 cm - Grip",
+        "name": "WALKS 1.0 WHITE 60X60 RETT",
+        "description": "White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/81c0e6c0-b092-42f7-8545-6999028705e8/image/728746_01.jpg",
+        "faces": 2
+      },
+      {
+        "code": "728755",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 30x60 cm - Grip",
+        "name": "WALKS 1.0 WHITE 30X60 RETT",
+        "description": "White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8f1d98a3-2c2d-4cd4-97e3-a3762c1fbbc2/image/728755.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728722",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 40x80 cm - Grip",
+        "name": "WALKS 1.0 WHITE 40X80 RETT",
+        "description": "White",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/521fa827-c2f4-449a-86d6-8d8f2029e724/image/728722_01.jpg",
+        "faces": 5
+      },
+      {
+        "code": "742831",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x120 cm - Matte Soft",
+        "name": "WALKS 1.0 WHITE SOFT 60X120 RETT",
+        "description": "White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4353f231-bb4e-4b14-b0de-e4576432cd26/image/742831.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728726",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 40x80 cm - Matte Soft",
+        "name": "WALKS 1.0 WHITE SOFT 40X80 RETT",
+        "description": "White",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fad8496a-0aa9-4697-84fb-267b8c1cc03a/image/728726_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "728759",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 30x60 cm - Matte Soft",
+        "name": "WALKS 1.0 WHITE SOFT 30X60 RETT",
+        "description": "White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/27164f4d-ba88-4037-b1c2-575f9e6182a3/image/728759.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728750",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x60 cm - Matte Soft",
+        "name": "WALKS 1.0 WHITE SOFT 60X60 RETT",
+        "description": "White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43339984-459a-4ff7-9b75-c31a4542136d/image/728750_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "740560",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 40x120 cm - Grip",
+        "name": "WALKS 1.0 WHITE 20 MM 40X120 RET",
+        "description": "White",
+        "size": "40x120",
+        "sizeInch": "15³⁄₄″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c74566fb-317a-4334-8a89-b8a05fa8a93a/image/740560_10.jpg",
+        "faces": 15
+      },
+      {
+        "code": "740558",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x60 cm - Grip",
+        "name": "WALKS 1.0 WHITE 20 MM 60X60 RET",
+        "description": "White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d05fc41b-655f-462b-b2ee-0211d04e145e/image/740558_01.jpg",
+        "faces": 2
+      },
+      {
+        "code": "742829",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x120 cm - Grip",
+        "name": "WALKS 1.0 BEIGE NAT.60X120 RETT",
+        "description": "Beige",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/db1286c9-20f2-4894-9f1f-fc73446b14be/image/742829.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728724",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 40x80 cm - Grip",
+        "name": "WALKS 1.0 BEIGE 40X80 RETT",
+        "description": "Beige",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ca7ab073-654f-477f-bffc-75554ab98b63/image/728724.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728748",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x60 cm - Grip",
+        "name": "WALKS 1.0 BEIGE 60X60 RETT",
+        "description": "Beige",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9c3712cd-31f6-4cba-8660-41a8b2af52b9/image/728748_01.jpg",
+        "faces": 2
+      },
+      {
+        "code": "728757",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 30x60 cm - Grip",
+        "name": "WALKS 1.0 BEIGE 30X60 RETT",
+        "description": "Beige",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9ec748d1-e86b-470e-b7f3-be63b3d143b2/image/728757.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742833",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x120 cm - Matte Soft",
+        "name": "WALKS 1.0 BEIGE SOFT 60X120 RETT",
+        "description": "Beige",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d356cb6c-86c4-44bb-a204-3ca24545d60a/image/742833.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728761",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 30x60 cm - Matte Soft",
+        "name": "WALKS 1.0 BEIGE SOFT 30X60 RETT",
+        "description": "Beige",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2b6cb9a6-8ba7-4949-9439-d124d94ae514/image/728761.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728728",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 40x80 cm - Matte Soft",
+        "name": "WALKS 1.0 BEIGE SOFT 40X80 RETT",
+        "description": "Beige",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f5306608-a2df-409a-861f-9617bf40a1d5/image/728728_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "728753",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x60 cm - Matte Soft",
+        "name": "WALKS 1.0 BEIGE SOFT 60X60 RETT",
+        "description": "Beige",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ddebcb9b-bb61-4529-a699-0a1204c91506/image/728753_01.jpg",
+        "faces": 3
+      },
+      {
+        "code": "742828",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 60x120 cm - Grip",
+        "name": "WALKS 1.0 GRAY NAT.60X120 RETT",
+        "description": "Gray",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aef0270a-06bf-4931-a42b-92f7caedd6f6/image/742828.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728756",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 30x60 cm - Grip",
+        "name": "WALKS 1.0 GRAY 30X60 RETT",
+        "description": "Gray",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6951711-584a-47c0-b83e-67cd13ac0cc6/image/728756.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728747",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 60x60 cm - Grip",
+        "name": "WALKS 1.0 GRAY 60X60 RETT",
+        "description": "Gray",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a2782058-91e8-4322-a204-ea4ebc8db405/image/728747.1.jpg",
+        "faces": 2
+      },
+      {
+        "code": "728723",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 40x80 cm - Grip",
+        "name": "WALKS 1.0 GRAY 40X80 RETT",
+        "description": "Gray",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae9ccab2-d7b7-4cbe-a672-29d70381ea8d/image/728723_01.jpg",
+        "faces": 5
+      },
+      {
+        "code": "742832",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 60x120 cm - Matte Soft",
+        "name": "WALKS 1.0 GRAY SOFT 60X120 RETT",
+        "description": "Gray",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10487bc0-247d-4f3a-8ab2-5d8379660598/image/742832.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728727",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 40x80 cm - Matte Soft",
+        "name": "WALKS 1.0 GRAY SOFT 40X80 RETT",
+        "description": "Gray",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d978e269-be12-455c-9c26-34cb4badfba5/image/728727_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "728760",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 30x60 cm - Matte Soft",
+        "name": "WALKS 1.0 GRAY SOFT 30X60 RETT",
+        "description": "Gray",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7aa3948a-9bdf-41c4-b53b-5492699c99c9/image/728760.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728752",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 60x60 cm - Matte Soft",
+        "name": "WALKS 1.0 GRAY SOFT 60X60 RETT",
+        "description": "Gray",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d213929d-cda3-4116-b699-bc65bd07c5f2/image/728752.1.jpg",
+        "faces": 3
+      },
+      {
+        "code": "740561",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 40x120 cm - Grip",
+        "name": "WALKS 1.0 GRAY 20 MM 40X120 RET",
+        "description": "Gray",
+        "size": "40x120",
+        "sizeInch": "15³⁄₄″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc4f97f3-15f1-470d-8312-7eee0e962a92/image/740561_15.jpg",
+        "faces": 15
+      },
+      {
+        "code": "740559",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Gray",
+        "title": "Gray 60x60 cm - Grip",
+        "name": "WALKS 1.0 GRAY 20 MM 60X60 RET",
+        "description": "Gray",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5776560-8651-43ec-bb90-25b9c0cf8961/image/740559_01.jpg",
+        "faces": 2
+      },
+      {
+        "code": "742830",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 60x120 cm - Grip",
+        "name": "WALKS 1.0 BLACK NAT.60X120 RETT",
+        "description": "Black",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/957ef83e-596c-4229-a139-3ba5c4e0111a/image/742830.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728758",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 30x60 cm - Grip",
+        "name": "WALKS 1.0 BLACK 30X60 RETT",
+        "description": "Black",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/29a8fecc-9440-42b0-9870-e0c03f2a0880/image/728758.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728749",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 60x60 cm - Grip",
+        "name": "WALKS 1.0 BLACK 60X60 RETT",
+        "description": "Black",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76d86a1f-571e-4396-8177-a8f9ca79df04/image/728749_01.jpg",
+        "faces": 2
+      },
+      {
+        "code": "728725",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 40x80 cm - Grip",
+        "name": "WALKS 1.0 BLACK 40X80 RETT",
+        "description": "Black",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/27a2d8f9-eb54-4bb8-a6ff-dd572e0e513b/image/728725.jpg",
+        "faces": 1
+      },
+      {
+        "code": "742834",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 60x120 cm - Matte Soft",
+        "name": "WALKS 1.0 BLACK SOFT 60X120 RETT",
+        "description": "Black",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e51e5a63-da57-4cff-84b5-94c2ba2febd0/image/742834.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728754",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 60x60 cm - Matte Soft",
+        "name": "WALKS 1.0 BLACK SOFT 60X60 RETT",
+        "description": "Black",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/638a65e3-85cf-48f5-a401-9f5118801b03/image/728754_01.jpg",
+        "faces": 2
+      },
+      {
+        "code": "728762",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 30x60 cm - Matte Soft",
+        "name": "WALKS 1.0 BLACK SOFT 30X60 RETT",
+        "description": "Black",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/80521d07-66ee-40a0-ad42-4f011318608b/image/728762.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728729",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black",
+        "title": "Black 40x80 cm - Matte Soft",
+        "name": "WALKS 1.0 BLACK SOFT 40X80 RETT",
+        "description": "Black",
+        "size": "40x80",
+        "sizeInch": "15³⁄₄″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52a0a2a6-c30c-4f54-ab27-15f4c526038a/image/728729_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "728781",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Beige",
+        "title": "Staggered Strip Module Beige - Grip",
+        "name": "Beige",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/71f6c3b8-9164-4ed9-a504-6da80efec91e/image/728781.jpg",
+        "faces": 1
+      },
+      {
+        "code": "729496",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Beige",
+        "title": "Staggered Strip Module Beige - Matte Soft",
+        "name": "Beige",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d83ca5f5-308e-4dc7-ba96-ad1b2daf5559/image/729496.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728783",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Black",
+        "title": "Staggered Strip Module Black - Grip",
+        "name": "Black",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f31635d-8c02-498c-83b3-b63e2d1f8781/image/728783.jpg",
+        "faces": 1
+      },
+      {
+        "code": "729500",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Black",
+        "title": "Staggered Strip Module Black - Matte Soft",
+        "name": "Black",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56db3a86-ba58-42a6-b34f-cfe88000bc00/image/729500.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728782",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Gray",
+        "title": "Staggered Strip Module Gray - Grip",
+        "name": "Gray",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f2057a5d-c9f2-40ea-9145-feb70d9d8e72/image/728782.jpg",
+        "faces": 1
+      },
+      {
+        "code": "729498",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Gray",
+        "title": "Staggered Strip Module Gray - Matte Soft",
+        "name": "Gray",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e914d34e-92aa-4ebb-94be-45346187f321/image/729498.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728780",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "White",
+        "title": "Staggered Strip Module White - Grip",
+        "name": "White",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06fabdf1-9c53-46ac-83de-5266b757926e/image/728780.jpg",
+        "faces": 1
+      },
+      {
+        "code": "729495",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "White",
+        "title": "Staggered Strip Module White - Matte Soft",
+        "name": "White",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89bd4133-1c40-4370-b90c-c2e8e76edf80/image/729495.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728798",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Beige",
+        "title": "Mosaic Beige - Grip",
+        "name": "Beige",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/489bcd70-a4d5-4332-8e94-c2835af5573c/image/728798.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728800",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Black",
+        "title": "Mosaic Black - Grip",
+        "name": "Black",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e11941c4-6d8b-4b16-a0d0-f54abbacd3dc/image/728800.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728799",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Gray",
+        "title": "Mosaic Gray - Grip",
+        "name": "Gray",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b58a4cb5-b718-40a9-bc80-848da53f824e/image/728799.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728797",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "White",
+        "title": "Mosaic White - Grip",
+        "name": "White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/44f8548c-cbbb-4a15-93ec-763c244e19b8/image/728797.jpg",
+        "faces": 1
+      },
+      {
+        "code": "728804",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Beige",
+        "title": "L Element Beige - Grip",
+        "name": "WALKS 1.0 BEIGE MAT ELLE 20X30X6",
+        "description": "Elemento Elle Beige Matte Naturale",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "728806",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Black",
+        "title": "L Element Black - Grip",
+        "name": "WALKS 1.0 BLACK MAT ELLE 20X30X6",
+        "description": "Elemento Elle Black Matte Naturale",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "728805",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "Gray",
+        "title": "L Element Gray - Grip",
+        "name": "WALKS 1.0 GRAY MAT ELLE 20X30X6",
+        "description": "Elemento Elle Gray Matte Naturale",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "728801",
+        "table": "Special pieces",
+        "family": "L-Shaped Element",
+        "colour": "White",
+        "title": "L Element White - Grip",
+        "name": "WALKS 1.0 WHITE MAT ELLE 20X30X6",
+        "description": "Elemento Elle White Matte Naturale",
+        "size": "20x30x6",
+        "sizeInch": "7⁷⁄₈″x11 ¹³⁄₁₆″x2³⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/035c1104-17d8-4ebc-a129-e0c1a9ad8447/image/elemento%20elle.png",
+        "faces": 1
+      },
+      {
+        "code": "728790",
+        "table": "Special pieces",
+        "family": "Corner Step",
+        "colour": "Beige",
+        "title": "Step Angolo Beige - Grip",
+        "name": "WALKS 1.0 BEIGE MAT GR AN 33X33",
+        "description": "Gradino Angolo Beige Matte Naturale",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ae7ce10-e09a-49dc-8a0b-a739078c45b7/image/gradino%20angolo.png",
+        "faces": 1
+      },
+      {
+        "code": "728792",
+        "table": "Special pieces",
+        "family": "Corner Step",
+        "colour": "Black",
+        "title": "Step Angolo Black - Grip",
+        "name": "WALKS 1.0 BLACK MAT GR AN 33X33",
+        "description": "Gradino Angolo Black Matte Naturale",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ae7ce10-e09a-49dc-8a0b-a739078c45b7/image/gradino%20angolo.png",
+        "faces": 1
+      },
+      {
+        "code": "728791",
+        "table": "Special pieces",
+        "family": "Corner Step",
+        "colour": "Gray",
+        "title": "Step Angolo Gray - Grip",
+        "name": "WALKS 1.0 GRAY MAT GR AN 33X33",
+        "description": "Gradino Angolo Gray Matte Naturale",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ae7ce10-e09a-49dc-8a0b-a739078c45b7/image/gradino%20angolo.png",
+        "faces": 1
+      },
+      {
+        "code": "728788",
+        "table": "Special pieces",
+        "family": "Corner Step",
+        "colour": "White",
+        "title": "Step Angolo White - Grip",
+        "name": "WALKS 1.0 WHITE MAT GR AN 33X33",
+        "description": "Gradino Angolo White Matte Naturale",
+        "size": "33x33x3",
+        "sizeInch": "13″x13″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ae7ce10-e09a-49dc-8a0b-a739078c45b7/image/gradino%20angolo.png",
+        "faces": 1
+      },
+      {
+        "code": "728785",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Beige",
+        "title": "Step Beige - Grip",
+        "name": "WALKS 1.0 BEIGE MAT GR 33X60",
+        "description": "Gradino Beige Matte Naturale",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "728787",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Black",
+        "title": "Step Black - Grip",
+        "name": "WALKS 1.0 BLACK MAT GR 33X60",
+        "description": "Gradino Black Matte Naturale",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "728786",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Gray",
+        "title": "Step Gray - Grip",
+        "name": "WALKS 1.0 GRAY MAT GR 33X60",
+        "description": "Gradino Gray Matte Naturale",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "728784",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "White",
+        "title": "Step White - Grip",
+        "name": "WALKS 1.0 WHITE MAT GR 33X60",
+        "description": "Gradino White Matte Naturale",
+        "size": "33x60x3",
+        "sizeInch": "13″x23⁵⁄₈″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "745560",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Beige",
+        "title": "Skirting Beige - Matte Soft",
+        "name": "WALKS 1.0 BEIGE SOFT BS 4,6X60",
+        "description": "Battiscopa Beige Matte Soft",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745562",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Black",
+        "title": "Skirting Black - Matte Soft",
+        "name": "WALKS 1.0 BLACK SOFT BS 4,6X60",
+        "description": "Battiscopa Black Matte Soft",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745561",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Gray",
+        "title": "Skirting Gray - Matte Soft",
+        "name": "WALKS 1.0 GRAY SOFT BS 4,6X60",
+        "description": "Battiscopa Gray Matte Soft",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "745559",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "White",
+        "title": "Skirting White - Matte Soft",
+        "name": "WALKS 1.0 WHITE SOFT BS 4,6X60",
+        "description": "Battiscopa White Matte Soft",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte Soft",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/1589 - WALKS 1.0 - Technical Features.pdf",
+        "page": 1,
+        "title": "WALKS/1.0 / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE SOFT",
+          "MATTE"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/1589 - WALKS 1.0 - Technical Features.pdf",
+        "page": 2,
+        "title": "WALKS/1.0 / FLORIM",
+        "thickness": "20 mm",
+        "inch": "6/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Architectural Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/49bba858-3041-41fe-b264-a5b67f8be9b3/pdf/organizer%20Architectural%20design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Architectural design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ff45a33b-bb69-445f-890b-219b1391068e/pdf/ARC-001-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dbdbe12f-e421-4aaf-8a0d-7f41e3713e76/pdf/ARC-003-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-003-en.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-7cc9-7659-a2c9-d440a693004d; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 1589 - WALKS 1.0 - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

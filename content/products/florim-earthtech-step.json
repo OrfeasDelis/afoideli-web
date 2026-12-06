@@ -1,0 +1,384 @@
+{
+  "id": "florim-earthtech-step",
+  "slug": "florim-earthtech-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Earthtech/ - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Cat_Earthech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6dc1220c-8724-41f8-b72d-ecbe09fb5691/pdf/Cat_Earthech.pdf",
+      "page": "PDF pages 7, 9, 99",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EARTHTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/2294 - EARTHTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8cff5e4-c2f4-4a6b-beeb-6a0774a3f319/pdf/2294%20-%20EARTHTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e598ed2f-3c2f-45d5-81da-c24ded972467/pdf/Earthtech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d92b4ad-8d31-42d4-ba53-55aa1997ce80/pdf/Earthtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech, certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e5d8b26-2c69-483c-825a-45540a403479/pdf/Earthtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/earthtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground»). The rows of «Step» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground» (collection page data, e.g. «Step Carbon Flakes - Glossy», code 772481). The colour list and the size table print these colours with an underscore («Carbon_Flakes»), the special pieces' titles with a space («Carbon Flakes»).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-earthtech",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "carbon-flakes-glossy": "772481",
+        "carbon-flakes-matte-ptv": "772475",
+        "carbon-ground-matte-ptv": "772469",
+        "desert-flakes-glossy": "772479",
+        "desert-flakes-matte-ptv": "772473",
+        "desert-ground-matte-ptv": "772467",
+        "fog-flakes-glossy": "772480",
+        "fog-flakes-matte-ptv": "772474",
+        "fog-ground-matte-ptv": "772468",
+        "outback-flakes-glossy": "772483",
+        "outback-flakes-matte-ptv": "772477",
+        "outback-ground-matte-ptv": "772471",
+        "pumice-flakes-glossy": "772478",
+        "pumice-flakes-matte-ptv": "772472",
+        "pumice-ground-matte-ptv": "772466",
+        "savannah-flakes-glossy": "772482",
+        "savannah-flakes-matte-ptv": "772476",
+        "savannah-ground-matte-ptv": "772470"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "carbon-flakes-glossy",
+      "name": "Carbon Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772481",
+        "en": "772481"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "carbon-flakes-matte-ptv",
+      "name": "Carbon Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772475",
+        "en": "772475"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "carbon-ground-matte-ptv",
+      "name": "Carbon Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772469",
+        "en": "772469"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "desert-flakes-glossy",
+      "name": "Desert Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772479",
+        "en": "772479"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "desert-flakes-matte-ptv",
+      "name": "Desert Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772473",
+        "en": "772473"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "desert-ground-matte-ptv",
+      "name": "Desert Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772467",
+        "en": "772467"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "fog-flakes-glossy",
+      "name": "Fog Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772480",
+        "en": "772480"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "fog-flakes-matte-ptv",
+      "name": "Fog Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772474",
+        "en": "772474"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "fog-ground-matte-ptv",
+      "name": "Fog Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772468",
+        "en": "772468"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "outback-flakes-glossy",
+      "name": "Outback Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772483",
+        "en": "772483"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "outback-flakes-matte-ptv",
+      "name": "Outback Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772477",
+        "en": "772477"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "outback-ground-matte-ptv",
+      "name": "Outback Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772471",
+        "en": "772471"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "pumice-flakes-glossy",
+      "name": "Pumice Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772478",
+        "en": "772478"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "pumice-flakes-matte-ptv",
+      "name": "Pumice Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772472",
+        "en": "772472"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "pumice-ground-matte-ptv",
+      "name": "Pumice Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772466",
+        "en": "772466"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "savannah-flakes-glossy",
+      "name": "Savannah Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772482",
+        "en": "772482"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "savannah-flakes-matte-ptv",
+      "name": "Savannah Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772476",
+        "en": "772476"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "savannah-ground-matte-ptv",
+      "name": "Savannah Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772470",
+        "en": "772470"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-earthtech-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-earthtech-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

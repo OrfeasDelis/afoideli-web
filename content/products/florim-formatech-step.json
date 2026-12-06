@@ -1,0 +1,277 @@
+{
+  "id": "florim-formatech-step",
+  "slug": "florim-formatech-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Formatech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Cat_ FORMATECH.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed653bda-c75d-48e0-b514-4ad620ed44ae/pdf/Cat_%20FORMATECH.pdf",
+      "page": "PDF pages 10, 22, 70",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, FORMATECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/2583 - FORMATECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5940c925-0719-440b-a271-5dfc00bae8a0/pdf/2583%20-%20FORMATECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Formatech (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Formatech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9c63c3d9-f9b2-450d-9b40-14e6817001f0/pdf/Formatech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Formatech (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Formatech (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dfc17cb0-09e7-4cf9-bbf8-29f16c8b9188/pdf/Formatech%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Formatech (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Formatech (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8d820b5-4c1d-43da-bbe6-2b75628c9b17/pdf/Formatech%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/formatech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-formatech",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "cast-01": "785701",
+        "cast-02": "785702",
+        "cast-03": "785703",
+        "cast-04": "785704",
+        "cast-05": "785705",
+        "cure-01": "785695",
+        "cure-02": "785696",
+        "cure-03": "785697",
+        "cure-04": "785698",
+        "cure-05": "785699",
+        "cure-06": "785700",
+        "forge-01": "785692",
+        "forge-02": "785693",
+        "forge-03": "785694"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cast-01",
+      "name": "Cast 01",
+      "swatch": "/media/florim/formatech/785358.webp",
+      "status": "documented",
+      "note": {
+        "el": "785701",
+        "en": "785701"
+      }
+    },
+    {
+      "id": "cast-02",
+      "name": "Cast 02",
+      "swatch": "/media/florim/formatech/785360.webp",
+      "status": "documented",
+      "note": {
+        "el": "785702",
+        "en": "785702"
+      }
+    },
+    {
+      "id": "cast-03",
+      "name": "Cast 03",
+      "swatch": "/media/florim/formatech/785361.webp",
+      "status": "documented",
+      "note": {
+        "el": "785703",
+        "en": "785703"
+      }
+    },
+    {
+      "id": "cast-04",
+      "name": "Cast 04",
+      "swatch": "/media/florim/formatech/785362.webp",
+      "status": "documented",
+      "note": {
+        "el": "785704",
+        "en": "785704"
+      }
+    },
+    {
+      "id": "cast-05",
+      "name": "Cast 05",
+      "swatch": "/media/florim/formatech/785363.webp",
+      "status": "documented",
+      "note": {
+        "el": "785705",
+        "en": "785705"
+      }
+    },
+    {
+      "id": "cure-01",
+      "name": "Cure 01",
+      "swatch": "/media/florim/formatech/785273.webp",
+      "status": "documented",
+      "note": {
+        "el": "785695",
+        "en": "785695"
+      }
+    },
+    {
+      "id": "cure-02",
+      "name": "Cure 02",
+      "swatch": "/media/florim/formatech/785274.webp",
+      "status": "documented",
+      "note": {
+        "el": "785696",
+        "en": "785696"
+      }
+    },
+    {
+      "id": "cure-03",
+      "name": "Cure 03",
+      "swatch": "/media/florim/formatech/785275.webp",
+      "status": "documented",
+      "note": {
+        "el": "785697",
+        "en": "785697"
+      }
+    },
+    {
+      "id": "cure-04",
+      "name": "Cure 04",
+      "swatch": "/media/florim/formatech/785276.webp",
+      "status": "documented",
+      "note": {
+        "el": "785698",
+        "en": "785698"
+      }
+    },
+    {
+      "id": "cure-05",
+      "name": "Cure 05",
+      "swatch": "/media/florim/formatech/785277.webp",
+      "status": "documented",
+      "note": {
+        "el": "785699",
+        "en": "785699"
+      }
+    },
+    {
+      "id": "cure-06",
+      "name": "Cure 06",
+      "swatch": "/media/florim/formatech/785278.webp",
+      "status": "documented",
+      "note": {
+        "el": "785700",
+        "en": "785700"
+      }
+    },
+    {
+      "id": "forge-01",
+      "name": "Forge 01",
+      "swatch": "/media/florim/formatech/785744.webp",
+      "status": "documented",
+      "note": {
+        "el": "785692",
+        "en": "785692"
+      }
+    },
+    {
+      "id": "forge-02",
+      "name": "Forge 02",
+      "swatch": "/media/florim/formatech/785745.webp",
+      "status": "documented",
+      "note": {
+        "el": "785693",
+        "en": "785693"
+      }
+    },
+    {
+      "id": "forge-03",
+      "name": "Forge 03",
+      "swatch": "/media/florim/formatech/785746.webp",
+      "status": "documented",
+      "note": {
+        "el": "785694",
+        "en": "785694"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-formatech-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-formatech-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

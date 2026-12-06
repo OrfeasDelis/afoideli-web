@@ -1,0 +1,188 @@
+{
+  "id": "florim-stontech40-skirting-board-4-6x60",
+  "slug": "florim-stontech40-skirting-board-4-6x60",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stontech/4.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Cat_Stontech 4.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5b5c5c2-e6f7-47aa-9873-3857a6c4bba5/pdf/Cat_Stontech%204.pdf",
+      "page": "PDF pages 8, 9, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONTECH/4.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/1857 - STONTECH 4.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e06ac4ce-524c-4a4c-920b-970d73266b43/pdf/1857%20-%20STONTECH%204.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stontech/4.0, certificate (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Stontech 4.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9862938-76c6-44f2-b5af-2d160e87a3ed/pdf/Stontech%204.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stontech/4.0 Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Stontech 4.0 (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8c7d4de-4a55-4bf5-b35d-93e25642748e/pdf/Stontech%204.0%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stontech/4.0 Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONTECH40/raw/documents/Stontech 4.0 (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2268777e-41f9-48ec-915b-79a79ee250ec/pdf/Stontech%204.0%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stontech40",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 4,6x60 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 4,6x60",
+  "brand": "florim",
+  "collection": "florim-stontech40",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "stone-01-glossy": "761449",
+        "stone-01-matte-naturale": "761451",
+        "stone-02-matte-naturale": "761452",
+        "stone-03-matte-naturale": "761453",
+        "stone-04-matte-naturale": "761454"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "stone-01-glossy",
+      "name": "Stone_01",
+      "swatch": "/media/florim/stontech40/761512-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761449",
+        "en": "761449"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "stone-01-matte-naturale",
+      "name": "Stone_01",
+      "swatch": "/media/florim/stontech40/761512-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761451",
+        "en": "761451"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "stone-02-matte-naturale",
+      "name": "Stone_02",
+      "swatch": "/media/florim/stontech40/761515-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761452",
+        "en": "761452"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "stone-03-matte-naturale",
+      "name": "Stone_03",
+      "swatch": "/media/florim/stontech40/761174-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761453",
+        "en": "761453"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "stone-04-matte-naturale",
+      "name": "Stone_04",
+      "swatch": "/media/florim/stontech40/761175-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761454",
+        "en": "761454"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/stontech40/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 4,6x60, σοβατεπί",
+        "en": "Skirting Board 4,6x60, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/stontech40/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 4,6x60, σοβατεπί",
+        "en": "Skirting Board 4,6x60, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

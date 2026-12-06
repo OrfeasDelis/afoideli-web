@@ -1,0 +1,249 @@
+{
+  "id": "florim-industrial-decoro-puzzle",
+  "slug": "florim-industrial-decoro-puzzle",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Industrial - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/03_2026_CATALOGO Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ebe35e6-517a-4b2b-bc7a-533ccb91e2e7/pdf/03_2026_CATALOGO%20Industrial.pdf",
+      "page": "PDF pages 7, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, INDUSTRIAL - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/1714 - INDUSTRIAL - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f5b7121-d647-4d52-8f2c-f10fa0d6994d/pdf/1714%20-%20INDUSTRIAL%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43db18c3-3aec-4d85-bcda-6b57b8fd878e/pdf/Industrial%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial, certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/50e03eee-ae52-41e1-88d3-3e03fd04f7c1/pdf/Industrial.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d6af854-2662-44fb-b1dc-7f57c70e4749/pdf/Industrial%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/industrial",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro puzzle",
+  "brand": "florim",
+  "collection": "florim-industrial",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "160x160",
+      "thickness": 9,
+      "codes": {
+        "ivory": "739829_ivory",
+        "moka": "739829_moka",
+        "plomb": "739829_plomb",
+        "sage": "739829_sage",
+        "steel": "739829_steel",
+        "taupe": "739829_taupe"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739829_ivory",
+        "en": "739829_ivory"
+      },
+      "image": 0
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739829_moka",
+        "en": "739829_moka"
+      },
+      "image": 1
+    },
+    {
+      "id": "plomb",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739829_plomb",
+        "en": "739829_plomb"
+      },
+      "image": 2
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739829_sage",
+        "en": "739829_sage"
+      },
+      "image": 3
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739829_steel",
+        "en": "739829_steel"
+      },
+      "image": 4
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739829_taupe",
+        "en": "739829_taupe"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x160"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829ivory.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Ivory, διακοσμητικό",
+        "en": "Decoro puzzle Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829moka.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Moka, διακοσμητικό",
+        "en": "Decoro puzzle Moka, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829plomb.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Plomb, διακοσμητικό",
+        "en": "Decoro puzzle Plomb, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829sage.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Sage, διακοσμητικό",
+        "en": "Decoro puzzle Sage, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829steel.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Steel, διακοσμητικό",
+        "en": "Decoro puzzle Steel, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829taupe.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Taupe, διακοσμητικό",
+        "en": "Decoro puzzle Taupe, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-industrial-decoro-puzzle/739829ivory.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro puzzle Ivory, διακοσμητικό",
+        "en": "Decoro puzzle Ivory, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

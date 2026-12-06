@@ -1,0 +1,305 @@
+{
+  "id": "florim-walks10-modulo-listello-sfalsato",
+  "slug": "florim-walks10-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Walks/1.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WALKS10/raw/documents/cat_walks.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1c4b5c8-2353-4bb2-8ad2-d6942215bdd8/pdf/cat_walks.pdf",
+      "page": "PDF pages 9, 36",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WALKS/1.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WALKS10/raw/documents/1589 - WALKS 1.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ae27e83-b4bf-4d85-b8cc-20569f6a0b74/pdf/1589%20-%20WALKS%201.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Walks/1.0, certificate (PDF)",
+      "file": "scraping/FLORIM/WALKS10/raw/documents/Walks 1.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a543be0d-a2cf-4c04-a94f-28208e27e3e6/pdf/Walks%201.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/walks10",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-walks10",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40",
+      "thickness": 9,
+      "codes": {
+        "beige-grip": "728781",
+        "beige-matte-soft": "729496",
+        "black-grip": "728783",
+        "black-matte-soft": "729500",
+        "gray-grip": "728782",
+        "gray-matte-soft": "729498",
+        "white-grip": "728780",
+        "white-matte-soft": "729495"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "beige-grip",
+      "name": "Beige",
+      "swatch": "/media/florim/walks10/728753-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "728781",
+        "en": "728781"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      },
+      "image": 0
+    },
+    {
+      "id": "beige-matte-soft",
+      "name": "Beige",
+      "swatch": "/media/florim/walks10/728753-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "729496",
+        "en": "729496"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 1
+    },
+    {
+      "id": "black-grip",
+      "name": "Black",
+      "swatch": "/media/florim/walks10/728754-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "728783",
+        "en": "728783"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      },
+      "image": 2
+    },
+    {
+      "id": "black-matte-soft",
+      "name": "Black",
+      "swatch": "/media/florim/walks10/728754-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "729500",
+        "en": "729500"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 3
+    },
+    {
+      "id": "gray-grip",
+      "name": "Gray",
+      "swatch": "/media/florim/walks10/728752-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "728782",
+        "en": "728782"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      },
+      "image": 4
+    },
+    {
+      "id": "gray-matte-soft",
+      "name": "Gray",
+      "swatch": "/media/florim/walks10/728752-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "729498",
+        "en": "729498"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 5
+    },
+    {
+      "id": "white-grip",
+      "name": "White",
+      "swatch": "/media/florim/walks10/728750-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "728780",
+        "en": "728780"
+      },
+      "group": {
+        "el": "Grip",
+        "en": "Grip"
+      },
+      "image": 6
+    },
+    {
+      "id": "white-matte-soft",
+      "name": "White",
+      "swatch": "/media/florim/walks10/728750-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "729495",
+        "en": "729495"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/728781.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Beige Grip, διακοσμητικό",
+        "en": "Modulo listello sfalsato Beige Grip, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/729496.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Beige Matte Soft, διακοσμητικό",
+        "en": "Modulo listello sfalsato Beige Matte Soft, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/728783.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Black Grip, διακοσμητικό",
+        "en": "Modulo listello sfalsato Black Grip, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/729500.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Black Matte Soft, διακοσμητικό",
+        "en": "Modulo listello sfalsato Black Matte Soft, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/728782.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Gray Grip, διακοσμητικό",
+        "en": "Modulo listello sfalsato Gray Grip, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/729498.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Gray Matte Soft, διακοσμητικό",
+        "en": "Modulo listello sfalsato Gray Matte Soft, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/728780.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato White Grip, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Grip, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/729495.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato White Matte Soft, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Matte Soft, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-walks10-modulo-listello-sfalsato/728781.webp",
+      "width": 1600,
+      "height": 577,
+      "alt": {
+        "el": "Modulo listello sfalsato Beige Grip, διακοσμητικό",
+        "en": "Modulo listello sfalsato Beige Grip, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

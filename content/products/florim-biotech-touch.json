@@ -1,0 +1,177 @@
+{
+  "id": "florim-biotech-touch",
+  "slug": "florim-biotech-touch",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Biotech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/Cat_Biotech (1).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef394cb-1e33-43e4-9812-25cae7c46083/pdf/Cat_Biotech%20%281%29.pdf",
+      "page": "PDF pages 7, 12, 27, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, BIOTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/2404 - BIOTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7276a6ab-8a29-463b-a697-91db4124b552/pdf/2404%20-%20BIOTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Biotech 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/LEED Biotech (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d076e7e-89b5-4c89-94f2-ff7b9ef0ac75/pdf/LEED%20Biotech%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Biotech 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/LEED Biotech (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/565ea672-92b2-4301-a15d-90856ddd3415/pdf/LEED%20Biotech%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Biotech 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/LEED Biotech (20mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a808e554-4744-49e7-a166-0eb10f07515e/pdf/LEED%20Biotech%20%2820mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/biotech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Touch",
+  "brand": "florim",
+  "collection": "florim-biotech",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "29x38",
+      "thickness": 9,
+      "codes": {
+        "crema-stone": "779353",
+        "lapis-greige": "779355",
+        "stonewood": "779354"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "crema-stone",
+      "name": "Crema Stone",
+      "swatch": "/media/florim/biotech/778793.webp",
+      "status": "documented",
+      "note": {
+        "el": "779353",
+        "en": "779353"
+      },
+      "image": 0
+    },
+    {
+      "id": "lapis-greige",
+      "name": "Lapis Greige",
+      "swatch": "/media/florim/biotech/778794.webp",
+      "status": "documented",
+      "note": {
+        "el": "779355",
+        "en": "779355"
+      },
+      "image": 1
+    },
+    {
+      "id": "stonewood",
+      "name": "Stonewood",
+      "swatch": "/media/florim/biotech/779023.webp",
+      "status": "documented",
+      "note": {
+        "el": "779354",
+        "en": "779354"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "29x38"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Mix"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-biotech-touch/779353.webp",
+      "width": 1391,
+      "height": 1600,
+      "alt": {
+        "el": "Touch Crema Stone, διακοσμητικό",
+        "en": "Touch Crema Stone, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-biotech-touch/779355.webp",
+      "width": 1391,
+      "height": 1600,
+      "alt": {
+        "el": "Touch Lapis Greige, διακοσμητικό",
+        "en": "Touch Lapis Greige, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-biotech-touch/779354.webp",
+      "width": 1391,
+      "height": 1600,
+      "alt": {
+        "el": "Touch Stonewood, διακοσμητικό",
+        "en": "Touch Stonewood, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-biotech-touch/779353.webp",
+      "width": 1391,
+      "height": 1600,
+      "alt": {
+        "el": "Touch Crema Stone, διακοσμητικό",
+        "en": "Touch Crema Stone, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

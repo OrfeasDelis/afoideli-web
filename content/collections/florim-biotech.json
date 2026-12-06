@@ -1,0 +1,1062 @@
+{
+  "id": "florim-biotech",
+  "slug": "florim-biotech",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Biotech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/Cat_Biotech (1).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef394cb-1e33-43e4-9812-25cae7c46083/pdf/Cat_Biotech%20%281%29.pdf",
+      "page": "PDF pages 7, 12, 27, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, BIOTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/2404 - BIOTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7276a6ab-8a29-463b-a697-91db4124b552/pdf/2404%20-%20BIOTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Biotech 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/LEED Biotech (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d076e7e-89b5-4c89-94f2-ff7b9ef0ac75/pdf/LEED%20Biotech%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Biotech 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/LEED Biotech (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/565ea672-92b2-4301-a15d-90856ddd3415/pdf/LEED%20Biotech%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Biotech 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/BIOTECH/raw/documents/LEED Biotech (20mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a808e554-4744-49e7-a166-0eb10f07515e/pdf/LEED%20Biotech%20%2820mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/biotech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Biotech.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Crema Stone 120x120 cm Matte (778793), the head's living room Serizzo Stone 120x280 cm Matte (778772) and Soap Stone 120x240 cm Matte Soft (778790). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has none.",
+    "The page computes the inch sizes of the Squares (33,5x37 cm) and Herringbone (44,9x69,8 cm) pieces from the cm figures without their commas («131⁷⁄₈″x14 ⁹⁄₁₆″», «176³⁄₄″x274 ¹³⁄₁₆″», which would be 335x37 and 449x698 cm); the catalogue prints the cm sizes (PDF page 60: the Squares «33,5x37», and both Herringbone drawings «44,9 cm» by «69,8 cm»), and the record shows them. No inch size is shown. Not flagged, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website». The codes: 779356, 779357 (withheld for its surface), 779358 to 779363.",
+    "The page's surface «Smart In&Out - R11 + PTV» is the one its titles call «Grip» («Crema Stone 120x120 cm - Grip»), which the catalogue's code tables and the technical sheet print «GRIP»: the technical table's GRIP columns are that surface.",
+    "Uses: floor, wall and table top as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 63), which prints the 20 mm tile's direct installation on grass or over gravel. The catalogue also captions a kitchen island and a shelf (PDF pages 21 to 37), which the record's uses do not name.",
+    "The technical table is the sheet's (BIOTECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page; the dynamic coefficient of friction and the pendulum test on the 6 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "779357 is not shown: the page prints «Squares Soap Stone - Matte» (33,5x37, 6 mm, surface «Matte»), while the catalogue (Cat_Biotech (1).pdf, PDF page 60) prints the Squares in Soap Stone, 779357, as MATTE SOFT, the surface in which the page prints every other Soap Stone tile. Withheld until the two agree on the surface.",
+    "779583 is not shown: the page prints «Skirting Soap Stone - Matte Naturale» (4,6x120, 9 mm, surface «Matte - Naturale»), while the catalogue's special-trims table (Cat_Biotech (1).pdf, PDF page 61) prints the Soap Stone skirting, 779583, as MATTE SOFT. Withheld until the two agree on the surface.",
+    "779036 is not shown: the page prints «Step Stonewood - Matte Soft» (33x120x3, 9 mm, surface «Matte Soft»), while the catalogue's special-trims table (Cat_Biotech (1).pdf, PDF page 61) prints the Stonewood step, 779036, as MATTE. Withheld until the two agree on the surface.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Biotech collection page (en): the summary from the paragraph «Designed for architectural projects, Biotech offers a selection of large-format industrial stones …» («Material surfaces inspired by stone», «large-format», «architectural projects») and the articles' production type («Fine porcelain stoneware»); the intro is the storytelling subtitle («Biotech: material and technology for architectural projects.») and that paragraph's second sentence, as printed) and awaits the owner's review."
+  ],
+  "name": "Biotech",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με επιφάνειες εμπνευσμένες από την πέτρα, σε μεγάλα μεγέθη για αρχιτεκτονικά έργα.",
+    "en": "Fine porcelain stoneware with material surfaces inspired by stone, in large formats for architectural projects."
+  },
+  "intro": {
+    "el": "Biotech: υλικό και τεχνολογία για αρχιτεκτονικά έργα. Οι επιφάνειες, εμπνευσμένες από την πέτρα, ορίζουν την ταυτότητά της, συνδυάζοντας τεχνικές επεξεργασίας, δημιουργικότητα και βιομηχανική τεχνογνωσία.",
+    "en": "Biotech: material and technology for architectural projects. Material surfaces inspired by stone define its identity, combining processing techniques, creativity and industrial expertise."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 30x60 cm · 60x60 cm · 80x180 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "crema-stone",
+      "name": "Crema Stone",
+      "swatch": "/media/florim/biotech/778793.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stonewood",
+      "name": "Stonewood",
+      "swatch": "/media/florim/biotech/779023.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lapis-greige",
+      "name": "Lapis Greige",
+      "swatch": "/media/florim/biotech/778794.webp",
+      "status": "documented"
+    },
+    {
+      "id": "serizzo-stone",
+      "name": "Serizzo Stone",
+      "swatch": "/media/florim/biotech/778792.webp",
+      "status": "documented"
+    },
+    {
+      "id": "soap-stone",
+      "name": "Soap Stone",
+      "swatch": "/media/florim/biotech/778795.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "cannete-r10",
+      "name": "Canneté - R10",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "778773",
+          "stonewood": "779016",
+          "lapis-greige": "778774",
+          "serizzo-stone": "778772"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "778786",
+          "stonewood": "779020",
+          "lapis-greige": "778789",
+          "serizzo-stone": "778782"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "778793",
+          "stonewood": "779023",
+          "lapis-greige": "778794",
+          "serizzo-stone": "778792"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "778798",
+          "stonewood": "779026",
+          "lapis-greige": "778799",
+          "serizzo-stone": "778797"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "778861",
+          "stonewood": "778863",
+          "lapis-greige": "778862",
+          "serizzo-stone": "778860"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "779500",
+          "stonewood": "779502",
+          "lapis-greige": "779501",
+          "serizzo-stone": "779499"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "779221",
+          "stonewood": "779223",
+          "lapis-greige": "779222",
+          "serizzo-stone": "779220"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "778856",
+          "stonewood": "778858",
+          "lapis-greige": "778857",
+          "serizzo-stone": "778855"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "780889",
+          "lapis-greige": "780890"
+        }
+      }
+    ],
+    "matte-soft-r9": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "779015",
+          "stonewood": "778777",
+          "lapis-greige": "779014",
+          "soap-stone": "778775"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "779019",
+          "stonewood": "778791",
+          "lapis-greige": "779018",
+          "soap-stone": "778790"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "779022",
+          "stonewood": "778796",
+          "lapis-greige": "779021",
+          "soap-stone": "778795"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "crema-stone": "779025",
+          "stonewood": "778801",
+          "lapis-greige": "779024",
+          "soap-stone": "778800"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "soap-stone": "778864"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "soap-stone": "779503"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "soap-stone": "778859"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "soap-stone": "779224"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "779557",
+          "stonewood": "779558",
+          "lapis-greige": "779556"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "779560",
+          "stonewood": "779561",
+          "lapis-greige": "779559"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 20,
+        "codes": {
+          "crema-stone": "782487",
+          "lapis-greige": "782489"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "crema-stone": "776402",
+          "stonewood": "776405",
+          "lapis-greige": "776403",
+          "serizzo-stone": "776400",
+          "soap-stone": "776406"
+        }
+      }
+    ],
+    "cannete-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "crema-stone": "778865",
+          "stonewood": "778867",
+          "lapis-greige": "778866"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "crema-stone": {
+      "matte-r10": {
+        "src": "/media/florim/biotech/778793.webp",
+        "swatch": "/media/florim/biotech/778793.webp"
+      }
+    },
+    "stonewood": {
+      "matte-r10": {
+        "src": "/media/florim/biotech/779023.webp",
+        "swatch": "/media/florim/biotech/779023.webp"
+      }
+    },
+    "lapis-greige": {
+      "matte-r10": {
+        "src": "/media/florim/biotech/778794.webp",
+        "swatch": "/media/florim/biotech/778794.webp"
+      }
+    },
+    "serizzo-stone": {
+      "matte-r10": {
+        "src": "/media/florim/biotech/778792.webp",
+        "swatch": "/media/florim/biotech/778792.webp"
+      }
+    },
+    "soap-stone": {
+      "matte-soft-r9": {
+        "src": "/media/florim/biotech/778795.webp",
+        "swatch": "/media/florim/biotech/778795.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "worktop",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/biotech/arc-biotech-62-4-h-crema-stone.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Καθιστικό με τζάκι και στοιβαγμένα ξύλα σε εσοχή του τοίχου, σε Biotech Crema Stone 120x120 cm Ματ",
+        "en": "A living room with a fireplace and stacked logs set into the wall, in Biotech Crema Stone 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/biotech/arc-biotech-29-1-f-soap-stone-serizzo.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Ενιαίο καθιστικό με σκούρους καναπέδες, έπιπλο τηλεόρασης και ξύλινες βιβλιοθήκες πίσω από τζαμαρίες, σε Biotech Serizzo Stone 120x280 cm Ματ και Soap Stone 120x240 cm Matte Soft",
+        "en": "An open living room with dark sofas, a television unit and wooden bookshelves behind glazed walls, in Biotech Serizzo Stone 120x280 cm Matte and Soap Stone 120x240 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE SOFT",
+      "6 mm MATTE",
+      "9 mm MATTE SOFT",
+      "9 mm MATTE",
+      "9 mm CANNETÉ",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, BIOTECH - Technical Features: σελίδα 1, 6 mm (MATTE SOFT, MATTE)· σελίδα 2, 9 mm (MATTE SOFT, MATTE, CANNETÉ, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, BIOTECH - Technical Features: page 1, 6 mm (MATTE SOFT, MATTE); page 2, 9 mm (MATTE SOFT, MATTE, CANNETÉ, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LB",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB",
+          "HA",
+          "HB",
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "",
+          "",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "",
+          "",
+          "-",
+          "-",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "-",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Biotech",
+        "en": "Biotech catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Biotech (αγγλικά)",
+        "en": "Biotech technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

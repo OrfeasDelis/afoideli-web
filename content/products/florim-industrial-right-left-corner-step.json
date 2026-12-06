@@ -1,0 +1,293 @@
+{
+  "id": "florim-industrial-right-left-corner-step",
+  "slug": "florim-industrial-right-left-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Industrial - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/03_2026_CATALOGO Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ebe35e6-517a-4b2b-bc7a-533ccb91e2e7/pdf/03_2026_CATALOGO%20Industrial.pdf",
+      "page": "PDF pages 7, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, INDUSTRIAL - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/1714 - INDUSTRIAL - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6f5b7121-d647-4d52-8f2c-f10fa0d6994d/pdf/1714%20-%20INDUSTRIAL%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3, 4",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43db18c3-3aec-4d85-bcda-6b57b8fd878e/pdf/Industrial%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial, certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/50e03eee-ae52-41e1-88d3-3e03fd04f7c1/pdf/Industrial.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Industrial Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/INDUSTRIAL/raw/documents/Industrial (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7d6af854-2662-44fb-b1dc-7f57c70e4749/pdf/Industrial%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/industrial",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Right/Left Corner Step row prints the same drawing (gradino angolo dxsx.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Right/Left Corner Step",
+  "brand": "florim",
+  "collection": "florim-industrial",
+  "category": "tiles",
+  "type": {
+    "el": "Γωνιακό σκαλοπάτι, δεξί ή αριστερό",
+    "en": "Right/left corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "ivory-matte-naturale": "739422",
+        "ivory-matte-soft": "739428",
+        "moka-matte-naturale": "739426",
+        "moka-matte-soft": "739432",
+        "plomb-matte-naturale": "739427",
+        "plomb-matte-soft": "739433",
+        "sage-matte-naturale": "739423",
+        "sage-matte-soft": "739429",
+        "steel-matte-naturale": "739424",
+        "steel-matte-soft": "739430",
+        "taupe-matte-naturale": "739425",
+        "taupe-matte-soft": "739431"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ivory-matte-naturale",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739422",
+        "en": "739422"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "ivory-matte-soft",
+      "name": "Ivory",
+      "swatch": "/media/florim/industrial/744405-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739428",
+        "en": "739428"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "moka-matte-naturale",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739426",
+        "en": "739426"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "moka-matte-soft",
+      "name": "Moka",
+      "swatch": "/media/florim/industrial/744408-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739432",
+        "en": "739432"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "plomb-matte-naturale",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739427",
+        "en": "739427"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "plomb-matte-soft",
+      "name": "Plomb",
+      "swatch": "/media/florim/industrial/744409-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739433",
+        "en": "739433"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "sage-matte-naturale",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739423",
+        "en": "739423"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "sage-matte-soft",
+      "name": "Sage",
+      "swatch": "/media/florim/industrial/744407-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739429",
+        "en": "739429"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "steel-matte-naturale",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739424",
+        "en": "739424"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "steel-matte-soft",
+      "name": "Steel",
+      "swatch": "/media/florim/industrial/744404-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739430",
+        "en": "739430"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "taupe-matte-naturale",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739425",
+        "en": "739425"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "taupe-matte-soft",
+      "name": "Taupe",
+      "swatch": "/media/florim/industrial/744406-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "739431",
+        "en": "739431"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/industrial/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right/Left Corner Step, γωνιακό σκαλοπάτι, δεξί ή αριστερό",
+        "en": "Right/Left Corner Step, right/left corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/industrial/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right/Left Corner Step, γωνιακό σκαλοπάτι, δεξί ή αριστερό",
+        "en": "Right/Left Corner Step, right/left corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,174 @@
+{
+  "id": "florim-flowtech-mosaico-magnum-7-5x7-5",
+  "slug": "florim-flowtech-mosaico-magnum-7-5x7-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Flowtech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Cat_Flowtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8be953d3-c346-4bd4-ab31-cbd13030c8e8/pdf/Cat_Flowtech.pdf",
+      "page": "PDF pages 9, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, FLOWTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/2132 - FLOWTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32cb4651-4991-4c35-bf44-2e1af09f959d/pdf/2132%20-%20FLOWTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Flowtech Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Flowtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70728d88-a82b-437b-b9df-93cbc7453948/pdf/Flowtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Flowtech, certificate (PDF)",
+      "file": "scraping/FLORIM/FLOWTECH/raw/documents/Flowtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fed23de9-d474-4239-a5c3-56918a95c31a/pdf/Flowtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/flowtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico magnum 7,5x7,5",
+  "brand": "florim",
+  "collection": "florim-flowtech",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "aged-bronze": "756625",
+        "burnished": "756626",
+        "russet": "756624"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aged-bronze",
+      "name": "Aged Bronze",
+      "swatch": "/media/florim/flowtech/757062-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756625",
+        "en": "756625"
+      },
+      "image": 0
+    },
+    {
+      "id": "burnished",
+      "name": "Burnished",
+      "swatch": "/media/florim/flowtech/757063-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756626",
+        "en": "756626"
+      },
+      "image": 1
+    },
+    {
+      "id": "russet",
+      "name": "Russet",
+      "swatch": "/media/florim/flowtech/757061-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756624",
+        "en": "756624"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-flowtech-mosaico-magnum-7-5x7-5/756625.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Aged Bronze, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Aged Bronze, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-flowtech-mosaico-magnum-7-5x7-5/756626.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Burnished, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Burnished, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-flowtech-mosaico-magnum-7-5x7-5/756624.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Russet, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Russet, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-flowtech-mosaico-magnum-7-5x7-5/756625.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Aged Bronze, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Aged Bronze, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
