@@ -1,0 +1,826 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "Florim",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+  },
+  "collection": {
+    "name": "Cement",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Modern minimalism for a clean and linear space",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "lang": "en",
+        "text": "For those who love minimalist design and seek the safety and functionality of porcelain stoneware.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "lang": "en",
+        "text": "Cement stands out for its contemporary aesthetic, perfect for modern and minimalist spaces. This design is not only a stylistic choice but also offers a range of technical and functional advantages.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "lang": "en",
+        "text": "The continuity of the surface is ensured by the initial size of the slab, which exceeds 3 meters in length. For those seeking a clean and minimalist environment without interruptions, FLORIM stone offers various thicknesses that allow for the completion of every part of the kitchen (countertops, fronts, backsplash, table) and the bathroom (countertops and elements).",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Cement Ivory",
+        "code": null,
+        "swatch": "raw/images/products/Cement Ivory/759792_cement.ivory.matte.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/cement/cement-ivory",
+        "previewTitle": "Cement Cement Ivory** 160X320 Velvet - 759792",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "name": "Cement Light Gray",
+        "code": null,
+        "swatch": "raw/images/products/Cement Light Gray/751290_cement.light.gray.matte__b0bd3daf.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/cement/cement-light-gray",
+        "previewTitle": "Cement light gray** 160X320 matte - 751290",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "name": "Cement Dark Gray",
+        "code": null,
+        "swatch": "raw/images/products/Cement Dark Gray/751295_cement.dark.gray.velvet__24b6743b.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/cement/cement-dark-gray",
+        "previewTitle": "Cement dark gray** 160X320 velvet - 751295",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte Soft",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Soft"
+        ],
+        "colours": [
+          "Cement Dark Gray"
+        ],
+        "codes": {
+          "Cement Dark Gray": "751295"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Cement Light Gray"
+        ],
+        "codes": {
+          "Cement Light Gray": "751289"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "12 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Soft"
+        ],
+        "colours": [
+          "Cement Ivory",
+          "Cement Dark Gray"
+        ],
+        "codes": {
+          "Cement Ivory": "759792",
+          "Cement Dark Gray": "751296"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "12 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Cement Light Gray"
+        ],
+        "codes": {
+          "Cement Light Gray": "751290"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "raw/images/products/Cement Ivory/759792_cement.ivory.matte.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/41c17f11-8fba-4c0e-b57b-2a5cdb05fd6d/image/759792_cement.ivory.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement Cement Ivory** 160X320 Velvet - 759792",
+        "codes": [
+          "759792"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cement Light Gray/751290_cement.light.gray.matte__b0bd3daf.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0bd3daf-0c58-465f-bfd0-8e6f33a44183/image/751290_cement.light.gray.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement light gray** 160X320 matte - 751290"
+      },
+      {
+        "file": "raw/images/products/Cement Dark Gray/751295_cement.dark.gray.velvet__24b6743b.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24b6743b-6348-4282-9f1e-8976242927a9/image/751295_cement.dark.gray.velvet.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement dark gray** 160X320 velvet - 751295"
+      },
+      {
+        "file": "raw/images/products/Cement Light Gray/751290_cement.light.gray.matte__bc53fcc6.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc53fcc6-9d2a-4b37-bccf-e889c804ab7a/image/751290_cement.light.gray.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement Cement Light Gray** 160X320 Matte 751290",
+        "codes": [
+          "751290"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cement Light Gray/751289_cement.light.gray.matte__d1da9186.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1da9186-0fe1-48af-894b-2bb7d1654f66/image/751289_cement.light.gray.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement Cement Light Gray** 160X320 Matte 751289",
+        "codes": [
+          "751289"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cement Dark Gray/751296_cement.dark.gray.velvet__5d9b49e9.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5d9b49e9-d722-4cf9-b821-7313b880674c/image/751296_cement.dark.gray.velvet.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement Cement Dark Gray** 160X320 Velvet 751296",
+        "codes": [
+          "751296"
+        ]
+      },
+      {
+        "file": "raw/images/products/Cement Dark Gray/751295_cement.dark.gray.velvet__416ac0aa.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/416ac0aa-14ec-4150-80d0-3ba78e10516c/image/751295_cement.dark.gray.velvet.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement Cement Dark Gray** 160X320 Velvet 751295",
+        "codes": [
+          "751295"
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_010.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de3470bc-ef35-47e7-ba1c-1e934e1bb2e7/image/1837_010.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 10",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_017.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6c0003a-58d1-474c-9ecb-22be4f43bd7b/image/1837_017.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_018.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1857a176-ffe6-4afd-95f9-52c1df9666f5/image/1837_018.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Cement - ambientata 18",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_014.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bf421aaf-8c2a-494b-b978-6ebe3c87e5bb/image/1837_014.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_016.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/974a2b81-b528-4841-9cc3-9c3761d1eaeb/image/1837_016.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/04_1837_002_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e7ce6e9d-1a18-43e1-b490-f9450365eaa9/image/04_1837_002_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT LI.GRAY MATTE STU.12MM SU 160X320",
+            "description": "Cement Light Gray",
+            "surface": "Matte - Naturale",
+            "code": "751290"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/05_1837_001_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/584dbb8a-939b-42d0-a178-41c1c84a1a62/image/05_1837_001_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT LI.GRAY MATTE STU.12MM SU 160X320",
+            "description": "Cement Light Gray",
+            "surface": "Matte - Naturale",
+            "code": "751290"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_002.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/832978c0-3299-4040-9fed-ae84699f97bc/image/1837_002.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1837_015.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/46be3efe-e0ab-4e7c-b41d-aedb76bd1c06/image/1837_015.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/cement light gray_1_160x320.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a336f373-6c12-4f54-abcb-edc1d57872f6/image/cement%20light%20gray_1_160x320.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 10 - Cement Light Gray",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT LI.GRAY MATTE STU.12MM SU 160X320",
+            "description": "Cement Light Gray",
+            "surface": "Matte - Naturale",
+            "code": "751290"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/cement light gray_2_160x320.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/79f75c14-26a7-4e07-864c-4041a5b37857/image/cement%20light%20gray_2_160x320.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 11 - Cement Light Gray",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT LI.GRAY MATTE STU.12MM SU 160X320",
+            "description": "Cement Light Gray",
+            "surface": "Matte - Naturale",
+            "code": "751290"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Cement_Dark_Gray_1_160x320.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bb1ec162-9add-4e90-ab29-cc58043a3e30/image/Cement_Dark_Gray_1_160x320.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 12 - Cement Dark Gray",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+            "description": "Cement Dark Gray",
+            "surface": "Matte Soft",
+            "code": "751296"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Cement_Ivory_1_160x320.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e56068ac-daa2-494f-a807-ea1d5c9e65a1/image/Cement_Ivory_1_160x320.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Cement - 13 - Cement Ivory",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CEMENT IVORY VELVET STU.12MM SU160X320",
+            "description": "Cement Ivory",
+            "surface": "Matte Soft",
+            "code": "759792"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cement.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c02ac9fd-e220-43a4-b8a8-2caade67db62/pdf/Cement.pdf",
+        "title": "LEED Cement",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Cement.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "file": "raw/documents/florimstone-001-enTOTUK.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/16a9c46e-1495-419a-b6a6-ba30f044ee3d/pdf/florimstone-001-enTOTUK.pdf",
+        "title": "florimstone-001-enTOTUK",
+        "kind": "certificate",
+        "pages": 3,
+        "textFile": "raw/documents/text/florimstone-001-enTOTUK.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      },
+      {
+        "file": "raw/documents/florimstone-003-enTOTUK.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d6dbc33-d64d-458f-b793-e32ea8b5e178/pdf/florimstone-003-enTOTUK.pdf",
+        "title": "florimstone-003-enTOTUK",
+        "kind": "certificate",
+        "pages": 3,
+        "textFile": "raw/documents/text/florimstone-003-enTOTUK.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/cement"
+      }
+    ],
+    "brandLine": "FLORIM stone",
+    "code": "1837",
+    "articles": [
+      {
+        "code": "759792",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cement Ivory",
+        "title": "Cement Ivory 160x320 cm - Matte Soft",
+        "name": "CEMENT IVORY VELVET STU.12MM SU160X320",
+        "description": "Cement Ivory",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte Soft",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/41c17f11-8fba-4c0e-b57b-2a5cdb05fd6d/image/759792_cement.ivory.matte.jpg",
+        "faces": 1
+      },
+      {
+        "code": "751290",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cement Light Gray",
+        "title": "Cement Light Gray 160x320 cm - Matte Naturale",
+        "name": "CEMENT LI.GRAY MATTE STU.12MM SU 160X320",
+        "description": "Cement Light Gray",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc53fcc6-9d2a-4b37-bccf-e889c804ab7a/image/751290_cement.light.gray.matte.jpg",
+        "faces": 2
+      },
+      {
+        "code": "751289",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cement Light Gray",
+        "title": "Cement Light Gray 160x320 cm - Matte Naturale",
+        "name": "CEMENT LIGHT GRAY MATT STU.6MM SU160X320",
+        "description": "Cement Light Gray",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1da9186-0fe1-48af-894b-2bb7d1654f66/image/751289_cement.light.gray.matte.jpg",
+        "faces": 2
+      },
+      {
+        "code": "751296",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cement Dark Gray",
+        "title": "Cement Dark Gray 160x320 cm - Matte Soft",
+        "name": "CEMENT DA.GRAY VELVET STU.12MM SU160X320",
+        "description": "Cement Dark Gray",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte Soft",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5d9b49e9-d722-4cf9-b821-7313b880674c/image/751296_cement.dark.gray.velvet.jpg",
+        "faces": 2
+      },
+      {
+        "code": "751295",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Cement Dark Gray",
+        "title": "Cement Dark Gray 160x320 cm - Matte Soft",
+        "name": "CEMENT DA.GRAY VELVET STU.6MM SU 160X320",
+        "description": "Cement Dark Gray",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte Soft",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/416ac0aa-14ec-4150-80d0-3ba78e10516c/image/751295_cement.dark.gray.velvet.jpg",
+        "faces": 2
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "FLORIM stone - Catalog",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee6f7883-bbea-4938-aee9-d0a47a05b948/pdf/CATALOGO%20florim%20stone%2005_2026%20%281%29.pdf",
+        "saved": "_SHARED/raw/documents/CATALOGO florim stone 05_2026 (1).pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM stone - Caratteristiche tecniche",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb402839-2b3d-440e-b00b-ce5db8c084b0/pdf/FLORIM%20stone%20-%20Technical%20features.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM stone - Technical features.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "FLORIM stone - Technical manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/30de3909-889f-472d-9462-83cfe8c66ed9/pdf/Manuale%20FLORIM%20stone%20EN%2009_2024.pdf",
+        "saved": "_SHARED/raw/documents/Manuale FLORIM stone EN 09_2024.pdf"
+      },
+      {
+        "title": "FLORIM stone - Cleaning and maintenance",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/875c6203-7e13-4e08-ad80-044dc2d3d015/pdf/FLORIM%20stone%20Cleaning%20and%20maintenance.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM stone Cleaning and maintenance.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Dichiarazione di prestazione (CE) | FLORIM stone (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebccaeb9-0d58-40ad-88b7-128d5356c1f2/pdf/florimstone-003-it.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-003-it.pdf"
+      },
+      {
+        "title": "Dichiarazione di prestazione (CE) | FLORIM stone (20 mm) - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e840d3eb-55b9-4998-b2b8-19eb41dc21a4/pdf/florimstone-001-it.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-001-it.pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard FLORIM stone",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%20/%20Brands:Florim%20stone&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "NSF",
+        "url": "https://info.nsf.org/Certified/Food/Listings.asp?Company=C0384860&Standard=051"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Green Good design",
+        "logo": "https://www.florim.com/media/filer_public/e5/50/e5505117-ecc9-44d5-914c-43492e6f03bb/premio-green-good-design.jpg"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c2f-eb8f-74b6-910d-700ea4a4aafb; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads."
+  ]
+}
