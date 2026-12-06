@@ -23,6 +23,10 @@
     {
       "el": "Τα Bluette και Sagano διατίθενται και σε αντιολισθητικό R11 (Bluette R11, Sagano R11).",
       "en": "Bluette and Sagano are available in R11 non-slip (Bluette R11, Sagano R11)."
+    },
+    {
+      "en": "Floors and pool: the catalogue's non-slip value is R9 / CLASS 1 / DCOF >0,42, and R11 / CLASS 3 / DCOF >0,60 only for Bluette R11 and Sagano R11, the colours it says «can be installed in wet areas».",
+      "el": "Δάπεδα και πισίνα: η αντιολισθηρότητα του καταλόγου είναι R9 / CLASS 1 / DCOF >0,42, και R11 / CLASS 3 / DCOF >0,60 μόνο για τα Bluette R11 και Sagano R11, τα χρώματα που, όπως γράφει, «μπορούν να τοποθετηθούν σε υγρούς χώρους»."
     }
   ],
   "glossary": {
@@ -271,7 +275,8 @@
     "Cross-check (per/VESTIGE/crosscheck.json): the 6 «colour not printed» (140984, 140983, 140985, 140986, 142000, 142001) are the R11 cards: the catalogue prints Bluette and Sagano with an asterisk and the footnote «*Bluette and Sagano are available in R11 non-slip.» (PDF pages 4 and 5, seen rendered), not «Bluette R11» as a label: layout, not a conflict. The other 21 codes' colour, size and series are printed together there; the catalogue prints no code.",
     "Option images: each colour's picture is its own Vestige Square card's photograph (the skeleton's choice), seen 2026-12-06: each shows its colour; Bluette R11's and Sagano R11's cards print Bluette's and Sagano's photographs (the same files), kept, as they show those colours (unknown says so).",
     "Vestige Pixel: a 15x15 cm sheet of small squares (the drawing, PDF page 31), so its type is «Mosaic» (GLOSSARY.md); its Bluette R11 and Sagano R11 rows are finishes named by those colours.",
-    "The piece «Vestige Rounded Edge»: type «Rounded Edge», batch b's Greek; its photograph rounded_vestige.jpg shows a pale rounded strip; its size 1,1x22cm agrees with the catalogue (PDF page 4) and the drawing (PDF page 31, 222 mm)."
+    "The piece «Vestige Rounded Edge»: type «Rounded Edge», batch b's Greek; its photograph rounded_vestige.jpg shows a pale rounded strip; its size 1,1x22cm agrees with the catalogue (PDF page 4) and the drawing (PDF page 31, 222 mm).",
+    "Floors and pool (review 1, M1): the page marks every use for all nine colours; the catalogue's non-slip row prints R9 / CLASS 1 / DCOF >0,42 and R11 / CLASS 3 / DCOF >0,60 (PDF page 30), and its «NO LIMITS!» page says Bluette and Sagano in R11 «can be installed in wet areas» (PDF page 6): stated as a fact beside the uses, as Casablanca's, the uses kept."
   ],
   "keyFacts": [
     {
