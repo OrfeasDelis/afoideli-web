@@ -255,7 +255,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "Nouvelle; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm; Nouvelle Vague; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 10,5 mm +/- 0,5 mm"
+          {
+            "el": "Nouvelle· 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm· Nouvelle Vague· 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 10,5 mm +/- 0,5 mm",
+            "en": "Nouvelle; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm; Nouvelle Vague; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 10,5 mm +/- 0,5 mm"
+          }
         ]
       },
       {
@@ -275,7 +278,10 @@
         },
         "norm": "UNE-EN ISO 10545-4:2019",
         "values": [
-          "≥ 12 N/mm2; ≥ 600 N"
+          {
+            "el": "≥ 12 N/mm2· ≥ 600 N",
+            "en": "≥ 12 N/mm2; ≥ 600 N"
+          }
         ]
       },
       {

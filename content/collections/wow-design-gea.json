@@ -227,7 +227,10 @@
         },
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
-          "PEI 2: Charcoal; PEI 3: Linen & Grey; PEI 4: Calacatta"
+          {
+            "el": "PEI 2: Charcoal· PEI 3: Linen & Grey· PEI 4: Calacatta",
+            "en": "PEI 2: Charcoal; PEI 3: Linen & Grey; PEI 4: Calacatta"
+          }
         ]
       },
       {
@@ -293,7 +296,10 @@
         },
         "norm": "DIN 51130:2014; ANSI A137.1:2012",
         "values": [
-          "R10 / CLASS 2; DCOF >0,42"
+          {
+            "el": "R10 / CLASS 2· DCOF >0,42",
+            "en": "R10 / CLASS 2; DCOF >0,42"
+          }
         ]
       },
       {

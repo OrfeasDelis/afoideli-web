@@ -200,7 +200,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "Yōko; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm; Origami; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm"
+          {
+            "el": "Yōko· 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm· Origami· 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm",
+            "en": "Yōko; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm; Origami; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm"
+          }
         ]
       },
       {
@@ -220,7 +223,10 @@
         },
         "norm": "UNE-EN ISO 10545-4:2019",
         "values": [
-          "≥ 12 N/mm2; ≥ 600 N"
+          {
+            "el": "≥ 12 N/mm2· ≥ 600 N",
+            "en": "≥ 12 N/mm2; ≥ 600 N"
+          }
         ]
       },
       {
@@ -263,7 +269,10 @@
         },
         "norm": "UNE-EN ISO 10545-14:2017",
         "values": [
-          "Class 5"
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
         ]
       },
       {

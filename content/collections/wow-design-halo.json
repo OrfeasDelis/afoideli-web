@@ -207,7 +207,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm; 110,0 mm +/- 0,9 mm x 222,0 mm +/- 1,3 mm; 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm"
+          {
+            "el": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm· 110,0 mm +/- 0,9 mm x 222,0 mm +/- 1,3 mm· 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm",
+            "en": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm; 110,0 mm +/- 0,9 mm x 222,0 mm +/- 1,3 mm; 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm"
+          }
         ]
       },
       {
@@ -240,7 +243,10 @@
         },
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
-          "PEI 3: Dawn, Noon & Middday Sand; PEI 2: Night"
+          {
+            "el": "PEI 3: Dawn, Noon & Middday Sand· PEI 2: Night",
+            "en": "PEI 3: Dawn, Noon & Middday Sand; PEI 2: Night"
+          }
         ]
       },
       {

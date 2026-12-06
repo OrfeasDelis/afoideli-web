@@ -244,7 +244,10 @@
         },
         "norm": "UNE-EN ISO 10545-2: 1998",
         "values": [
-          "Strip (W 98,6 mm +/- 0,9 mm x 500,0 mm +/- 0,6% x h. 8,5 mm +/- 5%) GL; Hexagon (W 200,5 mm +/- 0,6% x 231,0 mm +/- 0,6% x h. 8.5 mm +/- 5%) GL"
+          {
+            "el": "Strip (W 98,6 mm +/- 0,9 mm x 500,0 mm +/- 0,6% x h. 8,5 mm +/- 5%) GL· Hexagon (W 200,5 mm +/- 0,6% x 231,0 mm +/- 0,6% x h. 8.5 mm +/- 5%) GL",
+            "en": "Strip (W 98,6 mm +/- 0,9 mm x 500,0 mm +/- 0,6% x h. 8,5 mm +/- 5%) GL; Hexagon (W 200,5 mm +/- 0,6% x 231,0 mm +/- 0,6% x h. 8.5 mm +/- 5%) GL"
+          }
         ]
       },
       {

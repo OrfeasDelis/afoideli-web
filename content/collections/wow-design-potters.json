@@ -227,7 +227,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "Potters 48,5 mm +/- 0,75 mm x 248,5 mm +/- 1,20 mm; Potters Bars 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm"
+          {
+            "el": "Potters 48,5 mm +/- 0,75 mm x 248,5 mm +/- 1,20 mm· Potters Bars 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm",
+            "en": "Potters 48,5 mm +/- 0,75 mm x 248,5 mm +/- 1,20 mm; Potters Bars 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm"
+          }
         ]
       },
       {
@@ -247,7 +250,10 @@
         },
         "norm": "UNE-EN ISO 10545-4:2019",
         "values": [
-          "≥ 12 N/mm2; ≥ 600 N"
+          {
+            "el": "≥ 12 N/mm2· ≥ 600 N",
+            "en": "≥ 12 N/mm2; ≥ 600 N"
+          }
         ]
       },
       {

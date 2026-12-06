@@ -34,7 +34,10 @@
         "el": "Φινίρισμα",
         "en": "Finish"
       },
-      "value": "MATT"
+      "value": {
+        "el": "Ματ",
+        "en": "MATT"
+      }
     },
     {
       "label": {

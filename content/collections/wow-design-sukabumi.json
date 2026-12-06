@@ -175,7 +175,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          {
+            "el": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+            "en": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          }
         ]
       },
       {
@@ -195,7 +198,10 @@
         },
         "norm": "UNE-EN ISO 10545-4:2019",
         "values": [
-          "≥ 35 N/mm2; ≥ 1300 N"
+          {
+            "el": "≥ 35 N/mm2· ≥ 1300 N",
+            "en": "≥ 35 N/mm2; ≥ 1300 N"
+          }
         ]
       },
       {
@@ -205,7 +211,10 @@
         },
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
-          "PEI 2: Graphite; PEI 3: Green & Blue; PEI 4: White"
+          {
+            "el": "PEI 2: Graphite· PEI 3: Green & Blue· PEI 4: White",
+            "en": "PEI 2: Graphite; PEI 3: Green & Blue; PEI 4: White"
+          }
         ]
       },
       {

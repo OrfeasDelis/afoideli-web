@@ -259,7 +259,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "186 mm +/- 0,6 % x 186 mm +/- 0,6 %; 40,3 mm +/- 0,6 % x 226,7 mm +/- 0,6 %",
+          {
+            "el": "186 mm +/- 0,6 % x 186 mm +/- 0,6 %· 40,3 mm +/- 0,6 % x 226,7 mm +/- 0,6 %",
+            "en": "186 mm +/- 0,6 % x 186 mm +/- 0,6 %; 40,3 mm +/- 0,6 % x 226,7 mm +/- 0,6 %"
+          },
           "125,7 mm +/- 0,75 mm x 125,7 mm +/- 0,75 mm"
         ]
       },
@@ -285,7 +288,10 @@
             "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
             "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
           },
-          "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
         ]
       },
       {
@@ -295,7 +301,10 @@
         },
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
-          "White Gloss: PEI 4; Cotto: PEI 3; Graphite: PEI 2",
+          {
+            "el": "White Gloss: PEI 4· Cotto: PEI 3· Graphite: PEI 2",
+            "en": "White Gloss: PEI 4; Cotto: PEI 3; Graphite: PEI 2"
+          },
           ""
         ]
       },
@@ -351,7 +360,7 @@
         "norm": "UNE-EN ISO 10545-13:2017",
         "values": [
           {
-            "el": "Cotto και Graphite: GHA· White Gloss: GLB",
+            "el": "Cotto & Graphite: GHA· White Gloss: GLB",
             "en": "Cotto & Graphite: GHA; White Gloss: GLB"
           },
           "GHA"
@@ -365,7 +374,10 @@
         "norm": "UNE-EN ISO 10545-14:2015",
         "values": [
           ">3",
-          "Class 5"
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
         ]
       },
       {

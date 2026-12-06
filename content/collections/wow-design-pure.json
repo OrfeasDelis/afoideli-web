@@ -26,8 +26,7 @@
     "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 12) captioned «Pure Amber 49,5% / Pure Comb Amber 49,5% / Stick Chalk 1% (Accent Collection) / Floor: Pure Square Chalk Matt», and the hero's bathroom (PDF page 13) captioned «Pure Nexo Sand Matt 50% & Emerald 50% / Floor: Pure Square Sand Matt», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
     "The page offers no packing sheet: the catalogue prints a QR code for the packing information (PDF page 20). The cards' references (W26, W28, W30, W18, WS3) are the catalogue's price codes of PURE, PURE COMB, PURE NEXO, PURE SQUARE and PURE ROUNDED EDGE (PDF page 20, «08. PRICE CODE / CÓDIGO DE TARIFA»), and the record shows no price data.",
     "The «Installation» and «Pieces» ZIP files are not collected.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Pure collection page (en) and catalogue Pure: the summary from the page's PRODUCT line («PORCELAIN BODY»), its paragraph («Its five reactive glazes»), the catalogue's introduction (PDF page 2, «Chalk and Sand, with their matte finishes») and the catalogue's captions' roles (wall, floor, countertop); the intro's first sentence is the page's paragraph (also PDF page 2), «Its» read «Pure's» and «introduce an important innovation,» trimmed, the second the catalogue's introduction (PDF page 2)) and awaits the owner's review.",
-    "The source prints no Greek: on the Greek page the technical table gives the printed words «Matt» as «ματ», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Pure collection page (en) and catalogue Pure: the summary from the page's PRODUCT line («PORCELAIN BODY»), its paragraph («Its five reactive glazes»), the catalogue's introduction (PDF page 2, «Chalk and Sand, with their matte finishes») and the catalogue's captions' roles (wall, floor, countertop); the intro's first sentence is the page's paragraph (also PDF page 2), «Its» read «Pure's» and «introduce an important innovation,» trimmed, the second the catalogue's introduction (PDF page 2)) and awaits the owner's review."
   ],
   "name": "Pure",
   "brand": "wow-design",
@@ -232,7 +231,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "Pure: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Comb: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 9 mm+/- 0,5 mm; Nexo: 58,8 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Square: 148,5 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          {
+            "el": "Pure: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Comb: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 9 mm+/- 0,5 mm· Nexo: 58,8 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Square: 148,5 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+            "en": "Pure: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Comb: 49 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 9 mm+/- 0,5 mm; Nexo: 58,8 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Square: 148,5 mm +/- 0,5 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          }
         ]
       },
       {
@@ -266,7 +268,7 @@
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
           {
-            "el": "PEI 4: Chalk ματ; PEI 3: Quartz & Sand ματ; PEI 2: Jasper, Amber, Sapphire & Emerald",
+            "el": "PEI 4: Chalk ματ· PEI 3: Quartz & Sand ματ· PEI 2: Jasper, Amber, Sapphire & Emerald",
             "en": "PEI 4: Chalk Matt; PEI 3: Quartz & Sand Matt; PEI 2: Jasper, Amber, Sapphire & Emerald"
           }
         ]

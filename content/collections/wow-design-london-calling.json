@@ -63,7 +63,7 @@
       "en": "Caution: Prolonged contact with acidic conditions may damage Golden and Silver finishes (outdoor walls)."
     },
     {
-      "el": "Προσοχή: η παρατεταμένη επαφή με όξινα προϊόντα μπορεί να φθείρει τα φινιρίσματα Golden και Silver (ντους και ντους ατμού).",
+      "el": "Προσοχή: η παρατεταμένη επαφή με όξινα προϊόντα μπορεί να φθείρει τα φινιρίσματα Golden και Silver (ντουζιέρες και ντουζιέρες ατμού).",
       "en": "Caution: Prolonged contact with acidic products may damage Golden and Silver finishes (showers and steam showers)."
     }
   ],
@@ -233,7 +233,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "LC: 37,2 mm +/- 0,5 mm x 115,5 mm +/- 0,9 mm; LC BARS: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm"
+          {
+            "el": "LC: 37,2 mm +/- 0,5 mm x 115,5 mm +/- 0,9 mm· LC BARS: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm",
+            "en": "LC: 37,2 mm +/- 0,5 mm x 115,5 mm +/- 0,9 mm; LC BARS: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm"
+          }
         ]
       },
       {
@@ -267,7 +270,7 @@
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
           {
-            "el": "PEI 4: White· PEI 3: Bone· PEI 2: Black· Golden και Silver: N/A",
+            "el": "PEI 4: White· PEI 3: Bone· PEI 2: Black· Golden & Silver: N/A",
             "en": "PEI 4: White; PEI 3: Bone; PEI 2: Black; Golden & Silver: N/A"
           }
         ]
@@ -316,7 +319,7 @@
         "norm": "UNE-EN ISO 10545-13:2017",
         "values": [
           {
-            "el": "GHA: White, Bone και Black· GHC: Silver και Golden",
+            "el": "GHA: White, Bone & Black· GHC: Silver & Golden",
             "en": "GHA: White, Bone & Black; GHC: Silver & Golden"
           }
         ]
@@ -339,7 +342,7 @@
         "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
         "values": [
           {
-            "el": "R9 / CLASS 1 / DCOF <0,42· εκτός από: Silver και Golden",
+            "el": "R9 / CLASS 1 / DCOF <0,42· εκτός από: Silver & Golden",
             "en": "R9 / CLASS 1 / DCOF <0,42; Except: Silver & Golden"
           }
         ]

@@ -243,7 +243,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "Vestige: 54,0 mm +/- 0,5 mm x 222,0 mm +/- 1,3 mm x 8,5 mm+/- 0,5 mm; Vestige Square: 110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Vestige Pixel: 148,5 mm +/- 0,9 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          {
+            "el": "Vestige: 54,0 mm +/- 0,5 mm x 222,0 mm +/- 1,3 mm x 8,5 mm+/- 0,5 mm· Vestige Square: 110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Vestige Pixel: 148,5 mm +/- 0,9 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+            "en": "Vestige: 54,0 mm +/- 0,5 mm x 222,0 mm +/- 1,3 mm x 8,5 mm+/- 0,5 mm; Vestige Square: 110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Vestige Pixel: 148,5 mm +/- 0,9 mm x 148,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          }
         ]
       },
       {
@@ -276,7 +279,10 @@
         },
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
-          "PEI 2: Calatorao; PEI 3: Tivolino, Bluette, Sagano & Brescia; PEI 4: Arabescato & Carrara"
+          {
+            "el": "PEI 2: Calatorao· PEI 3: Tivolino, Bluette, Sagano & Brescia· PEI 4: Arabescato & Carrara",
+            "en": "PEI 2: Calatorao; PEI 3: Tivolino, Bluette, Sagano & Brescia; PEI 4: Arabescato & Carrara"
+          }
         ]
       },
       {

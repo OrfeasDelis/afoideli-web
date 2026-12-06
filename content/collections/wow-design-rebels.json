@@ -284,7 +284,10 @@
         },
         "norm": "UNE-EN ISO 10545-7:1999",
         "values": [
-          "PEI 4: Popcorn; PEI 3: Grey, Topo, Taupe & Sage; PEI 2: Nero , Moss, Terracotta & Mustard"
+          {
+            "el": "PEI 4: Popcorn· PEI 3: Grey, Topo, Taupe & Sage· PEI 2: Nero , Moss, Terracotta & Mustard",
+            "en": "PEI 4: Popcorn; PEI 3: Grey, Topo, Taupe & Sage; PEI 2: Nero , Moss, Terracotta & Mustard"
+          }
         ]
       },
       {

@@ -218,7 +218,10 @@
         },
         "norm": "UNE-EN ISO 10545-4:2012",
         "values": [
-          "Thickness ≤ 7,5 mm mínimo 15 N/mm2; Thickness > 7,5 mm mínimo 12 N/mm2"
+          {
+            "el": "Πάχος ≤ 7,5 mm ελάχιστο 15 N/mm2· πάχος > 7,5 mm ελάχιστο 12 N/mm2",
+            "en": "Thickness ≤ 7,5 mm mínimo 15 N/mm2; Thickness > 7,5 mm mínimo 12 N/mm2"
+          }
         ]
       },
       {

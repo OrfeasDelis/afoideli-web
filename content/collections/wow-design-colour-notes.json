@@ -227,7 +227,10 @@
         },
         "norm": "UNE-EN ISO 10545-2:2019",
         "values": [
-          "CN; 40 mm +/- 0,75 mm x 124 mm +/- 0,75 mm; CN Bars; 124 mm +/- 0,75 mm x 249 mm +/- 1,25 mm"
+          {
+            "el": "CN· 40 mm +/- 0,75 mm x 124 mm +/- 0,75 mm· CN Bars· 124 mm +/- 0,75 mm x 249 mm +/- 1,25 mm",
+            "en": "CN; 40 mm +/- 0,75 mm x 124 mm +/- 0,75 mm; CN Bars; 124 mm +/- 0,75 mm x 249 mm +/- 1,25 mm"
+          }
         ]
       },
       {
@@ -247,7 +250,10 @@
         },
         "norm": "UNE-EN ISO 10545-4:2019",
         "values": [
-          "≥ 12 N/mm2; ≥ 600 N"
+          {
+            "el": "≥ 12 N/mm2· ≥ 600 N",
+            "en": "≥ 12 N/mm2; ≥ 600 N"
+          }
         ]
       },
       {
