@@ -1,0 +1,408 @@
+{
+  "id": "florim-timeless-3d-mosaic-5x30",
+  "slug": "florim-timeless-3d-mosaic-5x30",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Timeless - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/Cat_Timeless.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/635e5421-9872-4229-8a28-a9fae6c4377e/pdf/Cat_Timeless.pdf",
+      "page": "PDF page 8",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TIMELESS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/2055 - TIMELESS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a50ba92-a18c-4c21-8c6f-0bd1b24dd89b/pdf/2055%20-%20TIMELESS%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/timeless",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Ceppo Di Grè»). The rows of «3D mosaic 5x30» print no colour of the collection as the colour list writes it: each title names its row by «Ceppo Di Grè» (collection page data, e.g. «Mosaic 3D Ceppo Di Grè - Glossy», code 747374).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "3D mosaic 5x30",
+  "brand": "florim",
+  "collection": "florim-timeless",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "amani-grey-glossy": "747373",
+        "amani-grey-matte": "747381",
+        "black-deep-glossy": "747375",
+        "black-deep-matte": "747383",
+        "calacatta-glossy": "747371",
+        "calacatta-matte": "747379",
+        "ceppo-di-gr-glossy": "747374",
+        "ceppo-di-gr-matte": "747382",
+        "marfil-glossy": "747377",
+        "marfil-matte": "747385",
+        "travertino-glossy": "747376",
+        "travertino-matte": "747384"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "amani-grey-glossy",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747373",
+        "en": "747373"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "amani-grey-matte",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747381",
+        "en": "747381"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "black-deep-glossy",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747375",
+        "en": "747375"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "black-deep-matte",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747383",
+        "en": "747383"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "calacatta-glossy",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747371",
+        "en": "747371"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "calacatta-matte",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747379",
+        "en": "747379"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "ceppo-di-gr-glossy",
+      "name": "Ceppo Di Grè",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "747374",
+        "en": "747374"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "ceppo-di-gr-matte",
+      "name": "Ceppo Di Grè",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "747382",
+        "en": "747382"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    },
+    {
+      "id": "marfil-glossy",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747377",
+        "en": "747377"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 8
+    },
+    {
+      "id": "marfil-matte",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747385",
+        "en": "747385"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 9
+    },
+    {
+      "id": "travertino-glossy",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747376",
+        "en": "747376"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "travertino-matte",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747384",
+        "en": "747384"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 11
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747373.webp",
+      "width": 1600,
+      "height": 1571,
+      "alt": {
+        "el": "3D mosaic 5x30 Amani Grey Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Amani Grey Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747381.webp",
+      "width": 1600,
+      "height": 1571,
+      "alt": {
+        "el": "3D mosaic 5x30 Amani Grey Matte, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Amani Grey Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747375.webp",
+      "width": 1600,
+      "height": 1554,
+      "alt": {
+        "el": "3D mosaic 5x30 Black Deep Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Black Deep Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747383.webp",
+      "width": 1600,
+      "height": 1554,
+      "alt": {
+        "el": "3D mosaic 5x30 Black Deep Matte, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Black Deep Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747371.webp",
+      "width": 1600,
+      "height": 1549,
+      "alt": {
+        "el": "3D mosaic 5x30 Calacatta Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Calacatta Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747379.webp",
+      "width": 1600,
+      "height": 1549,
+      "alt": {
+        "el": "3D mosaic 5x30 Calacatta Matte, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Calacatta Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747374.webp",
+      "width": 1600,
+      "height": 1567,
+      "alt": {
+        "el": "3D mosaic 5x30 Ceppo Di Grè Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Ceppo Di Grè Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747382.webp",
+      "width": 1600,
+      "height": 1567,
+      "alt": {
+        "el": "3D mosaic 5x30 Ceppo Di Grè Matte, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Ceppo Di Grè Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747377.webp",
+      "width": 1600,
+      "height": 1567,
+      "alt": {
+        "el": "3D mosaic 5x30 Marfil Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Marfil Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747385.webp",
+      "width": 1600,
+      "height": 1567,
+      "alt": {
+        "el": "3D mosaic 5x30 Marfil Matte, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Marfil Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747376.webp",
+      "width": 1600,
+      "height": 1564,
+      "alt": {
+        "el": "3D mosaic 5x30 Travertino Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Travertino Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747384.webp",
+      "width": 1600,
+      "height": 1564,
+      "alt": {
+        "el": "3D mosaic 5x30 Travertino Matte, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Travertino Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-timeless-3d-mosaic-5x30/747373.webp",
+      "width": 1600,
+      "height": 1571,
+      "alt": {
+        "el": "3D mosaic 5x30 Amani Grey Glossy, ψηφιδωτό",
+        "en": "3D mosaic 5x30 Amani Grey Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
