@@ -163,7 +163,13 @@
           "The card prints «All colours»; the catalogue prints «* Available in all Casbah Colours» under «CASBAH EDGE* 0,8 x 12,5 cm / 0.31” x 5”» (PDF page 3).",
           "Its thickness is not shown: the drawing «Casbah Edge» (PDF page 14) prints 8 mm (0.31 in), 125 mm long.",
           "The card prints the reference «(WS3)», the catalogue's price code table «WS2» for Casbah Edge (PDF page 14); no price data is shown."
-        ]
+        ],
+        "alts": {
+          "images/products/CasbahEdge.jpg": {
+            "el": "Τελείωμα Casbah Edge: μια λεπτή λευκή λωρίδα με λοξό προφίλ, σε λευκό φόντο",
+            "en": "A Casbah Edge trim: a slim white strip with a sloped profile, on a white ground"
+          }
+        }
       }
     }
   },
@@ -226,7 +232,8 @@
     "Technical table: one column headed by the catalogue's title, as Bejmat's; labels in GLOSSARY.md's Greek and glossary-b.md's «Αντοχή σε κάμψη και φορτίο θραύσης» for the two-line modulus label; the modulus cell's Greek in glossary-d.md; the row «White Body» («-», no norm) left out as Bejmat's «Porcelain body».",
     "Cross-check (per/CASBAH/crosscheck.json): 4 of 6 codes' colour, size and series printed together on the catalogue's PDF page 3; the other two, 129482 (Casbah Terracotta) and 129488 (Casbah Decor Mix Terracotta), are printed there too, the colour spelled «Terracota» as in every caption of the catalogue: a spelling, not a missing colour (looked at on the rendered page). No code is printed in the catalogue; it prints no finish word beside the colours.",
     "Option images: each colour's picture is its own plain tile's card photograph (129480_TALC_LISO, 129481_SAND_LISO, 129482), seen: a flat tile in its colour. The decor rows' photographs (129486_TALC_4, casbah_0029_CASBAH_Decor-Sand-1, 129488_TERRACOTA_6) each show a relief tile in the row's colour.",
-    "Casbah Edge: the code-less trim, type «Edge» in glossary-b.md's Greek («Τελείωμα»); its photograph (CasbahEdge.jpg) shows a white edge piece."
+    "Casbah Edge: the code-less trim, type «Edge» in glossary-b.md's Greek («Τελείωμα»); its photograph (CasbahEdge.jpg) shows a white edge piece.",
+    "Casbah Edge's alt written (items.alts, 2026-12-06 follow-up): the digest's own alt read «Casbah Edge, edge»; its photograph (CasbahEdge.jpg) seen at 700 px: a slim white strip with a sloped profile."
   ],
   "keyFacts": [
     {
