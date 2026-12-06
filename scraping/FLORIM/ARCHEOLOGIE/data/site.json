@@ -212,8 +212,8 @@
     }
   },
   "leftOut": {
-    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
-    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.author": "The author the page names for the collection: the sidecar states it, as printed, as a key fact («Δημιουργός / Author»); the page names no designer.",
+    "collection.brandLine": "The page prints the collection under Florim's CEDIT line: by the owner's ruling of 6 December 2026 («Under Florim») the record is filed under the brand Florim, and the sidecar states the line as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
     "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
     "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
     "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
