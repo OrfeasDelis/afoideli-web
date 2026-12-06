@@ -1,0 +1,371 @@
+{
+  "id": "florim-rock-salt-mosaic-3x3",
+  "slug": "florim-rock-salt-mosaic-3x3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rock Salt - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Cat_Rock_Salt.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73548f95-3bfe-4c6a-a499-711463cfbe6e/pdf/Cat_Rock_Salt.pdf",
+      "page": "PDF pages 7, 9, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ROCK SALT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/2015 - ROCK SALT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/383828ef-9243-4d28-bbf9-936c0bcb5624/pdf/2015%20-%20ROCK%20SALT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5f97226-8725-40b5-ad4d-d43a90759c1a/pdf/Rock%20Salt%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt, certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a229135-4939-42f8-bcb6-b78d6f27625d/pdf/Rock%20Salt%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43d0b404-49b7-49f3-b0ed-2eeb83dab213/pdf/Rock%20Salt%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rock-salt",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x3",
+  "brand": "florim",
+  "collection": "florim-rock-salt",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "celtic-grey-glossy": "766715",
+        "celtic-grey-matte": "766717",
+        "danish-smoke-glossy": "766730",
+        "danish-smoke-matte": "766729",
+        "hawaiian-red-glossy": "766738",
+        "hawaiian-red-matte": "766737",
+        "maui-green-glossy": "766734",
+        "maui-green-matte": "766733",
+        "white-gold-glossy": "766711",
+        "white-gold-matte": "766714"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "celtic-grey-glossy",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766715",
+        "en": "766715"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "celtic-grey-matte",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766717",
+        "en": "766717"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "danish-smoke-glossy",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766730",
+        "en": "766730"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "danish-smoke-matte",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766729",
+        "en": "766729"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "hawaiian-red-glossy",
+      "name": "Hawaiian Red",
+      "swatch": "/media/florim/rock-salt/765853-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766738",
+        "en": "766738"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "hawaiian-red-matte",
+      "name": "Hawaiian Red",
+      "swatch": "/media/florim/rock-salt/765853-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766737",
+        "en": "766737"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "maui-green-glossy",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766734",
+        "en": "766734"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "maui-green-matte",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766733",
+        "en": "766733"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    },
+    {
+      "id": "white-gold-glossy",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766711",
+        "en": "766711"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 8
+    },
+    {
+      "id": "white-gold-matte",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766714",
+        "en": "766714"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 9
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766715.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Celtic Grey Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Celtic Grey Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766717.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Celtic Grey Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Celtic Grey Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766730.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Danish Smoke Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Danish Smoke Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766729.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Danish Smoke Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Danish Smoke Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766738.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Hawaiian Red Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Hawaiian Red Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766737.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Hawaiian Red Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Hawaiian Red Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766734.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Maui Green Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Maui Green Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766733.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Maui Green Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Maui Green Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766711.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Gold Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Gold Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766714.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Gold Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Gold Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-rock-salt-mosaic-3x3/766715.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Celtic Grey Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Celtic Grey Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

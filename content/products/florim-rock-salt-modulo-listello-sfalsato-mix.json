@@ -1,0 +1,223 @@
+{
+  "id": "florim-rock-salt-modulo-listello-sfalsato-mix",
+  "slug": "florim-rock-salt-modulo-listello-sfalsato-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rock Salt - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Cat_Rock_Salt.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73548f95-3bfe-4c6a-a499-711463cfbe6e/pdf/Cat_Rock_Salt.pdf",
+      "page": "PDF pages 7, 9, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ROCK SALT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/2015 - ROCK SALT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/383828ef-9243-4d28-bbf9-936c0bcb5624/pdf/2015%20-%20ROCK%20SALT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5f97226-8725-40b5-ad4d-d43a90759c1a/pdf/Rock%20Salt%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt, certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a229135-4939-42f8-bcb6-b78d6f27625d/pdf/Rock%20Salt%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43d0b404-49b7-49f3-b0ed-2eeb83dab213/pdf/Rock%20Salt%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rock-salt",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato mix",
+  "brand": "florim",
+  "collection": "florim-rock-salt",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x60",
+      "thickness": 9,
+      "codes": {
+        "celtic-grey": "766752",
+        "danish-smoke": "766753",
+        "hawaiian-red": "766755",
+        "maui-green": "766754",
+        "white-gold": "766710"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "celtic-grey",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766752",
+        "en": "766752"
+      },
+      "image": 0
+    },
+    {
+      "id": "danish-smoke",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766753",
+        "en": "766753"
+      },
+      "image": 1
+    },
+    {
+      "id": "hawaiian-red",
+      "name": "Hawaiian Red",
+      "swatch": "/media/florim/rock-salt/765853-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766755",
+        "en": "766755"
+      },
+      "image": 2
+    },
+    {
+      "id": "maui-green",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766754",
+        "en": "766754"
+      },
+      "image": 3
+    },
+    {
+      "id": "white-gold",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766710",
+        "en": "766710"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Mix"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-rock-salt-modulo-listello-sfalsato-mix/766752.webp",
+      "width": 1600,
+      "height": 361,
+      "alt": {
+        "el": "Modulo listello sfalsato mix Celtic Grey, διακοσμητικό",
+        "en": "Modulo listello sfalsato mix Celtic Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-modulo-listello-sfalsato-mix/766753.webp",
+      "width": 1600,
+      "height": 361,
+      "alt": {
+        "el": "Modulo listello sfalsato mix Danish Smoke, διακοσμητικό",
+        "en": "Modulo listello sfalsato mix Danish Smoke, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-modulo-listello-sfalsato-mix/766755.webp",
+      "width": 1600,
+      "height": 361,
+      "alt": {
+        "el": "Modulo listello sfalsato mix Hawaiian Red, διακοσμητικό",
+        "en": "Modulo listello sfalsato mix Hawaiian Red, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-modulo-listello-sfalsato-mix/766754.webp",
+      "width": 1600,
+      "height": 361,
+      "alt": {
+        "el": "Modulo listello sfalsato mix Maui Green, διακοσμητικό",
+        "en": "Modulo listello sfalsato mix Maui Green, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-modulo-listello-sfalsato-mix/766710.webp",
+      "width": 1600,
+      "height": 361,
+      "alt": {
+        "el": "Modulo listello sfalsato mix White Gold, διακοσμητικό",
+        "en": "Modulo listello sfalsato mix White Gold, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-rock-salt-modulo-listello-sfalsato-mix/766752.webp",
+      "width": 1600,
+      "height": 361,
+      "alt": {
+        "el": "Modulo listello sfalsato mix Celtic Grey, διακοσμητικό",
+        "en": "Modulo listello sfalsato mix Celtic Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,317 @@
+{
+  "id": "florim-rock-salt-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-rock-salt-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rock Salt - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Cat_Rock_Salt.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73548f95-3bfe-4c6a-a499-711463cfbe6e/pdf/Cat_Rock_Salt.pdf",
+      "page": "PDF pages 7, 9, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ROCK SALT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/2015 - ROCK SALT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/383828ef-9243-4d28-bbf9-936c0bcb5624/pdf/2015%20-%20ROCK%20SALT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5f97226-8725-40b5-ad4d-d43a90759c1a/pdf/Rock%20Salt%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt, certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a229135-4939-42f8-bcb6-b78d6f27625d/pdf/Rock%20Salt%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43d0b404-49b7-49f3-b0ed-2eeb83dab213/pdf/Rock%20Salt%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rock-salt",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-rock-salt",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "celtic-grey-glossy": "766761",
+        "celtic-grey-matte": "766758",
+        "danish-smoke-glossy": "766765",
+        "danish-smoke-matte": "766764",
+        "maui-green-glossy": "766769",
+        "maui-green-matte": "766767",
+        "white-gold-glossy": "766760",
+        "white-gold-matte": "766757"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "celtic-grey-glossy",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766761",
+        "en": "766761"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "celtic-grey-matte",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766758",
+        "en": "766758"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "danish-smoke-glossy",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766765",
+        "en": "766765"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "danish-smoke-matte",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766764",
+        "en": "766764"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "maui-green-glossy",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766769",
+        "en": "766769"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "maui-green-matte",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766767",
+        "en": "766767"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "white-gold-glossy",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766760",
+        "en": "766760"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "white-gold-matte",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766757",
+        "en": "766757"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766761.webp",
+      "width": 1600,
+      "height": 1420,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Celtic Grey Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Celtic Grey Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766758.webp",
+      "width": 1600,
+      "height": 1420,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Celtic Grey Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Celtic Grey Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766765.webp",
+      "width": 1600,
+      "height": 1424,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Danish Smoke Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Danish Smoke Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766764.webp",
+      "width": 1600,
+      "height": 1424,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Danish Smoke Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Danish Smoke Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766769.webp",
+      "width": 1600,
+      "height": 1424,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Maui Green Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Maui Green Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766767.webp",
+      "width": 1600,
+      "height": 1424,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Maui Green Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Maui Green Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766760.webp",
+      "width": 1600,
+      "height": 1426,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 White Gold Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 White Gold Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766757.webp",
+      "width": 1600,
+      "height": 1426,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 White Gold Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 White Gold Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-rock-salt-staggered-wall-module-magnum-7-5x15/766761.webp",
+      "width": 1600,
+      "height": 1420,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Celtic Grey Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Celtic Grey Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
