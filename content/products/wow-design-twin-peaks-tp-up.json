@@ -1,0 +1,276 @@
+{
+  "id": "wow-design-twin-peaks-tp-up",
+  "slug": "wow-design-twin-peaks-tp-up",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TWIN PEAKS, catalogue (PDF)",
+      "file": "scraping/WOW/TWIN-PEAKS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/TWIN-PEAKS-baja.pdf",
+      "page": "PDF pages 2, 4, 6, 7, 16, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TWIN PEAKS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TWIN-PEAKS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TWIN_PEAKS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/twin-peaks/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "TP UP",
+  "brand": "wow-design",
+  "collection": "wow-design-twin-peaks",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7,5x30 cm / 3\"x12\"",
+      "thickness": 13,
+      "codes": {
+        "snow": "131541",
+        "dove": "131542",
+        "grey": "131544",
+        "nero": "131547",
+        "celadon-green": "131546",
+        "cotto": "131545",
+        "sky": "131543",
+        "aegean-blue": "131548"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "snow",
+      "name": "Snow",
+      "swatch": "/media/wow-design/twin-peaks/131617-liso-xl-snow-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131541",
+        "en": "131541"
+      },
+      "image": 0
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/wow-design/twin-peaks/123815-tp-liso-xl-dove-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131542",
+        "en": "131542"
+      },
+      "image": 1
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/twin-peaks/123820-liso-xl-grey-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131544",
+        "en": "131544"
+      },
+      "image": 2
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "swatch": "/media/wow-design/twin-peaks/131618-liso-xl-nero-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131547",
+        "en": "131547"
+      },
+      "image": 3
+    },
+    {
+      "id": "celadon-green",
+      "name": "Celadon Green",
+      "swatch": "/media/wow-design/twin-peaks/121619-liso-xl-celadon-green-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131546",
+        "en": "131546"
+      },
+      "image": 4
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/twin-peaks/123816-tp-liso-xl-cotto-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131545",
+        "en": "131545"
+      },
+      "image": 5
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "/media/wow-design/twin-peaks/123819-liso-xl-sky-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131543",
+        "en": "131543"
+      },
+      "image": 6
+    },
+    {
+      "id": "aegean-blue",
+      "name": "Aegean Blue",
+      "swatch": "/media/wow-design/twin-peaks/121620-liso-xl-aegean-blue-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131548",
+        "en": "131548"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,5x30 cm / 3\"x12\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131541-tp-up-snow-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Snow, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Snow, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131542-tp-up-dove-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Dove, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Dove, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131544-tp-up-grey-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Grey, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Grey, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131547-tp-up-nero-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Nero, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Nero, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131546-tp-up-celadon-green-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Celadon Green, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Celadon Green, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131545-tp-up-cotto-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Cotto, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Cotto, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131543-tp-up-sky-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Sky, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Sky, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131548-tp-up-aegean-blue-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Aegean Blue, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Aegean Blue, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-up/131541-tp-up-snow-2048x513.webp",
+      "width": 1600,
+      "height": 401,
+      "alt": {
+        "el": "TP UP Snow, τρισδιάστατο διακοσμητικό",
+        "en": "TP UP Snow, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

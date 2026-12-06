@@ -23,6 +23,16 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twin-peaks/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "lang": "en",
+        "text": "All Twin Peaks pieces have a side glazed, allowing to combine in the same installation the four different height reliefs LISO XL, LOW, MED and UP .",
+        "sourceUrl": "catalogue.pdf#page=16"
       }
     ],
     "colours": [
@@ -96,7 +106,7 @@
       {
         "name": "LISO XL",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,3 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -147,7 +157,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131557",
@@ -168,7 +178,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131558",
@@ -189,7 +199,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131560",
@@ -210,7 +220,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131563",
@@ -231,7 +241,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131562",
@@ -252,7 +262,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131561",
@@ -273,7 +283,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131559",
@@ -294,7 +304,7 @@
         "family": "TP LOW",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131564",
@@ -315,7 +325,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131549",
@@ -336,7 +346,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131550",
@@ -357,7 +367,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131552",
@@ -378,7 +388,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131555",
@@ -399,7 +409,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131554",
@@ -420,7 +430,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131553",
@@ -441,7 +451,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131551",
@@ -462,7 +472,7 @@
         "family": "TP MED",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131556",
@@ -483,7 +493,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131541",
@@ -504,7 +514,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131542",
@@ -525,7 +535,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131544",
@@ -546,7 +556,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131547",
@@ -567,7 +577,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131546",
@@ -588,7 +598,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131545",
@@ -609,7 +619,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131543",
@@ -630,7 +640,7 @@
         "family": "TP UP",
         "kind": "variant",
         "size": "7,5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "13 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131548",
@@ -647,7 +657,56 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "74,5 mm +/- 0,75 mm % x 299,5 mm +/- 0,5 %",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "White Body",
+        "norm": "",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=20"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1503,7 +1562,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/TWIN-PEAKS-baja.pdf",
-        "title": null,
+        "title": "TWIN PEAKS",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -2610,6 +2669,14 @@
           "printed": "TP EDGE XL          0,8x30 cm        10         0,394 kg     3,00 m             230           690 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=16",
+      "catalogue.pdf#page=21"
     ]
   },
   "products": [
@@ -2673,6 +2740,12 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; PDF pages 1-2 single, each later PDF page a spread of two catalogue pages): the cover's title «TWIN PEAKS» (PDF page 1) and the packing sheet's «TWIN PEAKS PACKING»; the thickness of the relief pieces on PDF page 21 (catalogue page 38, the drawings «TP LOW» 9 mm, «TP MED» 10 mm, «TP UP» 13 mm; «TP EDGE» 8 mm, the code-less edge, which shows none).",
+    "LISO XL's 8,3 mm is not printed in this collection's documents: it is read on WOW's Stripes catalogue (PDF page 20, the drawing «Liso XL», looked at), the same article as this page's LISO XL by its codes (123815, 123816, 123819, 123820 on both pages) and its packing row (identical on both sheets). The reading is reported to the coordinator: the digest refuses a size row without a thickness, and no document of this collection prints it.",
+    "Technical table, PDF page 20 (catalogue page 36), «TWIN PEAKS | Technical Features», one row per printed feature, the same rows and words as Glow's table: the English label (two printed lines of a label joined by a space), the norm, the specification as printed: «74,5 mm +/- 0,75 mm % x 299,5 mm +/- 0,5 %» with its stray «%», the modulus cell's two lines joined by «; » with the Spanish «mínimo» and the superscript written inline; the row «White Body» prints «-» and no norm beside the body's icon. The table prints no tone-variation row; the sizes page prints «V2» beside the tone-variation icon (PDF page 4).",
+    "Features: the bold line above the table (PDF page 20) and the layouts page's recommendation (PDF page 16, catalogue page 28), as printed (the space before its full stop).",
+    "The catalogue's price-code table (PDF page 20) prints LISO XL W05, TP LOW, TP MED and TP UP W36, TP EDGE XL WS3, the references the cards print in brackets after the code; not collected (no price data is shown). Its grouting recommendations and RAL references (PDF page 19) are not collected either.",
+    "Cites: PDF page 2 (the introduction the copy quotes), page 4 (catalogue pages 4-5: «LISO XL 7,5X30 cm / 3”x12», «TP MED», «TP LOW» and «TP UP 7,5X30 cm / 3”x12”», each in Snow, Dove, Grey, Nero, Celadon Green, Cotto, Sky and Aegean Blue; «TP EDGE XL 0,8X30 cm / 0.3”x12”», «All colours»), page 6 (the room the hero shows, captioned «◄ TP Up Cotto / TP Med Cotto / Liso XL Snow / Floor Tiles: Suit Grana (Tesserae Collection)»), page 7 (the bathroom the card shows, captioned «TP Up Sky ► / TP Med Sky / TP Low Sky / Liso XL Sky / Floor Tiles: Color Drops Off White (Drops collection)»), page 16 (the recommendation the intro quotes) and page 21 (the drawings' thickness)."
   ]
 }
