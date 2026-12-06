@@ -222,6 +222,16 @@ export const SITE_WORDS: readonly SiteWord[] = [
     el: "μήκος",
     where: "Original Parquet Impregnati: its sizes print «width 190 mm. – length 1.900 mm**», the length of a plank (round 17, wave 6).",
   },
+  {
+    printed: ["Porcelain Body"],
+    el: "Πορσελανάτο",
+    where: "WOW Design Sweet Bars: its catalogue's technical tables are headed «Porcelain Body» and «White Body» (PDF page 22), the two bodies its page's PRODUCT line prints; the Greek is the material line's of every WOW record (GLOSSARY.md: «Porcelain body» → «Πορσελανάτο»), review 1 of 6 December 2026.",
+  },
+  {
+    printed: ["White Body"],
+    el: "Λευκή μάζα",
+    where: "WOW Design Sweet Bars: the heading of its catalogue's white-body technical table (PDF page 22); the Greek is the material line's of every WOW record (GLOSSARY.md: «White body» → «Λευκή μάζα»), review 1 of 6 December 2026.",
+  },
 ];
 
 export interface GreekWords {

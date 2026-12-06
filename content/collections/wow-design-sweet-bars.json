@@ -34,7 +34,8 @@
     "The photographs print no captions on the page; the card's gelato bar is printed in the catalogue (PDF page 14) captioned «SB Tan Matt / SB Teal Gloss», and the hero's bathroom (PDF page 17) captioned «SB Fern», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references in brackets (W32, W41) are WOW's price codes, not packing references: no packing sheet prints them, and the catalogue prints them in its price-code table (PDF page 21, «Price code - Código de tarifa»); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files, the installation video and the page's video are not collected.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Sweet Bars collection page (en) and catalogue SWEET BARS: the summary from the page's PRODUCT line («PORCELAIN BODY», «WHITE BODY»), the uses tables' wall uses and the paragraph's second sentence; the intro is that sentence, printed also in the catalogue's introduction (PDF page 2), «Chic» and «rich» trimmed) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Sweet Bars collection page (en) and catalogue SWEET BARS: the summary from the page's PRODUCT line («PORCELAIN BODY», «WHITE BODY»), the uses tables' wall uses and the paragraph's second sentence; the intro is that sentence, printed also in the catalogue's introduction (PDF page 2), «Chic» and «rich» trimmed) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «Porcelain Body» as «Πορσελανάτο» and «White Body» as «Λευκή μάζα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Sweet Bars",
   "brand": "wow-design",
@@ -334,8 +335,14 @@
   },
   "technical": {
     "columns": [
-      "Porcelain Body",
-      "White Body"
+      {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain Body"
+      },
+      {
+        "el": "Λευκή μάζα",
+        "en": "White Body"
+      }
     ],
     "source": {
       "el": "WOW, κατάλογος SWEET BARS, σελίδα PDF 22 (σελίδες 40 και 41 του καταλόγου)",
