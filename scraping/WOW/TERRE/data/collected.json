@@ -44,57 +44,57 @@
       {
         "name": "Wheat",
         "code": null,
-        "swatch": "images/colours/Wheat.jpg",
-        "printed": "card colour «Wheat» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «Wheat.jpg» (group «TERRE»)",
+        "swatch": "images/products/138758-1.jpg",
+        "printed": "card colour «Wheat» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «Wheat.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "Sienna",
         "code": null,
-        "swatch": "images/colours/sienna.jpg",
-        "printed": "card colour «Sienna» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «sienna.jpg» (group «TERRE»)",
+        "swatch": "images/products/138759-4.jpg",
+        "printed": "card colour «Sienna» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «sienna.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "Umber",
         "code": null,
-        "swatch": "images/colours/umber.jpg",
-        "printed": "card colour «Umber» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «umber.jpg» (group «TERRE»)",
+        "swatch": "images/products/138760-1.jpg",
+        "printed": "card colour «Umber» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «umber.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "White",
         "code": null,
-        "swatch": "images/colours/white-gloss.jpg",
-        "printed": "card colour «White» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «white-gloss.jpg» (group «TERRE»)",
+        "swatch": "images/products/138761-4.jpg",
+        "printed": "card colour «White» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «white-gloss.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "Turquoise",
         "code": null,
-        "swatch": "images/colours/turquoise.jpg",
-        "printed": "card colour «Turquoise» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «turquoise.jpg» (group «TERRE»)",
+        "swatch": "images/products/138762-4.jpg",
+        "printed": "card colour «Turquoise» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «turquoise.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "Pale Blue",
         "code": null,
-        "swatch": "images/colours/pale-blue.jpg",
-        "printed": "card colour «Pale Blue» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «pale-blue.jpg» (group «TERRE»)",
+        "swatch": "images/products/138763-4.jpg",
+        "printed": "card colour «Pale Blue» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «pale-blue.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "Smoke",
         "code": null,
-        "swatch": "images/colours/smoke.jpg",
-        "printed": "card colour «Smoke» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «smoke.jpg» (group «TERRE»)",
+        "swatch": "images/products/138764-4.jpg",
+        "printed": "card colour «Smoke» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «smoke.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       },
       {
         "name": "Chestnut",
         "code": null,
-        "swatch": "images/colours/chestnut.jpg",
-        "printed": "card colour «Chestnut» in the groups «TERRE», «TERRE SQUARE»; the filter's swatch «chestnut.jpg» (group «TERRE»)",
+        "swatch": "images/products/138765-4.jpg",
+        "printed": "card colour «Chestnut» in the groups «TERRE», «TERRE SQUARE»; the colour filter's swatch «chestnut.jpg» (group «TERRE», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
       }
     ],
@@ -548,7 +548,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Wheat"
+        "colour": "Wheat",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138758-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138758-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 534,
+        "height": 535,
+        "code": "138758",
+        "group": "TERRE SQUARE",
+        "colour": "Wheat",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/sienna.jpg",
@@ -560,7 +575,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Sienna"
+        "colour": "Sienna",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138759-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138759-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 546,
+        "height": 544,
+        "code": "138759",
+        "group": "TERRE SQUARE",
+        "colour": "Sienna",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/umber.jpg",
@@ -572,7 +602,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Umber"
+        "colour": "Umber",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138760-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138760-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 540,
+        "height": 540,
+        "code": "138760",
+        "group": "TERRE SQUARE",
+        "colour": "Umber",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/white-gloss.jpg",
@@ -584,7 +629,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "White"
+        "colour": "White",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138761-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138761-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 361,
+        "height": 361,
+        "code": "138761",
+        "group": "TERRE SQUARE",
+        "colour": "White",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/turquoise.jpg",
@@ -596,7 +656,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Turquoise"
+        "colour": "Turquoise",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138762-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138762-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 361,
+        "height": 361,
+        "code": "138762",
+        "group": "TERRE SQUARE",
+        "colour": "Turquoise",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/pale-blue.jpg",
@@ -608,7 +683,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Pale Blue"
+        "colour": "Pale Blue",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138763-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138763-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 361,
+        "height": 361,
+        "code": "138763",
+        "group": "TERRE SQUARE",
+        "colour": "Pale Blue",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/smoke.jpg",
@@ -620,7 +710,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Smoke"
+        "colour": "Smoke",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138764-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138764-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 361,
+        "height": 361,
+        "code": "138764",
+        "group": "TERRE SQUARE",
+        "colour": "Smoke",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/chestnut.jpg",
@@ -632,7 +737,22 @@
         "width": 50,
         "height": 50,
         "group": "TERRE",
-        "colour": "Chestnut"
+        "colour": "Chestnut",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/138765-4.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138765-4.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
+        "kind": "product",
+        "caption": null,
+        "width": 361,
+        "height": 361,
+        "code": "138765",
+        "group": "TERRE SQUARE",
+        "colour": "Chestnut",
+        "note": "product card photo"
       },
       {
         "file": "images/products/138750-4-rotated.jpg",
@@ -999,20 +1119,6 @@
         "note": "product card, carousel photo 3"
       },
       {
-        "file": "images/products/138758-1.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138758-1.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 534,
-        "height": 535,
-        "code": "138758",
-        "group": "TERRE SQUARE",
-        "colour": "Wheat",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/138758-2.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138758-2.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
@@ -1053,20 +1159,6 @@
         "group": "TERRE SQUARE",
         "colour": "Wheat",
         "note": "product card, carousel photo 4"
-      },
-      {
-        "file": "images/products/138759-4.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138759-4.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 546,
-        "height": 544,
-        "code": "138759",
-        "group": "TERRE SQUARE",
-        "colour": "Sienna",
-        "note": "product card photo"
       },
       {
         "file": "images/products/138759-1.jpg",
@@ -1111,20 +1203,6 @@
         "note": "product card, carousel photo 4"
       },
       {
-        "file": "images/products/138760-1.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138760-1.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 540,
-        "height": 540,
-        "code": "138760",
-        "group": "TERRE SQUARE",
-        "colour": "Umber",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/138760-2.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138760-2.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
@@ -1165,20 +1243,6 @@
         "group": "TERRE SQUARE",
         "colour": "Umber",
         "note": "product card, carousel photo 4"
-      },
-      {
-        "file": "images/products/138761-4.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138761-4.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 361,
-        "height": 361,
-        "code": "138761",
-        "group": "TERRE SQUARE",
-        "colour": "White",
-        "note": "product card photo"
       },
       {
         "file": "images/products/138761-1.jpg",
@@ -1223,20 +1287,6 @@
         "note": "product card, carousel photo 4"
       },
       {
-        "file": "images/products/138762-4.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138762-4.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 361,
-        "height": 361,
-        "code": "138762",
-        "group": "TERRE SQUARE",
-        "colour": "Turquoise",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/138762-1.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138762-1.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
@@ -1277,20 +1327,6 @@
         "group": "TERRE SQUARE",
         "colour": "Turquoise",
         "note": "product card, carousel photo 4"
-      },
-      {
-        "file": "images/products/138763-4.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138763-4.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 361,
-        "height": 361,
-        "code": "138763",
-        "group": "TERRE SQUARE",
-        "colour": "Pale Blue",
-        "note": "product card photo"
       },
       {
         "file": "images/products/138763-1.jpg",
@@ -1335,20 +1371,6 @@
         "note": "product card, carousel photo 4"
       },
       {
-        "file": "images/products/138764-4.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138764-4.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 361,
-        "height": 361,
-        "code": "138764",
-        "group": "TERRE SQUARE",
-        "colour": "Smoke",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/138764-1.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138764-1.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
@@ -1389,20 +1411,6 @@
         "group": "TERRE SQUARE",
         "colour": "Smoke",
         "note": "product card, carousel photo 4"
-      },
-      {
-        "file": "images/products/138765-4.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/138765-4.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/terre/",
-        "kind": "product",
-        "caption": null,
-        "width": 361,
-        "height": 361,
-        "code": "138765",
-        "group": "TERRE SQUARE",
-        "colour": "Chestnut",
-        "note": "product card photo"
       },
       {
         "file": "images/products/138765-1.jpg",
@@ -3882,7 +3890,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-fb19-7318-9ec8-a2a9863407e1) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Terre», «Terre Square»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

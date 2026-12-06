@@ -39,57 +39,57 @@
       {
         "name": "Oat",
         "code": null,
-        "swatch": "images/colours/0006__0001_132971_CN-OAT.jpg",
-        "printed": "card colour «Oat» in the groups «CN», «CN Bars»; the filter's swatch «0006__0001_132971_CN-OAT.jpg» (group «CN»)",
+        "swatch": "images/products/0003_133161_CN_BARS_OAT.jpg",
+        "printed": "card colour «Oat» in the groups «CN», «CN Bars»; the colour filter's swatch «0006__0001_132971_CN-OAT.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Kiwi",
         "code": null,
-        "swatch": "images/colours/0003__0046_132966_CN-KIWI.jpg",
-        "printed": "card colour «Kiwi» in the groups «CN», «CN Bars»; the filter's swatch «0003__0046_132966_CN-KIWI.jpg» (group «CN»)",
+        "swatch": "images/products/0006_133158_CN_BARS_KIWI.jpg",
+        "printed": "card colour «Kiwi» in the groups «CN», «CN Bars»; the colour filter's swatch «0003__0046_132966_CN-KIWI.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Azur",
         "code": null,
-        "swatch": "images/colours/0000__0025_132970_CN-AZUR.jpg",
-        "printed": "card colour «Azur» in the groups «CN», «CN Bars»; the filter's swatch «0000__0025_132970_CN-AZUR.jpg» (group «CN»)",
+        "swatch": "images/products/0004_133160_CN_BARS_AZUR.jpg",
+        "printed": "card colour «Azur» in the groups «CN», «CN Bars»; the colour filter's swatch «0000__0025_132970_CN-AZUR.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Agata",
         "code": null,
-        "swatch": "images/colours/0005__0030_132968_CN-AGATA.jpg",
-        "printed": "card colour «Agata» in the groups «CN», «CN Bars»; the filter's swatch «0005__0030_132968_CN-AGATA.jpg» (group «CN»)",
+        "swatch": "images/products/0005_133159_CN_BARS_AGATA.jpg",
+        "printed": "card colour «Agata» in the groups «CN», «CN Bars»; the colour filter's swatch «0005__0030_132968_CN-AGATA.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Fennel",
         "code": null,
-        "swatch": "images/colours/0001__0062_132962_CN-FENNEL.jpg",
-        "printed": "card colour «Fennel» in the groups «CN», «CN Bars»; the filter's swatch «0001__0062_132962_CN-FENNEL.jpg» (group «CN»)",
+        "swatch": "images/products/0007_Fondo.jpg",
+        "printed": "card colour «Fennel» in the groups «CN», «CN Bars»; the colour filter's swatch «0001__0062_132962_CN-FENNEL.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Indigo",
         "code": null,
-        "swatch": "images/colours/0004__0035_132967_CN-INDIGO.jpg",
-        "printed": "card colour «Indigo» in the groups «CN», «CN Bars»; the filter's swatch «0004__0035_132967_CN-INDIGO.jpg» (group «CN»)",
+        "swatch": "images/products/0002_133162_CN_BARS_INDIGO.jpg",
+        "printed": "card colour «Indigo» in the groups «CN», «CN Bars»; the colour filter's swatch «0004__0035_132967_CN-INDIGO.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Viola",
         "code": null,
-        "swatch": "images/colours/0007__0071_132969_CN-VIOLA.jpg",
-        "printed": "card colour «Viola» in the groups «CN», «CN Bars»; the filter's swatch «0007__0071_132969_CN-VIOLA.jpg» (group «CN»)",
+        "swatch": "images/products/0000_133164_CN-BARS-VIOLA.jpg",
+        "printed": "card colour «Viola» in the groups «CN», «CN Bars»; the colour filter's swatch «0007__0071_132969_CN-VIOLA.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       },
       {
         "name": "Rosemist",
         "code": null,
-        "swatch": "images/colours/0002__0055_132965_CN-ROSEMIST-.jpg",
-        "printed": "card colour «Rosemist» in the groups «CN», «CN Bars»; the filter's swatch «0002__0055_132965_CN-ROSEMIST-.jpg» (group «CN»)",
+        "swatch": "images/products/0001_133163_CN_BARS_-ROSEMIST.jpg",
+        "printed": "card colour «Rosemist» in the groups «CN», «CN Bars»; the colour filter's swatch «0002__0055_132965_CN-ROSEMIST-.jpg» (group «CN», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
       }
     ],
@@ -221,7 +221,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Oat"
+        "colour": "Oat",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0003_133161_CN_BARS_OAT.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0003_133161_CN_BARS_OAT.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133161",
+        "group": "CN Bars",
+        "colour": "Oat",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0003__0046_132966_CN-KIWI.jpg",
@@ -233,7 +248,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Kiwi"
+        "colour": "Kiwi",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0006_133158_CN_BARS_KIWI.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0006_133158_CN_BARS_KIWI.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133158",
+        "group": "CN Bars",
+        "colour": "Kiwi",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0000__0025_132970_CN-AZUR.jpg",
@@ -245,7 +275,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Azur"
+        "colour": "Azur",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0004_133160_CN_BARS_AZUR.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0004_133160_CN_BARS_AZUR.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133160",
+        "group": "CN Bars",
+        "colour": "Azur",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0005__0030_132968_CN-AGATA.jpg",
@@ -257,7 +302,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Agata"
+        "colour": "Agata",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0005_133159_CN_BARS_AGATA.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0005_133159_CN_BARS_AGATA.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133159",
+        "group": "CN Bars",
+        "colour": "Agata",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0001__0062_132962_CN-FENNEL.jpg",
@@ -269,7 +329,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Fennel"
+        "colour": "Fennel",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0007_Fondo.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0007_Fondo.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133157",
+        "group": "CN Bars",
+        "colour": "Fennel",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0004__0035_132967_CN-INDIGO.jpg",
@@ -281,7 +356,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Indigo"
+        "colour": "Indigo",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0002_133162_CN_BARS_INDIGO.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0002_133162_CN_BARS_INDIGO.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133162",
+        "group": "CN Bars",
+        "colour": "Indigo",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0007__0071_132969_CN-VIOLA.jpg",
@@ -293,7 +383,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Viola"
+        "colour": "Viola",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0000_133164_CN-BARS-VIOLA.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0000_133164_CN-BARS-VIOLA.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133164",
+        "group": "CN Bars",
+        "colour": "Viola",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0002__0055_132965_CN-ROSEMIST-.jpg",
@@ -305,7 +410,22 @@
         "width": 50,
         "height": 50,
         "group": "CN",
-        "colour": "Rosemist"
+        "colour": "Rosemist",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/0001_133163_CN_BARS_-ROSEMIST.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0001_133163_CN_BARS_-ROSEMIST.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
+        "kind": "product",
+        "caption": null,
+        "width": 798,
+        "height": 431,
+        "code": "133163",
+        "group": "CN Bars",
+        "colour": "Rosemist",
+        "note": "product card photo"
       },
       {
         "file": "images/products/0007_132971_CN-OAT-1.jpg",
@@ -1160,118 +1280,6 @@
         "group": "CN",
         "colour": "Rosemist",
         "note": "product card, carousel photo 7"
-      },
-      {
-        "file": "images/products/0003_133161_CN_BARS_OAT.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0003_133161_CN_BARS_OAT.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133161",
-        "group": "CN Bars",
-        "colour": "Oat",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0006_133158_CN_BARS_KIWI.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0006_133158_CN_BARS_KIWI.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133158",
-        "group": "CN Bars",
-        "colour": "Kiwi",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0004_133160_CN_BARS_AZUR.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0004_133160_CN_BARS_AZUR.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133160",
-        "group": "CN Bars",
-        "colour": "Azur",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0005_133159_CN_BARS_AGATA.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0005_133159_CN_BARS_AGATA.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133159",
-        "group": "CN Bars",
-        "colour": "Agata",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0007_Fondo.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0007_Fondo.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133157",
-        "group": "CN Bars",
-        "colour": "Fennel",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0002_133162_CN_BARS_INDIGO.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0002_133162_CN_BARS_INDIGO.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133162",
-        "group": "CN Bars",
-        "colour": "Indigo",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0000_133164_CN-BARS-VIOLA.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0000_133164_CN-BARS-VIOLA.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133164",
-        "group": "CN Bars",
-        "colour": "Viola",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/0001_133163_CN_BARS_-ROSEMIST.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/0001_133163_CN_BARS_-ROSEMIST.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/",
-        "kind": "product",
-        "caption": null,
-        "width": 798,
-        "height": 431,
-        "code": "133163",
-        "group": "CN Bars",
-        "colour": "Rosemist",
-        "note": "product card photo"
       },
       {
         "file": "images/products/GraceRounded.jpg",
@@ -2315,7 +2323,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8b-b8e0-7609-aa51-1d75eb50a0c9) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «CN», «CN Bars»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

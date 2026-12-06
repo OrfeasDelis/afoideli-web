@@ -39,29 +39,29 @@
       {
         "name": "Midday Sand",
         "code": null,
-        "swatch": "images/colours/0003_132949_11x11_Sand.jpg",
-        "printed": "card colour «Midday Sand» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0003_132949_11x11_Sand.jpg» (group «Halo XXL»)",
+        "swatch": "images/products/132949_11x11_Sand.jpg",
+        "printed": "card colour «Midday Sand» in the groups «Halo M», «Halo S», «Halo XXL»; the colour filter's swatch «0003_132949_11x11_Sand.jpg» (group «Halo XXL», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
       },
       {
         "name": "Dawn",
         "code": null,
-        "swatch": "images/colours/0002_132945_11x11_Dawn.jpg",
-        "printed": "card colour «Dawn» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0002_132945_11x11_Dawn.jpg» (group «Halo XXL»)",
+        "swatch": "images/products/132945_11x11_Dawn.jpg",
+        "printed": "card colour «Dawn» in the groups «Halo M», «Halo S», «Halo XXL»; the colour filter's swatch «0002_132945_11x11_Dawn.jpg» (group «Halo XXL», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
       },
       {
         "name": "Noon",
         "code": null,
-        "swatch": "images/colours/0001_132946_11x11_Noon.jpg",
-        "printed": "card colour «Noon» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0001_132946_11x11_Noon.jpg» (group «Halo XXL»)",
+        "swatch": "images/products/132946_11x11_Noon.jpg",
+        "printed": "card colour «Noon» in the groups «Halo M», «Halo S», «Halo XXL»; the colour filter's swatch «0001_132946_11x11_Noon.jpg» (group «Halo XXL», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
       },
       {
         "name": "Night",
         "code": null,
-        "swatch": "images/colours/0000_132947_11xx11_Night.jpg",
-        "printed": "card colour «Night» in the groups «Halo M», «Halo S», «Halo XXL»; the filter's swatch «0000_132947_11xx11_Night.jpg» (group «Halo XXL»)",
+        "swatch": "images/products/132947_11xx11_Night.jpg",
+        "printed": "card colour «Night» in the groups «Halo M», «Halo S», «Halo XXL»; the colour filter's swatch «0000_132947_11xx11_Night.jpg» (group «Halo XXL», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/halo/"
       }
     ],
@@ -220,7 +220,22 @@
         "width": 50,
         "height": 50,
         "group": "Halo XXL",
-        "colour": "Midday Sand"
+        "colour": "Midday Sand",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132949_11x11_Sand.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132949_11x11_Sand.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132949",
+        "group": "Halo S",
+        "colour": "Midday Sand",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0002_132945_11x11_Dawn.jpg",
@@ -232,7 +247,22 @@
         "width": 50,
         "height": 50,
         "group": "Halo XXL",
-        "colour": "Dawn"
+        "colour": "Dawn",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132945_11x11_Dawn.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132945_11x11_Dawn.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132945",
+        "group": "Halo S",
+        "colour": "Dawn",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0001_132946_11x11_Noon.jpg",
@@ -244,7 +274,22 @@
         "width": 50,
         "height": 50,
         "group": "Halo XXL",
-        "colour": "Noon"
+        "colour": "Noon",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132946_11x11_Noon.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132946_11x11_Noon.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132946",
+        "group": "Halo S",
+        "colour": "Noon",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0000_132947_11xx11_Night.jpg",
@@ -256,7 +301,22 @@
         "width": 50,
         "height": 50,
         "group": "Halo XXL",
-        "colour": "Night"
+        "colour": "Night",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132947_11xx11_Night.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132947_11xx11_Night.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
+        "kind": "product",
+        "caption": null,
+        "width": 1047,
+        "height": 1064,
+        "code": "132947",
+        "group": "Halo S",
+        "colour": "Night",
+        "note": "product card photo"
       },
       {
         "file": "images/products/132944_44x44_Sand.jpg",
@@ -367,62 +427,6 @@
         "height": 1030,
         "code": "132952",
         "group": "Halo M",
-        "colour": "Night",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/132949_11x11_Sand.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132949_11x11_Sand.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "kind": "product",
-        "caption": null,
-        "width": 1047,
-        "height": 1064,
-        "code": "132949",
-        "group": "Halo S",
-        "colour": "Midday Sand",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/132945_11x11_Dawn.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132945_11x11_Dawn.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "kind": "product",
-        "caption": null,
-        "width": 1047,
-        "height": 1064,
-        "code": "132945",
-        "group": "Halo S",
-        "colour": "Dawn",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/132946_11x11_Noon.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132946_11x11_Noon.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "kind": "product",
-        "caption": null,
-        "width": 1047,
-        "height": 1064,
-        "code": "132946",
-        "group": "Halo S",
-        "colour": "Noon",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/132947_11xx11_Night.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/04/132947_11xx11_Night.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/halo/",
-        "kind": "product",
-        "caption": null,
-        "width": 1047,
-        "height": 1064,
-        "code": "132947",
-        "group": "Halo S",
         "colour": "Night",
         "note": "product card photo"
       },
@@ -1181,7 +1185,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-6469-702a-aaba-0c6a8694b736) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Halo XXL», «Halo M», «Halo S»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

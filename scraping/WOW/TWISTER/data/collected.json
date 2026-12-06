@@ -29,36 +29,36 @@
       {
         "name": "Vapor",
         "code": null,
-        "swatch": "images/colours/vapor.jpg",
-        "printed": "card colour «Vapor» in the groups «T»; the filter's swatch «vapor.jpg» (group «T»)",
+        "swatch": "images/products/129143.jpg",
+        "printed": "card colour «Vapor» in the groups «T»; the colour filter's swatch «vapor.jpg» (group «T», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
       },
       {
         "name": "Greige",
         "code": null,
-        "swatch": "images/colours/greige.jpg",
-        "printed": "card colour «Greige» in the groups «T»; the filter's swatch «greige.jpg» (group «T»)",
+        "swatch": "images/products/129145.jpg",
+        "printed": "card colour «Greige» in the groups «T»; the colour filter's swatch «greige.jpg» (group «T», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
       },
       {
         "name": "Mint Grey",
         "code": null,
-        "swatch": "images/colours/mint-grey.jpg",
-        "printed": "card colour «Mint Grey» in the groups «T»; the filter's swatch «mint-grey.jpg» (group «T»)",
+        "swatch": "images/products/129141.jpg",
+        "printed": "card colour «Mint Grey» in the groups «T»; the colour filter's swatch «mint-grey.jpg» (group «T», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
       },
       {
         "name": "Toffee",
         "code": null,
-        "swatch": "images/colours/toffee.jpg",
-        "printed": "card colour «Toffee» in the groups «T»; the filter's swatch «toffee.jpg» (group «T»)",
+        "swatch": "images/products/129142.jpg",
+        "printed": "card colour «Toffee» in the groups «T»; the colour filter's swatch «toffee.jpg» (group «T», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
       },
       {
         "name": "Titanium Blue",
         "code": null,
-        "swatch": "images/colours/titanium-blue.jpg",
-        "printed": "card colour «Titanium Blue» in the groups «T»; the filter's swatch «titanium-blue.jpg» (group «T»)",
+        "swatch": "images/products/129144.jpg",
+        "printed": "card colour «Titanium Blue» in the groups «T»; the colour filter's swatch «titanium-blue.jpg» (group «T», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
       }
     ],
@@ -303,55 +303,8 @@
         "width": 50,
         "height": 50,
         "group": "T",
-        "colour": "Vapor"
-      },
-      {
-        "file": "images/colours/greige.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/greige.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "T",
-        "colour": "Greige"
-      },
-      {
-        "file": "images/colours/mint-grey.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/mint-grey.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "T",
-        "colour": "Mint Grey"
-      },
-      {
-        "file": "images/colours/toffee.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/toffee.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "T",
-        "colour": "Toffee"
-      },
-      {
-        "file": "images/colours/titanium-blue.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/titanium-blue.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "T",
-        "colour": "Titanium Blue"
+        "colour": "Vapor",
+        "note": "the colour filter's swatch"
       },
       {
         "file": "images/products/129143.jpg",
@@ -368,6 +321,19 @@
         "note": "product card photo"
       },
       {
+        "file": "images/colours/greige.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/greige.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Greige",
+        "note": "the colour filter's swatch"
+      },
+      {
         "file": "images/products/129145.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129145.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
@@ -380,6 +346,19 @@
         "group": "T",
         "colour": "Greige",
         "note": "product card photo"
+      },
+      {
+        "file": "images/colours/mint-grey.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/mint-grey.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Mint Grey",
+        "note": "the colour filter's swatch"
       },
       {
         "file": "images/products/129141.jpg",
@@ -396,6 +375,19 @@
         "note": "product card photo"
       },
       {
+        "file": "images/colours/toffee.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/toffee.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Toffee",
+        "note": "the colour filter's swatch"
+      },
+      {
         "file": "images/products/129142.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/129142.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
@@ -408,6 +400,19 @@
         "group": "T",
         "colour": "Toffee",
         "note": "product card photo"
+      },
+      {
+        "file": "images/colours/titanium-blue.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/titanium-blue.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/twister/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "T",
+        "colour": "Titanium Blue",
+        "note": "the colour filter's swatch"
       },
       {
         "file": "images/products/129144.jpg",
@@ -1339,7 +1344,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-fb18-7514-adf5-cfc4cb5a3f98) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «T»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

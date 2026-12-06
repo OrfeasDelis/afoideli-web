@@ -29,50 +29,50 @@
       {
         "name": "Bone",
         "code": null,
-        "swatch": "images/colours/FACES_0008_131515_LISO_BONE.jpg",
-        "printed": "card colour «Bone» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0008_131515_LISO_BONE.jpg» (group «LISO»)",
+        "swatch": "images/products/133420_BARS_BONE.jpg",
+        "printed": "card colour «Bone» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0008_131515_LISO_BONE.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       },
       {
         "name": "Tan",
         "code": null,
-        "swatch": "images/colours/FACES_0004_131519_LISO_TAN.jpg",
-        "printed": "card colour «Tan» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0004_131519_LISO_TAN.jpg» (group «LISO»)",
+        "swatch": "images/products/133423_BARS_TAN.jpg",
+        "printed": "card colour «Tan» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0004_131519_LISO_TAN.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       },
       {
         "name": "Henna",
         "code": null,
-        "swatch": "images/colours/FACES_0001_131522_LISO_HENNA.jpg",
-        "printed": "card colour «Henna» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0001_131522_LISO_HENNA.jpg» (group «LISO»)",
+        "swatch": "images/products/133424_BARS_HENNA.jpg",
+        "printed": "card colour «Henna» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0001_131522_LISO_HENNA.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       },
       {
         "name": "Pine",
         "code": null,
-        "swatch": "images/colours/FACES_0005_131518_LISO_PINE.jpg",
-        "printed": "card colour «Pine» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0005_131518_LISO_PINE.jpg» (group «LISO»)",
+        "swatch": "images/products/133425_BARS_PINE.jpg",
+        "printed": "card colour «Pine» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0005_131518_LISO_PINE.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       },
       {
         "name": "Steel Blue",
         "code": null,
-        "swatch": "images/colours/FACES_0003_131520_LISO_STEEL-BLUE.jpg",
-        "printed": "card colour «Steel Blue» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0003_131520_LISO_STEEL-BLUE.jpg» (group «LISO»)",
+        "swatch": "images/products/133426_BARS_STEEL-BLUE.jpg",
+        "printed": "card colour «Steel Blue» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0003_131520_LISO_STEEL-BLUE.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       },
       {
         "name": "Coal",
         "code": null,
-        "swatch": "images/colours/FACES_0002_131521_LISO_COAL.jpg",
-        "printed": "card colour «Coal» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0002_131521_LISO_COAL.jpg» (group «LISO»)",
+        "swatch": "images/products/133427_BARS_COAL.jpg",
+        "printed": "card colour «Coal» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0002_131521_LISO_COAL.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       },
       {
         "name": "White",
         "code": null,
-        "swatch": "images/colours/FACES_0000_131796_LISO_WHITE-GLOSS.jpg",
-        "printed": "card colour «White» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the filter's swatch «FACES_0000_131796_LISO_WHITE-GLOSS.jpg» (group «LISO»)",
+        "swatch": "images/products/133431_BARS_WHITE-GLOSS.jpg",
+        "printed": "card colour «White» in the groups «BARS», «COAST», «DUNE», «HILL», «LISO», «VALLEY»; the colour filter's swatch «FACES_0000_131796_LISO_WHITE-GLOSS.jpg» (group «LISO», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
       }
     ],
@@ -840,7 +840,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "Bone"
+        "colour": "Bone",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133420_BARS_BONE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133420_BARS_BONE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133420",
+        "group": "BARS",
+        "colour": "Bone",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/FACES_0004_131519_LISO_TAN.jpg",
@@ -852,7 +867,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "Tan"
+        "colour": "Tan",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133423_BARS_TAN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133423_BARS_TAN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133423",
+        "group": "BARS",
+        "colour": "Tan",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/FACES_0001_131522_LISO_HENNA.jpg",
@@ -864,7 +894,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "Henna"
+        "colour": "Henna",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133424_BARS_HENNA.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133424_BARS_HENNA.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133424",
+        "group": "BARS",
+        "colour": "Henna",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/FACES_0005_131518_LISO_PINE.jpg",
@@ -876,7 +921,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "Pine"
+        "colour": "Pine",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133425_BARS_PINE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133425_BARS_PINE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133425",
+        "group": "BARS",
+        "colour": "Pine",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/FACES_0003_131520_LISO_STEEL-BLUE.jpg",
@@ -888,7 +948,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "Steel Blue"
+        "colour": "Steel Blue",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133426_BARS_STEEL-BLUE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133426_BARS_STEEL-BLUE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133426",
+        "group": "BARS",
+        "colour": "Steel Blue",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/FACES_0002_131521_LISO_COAL.jpg",
@@ -900,7 +975,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "Coal"
+        "colour": "Coal",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133427_BARS_COAL.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133427_BARS_COAL.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133427",
+        "group": "BARS",
+        "colour": "Coal",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/FACES_0000_131796_LISO_WHITE-GLOSS.jpg",
@@ -912,7 +1002,22 @@
         "width": 50,
         "height": 50,
         "group": "LISO",
-        "colour": "White"
+        "colour": "White",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133431_BARS_WHITE-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133431_BARS_WHITE-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
+        "kind": "product",
+        "caption": null,
+        "width": 383,
+        "height": 198,
+        "code": "133432",
+        "group": "BARS",
+        "colour": "White",
+        "note": "product card photo"
       },
       {
         "file": "images/products/131515_LISO_BONE-57x450.jpg",
@@ -1401,104 +1506,6 @@
         "height": 450,
         "code": "131798",
         "group": "DUNE",
-        "colour": "White",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133420_BARS_BONE.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133420_BARS_BONE.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133420",
-        "group": "BARS",
-        "colour": "Bone",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133423_BARS_TAN.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133423_BARS_TAN.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133423",
-        "group": "BARS",
-        "colour": "Tan",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133424_BARS_HENNA.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133424_BARS_HENNA.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133424",
-        "group": "BARS",
-        "colour": "Henna",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133425_BARS_PINE.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133425_BARS_PINE.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133425",
-        "group": "BARS",
-        "colour": "Pine",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133426_BARS_STEEL-BLUE.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133426_BARS_STEEL-BLUE.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133426",
-        "group": "BARS",
-        "colour": "Steel Blue",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133427_BARS_COAL.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133427_BARS_COAL.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133427",
-        "group": "BARS",
-        "colour": "Coal",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133431_BARS_WHITE-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/133431_BARS_WHITE-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/faces/",
-        "kind": "product",
-        "caption": null,
-        "width": 383,
-        "height": 198,
-        "code": "133432",
-        "group": "BARS",
         "colour": "White",
         "note": "product card photo"
       },
@@ -3246,7 +3253,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15b2-71be-85f0-4d03bfda82f6) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «LISO», «BARS»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

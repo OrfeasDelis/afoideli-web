@@ -29,64 +29,64 @@
       {
         "name": "Carrara",
         "code": null,
-        "swatch": "images/colours/vestige_carrara.jpg",
-        "printed": "card colour «Carrara» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_carrara.jpg» (group «Vestige»)",
+        "swatch": "images/products/139706-3.jpg",
+        "printed": "card colour «Carrara» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_carrara.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Arabescato",
         "code": null,
-        "swatch": "images/colours/vestige_arabescato-1.jpg",
-        "printed": "card colour «Arabescato» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_arabescato-1.jpg» (group «Vestige»)",
+        "swatch": "images/products/139708-3.jpg",
+        "printed": "card colour «Arabescato» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_arabescato-1.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Tivolino",
         "code": null,
-        "swatch": "images/colours/vestige_tivolino-1.jpg",
-        "printed": "card colour «Tivolino» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_tivolino-1.jpg» (group «Vestige»)",
+        "swatch": "images/products/139709-3.jpg",
+        "printed": "card colour «Tivolino» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_tivolino-1.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Bluette",
         "code": null,
-        "swatch": "images/colours/vestige_bluette-1.jpg",
-        "printed": "card colour «Bluette» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_bluette-1.jpg» (group «Vestige»)",
+        "swatch": "images/products/139711-3.jpg",
+        "printed": "card colour «Bluette» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_bluette-1.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Brescia",
         "code": null,
-        "swatch": "images/colours/vestige_brescia.jpg",
-        "printed": "card colour «Brescia» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_brescia.jpg» (group «Vestige»)",
+        "swatch": "images/products/139707-1.jpg",
+        "printed": "card colour «Brescia» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_brescia.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Sagano",
         "code": null,
-        "swatch": "images/colours/vetsige_sgano.jpg",
-        "printed": "card colour «Sagano» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vetsige_sgano.jpg» (group «Vestige»)",
+        "swatch": "images/products/139710-3.jpg",
+        "printed": "card colour «Sagano» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vetsige_sgano.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Calatorao",
         "code": null,
-        "swatch": "images/colours/vestige_calatorao.jpg",
-        "printed": "card colour «Calatorao» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_calatorao.jpg» (group «Vestige»)",
+        "swatch": "images/products/139712-3.jpg",
+        "printed": "card colour «Calatorao» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_calatorao.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Bluette R11",
         "code": null,
-        "swatch": "images/colours/vestige_bluette-1.jpg",
-        "printed": "card colour «Bluette R11» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vestige_bluette-1.jpg» (group «Vestige»)",
+        "swatch": "images/products/139711-3.jpg",
+        "printed": "card colour «Bluette R11» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vestige_bluette-1.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       },
       {
         "name": "Sagano R11",
         "code": null,
-        "swatch": "images/colours/vetsige_sgano.jpg",
-        "printed": "card colour «Sagano R11» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the filter's swatch «vetsige_sgano.jpg» (group «Vestige»)",
+        "swatch": "images/products/139710-3.jpg",
+        "printed": "card colour «Sagano R11» in the groups «Vestige», «Vestige Pixel», «Vestige Square»; the colour filter's swatch «vetsige_sgano.jpg» (group «Vestige», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/"
       }
     ],
@@ -430,7 +430,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Carrara"
+        "colour": "Carrara",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139706-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139706-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2024,
+        "code": "139706",
+        "group": "Vestige Square",
+        "colour": "Carrara",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/vestige_arabescato-1.jpg",
@@ -442,7 +457,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Arabescato"
+        "colour": "Arabescato",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139708-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139708-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2014,
+        "code": "139708",
+        "group": "Vestige Square",
+        "colour": "Arabescato",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/vestige_tivolino-1.jpg",
@@ -454,7 +484,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Tivolino"
+        "colour": "Tivolino",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139709-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139709-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2012,
+        "code": "139709",
+        "group": "Vestige Square",
+        "colour": "Tivolino",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/vestige_bluette-1.jpg",
@@ -466,7 +511,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Bluette"
+        "colour": "Bluette",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139711-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139711-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2004,
+        "code": "139711",
+        "group": "Vestige Square",
+        "colour": "Bluette",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/vestige_brescia.jpg",
@@ -478,7 +538,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Brescia"
+        "colour": "Brescia",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139707-1.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139707-1.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2014,
+        "code": "139707",
+        "group": "Vestige Square",
+        "colour": "Brescia",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/vetsige_sgano.jpg",
@@ -490,7 +565,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Sagano"
+        "colour": "Sagano",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139710-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139710-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2008,
+        "code": "139710",
+        "group": "Vestige Square",
+        "colour": "Sagano",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/vestige_calatorao.jpg",
@@ -502,7 +592,22 @@
         "width": 50,
         "height": 50,
         "group": "Vestige",
-        "colour": "Calatorao"
+        "colour": "Calatorao",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/139712-3.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139712-3.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
+        "kind": "product",
+        "caption": null,
+        "width": 2000,
+        "height": 2008,
+        "code": "139712",
+        "group": "Vestige Square",
+        "colour": "Calatorao",
+        "note": "product card photo"
       },
       {
         "file": "images/products/139715-3-245x1024.jpg",
@@ -799,20 +904,6 @@
         "note": "product card, carousel photo 3"
       },
       {
-        "file": "images/products/139706-3.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139706-3.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2024,
-        "code": "139706",
-        "group": "Vestige Square",
-        "colour": "Carrara",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/139706-2.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139706-2.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
@@ -839,20 +930,6 @@
         "group": "Vestige Square",
         "colour": "Carrara",
         "note": "product card, carousel photo 3"
-      },
-      {
-        "file": "images/products/139708-3.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139708-3.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2014,
-        "code": "139708",
-        "group": "Vestige Square",
-        "colour": "Arabescato",
-        "note": "product card photo"
       },
       {
         "file": "images/products/139708-2.jpg",
@@ -883,20 +960,6 @@
         "note": "product card, carousel photo 3"
       },
       {
-        "file": "images/products/139709-3.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139709-3.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2012,
-        "code": "139709",
-        "group": "Vestige Square",
-        "colour": "Tivolino",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/139709-2.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139709-2.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
@@ -923,20 +986,6 @@
         "group": "Vestige Square",
         "colour": "Tivolino",
         "note": "product card, carousel photo 3"
-      },
-      {
-        "file": "images/products/139711-3.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139711-3.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2004,
-        "code": "139711",
-        "group": "Vestige Square",
-        "colour": "Bluette",
-        "note": "product card photo"
       },
       {
         "file": "images/products/139711-2.jpg",
@@ -967,20 +1016,6 @@
         "note": "product card, carousel photo 3"
       },
       {
-        "file": "images/products/139707-1.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139707-1.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2014,
-        "code": "139707",
-        "group": "Vestige Square",
-        "colour": "Brescia",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/139707-2.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139707-2.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
@@ -1009,20 +1044,6 @@
         "note": "product card, carousel photo 3"
       },
       {
-        "file": "images/products/139710-3.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139710-3.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2008,
-        "code": "139710",
-        "group": "Vestige Square",
-        "colour": "Sagano",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/139710-2.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139710-2.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
@@ -1049,20 +1070,6 @@
         "group": "Vestige Square",
         "colour": "Sagano",
         "note": "product card, carousel photo 3"
-      },
-      {
-        "file": "images/products/139712-3.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/139712-3.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/vestige/",
-        "kind": "product",
-        "caption": null,
-        "width": 2000,
-        "height": 2008,
-        "code": "139712",
-        "group": "Vestige Square",
-        "colour": "Calatorao",
-        "note": "product card photo"
       },
       {
         "file": "images/products/139712-2.jpg",
@@ -2920,7 +2927,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-fb26-7349-b4cf-7c32663fce44) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Vestige»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

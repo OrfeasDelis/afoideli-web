@@ -29,64 +29,64 @@
       {
         "name": "Tundra",
         "code": null,
-        "swatch": "images/colours/0006_TUNDRA.jpg",
-        "printed": "card colour «Tundra» in the groups «Bits», «Bits Square»; the filter's swatch «0006_TUNDRA.jpg» (group «Bits»)",
+        "swatch": "images/products/133014_SQUARE-TUNDRA-GLOSS.jpg",
+        "printed": "card colour «Tundra» in the groups «Bits», «Bits Square»; the colour filter's swatch «0006_TUNDRA.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Cloud",
         "code": null,
-        "swatch": "images/colours/0003_CLOUD.jpg",
-        "printed": "card colour «Cloud» in the groups «Bits», «Bits Square»; the filter's swatch «0003_CLOUD.jpg» (group «Bits»)",
+        "swatch": "images/products/133019_SQUARE-CLOUD-GLOSS.jpg",
+        "printed": "card colour «Cloud» in the groups «Bits», «Bits Square»; the colour filter's swatch «0003_CLOUD.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Celadon",
         "code": null,
-        "swatch": "images/colours/0008_CELADON-.jpg",
-        "printed": "card colour «Celadon» in the groups «Bits», «Bits Square»; the filter's swatch «0008_CELADON-.jpg» (group «Bits»)",
+        "swatch": "images/products/133022_SQUARE-CELADON-GLOSS.jpg",
+        "printed": "card colour «Celadon» in the groups «Bits», «Bits Square»; the colour filter's swatch «0008_CELADON-.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Kale",
         "code": null,
-        "swatch": "images/colours/0002_KALE.jpg",
-        "printed": "card colour «Kale» in the groups «Bits», «Bits Square»; the filter's swatch «0002_KALE.jpg» (group «Bits»)",
+        "swatch": "images/products/133017_SQUARE-KALE-GLOSS.jpg",
+        "printed": "card colour «Kale» in the groups «Bits», «Bits Square»; the colour filter's swatch «0002_KALE.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Cider",
         "code": null,
-        "swatch": "images/colours/0004_CIDER.jpg",
-        "printed": "card colour «Cider» in the groups «Bits», «Bits Square»; the filter's swatch «0004_CIDER.jpg» (group «Bits»)",
+        "swatch": "images/products/133020_SQUARE-CIDER-GLOSS.jpg",
+        "printed": "card colour «Cider» in the groups «Bits», «Bits Square»; the colour filter's swatch «0004_CIDER.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Chestnut",
         "code": null,
-        "swatch": "images/colours/0000_CHESTNUT.jpg",
-        "printed": "card colour «Chestnut» in the groups «Bits», «Bits Square»; the filter's swatch «0000_CHESTNUT.jpg» (group «Bits»)",
+        "swatch": "images/products/133015_SQUARE-CHESTNUT-GLOSS.jpg",
+        "printed": "card colour «Chestnut» in the groups «Bits», «Bits Square»; the colour filter's swatch «0000_CHESTNUT.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Scuba Blue",
         "code": null,
-        "swatch": "images/colours/0007_SCUBA-BLUE.jpg",
-        "printed": "card colour «Scuba Blue» in the groups «Bits», «Bits Square»; the filter's swatch «0007_SCUBA-BLUE.jpg» (group «Bits»)",
+        "swatch": "images/products/133021_SQUARE-SCUBA-BLUE-GLOSS.jpg",
+        "printed": "card colour «Scuba Blue» in the groups «Bits», «Bits Square»; the colour filter's swatch «0007_SCUBA-BLUE.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Steel Blue",
         "code": null,
-        "swatch": "images/colours/0005_STEEL-BLUE.jpg",
-        "printed": "card colour «Steel Blue» in the groups «Bits», «Bits Square»; the filter's swatch «0005_STEEL-BLUE.jpg» (group «Bits»)",
+        "swatch": "images/products/133016_SQUARE-STEEL-BLUE-GLOSS.jpg",
+        "printed": "card colour «Steel Blue» in the groups «Bits», «Bits Square»; the colour filter's swatch «0005_STEEL-BLUE.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       },
       {
         "name": "Storm",
         "code": null,
-        "swatch": "images/colours/0001_STORM.jpg",
-        "printed": "card colour «Storm» in the groups «Bits», «Bits Square»; the filter's swatch «0001_STORM.jpg» (group «Bits»)",
+        "swatch": "images/products/133018_SQUARE-STORM-GLOSS.jpg",
+        "printed": "card colour «Storm» in the groups «Bits», «Bits Square»; the colour filter's swatch «0001_STORM.jpg» (group «Bits», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
       }
     ],
@@ -347,7 +347,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Tundra"
+        "colour": "Tundra",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133014_SQUARE-TUNDRA-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133014_SQUARE-TUNDRA-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133014",
+        "group": "Bits Square",
+        "colour": "Tundra",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0003_CLOUD.jpg",
@@ -359,7 +374,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Cloud"
+        "colour": "Cloud",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133019_SQUARE-CLOUD-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133019_SQUARE-CLOUD-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133019",
+        "group": "Bits Square",
+        "colour": "Cloud",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0008_CELADON-.jpg",
@@ -371,7 +401,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Celadon"
+        "colour": "Celadon",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133022_SQUARE-CELADON-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133022_SQUARE-CELADON-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133022",
+        "group": "Bits Square",
+        "colour": "Celadon",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0002_KALE.jpg",
@@ -383,7 +428,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Kale"
+        "colour": "Kale",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133017_SQUARE-KALE-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133017_SQUARE-KALE-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133017",
+        "group": "Bits Square",
+        "colour": "Kale",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0004_CIDER.jpg",
@@ -395,7 +455,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Cider"
+        "colour": "Cider",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133020_SQUARE-CIDER-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133020_SQUARE-CIDER-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133020",
+        "group": "Bits Square",
+        "colour": "Cider",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0000_CHESTNUT.jpg",
@@ -407,7 +482,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Chestnut"
+        "colour": "Chestnut",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133015_SQUARE-CHESTNUT-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133015_SQUARE-CHESTNUT-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133015",
+        "group": "Bits Square",
+        "colour": "Chestnut",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0007_SCUBA-BLUE.jpg",
@@ -419,7 +509,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Scuba Blue"
+        "colour": "Scuba Blue",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133021_SQUARE-SCUBA-BLUE-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133021_SQUARE-SCUBA-BLUE-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133021",
+        "group": "Bits Square",
+        "colour": "Scuba Blue",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0005_STEEL-BLUE.jpg",
@@ -431,7 +536,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Steel Blue"
+        "colour": "Steel Blue",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133016_SQUARE-STEEL-BLUE-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133016_SQUARE-STEEL-BLUE-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133016",
+        "group": "Bits Square",
+        "colour": "Steel Blue",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/0001_STORM.jpg",
@@ -443,7 +563,22 @@
         "width": 50,
         "height": 50,
         "group": "Bits",
-        "colour": "Storm"
+        "colour": "Storm",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/133018_SQUARE-STORM-GLOSS.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133018_SQUARE-STORM-GLOSS.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
+        "kind": "product",
+        "caption": null,
+        "width": 567,
+        "height": 567,
+        "code": "133018",
+        "group": "Bits Square",
+        "colour": "Storm",
+        "note": "product card photo"
       },
       {
         "file": "images/products/132996_-TUNDRA-GLOSS.jpg",
@@ -698,20 +833,6 @@
         "note": "product card photo"
       },
       {
-        "file": "images/products/133014_SQUARE-TUNDRA-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133014_SQUARE-TUNDRA-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133014",
-        "group": "Bits Square",
-        "colour": "Tundra",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/133023_SQUARE-TUNDRA-MATT.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133023_SQUARE-TUNDRA-MATT.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
@@ -723,20 +844,6 @@
         "code": "133023",
         "group": "Bits Square",
         "colour": "Tundra",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133019_SQUARE-CLOUD-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133019_SQUARE-CLOUD-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133019",
-        "group": "Bits Square",
-        "colour": "Cloud",
         "note": "product card photo"
       },
       {
@@ -754,20 +861,6 @@
         "note": "product card photo"
       },
       {
-        "file": "images/products/133022_SQUARE-CELADON-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133022_SQUARE-CELADON-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133022",
-        "group": "Bits Square",
-        "colour": "Celadon",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/133031_SQUARE-CELADON-MATT.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133031_SQUARE-CELADON-MATT.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
@@ -779,20 +872,6 @@
         "code": "133031",
         "group": "Bits Square",
         "colour": "Celadon",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133017_SQUARE-KALE-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133017_SQUARE-KALE-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133017",
-        "group": "Bits Square",
-        "colour": "Kale",
         "note": "product card photo"
       },
       {
@@ -810,20 +889,6 @@
         "note": "product card photo"
       },
       {
-        "file": "images/products/133020_SQUARE-CIDER-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133020_SQUARE-CIDER-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133020",
-        "group": "Bits Square",
-        "colour": "Cider",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/133029_SQUARE-CIDER-MATT.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133029_SQUARE-CIDER-MATT.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
@@ -835,20 +900,6 @@
         "code": "133029",
         "group": "Bits Square",
         "colour": "Cider",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133015_SQUARE-CHESTNUT-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133015_SQUARE-CHESTNUT-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133015",
-        "group": "Bits Square",
-        "colour": "Chestnut",
         "note": "product card photo"
       },
       {
@@ -866,20 +917,6 @@
         "note": "product card photo"
       },
       {
-        "file": "images/products/133021_SQUARE-SCUBA-BLUE-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133021_SQUARE-SCUBA-BLUE-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133021",
-        "group": "Bits Square",
-        "colour": "Scuba Blue",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/133030_SQUARE-SCUBA-BLUE-MATT.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133030_SQUARE-SCUBA-BLUE-MATT.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
@@ -894,20 +931,6 @@
         "note": "product card photo"
       },
       {
-        "file": "images/products/133016_SQUARE-STEEL-BLUE-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133016_SQUARE-STEEL-BLUE-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133016",
-        "group": "Bits Square",
-        "colour": "Steel Blue",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/133025_SQUARE-STEEL-BLUE-MATT.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133025_SQUARE-STEEL-BLUE-MATT.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
@@ -919,20 +942,6 @@
         "code": "133025",
         "group": "Bits Square",
         "colour": "Steel Blue",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/133018_SQUARE-STORM-GLOSS.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/133018_SQUARE-STORM-GLOSS.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/bits/",
-        "kind": "product",
-        "caption": null,
-        "width": 567,
-        "height": 567,
-        "code": "133018",
-        "group": "Bits Square",
-        "colour": "Storm",
         "note": "product card photo"
       },
       {
@@ -2483,7 +2492,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8b-b924-7579-91fa-17c39a2d88a0) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Bits», «Bits Square»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

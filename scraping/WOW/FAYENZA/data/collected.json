@@ -34,57 +34,57 @@
       {
         "name": "Deep White",
         "code": null,
-        "swatch": "images/colours/DeepWhite.jpg",
-        "printed": "card colour «Deep White» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «DeepWhite.jpg» (group «Fayenza»)",
+        "swatch": "images/products/126991-2.jpg",
+        "printed": "card colour «Deep White» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «DeepWhite.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Greige",
         "code": null,
-        "swatch": "images/colours/Greige-3.jpg",
-        "printed": "card colour «Greige» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «Greige-3.jpg» (group «Fayenza»)",
+        "swatch": "images/products/126992-2.jpg",
+        "printed": "card colour «Greige» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «Greige-3.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Fern",
         "code": null,
-        "swatch": "images/colours/Fern.jpg",
-        "printed": "card colour «Fern» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «Fern.jpg» (group «Fayenza»)",
+        "swatch": "images/products/127924-2.jpg",
+        "printed": "card colour «Fern» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «Fern.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Mineral Grey",
         "code": null,
-        "swatch": "images/colours/MineralGrey.jpg",
-        "printed": "card colour «Mineral Grey» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «MineralGrey.jpg» (group «Fayenza»)",
+        "swatch": "images/products/126993-2.jpg",
+        "printed": "card colour «Mineral Grey» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «MineralGrey.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Coral",
         "code": null,
-        "swatch": "images/colours/Coral-1.jpg",
-        "printed": "card colour «Coral» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «Coral-1.jpg» (group «Fayenza»)",
+        "swatch": "images/products/126994-2.jpg",
+        "printed": "card colour «Coral» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «Coral-1.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Peacock Blue",
         "code": null,
-        "swatch": "images/colours/PeacockBlue.jpg",
-        "printed": "card colour «Peacock Blue» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «PeacockBlue.jpg» (group «Fayenza»)",
+        "swatch": "images/products/126995-2.jpg",
+        "printed": "card colour «Peacock Blue» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «PeacockBlue.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Royal Green",
         "code": null,
-        "swatch": "images/colours/RoyalGreen.jpg",
-        "printed": "card colour «Royal Green» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «RoyalGreen.jpg» (group «Fayenza»)",
+        "swatch": "images/products/126996-2.jpg",
+        "printed": "card colour «Royal Green» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «RoyalGreen.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       },
       {
         "name": "Ebony",
         "code": null,
-        "swatch": "images/colours/Ebony.jpg",
-        "printed": "card colour «Ebony» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the filter's swatch «Ebony.jpg» (group «Fayenza»)",
+        "swatch": "images/products/127925-2.jpg",
+        "printed": "card colour «Ebony» in the groups «Fayenza», «Fayenza Belt», «Fayenza Square»; the colour filter's swatch «Ebony.jpg» (group «Fayenza», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
       }
     ],
@@ -385,7 +385,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Deep White"
+        "colour": "Deep White",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/126991-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126991-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "126991",
+        "group": "Fayenza Square",
+        "colour": "Deep White",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Greige-3.jpg",
@@ -397,7 +412,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Greige"
+        "colour": "Greige",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/126992-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126992-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "126992",
+        "group": "Fayenza Square",
+        "colour": "Greige",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Fern.jpg",
@@ -409,7 +439,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Fern"
+        "colour": "Fern",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/127924-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/127924-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "127924",
+        "group": "Fayenza Square",
+        "colour": "Fern",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/MineralGrey.jpg",
@@ -421,7 +466,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Mineral Grey"
+        "colour": "Mineral Grey",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/126993-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126993-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "126993",
+        "group": "Fayenza Square",
+        "colour": "Mineral Grey",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Coral-1.jpg",
@@ -433,7 +493,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Coral"
+        "colour": "Coral",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/126994-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126994-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "126994",
+        "group": "Fayenza Square",
+        "colour": "Coral",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/PeacockBlue.jpg",
@@ -445,7 +520,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Peacock Blue"
+        "colour": "Peacock Blue",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/126995-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126995-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "126995",
+        "group": "Fayenza Square",
+        "colour": "Peacock Blue",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/RoyalGreen.jpg",
@@ -457,7 +547,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Royal Green"
+        "colour": "Royal Green",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/126996-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126996-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "126996",
+        "group": "Fayenza Square",
+        "colour": "Royal Green",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Ebony.jpg",
@@ -469,7 +574,22 @@
         "width": 50,
         "height": 50,
         "group": "Fayenza",
-        "colour": "Ebony"
+        "colour": "Ebony",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/127925-2.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/127925-2.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 893,
+        "code": "127925",
+        "group": "Fayenza Square",
+        "colour": "Ebony",
+        "note": "product card photo"
       },
       {
         "file": "images/products/126997-2.jpg",
@@ -580,118 +700,6 @@
         "height": 448,
         "code": "127937",
         "group": "Fayenza",
-        "colour": "Ebony",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/126991-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126991-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "126991",
-        "group": "Fayenza Square",
-        "colour": "Deep White",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/126992-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126992-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "126992",
-        "group": "Fayenza Square",
-        "colour": "Greige",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/127924-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/127924-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "127924",
-        "group": "Fayenza Square",
-        "colour": "Fern",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/126993-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126993-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "126993",
-        "group": "Fayenza Square",
-        "colour": "Mineral Grey",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/126994-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126994-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "126994",
-        "group": "Fayenza Square",
-        "colour": "Coral",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/126995-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126995-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "126995",
-        "group": "Fayenza Square",
-        "colour": "Peacock Blue",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/126996-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/126996-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "126996",
-        "group": "Fayenza Square",
-        "colour": "Royal Green",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/127925-2.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/127925-2.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/",
-        "kind": "product",
-        "caption": null,
-        "width": 900,
-        "height": 893,
-        "code": "127925",
-        "group": "Fayenza Square",
         "colour": "Ebony",
         "note": "product card photo"
       },
@@ -1991,7 +1999,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15ac-71fb-8759-445c9ee76cd2) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Fayenza», «Square»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

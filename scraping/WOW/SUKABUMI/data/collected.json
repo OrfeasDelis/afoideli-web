@@ -39,29 +39,29 @@
       {
         "name": "White",
         "code": null,
-        "swatch": "images/colours/sand.jpg",
-        "printed": "card colour «White» in the groups «Sukabumi», «Sukabumi Pixel»; the filter's swatch «sand.jpg» (group «Sukabumi»)",
+        "swatch": "images/products/132915_SUKABUMI-WHITE-300x300-1.jpg",
+        "printed": "card colour «White» in the groups «Sukabumi», «Sukabumi Pixel»; the colour filter's swatch «sand.jpg» (group «Sukabumi», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/"
       },
       {
         "name": "Green",
         "code": null,
-        "swatch": "images/colours/green.jpg",
-        "printed": "card colour «Green» in the groups «Sukabumi», «Sukabumi Pixel»; the filter's swatch «green.jpg» (group «Sukabumi»)",
+        "swatch": "images/products/132914_SUKABUMI-GREEN.jpg",
+        "printed": "card colour «Green» in the groups «Sukabumi», «Sukabumi Pixel»; the colour filter's swatch «green.jpg» (group «Sukabumi», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/"
       },
       {
         "name": "Blue",
         "code": null,
-        "swatch": "images/colours/blue.jpg",
-        "printed": "card colour «Blue» in the groups «Sukabumi», «Sukabumi Pixel»; the filter's swatch «blue.jpg» (group «Sukabumi»)",
+        "swatch": "images/products/132916_SUKABUMI-BLUE.jpg",
+        "printed": "card colour «Blue» in the groups «Sukabumi», «Sukabumi Pixel»; the colour filter's swatch «blue.jpg» (group «Sukabumi», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/"
       },
       {
         "name": "Graphite",
         "code": null,
-        "swatch": "images/colours/black.jpg",
-        "printed": "card colour «Graphite» in the groups «Sukabumi»; the filter's swatch «black.jpg» (group «Sukabumi»)",
+        "swatch": "images/products/132917_SUKABUMI-GRAPHITE.jpg",
+        "printed": "card colour «Graphite» in the groups «Sukabumi»; the colour filter's swatch «black.jpg» (group «Sukabumi», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/"
       }
     ],
@@ -214,43 +214,8 @@
         "width": 50,
         "height": 50,
         "group": "Sukabumi",
-        "colour": "White"
-      },
-      {
-        "file": "images/colours/green.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/green.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "Sukabumi",
-        "colour": "Green"
-      },
-      {
-        "file": "images/colours/blue.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/blue.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "Sukabumi",
-        "colour": "Blue"
-      },
-      {
-        "file": "images/colours/black.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/black.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "kind": "colour",
-        "caption": null,
-        "width": 50,
-        "height": 50,
-        "group": "Sukabumi",
-        "colour": "Graphite"
+        "colour": "White",
+        "note": "the colour filter's swatch"
       },
       {
         "file": "images/products/132915_SUKABUMI-WHITE-300x300-1.jpg",
@@ -264,6 +229,87 @@
         "code": "132915",
         "group": "Sukabumi",
         "colour": "White",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/colours/green.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/green.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Sukabumi",
+        "colour": "Green",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132914_SUKABUMI-GREEN.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132914_SUKABUMI-GREEN.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "kind": "product",
+        "caption": null,
+        "width": 672,
+        "height": 672,
+        "code": "132914",
+        "group": "Sukabumi",
+        "colour": "Green",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/colours/blue.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/blue.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Sukabumi",
+        "colour": "Blue",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132916_SUKABUMI-BLUE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132916_SUKABUMI-BLUE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "kind": "product",
+        "caption": null,
+        "width": 672,
+        "height": 672,
+        "code": "132916",
+        "group": "Sukabumi",
+        "colour": "Blue",
+        "note": "product card photo"
+      },
+      {
+        "file": "images/colours/black.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/black.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "kind": "colour",
+        "caption": null,
+        "width": 50,
+        "height": 50,
+        "group": "Sukabumi",
+        "colour": "Graphite",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/132917_SUKABUMI-GRAPHITE.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132917_SUKABUMI-GRAPHITE.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
+        "kind": "product",
+        "caption": null,
+        "width": 672,
+        "height": 672,
+        "code": "132917",
+        "group": "Sukabumi",
+        "colour": "Graphite",
         "note": "product card photo"
       },
       {
@@ -281,20 +327,6 @@
         "note": "product card, carousel photo 2"
       },
       {
-        "file": "images/products/132914_SUKABUMI-GREEN.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132914_SUKABUMI-GREEN.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "kind": "product",
-        "caption": null,
-        "width": 672,
-        "height": 672,
-        "code": "132914",
-        "group": "Sukabumi",
-        "colour": "Green",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0000_SUKABUMI_VERDE_CMYK.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0000_SUKABUMI_VERDE_CMYK.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
@@ -309,20 +341,6 @@
         "note": "product card, carousel photo 2"
       },
       {
-        "file": "images/products/132916_SUKABUMI-BLUE.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132916_SUKABUMI-BLUE.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "kind": "product",
-        "caption": null,
-        "width": 672,
-        "height": 672,
-        "code": "132916",
-        "group": "Sukabumi",
-        "colour": "Blue",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0003_SUKABUMI_AZUL_CMYK.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0003_SUKABUMI_AZUL_CMYK.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
@@ -335,20 +353,6 @@
         "group": "Sukabumi",
         "colour": "Blue",
         "note": "product card, carousel photo 2"
-      },
-      {
-        "file": "images/products/132917_SUKABUMI-GRAPHITE.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/09/132917_SUKABUMI-GRAPHITE.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/sukabumi/",
-        "kind": "product",
-        "caption": null,
-        "width": 672,
-        "height": 672,
-        "code": "132917",
-        "group": "Sukabumi",
-        "colour": "Graphite",
-        "note": "product card photo"
       },
       {
         "file": "images/products/Amb23_AQUA-S-SAND-AQUA-S-M-DECOR-GREEN_0002_SUKABUMI_GRAFITO_CMYK.jpg",
@@ -1117,7 +1121,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-b673-702d-b7ed-df405122a3fd) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Sukabumi»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",

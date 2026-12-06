@@ -29,29 +29,29 @@
       {
         "name": "White",
         "code": null,
-        "swatch": "images/colours/White-7.jpg",
-        "printed": "card colour «White» in the groups «Grace», «Grace O»; the filter's swatch «White-7.jpg» (group «Grace O»)",
+        "swatch": "images/products/124908.jpg",
+        "printed": "card colour «White» in the groups «Grace», «Grace O»; the colour filter's swatch «White-7.jpg» (group «Grace O», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
       },
       {
         "name": "Blush",
         "code": null,
-        "swatch": "images/colours/Blush.jpg",
-        "printed": "card colour «Blush» in the groups «Grace», «Grace O»; the filter's swatch «Blush.jpg» (group «Grace O»)",
+        "swatch": "images/products/124911.jpg",
+        "printed": "card colour «Blush» in the groups «Grace», «Grace O»; the colour filter's swatch «Blush.jpg» (group «Grace O», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
       },
       {
         "name": "Sage",
         "code": null,
-        "swatch": "images/colours/Sage-2.jpg",
-        "printed": "card colour «Sage» in the groups «Grace», «Grace O»; the filter's swatch «Sage-2.jpg» (group «Grace O»)",
+        "swatch": "images/products/124913.jpg",
+        "printed": "card colour «Sage» in the groups «Grace», «Grace O»; the colour filter's swatch «Sage-2.jpg» (group «Grace O», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
       },
       {
         "name": "Teal",
         "code": null,
-        "swatch": "images/colours/Teal-4.jpg",
-        "printed": "card colour «Teal» in the groups «Grace», «Grace O»; the filter's swatch «Teal-4.jpg» (group «Grace O»)",
+        "swatch": "images/products/124928-112x450.jpg",
+        "printed": "card colour «Teal» in the groups «Grace», «Grace O»; the colour filter's swatch «Teal-4.jpg» (group «Grace O», 50 px)",
         "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
       }
     ],
@@ -335,7 +335,22 @@
         "width": 50,
         "height": 50,
         "group": "Grace O",
-        "colour": "White"
+        "colour": "White",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/124908.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124908.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 900,
+        "code": "124908",
+        "group": "Grace",
+        "colour": "White",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Blush.jpg",
@@ -347,7 +362,22 @@
         "width": 50,
         "height": 50,
         "group": "Grace O",
-        "colour": "Blush"
+        "colour": "Blush",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/124911.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124911.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 222,
+        "height": 900,
+        "code": "124911",
+        "group": "Grace",
+        "colour": "Blush",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Sage-2.jpg",
@@ -359,7 +389,22 @@
         "width": 50,
         "height": 50,
         "group": "Grace O",
-        "colour": "Sage"
+        "colour": "Sage",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/124913.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124913.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 224,
+        "height": 900,
+        "code": "124913",
+        "group": "Grace",
+        "colour": "Sage",
+        "note": "product card photo"
       },
       {
         "file": "images/colours/Teal-4.jpg",
@@ -371,7 +416,22 @@
         "width": 50,
         "height": 50,
         "group": "Grace O",
-        "colour": "Teal"
+        "colour": "Teal",
+        "note": "the colour filter's swatch"
+      },
+      {
+        "file": "images/products/124928-112x450.jpg",
+        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124928-112x450.jpg",
+        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
+        "kind": "product",
+        "caption": null,
+        "width": 112,
+        "height": 450,
+        "code": "124928",
+        "group": "Grace",
+        "colour": "Teal",
+        "note": "product card photo"
       },
       {
         "file": "images/products/124915-1-112x450.jpg",
@@ -486,48 +546,6 @@
         "note": "product card photo"
       },
       {
-        "file": "images/products/124908.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124908.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "kind": "product",
-        "caption": null,
-        "width": 224,
-        "height": 900,
-        "code": "124908",
-        "group": "Grace",
-        "colour": "White",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/124911.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124911.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "kind": "product",
-        "caption": null,
-        "width": 222,
-        "height": 900,
-        "code": "124911",
-        "group": "Grace",
-        "colour": "Blush",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/124913.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124913.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "kind": "product",
-        "caption": null,
-        "width": 224,
-        "height": 900,
-        "code": "124913",
-        "group": "Grace",
-        "colour": "Sage",
-        "note": "product card photo"
-      },
-      {
         "file": "images/products/124914-111x450.jpg",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124914-111x450.jpg",
         "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
@@ -581,20 +599,6 @@
         "code": "124927",
         "group": "Grace",
         "colour": "Sage",
-        "note": "product card photo"
-      },
-      {
-        "file": "images/products/124928-112x450.jpg",
-        "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/124928-112x450.jpg",
-        "pageUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "sourceUrl": "https://www.wowdesigneu.com/collection/grace/",
-        "kind": "product",
-        "caption": null,
-        "width": 112,
-        "height": 450,
-        "code": "124928",
-        "group": "Grace",
-        "colour": "Teal",
         "note": "product card photo"
       },
       {
@@ -1615,7 +1619,7 @@
     "Read on 2026-12-06 from the collection page saved by Firecrawl (raw/page.html, rawHtml, scrape 01a24a8c-15c1-71ab-b2d7-656b47230baf) with /home/claude/wow-build/tools/build_wow.py: the head (h1, slogan, paragraph), the characteristics block (PRODUCT, COLOURS, FINISHES, SIZES), the second block (paragraphs, download buttons, video), the settings gallery, each group of cards (heading, subtitle, cards, the group's colour filter) and the uses table. raw/products.json (the scraper's reading of the cards) agrees with page.html card for card; the group headings, the filters' swatches, the uses table and the second block are re-derived from page.html, which products.json does not carry.",
     "Names as printed: the collection's name is the h1's bold part; a card prints its series and its colour («Bejmat <br> Biscuit»); each family is named by its group's heading where the heading holds the card's series as whole words («Bejmat Decor» over the series «Decor»), else by the series (MAPPING.md).",
     "Plain tiles (size rows): the cards of the series «Grace»; one size row per group, size and finish, with each colour's code. Every other card with a code is a decor row (a product's finish); a card with no code is a product of its own (code null).",
-    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's swatch is the picture its filter prints as the swatch's background, under the colour's name as tooltip. Product cards whose label is no colour of the collection keep it as the family's variant.",
+    "Colours: the plain tiles' labels in the order of the page's colour filters; each colour's picture is the photograph of its own tile on the card that prints the colour (a plain tile's, else a product's; of several, the largest), since the colour filter's swatches are 50 px circles, kept as pictures of kind colour. Product cards whose label is no colour of the collection keep it as the family's variant.",
     "Finishes: each card prints one (or two joined by a comma); collected.json writes it in the casing of the page's own finish filter («GLOSS» → «Gloss»), whole, as the size row's surface or the decor's surface.",
     "Thickness: the page prints none; it is left null here and read from the catalogue in phase 2 (candidates in /home/claude/wow-build/per/<SLUG>/thickness.build.json).",
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
