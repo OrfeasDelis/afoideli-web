@@ -49,6 +49,7 @@
     "No designer is named: the page data prints neither a designer nor an author for Rock Salt.",
     "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Celtic Grey 120x120 cm (766919); the head's room Maui Green 60x120 cm (765858).",
     "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «ROCK SALT OUTDOOR» page (PDF page 31), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The material of the 20 mm tiles is not stated: the page data and the catalogue's 20 mm code table (PDF page 32) print «Fine porcelain stoneware», the technical sheet's 20 mm page «Glazed Porcelain Stoneware» (group BIa GL), as its 6 mm and 9 mm pages do. The 6 mm and 9 mm tiles are glazed porcelain stoneware in all three.",
     "The technical table is the sheet's (ROCK SALT - Technical Features), in six columns: 6 mm GLOSSY and MATTE, 9 mm GLOSSY, MATTE and GRIP, 20 mm GRIP. Its 9 mm page prints the flatness row's label in Italian and its 6 mm and 20 mm pages in English, shown as one row under the English label. A cell is empty where its page prints no such row (resistance to surface abrasion: 20 mm GRIP; crazing resistance: 20 mm GRIP; release of hazardous substances: 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP, 20 mm GRIP; dynamic coefficient of friction (METODO BCRA): 20 mm GRIP; resistance to high concentrations of acids and alkali: 6 mm GLOSSY, 6 mm MATTE, 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP; pendulum test slipperiness: 6 mm GLOSSY, 6 mm MATTE, 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, the only deep-abrasion row of the sheet, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
     "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Rock Salt collection page (en): the summary from the third paragraph («Inspired by the aesthetics of large rock salt blocks …»), the articles' production types («Glazed porcelain stoneware», «Fine porcelain stoneware») and the fourth («The range offers different color variations enriched with desaturated, deep, and defined veins»); the intro joins the third paragraph's opening, without «and used for the construction of walls and salt crystals», to the fourth, then the fifth as printed) and awaits the owner's review."
   ],
@@ -92,8 +93,8 @@
         "en": "Material"
       },
       "value": {
-        "el": "Εφυαλωμένο γρες πορσελανάτο (6 mm, 9 mm) · λεπτόκοκκο γρες πορσελανάτο (20 mm)",
-        "en": "Glazed porcelain stoneware (6 mm, 9 mm) · Fine porcelain stoneware (20 mm)"
+        "el": "Εφυαλωμένο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Glazed porcelain stoneware (6 mm, 9 mm)"
       }
     }
   ],
