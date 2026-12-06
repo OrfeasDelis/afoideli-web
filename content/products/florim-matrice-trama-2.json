@@ -1,0 +1,337 @@
+{
+  "id": "florim-matrice-trama-2",
+  "slug": "florim-matrice-trama-2",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Matrice - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae79fc71-e8ca-493d-8eb6-99e58b96d910/pdf/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "page": "PDF page 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/avvertenze-decori_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eef8ec40-59b1-4ad3-9ae5-7de983c71768/pdf/avvertenze-decori_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, MATRICE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/2081 - EN - MATRICE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b74bfa44-0a6d-4a84-b7b9-e48f4b49155c/pdf/2081%20-%20EN%20-%20MATRICE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Potential Decorative Effects Trama, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/combinazioni_trama_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/597e459c-de9e-406e-bd8e-2a0ffc664a35/pdf/combinazioni_trama_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice6.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb564d42-dcad-409b-9c1e-61d9dc4b8660/pdf/leed_matrice6.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9a3a6bec-cb5a-4542-9280-18221cbd93c0/pdf/leed_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/matrice",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («F1», «F2», «F3», «G1», «G2», «G3», «H1», «H2», «H3»). The rows of «Trama 2» print no colour of the collection as the colour list writes it: each title names its row by «F1», «F2», «F3», «G1», «G2», «G3», «H1», «H2», «H3» (collection page data, e.g. «Trama 2 - F1 - Matte», code 752743).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Trama 2",
+  "brand": "florim",
+  "collection": "florim-matrice",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "80x80",
+      "thickness": 9,
+      "codes": {
+        "f1": "752743",
+        "f2": "752744",
+        "f3": "752745"
+      }
+    },
+    {
+      "format": "40x80",
+      "thickness": 9,
+      "codes": {
+        "g1": "752746",
+        "g2": "752747",
+        "g3": "752748"
+      }
+    },
+    {
+      "format": "20x80",
+      "thickness": 9,
+      "codes": {
+        "h1": "752749",
+        "h2": "752750",
+        "h3": "752751"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "f1",
+      "name": "F1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752743",
+        "en": "752743"
+      },
+      "image": 0
+    },
+    {
+      "id": "f2",
+      "name": "F2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752744",
+        "en": "752744"
+      },
+      "image": 1
+    },
+    {
+      "id": "f3",
+      "name": "F3",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752745",
+        "en": "752745"
+      },
+      "image": 2
+    },
+    {
+      "id": "g1",
+      "name": "G1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752746",
+        "en": "752746"
+      },
+      "image": 3
+    },
+    {
+      "id": "g2",
+      "name": "G2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752747",
+        "en": "752747"
+      },
+      "image": 4
+    },
+    {
+      "id": "g3",
+      "name": "G3",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752748",
+        "en": "752748"
+      },
+      "image": 5
+    },
+    {
+      "id": "h1",
+      "name": "H1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752749",
+        "en": "752749"
+      },
+      "image": 6
+    },
+    {
+      "id": "h2",
+      "name": "H2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752750",
+        "en": "752750"
+      },
+      "image": 7
+    },
+    {
+      "id": "h3",
+      "name": "H3",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752751",
+        "en": "752751"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "80x80 · 40x80 · 20x80"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752743-f1-giallo.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Trama 2 F1, διακοσμητικό",
+        "en": "Trama 2 F1, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752744-f2-giallo.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Trama 2 F2, διακοσμητικό",
+        "en": "Trama 2 F2, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752745-f3-giallo.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Trama 2 F3, διακοσμητικό",
+        "en": "Trama 2 F3, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752746-g1-turchese.webp",
+      "width": 1181,
+      "height": 591,
+      "alt": {
+        "el": "Trama 2 G1, διακοσμητικό",
+        "en": "Trama 2 G1, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752747-g2-turchese.webp",
+      "width": 1181,
+      "height": 591,
+      "alt": {
+        "el": "Trama 2 G2, διακοσμητικό",
+        "en": "Trama 2 G2, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752748-g3-turchese.webp",
+      "width": 1181,
+      "height": 591,
+      "alt": {
+        "el": "Trama 2 G3, διακοσμητικό",
+        "en": "Trama 2 G3, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752749-h1-turchese.webp",
+      "width": 1181,
+      "height": 295,
+      "alt": {
+        "el": "Trama 2 H1, διακοσμητικό",
+        "en": "Trama 2 H1, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752750-h2-turchese.webp",
+      "width": 1181,
+      "height": 295,
+      "alt": {
+        "el": "Trama 2 H2, διακοσμητικό",
+        "en": "Trama 2 H2, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-2/752751-h3-turchese.webp",
+      "width": 1181,
+      "height": 295,
+      "alt": {
+        "el": "Trama 2 H3, διακοσμητικό",
+        "en": "Trama 2 H3, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-matrice-trama-2/752743-f1-giallo.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Trama 2 F1, διακοσμητικό",
+        "en": "Trama 2 F1, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

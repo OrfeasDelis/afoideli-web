@@ -1,0 +1,363 @@
+{
+  "id": "florim-matrice-trama-1",
+  "slug": "florim-matrice-trama-1",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Matrice - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae79fc71-e8ca-493d-8eb6-99e58b96d910/pdf/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "page": "PDF page 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/avvertenze-decori_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eef8ec40-59b1-4ad3-9ae5-7de983c71768/pdf/avvertenze-decori_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, MATRICE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/2081 - EN - MATRICE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b74bfa44-0a6d-4a84-b7b9-e48f4b49155c/pdf/2081%20-%20EN%20-%20MATRICE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Potential Decorative Effects Trama, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/combinazioni_trama_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/597e459c-de9e-406e-bd8e-2a0ffc664a35/pdf/combinazioni_trama_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice6.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb564d42-dcad-409b-9c1e-61d9dc4b8660/pdf/leed_matrice6.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9a3a6bec-cb5a-4542-9280-18221cbd93c0/pdf/leed_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/matrice",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («A1», «A2», «A3», «B1», «B2», «B3», «C1», «C2», «C3»). The rows of «Trama 1» print no colour of the collection as the colour list writes it: each title names its row by «A1», «A2», «A3», «B1», «B2», «B3», «C1», «C2», «C3» (collection page data, e.g. «Trama 1 - A1 - Matte», code 752728).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Trama 1",
+  "brand": "florim",
+  "collection": "florim-matrice",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "a1-matte": "752728",
+        "a2-matte": "752729",
+        "a3-matte": "752730"
+      }
+    },
+    {
+      "format": "120x120",
+      "thickness": 6,
+      "codes": {
+        "b1-matte-r9": "752731",
+        "b2-matte": "752732",
+        "b3-matte": "752733"
+      }
+    },
+    {
+      "format": "60x120",
+      "thickness": 6,
+      "codes": {
+        "c1-matte": "752734",
+        "c2-matte": "752735",
+        "c3-matte": "752736"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "a1-matte",
+      "name": "A1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752728",
+        "en": "752728"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 0
+    },
+    {
+      "id": "a2-matte",
+      "name": "A2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752729",
+        "en": "752729"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "a3-matte",
+      "name": "A3",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752730",
+        "en": "752730"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 2
+    },
+    {
+      "id": "b1-matte-r9",
+      "name": "B1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752731",
+        "en": "752731"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 3
+    },
+    {
+      "id": "b2-matte",
+      "name": "B2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752732",
+        "en": "752732"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 4
+    },
+    {
+      "id": "b3-matte",
+      "name": "B3",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752733",
+        "en": "752733"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "c1-matte",
+      "name": "C1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752734",
+        "en": "752734"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 6
+    },
+    {
+      "id": "c2-matte",
+      "name": "C2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752735",
+        "en": "752735"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    },
+    {
+      "id": "c3-matte",
+      "name": "C3",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752736",
+        "en": "752736"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 · 120x120 · 60x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752728-a1-turchese.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 A1 Matte, διακοσμητικό",
+        "en": "Trama 1 A1 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752729-a2-turchese.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 A2 Matte, διακοσμητικό",
+        "en": "Trama 1 A2 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752730-a3-rosso.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 A3 Matte, διακοσμητικό",
+        "en": "Trama 1 A3 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752731-b1-turchese.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 B1 Matte - R9, διακοσμητικό",
+        "en": "Trama 1 B1 Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752732-b2-turchese.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 B2 Matte, διακοσμητικό",
+        "en": "Trama 1 B2 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752733-b3-turchese.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 B3 Matte, διακοσμητικό",
+        "en": "Trama 1 B3 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752734-c1-turchese.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Trama 1 C1 Matte, διακοσμητικό",
+        "en": "Trama 1 C1 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752735-c2-turchese.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Trama 1 C2 Matte, διακοσμητικό",
+        "en": "Trama 1 C2 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-matrice-trama-1/752736-c3-turchese.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Trama 1 C3 Matte, διακοσμητικό",
+        "en": "Trama 1 C3 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-matrice-trama-1/752728-a1-turchese.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Trama 1 A1 Matte, διακοσμητικό",
+        "en": "Trama 1 A1 Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

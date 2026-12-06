@@ -1,0 +1,497 @@
+{
+  "slug": "florim-matrice",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο εμπνευσμένο από το εμφανές σκυρόδεμα της ιταλικής μοντερνιστικής αρχιτεκτονικής, με χαραγμένα διακοσμητικά Trama εμπνευσμένα από την ύφανση και το κέντημα.",
+      "en": "Fine porcelain stoneware drawing on the exposed concrete of Italian modernist architecture, with engraved Trama decors inspired by weaving and embroidering."
+    },
+    "intro": {
+      "el": "Ένας άτλαντας σημείων που συνδυάζονται με πολλούς τρόπους. Ο σχεδιασμός της Matrice οδήγησε στην επανεφεύρεση μιας σειράς φινιρισμάτων για το γρες πορσελανάτο, που επιτρέπουν πρωτότυπους και πάντα διαφορετικούς συνδυασμούς, αντλώντας έμπνευση και από την ιταλική μοντερνιστική αρχιτεκτονική και μελετώντας την ιδιαίτερη αρμονία των συνθέσεων εμφανούς σκυροδέματος σε ορισμένες λύσεις εκείνης της δημιουργικής περιόδου.",
+      "en": "An atlas of signs that can be assembled in multiple combinations. The design of Matrice has led to the reinvention of a series of finishes applicable to porcelain stoneware, allowing for the creation of original and always different combinations, also drawing on elements of inspiration from Italian modernist architecture and studying the particular harmony of the exposed concrete compositions in some solutions from that creative period."
+    },
+    "source": "Florim, Matrice collection page (en): the summary from the third paragraph («… Italian modernist architecture and studying the particular harmony of the exposed concrete compositions …»), the authors' «graphic patterning inspired by the human actions of weaving and embroidering», the author's book's «Possible engraved patterning» (PDF page 59) and the articles' production type («Fine porcelain stoneware»); the intro is the page's second heading and its third paragraph, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "BRH+ | Barbara Brondi & Marco Rainò"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - R9": "Ματ - R9",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 3": "Κλάση 3",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Essenza",
+      "image": "raw/images/products/Essenza/752723_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Essenza» shows this photograph, titled «Matrice Essenza 120X120 Naturale - 752723»; it is the photograph of article 752723 («Essenza 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Essenza. Checked by build_florim.py."
+    },
+    {
+      "option": "Sostanza",
+      "image": "raw/images/products/Sostanza/752724_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Sostanza» shows this photograph, titled «Matrice Sostanza 120X120 Naturale - 752724»; it is the photograph of article 752724 («Sostanza 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Sostanza. Checked by build_florim.py."
+    },
+    {
+      "option": "Aura",
+      "image": "raw/images/products/Aura/752704.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Aura» shows this photograph, titled «Matrice Aura 80X80 Smooth - 752704»; it is the photograph of article 752704 («Aura 80x80 cm - Matte Soft»), the size table's 80x80 cm 9 mm Matte Soft code of Aura. Checked by build_florim.py."
+    },
+    {
+      "option": "Struttura",
+      "image": "raw/images/products/Struttura/752705.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Struttura» shows this photograph, titled «Matrice Struttura 80X80 Strutturata - 752705»; it is the photograph of article 752705 («Struttura 80x80 cm - Matte»), the size table's 80x80 cm 9 mm Matte - R10 code of Struttura. Checked by build_florim.py."
+    },
+    {
+      "option": "Rilievo",
+      "image": "raw/images/products/Rilievo/752706.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Rilievo» shows this photograph, titled «Matrice Rilievo 80X80 Strutturata - 752706»; it is the photograph of article 752706 («Rilievo 80x80 cm - Matte»), the size table's 80x80 cm 9 mm Matte - R10 code of Rilievo. Checked by build_florim.py."
+    },
+    {
+      "option": "Forma",
+      "image": "raw/images/products/Forma/752707.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Forma» shows this photograph, titled «Matrice Forma 80X80 Naturale - 752707»; it is the photograph of article 752707 («Forma 80x80 cm - Matte»), the size table's 80x80 cm 9 mm Matte - R10 code of Forma. Checked by build_florim.py."
+    },
+    {
+      "option": "Traccia",
+      "image": "raw/images/products/Traccia/752708.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Traccia» shows this photograph, titled «Matrice Traccia 80X80 Strutturata - 752708»; it is the photograph of article 752708 («Traccia 80x80 cm - Matte»), the size table's 80x80 cm 9 mm Matte - R10 code of Traccia. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall application (CEDIT_libro-autore-MATRICE_2021.pdf, PDF page 57)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor application (CEDIT_libro-autore-MATRICE_2021.pdf, PDF page 57)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/2081_009.jpg",
+      "alt": {
+        "el": "Σπίτι με πισίνα και δύο ξαπλώστρες κάτω από πέργκολα, σε Matrice Forma, Rilievo και Sostanza 80x80 cm",
+        "en": "A house with a swimming pool and two loungers under a pergola, in Matrice Forma, Rilievo and Sostanza 80x80 cm"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/2081_001.jpg",
+      "alt": {
+        "el": "Δωμάτιο με ανάκλιντρο, σκαμπό και ξύλινη καρέκλα μπροστά σε τοίχο από Matrice Trama 2 F1, F2 και F3 80x80 cm, με χαραγμένες γραμμές",
+        "en": "A room with a daybed, a stool and a wooden chair before a wall in Matrice Trama 2 F1, F2 and F3 80x80 cm, engraved with lines"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "label": {
+        "el": "Κατάλογος Matrice",
+        "en": "Matrice catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2081 - EN - MATRICE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Matrice (αγγλικά)",
+        "en": "Matrice technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, MATRICE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE (Ril ievo/Form a), MATTE (Tr accia/Stru ttura), MATTE (Essenza), MATTE (Sostanza), MATTE SOFT)",
+      "en": "Florim, MATRICE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE (Ril ievo/Form a), MATTE (Tr accia/Stru ttura), MATTE (Essenza), MATTE (Sostanza), MATTE SOFT)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE (Rilievo/Forma)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE (Ril ievo/Form a)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE (Traccia/Struttura)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE (Tr accia/Stru ttura)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE (Essenza)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE (Essenza)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE (Sostanza)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE (Sostanza)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE (Rilievo/Forma)",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 2 (9 mm MATTE (Rilievo/Forma)), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE (Traccia/Struttura)",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 2 (9 mm MATTE (Traccia/Struttura)), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE (Essenza)",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 2 (9 mm MATTE (Essenza)), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE (Sostanza)",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 2 (9 mm MATTE (Sostanza)), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SOFT",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm MATTE",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Shod ramp slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2081 - EN - MATRICE - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Trama 1": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Trama 2": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Trama 3": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Matrice Trama 1 120X240 Naturale 752728 faccia turchese»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Trama 1": {
+        "names": [
+          "A1",
+          "A2",
+          "A3",
+          "B1",
+          "B2",
+          "B3",
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "proof": "The rows of «Trama 1» print no colour of the collection as the colour list writes it: each title names its row by «A1», «A2», «A3», «B1», «B2», «B3», «C1», «C2», «C3» (collection page data, e.g. «Trama 1 - A1 - Matte», code 752728)."
+      },
+      "Trama 2": {
+        "names": [
+          "F1",
+          "F2",
+          "F3",
+          "G1",
+          "G2",
+          "G3",
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "proof": "The rows of «Trama 2» print no colour of the collection as the colour list writes it: each title names its row by «F1», «F2», «F3», «G1», «G2», «G3», «H1», «H2», «H3» (collection page data, e.g. «Trama 2 - F1 - Matte», code 752743)."
+      },
+      "Trama 3": {
+        "names": [
+          "F4 Azzurro",
+          "F4 Sole",
+          "F4 Vermiglio",
+          "F5 Azzurro",
+          "F5 Sole",
+          "F5 Vermiglio",
+          "G4 Azzurro",
+          "G4 Sole",
+          "G4 Vermiglio",
+          "G5 Azzurro",
+          "G5 Sole",
+          "G5 Vermiglio",
+          "G6 Azzurro",
+          "G6 Sole",
+          "G6 Vermiglio",
+          "H4 Azzurro",
+          "H4 Sole",
+          "H4 Vermiglio",
+          "H5 Azzurro",
+          "H5 Sole",
+          "H5 Vermiglio",
+          "H6 Azzurro",
+          "H6 Sole",
+          "H6 Vermiglio"
+        ],
+        "proof": "The rows of «Trama 3» print no colour of the collection as the colour list writes it: each title names its row by «F4 Azzurro», «F4 Sole», «F4 Vermiglio», «F5 Azzurro», «F5 Sole», «F5 Vermiglio», «G4 Azzurro», «G4 Sole», «G4 Vermiglio», «G5 Azzurro», «G5 Sole», «G5 Vermiglio», «G6 Azzurro», «G6 Sole», «G6 Vermiglio», «H4 Azzurro», «H4 Sole», «H4 Vermiglio», «H5 Azzurro», «H5 Sole», «H5 Vermiglio», «H6 Azzurro», «H6 Sole», «H6 Vermiglio» (collection page data, e.g. «Trama 3 - F4 Azzurro - Matte», code 752770)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names «BRH+ | Barbara Brondi & Marco Rainò» as the collection's authors, stated as a key fact («Δημιουργός / Author») as printed; it names no designer.",
+    "The thickness is in conflict between the sources (the record's flag): 9 mm on the page and on the technical sheet's 9 mm page, 10 mm in the author's book of 2021 (PDF pages 57, 62 and 65). The 6 mm slabs, Trama 1 and the 10 mm skirting are printed alike in all of them.",
+    "Every code of the page is printed in the catalogue (Matrice's author's book) on its size tables, PDF pages 57 (tiles and skirting), 59 (Trama 1), 62 (Trama 2) and 65 (Trama 3), with the colour and size the page gives it; read on the rendered pages, since the tables print the sizes as column heads. The book also prints 80x180 and 40x180 cm tiles in every colour, which the page does not list: not shown.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 57), whose legend prints «Wall application» and «Floor application» and marks every tile for both.",
+    "Florim's «Matrice - Warnings - decors» sheet (avvertenze-decori_matrice.pdf, not offered as a download) says the Trama 1 slabs are supplied with a backing mesh glued to their back, the Trama 1 and Trama 2 decors without the grout of their engravings, to be applied during installation with a 3 mm joint, and that grout residues and later dirt are to be removed with water and neutral soap, never with chemicals, powder detergents or abrasive sponges.",
+    "The technical table is the sheet's (MATRICE - Technical Features): its 6 mm page in one MATTE column, its 9 mm page in five, by colour as the sheet heads them (Rilievo/Forma, Traccia/Struttura, Essenza, Sostanza, and MATTE SOFT, Aura's surface). The sheet prints two of those heads broken over three lines inside the words («MATTE (Ril / ievo/Form / a)», «MATTE (Tr / accia/Stru / ttura)»): shown whole, as the colour names they break. A cell is empty where its page prints no such row (the slip rows on the 6 mm page, the release of hazardous substances on the 9 mm page); a cell printed «-» is shown as printed.",
+    "Trama 1's B1 (752731) prints the surface «Matte - R9», where the other Trama 1 rows print «Matte»: shown as printed.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's house Forma, Rilievo and Sostanza 80x80 cm (752707, 752706, 752703); the head's room Trama 2 F1, F2 and F3 (752743, 752744, 752745)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch e, 2026-12-06: the 25 setting photographs seen on per/MATRICE/contact.jpg and the two chosen at 700 px; hero the page's cover (2081_001.jpg, Trama 2), card 2081_009.jpg (the house with a pool). No band: no setting photograph is at least 1.75 times as wide as tall (the widest are 1.50).",
+    "Batch e: the catalogue cross-check finds 42 codes agreeing (the Trama pages) and 28 on PDF page 57 unpaired with their size (rotated column heads); all 70 were read on the rendered pages and agree in colour and size; the 9 mm tiles and Trama 2 and 3 are printed 10 mm there (the flag, round 24's form for Pottery and Stardust).",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key.",
+    "Batch e: look «concrete», from the authors' «We love concrete as a material» and the page's «exposed concrete compositions»."
+  ],
+  "flags": [
+    "Two sources print two thicknesses for the same tiles: the page data and the technical sheet («MATRICE - Technical Features», its 9 mm page, PDF page 2) print 9 mm for the 80x80, 40x80 and 20x80 cm tiles of all seven colours and for the Trama 2 and Trama 3 decors, while the author's book of 2021 (CEDIT_libro-autore-MATRICE_2021.pdf) prints 10 mm for them (PDF pages 57, 62 and 65). A size row cannot be shown without a thickness, and withholding their codes would drop the formats and five of the seven colours, so the size rows and decors show the page's 9 mm, as the sheet prints it, and this flag keeps the record unpublished, with its products, which cannot be published while their collection is not, until the maker or the owner says which is right."
+  ]
+}

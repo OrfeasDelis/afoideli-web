@@ -1,0 +1,140 @@
+{
+  "id": "florim-matrice-skirting-board",
+  "slug": "florim-matrice-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Matrice - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae79fc71-e8ca-493d-8eb6-99e58b96d910/pdf/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "page": "PDF page 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/avvertenze-decori_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eef8ec40-59b1-4ad3-9ae5-7de983c71768/pdf/avvertenze-decori_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, MATRICE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/2081 - EN - MATRICE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b74bfa44-0a6d-4a84-b7b9-e48f4b49155c/pdf/2081%20-%20EN%20-%20MATRICE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Potential Decorative Effects Trama, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/combinazioni_trama_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/597e459c-de9e-406e-bd8e-2a0ffc664a35/pdf/combinazioni_trama_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice6.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb564d42-dcad-409b-9c1e-61d9dc4b8660/pdf/leed_matrice6.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9a3a6bec-cb5a-4542-9280-18221cbd93c0/pdf/leed_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/matrice",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-matrice",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x80",
+      "thickness": 10,
+      "codes": {
+        "essenza": "752727"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "essenza",
+      "name": "Essenza",
+      "swatch": "/media/florim/matrice/752723-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752727",
+        "en": "752727"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x80"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-matrice-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-matrice-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
