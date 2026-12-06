@@ -251,6 +251,15 @@ const DecorProducts = z.strictObject({
       }),
     )
     .default({}),
+  /**
+   * Decor rows whose photograph, seen, shows another row (the page prints another card's photograph on the row's card):
+   * each by the row's printed code, the image collected.json ties it to, and the note why. Its finish shows no picture,
+   * as a row printed without one, and the note goes to the product's unknown (decor-products.ts).
+   */
+  untied: z
+    .array(z.strictObject({ code: NonEmpty, image: NonEmpty, note: NonEmpty }))
+    .refine((entries) => new Set(entries.map((entry) => entry.code)).size === entries.length, { error: "names each code once" })
+    .default([]),
 });
 
 /**
