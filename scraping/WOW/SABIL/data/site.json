@@ -1,27 +1,52 @@
 {
   "slug": "wow-design-sabil",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με πλούσιες, απτικές υφές, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles with rich, tactile textures, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Sabil γεννιέται από τη συνάντηση της κεραμικής με τη φύση. Με τρία συμπληρωματικά μεγέθη και μεγάλη γκάμα χρωμάτων με πλούσιες, απτικές υφές, η Sabil δεν επιδιώκει την τελειότητα αλλά την αυθεντικότητα.",
+      "en": "Sabil is born from the encounter between ceramics and nature. With three complementary formats and a wide range of colors featuring rich, tactile textures, Sabil is a collection that does not seek perfection, but authenticity."
     },
-    "source": "TODO",
+    "source": "WOW, catalogue SABIL and Sabil collection page (en): the summary from the catalogue's technical features (PDF page 24, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and its introduction («rich, tactile textures», PDF page 2); the intro is the catalogue's introduction (PDF page 2), its first and third sentences as printed, its second («Each piece reveals unique nuances …») and the slogan left out. The page's paragraphs print the same text with «from encounter», «two proportional formats» and «perfecton»: the record takes the catalogue's.",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "6 χρώματα",
       "en": "6 colours"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν. Τα μικρά μεγέθη και οι αρμοί μπορεί να βελτιώσουν την πρόσφυση, αλλά το προϊόν δεν είναι αντιολισθητικό.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "PEI 4 : Flour; PEI 3: Vanilla, Viridian & Cloud; PEI 2: Jungle & Ultramarine": "PEI 4 : Flour· PEI 3: Vanilla, Viridian & Cloud· PEI 2: Jungle & Ultramarine",
+    "CLASS 0; DCOF <0,42": "CLASS 0· DCOF <0,42",
+    "V3: Flour & Vanilla; V4: Viridian, Cloud & Ultramarine; V5: Jungle": "V3: Flour & Vanilla· V4: Viridian, Cloud & Ultramarine· V5: Jungle",
+    "Sabil: 48 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Sabil Fit: 28 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Sabil Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm": "Sabil: 48 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Sabil Fit: 28 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Sabil Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+    "Gloss": "Γυαλιστερό",
+    "GLOSS": "Γυαλιστερό",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -111,18 +136,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb02-Sabil-Vanilla-Flour-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με πλακάκια Sabil Flour στο πάνω μέρος του τοίχου και Sabil Fit Vanilla στο κάτω μέρος και στη στρογγυλή βάση του νιπτήρα, όλα σε κάθετη τοποθέτηση",
+        "en": "A bathroom with Sabil Flour tiles on the upper wall and Sabil Fit Vanilla on the lower wall and the round basin pedestal, all laid upright"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Sabil-Ultramarine.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Χώρος με πισίνα μπροστά στη θάλασσα: ο τοίχος και ο πάγκος με πλακάκια Sabil Fit και Sabil Ultramarine σε κάθετη τοποθέτηση, το δάπεδο και η πισίνα με Sabil Pixel Ultramarine",
+        "en": "A room with a pool facing the sea, its wall and bench in Sabil Fit and Sabil Ultramarine tiles laid upright, its floor and pool in Sabil Pixel Ultramarine"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/SABIL_PANELES_WEB-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Sabil σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Sabil tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -131,15 +164,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Sabil",
+        "en": "Sabil catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Sabil",
+        "en": "Sabil packing"
       }
     }
   ],
@@ -147,8 +180,8 @@
     "by": "family",
     "types": {
       "Sabil Pixel": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
       }
     },
     "imageMode": "isolated",
@@ -158,7 +191,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands: the piece is made in the collection's colours, which the record lists (the catalogue: «Available in all colours.», PDF page 4)."
       },
       "FINISHES": {
         "key": "surface",
@@ -172,6 +205,22 @@
         "label": {
           "el": "Μέγεθος",
           "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Sabil Rounded Edge": {
+        "unknown": [
+          "The card prints «All colours» and «1,1x15cm / 0.43\"x6\"»; the catalogue prints «Available in all colours.» under «SABIL ROUNDED EDGE 1,1x15 cm / 0.5”x6”» (PDF page 4).",
+          "Its photograph is the card's own, a pale piece with a rounded profile; its file is named «140061.jpg», a number no card or catalogue page prints as a code.",
+          "The page prints no thickness for it; the catalogue's drawing «SABIL ROUNDED EDGE» (PDF page 25) prints 148 mm by 11 mm / 0.43 in, and 11 mm / 0.43 in beside its profile: a piece without a code has no size row to carry it.",
+          "It has no article code: the card prints «(WS3)», which the catalogue prints as the piece's price code (PDF page 24)."
+        ],
+        "alts": {
+          "images/products/140061.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα Sabil, λεπτό κομμάτι με καμπύλο προφίλ, σε ανοιχτό χρώμα",
+            "en": "A Sabil Rounded Edge piece, a slim length with a curved profile, in a pale colour"
+          }
         }
       }
     }
@@ -213,15 +262,63 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 26); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of every size and decor row is the catalogue's (PDF page 24, Dimensional Features; PDF page 25, the technical drawings «SABIL FIT», «SABIL» and «SABIL PIXEL»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4 and 5) print every series, colour and size the cards print, and no other, and print no finish: the «GLOSS» of every card is the page's.",
+    "The uses table prints «Anti-Slip (DCOF)» «-»; the catalogue prints «CLASS 0» and «DCOF <0,42» (PDF page 24), which the record shows.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's pool room is printed in the catalogue (PDF page 21) with the caption «Sabil Fit Ultramarine 36% & Sabil Ultramarine 64% / Floor & Pool: Sabil Pixel Ultramarine» and the card's bathroom (PDF page 13) with «Sabil Flour / Sabil Fit Vanilla», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The page's paragraphs print «two proportional formats», the catalogue's introduction «three complementary formats» (PDF page 2): the record shows three, Sabil, Sabil Fit and Sabil Pixel, as the catalogue's sizes pages print them.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints no row for Sabil Pixel; the catalogue's packing table does (PDF page 24). The cards' references (W25, W27, W18, WS3) are printed on no packing sheet: the catalogue's «06. PRICE CODE / CÓDIGO DE TARIFA» (PDF page 24) prints them as the models' price codes (SABIL FIT W27, SABIL W25, SABIL PIXEL W18, SABIL ROUNDED EDGE WS3), which the record does not show.",
+    "The «Pieces» and «Installation» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look of the site's tile sub-categories; Sabil is a gloss glaze with varied, tactile surfaces in six colours. The owner decides.",
+    "Facts: 6 colours as the page's «6 COLOURS» and the catalogue's sizes pages (PDF pages 4 and 5) print them; the floor caveat whole, all three sentences as printed, since the catalogue's non-slip row («CLASS 0», «DCOF <0,42», PDF page 24) agrees with its last («the product is not slip-resistant»).",
+    "Copy: from the catalogue's introduction (PDF page 2), whose second paragraph names three formats, as the record shows (Sabil, Sabil Fit, Sabil Pixel), where the page's prints «two proportional formats»; «unique nuances» and the slogan left out.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Decor type: «Sabil Pixel», a 15x15 piece cut into a grid of sixteen squares (the catalogue's drawing, PDF page 25, shows one grooved piece), «Mosaic» (Ψηφιδωτό) by GLOSSARY.md's rule for «… Pixel»; the owner may prefer «Decor».",
+    "Sabil Rounded Edge: the code-less piece (WS3) as batch b's trims: type «Rounded Edge» (Στρογγυλεμένο τελείωμα, glossary-b.md), its «All colours» left out with the reason, its «GLOSS» finish, the drawing's measures and the inch the catalogue prints otherwise in its unknown, and an alt text written once its photograph was seen.",
+    "Media seen 2026-12-06 in a contact sheet of the 36 settings and the two head photographs, then each choice at 800 px: hero Sabil-Ultramarine.jpg (a pool room facing the sea, square 1280 px, the catalogue's PDF page 21, captioned), card Amb02 (a bathroom in Flour and Fit Vanilla, square 1280 px, PDF page 13, captioned), wide SABIL_PANELES_WEB-scaled.jpg (the page's opening photograph, 2560×1440: the band). Every room setting is square; the landscape photographs (1280–2049 px) are product shots on white.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take GLOSSARY.md's Greek; the dimensional, PEI, non-slip and tone cells keep their printed names, classes and figures, with «· » for «; ».",
+    "Cross-check (per/SABIL/crosscheck.json): 18 of 18 codes' series, colour and size printed together on the catalogue's PDF pages 4 (Sabil Fit, Sabil) and 5 (Sabil Pixel); the catalogue prints no finish word: «GLOSS» is the website's. No code is printed in the catalogue.",
+    "Option images: each colour's picture is its own Sabil (5x15) card's photograph (the skeleton's choice), seen in a contact sheet of the 6 pictures and the 7 product photographs: each shows its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος SABIL, σελίδα PDF 24 (σελίδα 44 του καταλόγου)",
+      "en": "WOW, catalogue SABIL, PDF page 24 (catalogue page 44)"
+    },
+    "columns": [
+      {
+        "heading": "SABIL",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain body",
+        "note": "The row prints «-» in both its cells beside the «P» icon; the record's material line states the body."
+      }
+    ]
+  }
 }

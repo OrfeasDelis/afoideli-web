@@ -1,0 +1,379 @@
+{
+  "id": "wow-design-sabil",
+  "slug": "wow-design-sabil",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SABIL, catalogue (PDF)",
+      "file": "scraping/WOW/SABIL/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/09/Catalogo-Sabil-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 13, 21, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, SABIL PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SABIL/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SABIL_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/sabil/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 26); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every size and decor row is the catalogue's (PDF page 24, Dimensional Features; PDF page 25, the technical drawings «SABIL FIT», «SABIL» and «SABIL PIXEL»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4 and 5) print every series, colour and size the cards print, and no other, and print no finish: the «GLOSS» of every card is the page's.",
+    "The uses table prints «Anti-Slip (DCOF)» «-»; the catalogue prints «CLASS 0» and «DCOF <0,42» (PDF page 24), which the record shows.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's pool room is printed in the catalogue (PDF page 21) with the caption «Sabil Fit Ultramarine 36% & Sabil Ultramarine 64% / Floor & Pool: Sabil Pixel Ultramarine» and the card's bathroom (PDF page 13) with «Sabil Flour / Sabil Fit Vanilla», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The page's paragraphs print «two proportional formats», the catalogue's introduction «three complementary formats» (PDF page 2): the record shows three, Sabil, Sabil Fit and Sabil Pixel, as the catalogue's sizes pages print them.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints no row for Sabil Pixel; the catalogue's packing table does (PDF page 24). The cards' references (W25, W27, W18, WS3) are printed on no packing sheet: the catalogue's «06. PRICE CODE / CÓDIGO DE TARIFA» (PDF page 24) prints them as the models' price codes (SABIL FIT W27, SABIL W25, SABIL PIXEL W18, SABIL ROUNDED EDGE WS3), which the record does not show.",
+    "The «Pieces» and «Installation» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, catalogue SABIL and Sabil collection page (en): the summary from the catalogue's technical features (PDF page 24, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and its introduction («rich, tactile textures», PDF page 2); the intro is the catalogue's introduction (PDF page 2), its first and third sentences as printed, its second («Each piece reveals unique nuances …») and the slogan left out. The page's paragraphs print the same text with «from encounter», «two proportional formats» and «perfecton»: the record takes the catalogue's.) and awaits the owner's review."
+  ],
+  "name": "Sabil",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με πλούσιες, απτικές υφές, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with rich, tactile textures, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Sabil γεννιέται από τη συνάντηση της κεραμικής με τη φύση. Με τρία συμπληρωματικά μεγέθη και μεγάλη γκάμα χρωμάτων με πλούσιες, απτικές υφές, η Sabil δεν επιδιώκει την τελειότητα αλλά την αυθεντικότητα.",
+    "en": "Sabil is born from the encounter between ceramics and nature. With three complementary formats and a wide range of colors featuring rich, tactile textures, Sabil is a collection that does not seek perfection, but authenticity."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν. Τα μικρά μεγέθη και οι αρμοί μπορεί να βελτιώσουν την πρόσφυση, αλλά το προϊόν δεν είναι αντιολισθητικό.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x15 cm / 2”x6” · 2,8x15 cm / 1.2”x6”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "flour",
+      "name": "Flour",
+      "swatch": "/media/wow-design/sabil/139329-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "swatch": "/media/wow-design/sabil/139330-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "swatch": "/media/wow-design/sabil/139331-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "viridian",
+      "name": "Viridian",
+      "swatch": "/media/wow-design/sabil/139332-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ultramarine",
+      "name": "Ultramarine",
+      "swatch": "/media/wow-design/sabil/139334-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "swatch": "/media/wow-design/sabil/139333-3.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "5x15 cm / 2”x6”",
+        "thickness": 8.5,
+        "codes": {
+          "flour": "139329",
+          "vanilla": "139330",
+          "cloud": "139331",
+          "viridian": "139332",
+          "ultramarine": "139334",
+          "jungle": "139333"
+        }
+      },
+      {
+        "format": "Sabil Fit: 2,8x15 cm / 1.2”x6”",
+        "thickness": 8.5,
+        "codes": {
+          "flour": "139339",
+          "vanilla": "139340",
+          "cloud": "139341",
+          "viridian": "139342",
+          "jungle": "139343",
+          "ultramarine": "139344"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/sabil/amb02-sabil-vanilla-flour-1.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Μπάνιο με πλακάκια Sabil Flour στο πάνω μέρος του τοίχου και Sabil Fit Vanilla στο κάτω μέρος και στη στρογγυλή βάση του νιπτήρα, όλα σε κάθετη τοποθέτηση",
+        "en": "A bathroom with Sabil Flour tiles on the upper wall and Sabil Fit Vanilla on the lower wall and the round basin pedestal, all laid upright"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/sabil/sabil-ultramarine.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Χώρος με πισίνα μπροστά στη θάλασσα: ο τοίχος και ο πάγκος με πλακάκια Sabil Fit και Sabil Ultramarine σε κάθετη τοποθέτηση, το δάπεδο και η πισίνα με Sabil Pixel Ultramarine",
+        "en": "A room with a pool facing the sea, its wall and bench in Sabil Fit and Sabil Ultramarine tiles laid upright, its floor and pool in Sabil Pixel Ultramarine"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/sabil/sabil-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Sabil σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Sabil tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "SABIL"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος SABIL, σελίδα PDF 24 (σελίδα 44 του καταλόγου)",
+      "en": "WOW, catalogue SABIL, PDF page 24 (catalogue page 44)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          {
+            "el": "Sabil: 48 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Sabil Fit: 28 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Sabil Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+            "en": "Sabil: 48 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Sabil Fit: 28 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Sabil Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 4 : Flour· PEI 3: Vanilla, Viridian & Cloud· PEI 2: Jungle & Ultramarine",
+            "en": "PEI 4 : Flour; PEI 3: Vanilla, Viridian & Cloud; PEI 2: Jungle & Ultramarine"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "CLASS 0· DCOF <0,42",
+            "en": "CLASS 0; DCOF <0,42"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          {
+            "el": "V3: Flour & Vanilla· V4: Viridian, Cloud & Ultramarine· V5: Jungle",
+            "en": "V3: Flour & Vanilla; V4: Viridian, Cloud & Ultramarine; V5: Jungle"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Sabil",
+        "en": "Sabil catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Sabil",
+        "en": "Sabil packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

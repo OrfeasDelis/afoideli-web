@@ -1,0 +1,230 @@
+{
+  "id": "wow-design-sabil-sabil-pixel",
+  "slug": "wow-design-sabil-sabil-pixel",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SABIL, catalogue (PDF)",
+      "file": "scraping/WOW/SABIL/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/09/Catalogo-Sabil-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 13, 21, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, SABIL PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SABIL/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SABIL_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/sabil/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Sabil Pixel",
+  "brand": "wow-design",
+  "collection": "wow-design-sabil",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6”x6”",
+      "thickness": 8.5,
+      "codes": {
+        "flour": "141994",
+        "vanilla": "141995",
+        "cloud": "141996",
+        "viridian": "141997",
+        "jungle": "141998",
+        "ultramarine": "141999"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "flour",
+      "name": "Flour",
+      "swatch": "/media/wow-design/sabil/139329-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "141994",
+        "en": "141994"
+      },
+      "image": 0
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "swatch": "/media/wow-design/sabil/139330-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "141995",
+        "en": "141995"
+      },
+      "image": 1
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "swatch": "/media/wow-design/sabil/139331-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "141996",
+        "en": "141996"
+      },
+      "image": 2
+    },
+    {
+      "id": "viridian",
+      "name": "Viridian",
+      "swatch": "/media/wow-design/sabil/139332-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "141997",
+        "en": "141997"
+      },
+      "image": 3
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "swatch": "/media/wow-design/sabil/139333-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "141998",
+        "en": "141998"
+      },
+      "image": 4
+    },
+    {
+      "id": "ultramarine",
+      "name": "Ultramarine",
+      "swatch": "/media/wow-design/sabil/139334-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "141999",
+        "en": "141999"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6”x6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141994-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Flour, ψηφιδωτό",
+        "en": "Sabil Pixel Flour, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141995-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Vanilla, ψηφιδωτό",
+        "en": "Sabil Pixel Vanilla, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141996-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Cloud, ψηφιδωτό",
+        "en": "Sabil Pixel Cloud, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141997.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Viridian, ψηφιδωτό",
+        "en": "Sabil Pixel Viridian, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141998-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Jungle, ψηφιδωτό",
+        "en": "Sabil Pixel Jungle, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141999-2.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Ultramarine, ψηφιδωτό",
+        "en": "Sabil Pixel Ultramarine, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-sabil-sabil-pixel/141994-1.webp",
+      "width": 748,
+      "height": 749,
+      "alt": {
+        "el": "Sabil Pixel Flour, ψηφιδωτό",
+        "en": "Sabil Pixel Flour, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

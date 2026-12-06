@@ -1,0 +1,86 @@
+{
+  "id": "wow-design-sabil-sabil-rounded-edge",
+  "slug": "wow-design-sabil-sabil-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/sabil/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «All colours» and «1,1x15cm / 0.43\"x6\"»; the catalogue prints «Available in all colours.» under «SABIL ROUNDED EDGE 1,1x15 cm / 0.5”x6”» (PDF page 4).",
+    "Its photograph is the card's own, a pale piece with a rounded profile; its file is named «140061.jpg», a number no card or catalogue page prints as a code.",
+    "The page prints no thickness for it; the catalogue's drawing «SABIL ROUNDED EDGE» (PDF page 25) prints 148 mm by 11 mm / 0.43 in, and 11 mm / 0.43 in beside its profile: a piece without a code has no size row to carry it.",
+    "It has no article code: the card prints «(WS3)», which the catalogue prints as the piece's price code (PDF page 24).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Sabil Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-sabil",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "GLOSS"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1,1x15cm / 0.43\"x6\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-sabil-sabil-rounded-edge/140061.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Sabil, λεπτό κομμάτι με καμπύλο προφίλ, σε ανοιχτό χρώμα",
+        "en": "A Sabil Rounded Edge piece, a slim length with a curved profile, in a pale colour"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-sabil-sabil-rounded-edge/140061.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Sabil, λεπτό κομμάτι με καμπύλο προφίλ, σε ανοιχτό χρώμα",
+        "en": "A Sabil Rounded Edge piece, a slim length with a curved profile, in a pale colour"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
