@@ -1,0 +1,475 @@
+{
+  "slug": "florim-coretech",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Τεχνική ερμηνεία της πέτρας Piasentina, που εξορύσσεται στους πρόποδες των Ιουλιανών Άλπεων, σε λεπτόκοκκο γρες πορσελανάτο.",
+      "en": "A technical interpretation of Piasentina stone, quarried in the foothills of the Julian Alps, in fine porcelain stoneware."
+    },
+    "intro": {
+      "el": "Το Coretech αποδίδει την πέτρα του Φρίουλι μέσα από διαφορετικές μεθόδους επεξεργασίας, δημιουργώντας επιφάνειες για ένα ευρύ φάσμα εφαρμογών. Οι διαφορετικοί τύποι επεξεργασίας δίνουν στη φυσική αυτή πέτρα διαφορετικά χρώματα και υφές, ώστε να συνδυάζονται πολλές παραλλαγές με το ίδιο υλικό.",
+      "en": "Coretech reinterprets stone from Friuli through different processing methods, creating surfaces for a wide range of design applications. Different types of processing give different colors and feels to this natural stone, thus making it possible to put together numerous combinations using the same material."
+    },
+    "source": "Florim, Coretech collection page (en): the summary from the first paragraph («… takes Piasentina stone quarried in the foothills of the Julian Alps …») and the second («Coretech offers a technical interpretation of it»), with the articles' production type, fine porcelain stoneware; the intro is the second paragraph's last sentence, its «The Architectural Design series» written «Coretech», and the fourth paragraph as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte Leather": "Matte Leather",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Satin": "Σατινέ",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 4": "Κλάση 4",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte Leather - R10",
+      "id": "matte-leather-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Satin - R9",
+      "id": "satin-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Canneté",
+      "id": "cannete",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Brushed Light",
+      "image": "raw/images/products/Brushed Light/778916.jpg",
+      "surfaces": [
+        "Matte Leather - R10"
+      ],
+      "proof": "Collection page data: the colour card «Brushed Light» shows this photograph, titled «Coretech Brushed Light 120X120 Matte 6mm - 778916»; it is the photograph of article 778916 («Brushed Light 120x120 cm - Matte Leather»), the size table's 120x120 cm 6 mm Matte Leather - R10 code of Brushed Light. Checked by build_florim.py."
+    },
+    {
+      "option": "Flame Light",
+      "image": "raw/images/products/Flame Light/778915.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Flame Light» shows this photograph, titled «Coretech Flame Light 120X120 Matte 6mm - 778915»; it is the photograph of article 778915 («Flame Light 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Flame Light. Checked by build_florim.py."
+    },
+    {
+      "option": "Satin Dark",
+      "image": "raw/images/products/Satin Dark/778913.jpg",
+      "surfaces": [
+        "Satin - R9"
+      ],
+      "proof": "Collection page data: the colour card «Satin Dark» shows this photograph, titled «Coretech Satin Dark 120X120 Soft 6mm - 778913»; it is the photograph of article 778913 («Satin Dark 120x120 cm - Satin»), the size table's 120x120 cm 6 mm Satin - R9 code of Satin Dark. Checked by build_florim.py."
+    },
+    {
+      "option": "Flame Dark",
+      "image": "raw/images/products/Flame Dark/778914.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Flame Dark» shows this photograph, titled «Coretech Flame Dark 120X120 Matte 6mm - 778914»; it is the photograph of article 778914 («Flame Dark 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Flame Dark. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 9, 13, 15, 17, 23, 27, 35, 38, 39, 43, 45 and 48)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall (catalogue captions, PDF page 48)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "kitchen island (Cat_Coretech.pdf, PDF page 42)",
+      "as": [
+        "worktop"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Coretech.pdf, PDF page 55)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/ARC-Coretech-53-E3_Flame light_Cannete flame light.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο με ψηλά τζάμια προς τον κήπο και βιβλιοθήκη, με Coretech Flame Light 120x240 cm Matte και Flame Light 60x120 cm Canneté",
+        "en": "A bedroom with tall windows onto a garden and a bookcase, with Coretech Flame Light 120x240 cm Matte and Flame Light 60x120 cm Canneté"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/ARC-Coretech-30-B3_Flame dark_Flame light.jpg",
+      "alt": {
+        "el": "Μεγάλος ενιαίος χώρος με γυάλινα χωρίσματα, καναπέ και τζάκι, τα δάπεδα σε Coretech Flame Dark 120x240 cm Matte και Flame Light 120x120 cm Matte",
+        "en": "A large open space with glass partitions, a sofa and a fireplace, the floors in Coretech Flame Dark 120x240 cm Matte and Flame Light 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Coretech.pdf",
+      "label": {
+        "el": "Κατάλογος Coretech",
+        "en": "Coretech catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2407 - CORETECH - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Coretech (αγγλικά)",
+        "en": "Coretech technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, CORETECH - Technical Features: σελίδα 1, 6 mm (SATIN, MATTE, MATTE LEATHER)· σελίδα 2, 9 mm (SATIN, MATTE, MATTE LEATHER, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, CORETECH - Technical Features: page 1, 6 mm (SATIN, MATTE, MATTE LEATHER); page 2, 9 mm (SATIN, MATTE, MATTE LEATHER, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm SATIN",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "SATIN"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE LEATHER",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE LEATHER"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm SATIN",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "SATIN"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE LEATHER",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE LEATHER"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "20 mm GRIP",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm SATIN",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 2 (9 mm SATIN), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE LEATHER",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 2 (9 mm MATTE LEATHER), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm SATIN",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm SATIN), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE LEATHER",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm MATTE LEATHER), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm SATIN",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm SATIN), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm MATTE",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "6 mm MATTE LEATHER",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm MATTE LEATHER), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm SATIN",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm SATIN), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE LEATHER",
+        "note": "2407 - CORETECH - Technical Features.pdf, PDF page 1 (6 mm MATTE LEATHER), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code, collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Coretech.",
+    "Uses: floor and wall as the catalogue's captions print them; worktop from the caption «kitchen island: satin dark satin» (PDF page 42), whose island is clad, top and sides, in the Satin Dark slab; outdoor floor from the catalogue's «CORETECH OUTDOOR» page (PDF page 55), which prints the 2 cm slab's direct installation on grass, over gravel, on a screed or on feet. The catalogue's «archfliotoerc:» (PDF page 42) and «und breite:» (PDF page 58) are not captions: the scrambled title along the page's edge and the German «Länge und Breite» of its technical table.",
+    "The technical table is the sheet's (CORETECH - Technical Features), in eight columns, one per page and result column; a cell is empty where its page prints no such row (release of hazardous substances on the 9 and 20 mm pages; high concentrations of acids and alkali, the BCRA friction and the pendulum test on the 6 mm page), and «-» where the page prints a dash, as SensiTerre's. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23). The 9 and 20 mm pages print their breaking strength under the label «(thickness < 7.5 mm)», shown as printed.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's open space Flame Light 120x120 cm Matte (778915) and Flame Dark 120x240 cm Matte (778910); the card's bedroom Flame Light 120x240 cm Matte (778911) and Flame Light 60x120 cm Canneté (778953).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.57 at most), so the page has no band."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen at 300 px; head = the page's cover, card ARC-Coretech-53-E3 (landscape) rather than the skeleton's portrait ARC-Coretech-29. The head's alt names both tiles Florim lists without placing them, since the photograph does not show which floor is which.",
+    "Uses from per/CORETECH/readings.json (Cat_Coretech.pdf PDF pages 42 and 55), verified against the pages' text by build_florim.py; «kitchen island» mapped to the site's worktop. The technical sheet's three pages were looked at rendered (95 dpi): every cell as tech_sheet.py reads it."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "florim-coretech-skirting-board",
+  "slug": "florim-coretech-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Coretech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/CORETECH/raw/documents/Cat_Coretech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e99f119a-a0ce-4195-897e-8ca216f9ac64/pdf/Cat_Coretech.pdf",
+      "page": "PDF pages 7, 42, 48, 55",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, CORETECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CORETECH/raw/documents/2407 - CORETECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0e7814c-e321-42e6-abad-d064abb583c7/pdf/2407%20-%20CORETECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Coretech 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/CORETECH/raw/documents/LEED Coretech (20mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5baf8345-d753-4282-91c1-8bce3f94996d/pdf/LEED%20Coretech%20%2820mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Coretech 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/CORETECH/raw/documents/LEED Coretech (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5ec7d622-c713-41bf-b1c5-da60146ae9c2/pdf/LEED%20Coretech%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Coretech 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/CORETECH/raw/documents/LEED Coretech (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/105473e4-7576-4e3d-9365-bf7f73fc6e69/pdf/LEED%20Coretech%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/coretech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-coretech",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "brushed-light-matte-leather": "779585",
+        "flame-dark-matte-naturale": "779587",
+        "flame-light-matte-naturale": "779586",
+        "satin-dark-satin": "779588"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "brushed-light-matte-leather",
+      "name": "Brushed Light",
+      "swatch": "/media/florim/coretech/778916.webp",
+      "status": "documented",
+      "note": {
+        "el": "779585",
+        "en": "779585"
+      },
+      "group": {
+        "el": "Matte Leather",
+        "en": "Matte Leather"
+      }
+    },
+    {
+      "id": "flame-dark-matte-naturale",
+      "name": "Flame Dark",
+      "swatch": "/media/florim/coretech/778914.webp",
+      "status": "documented",
+      "note": {
+        "el": "779587",
+        "en": "779587"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "flame-light-matte-naturale",
+      "name": "Flame Light",
+      "swatch": "/media/florim/coretech/778915.webp",
+      "status": "documented",
+      "note": {
+        "el": "779586",
+        "en": "779586"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "satin-dark-satin",
+      "name": "Satin Dark",
+      "swatch": "/media/florim/coretech/778913.webp",
+      "status": "documented",
+      "note": {
+        "el": "779588",
+        "en": "779588"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-coretech-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-coretech-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
