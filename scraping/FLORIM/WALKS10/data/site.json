@@ -1,0 +1,343 @@
+{
+  "slug": "florim-walks10",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο με τη φυσική όψη του χαλαζίτη.",
+      "en": "Fine porcelain stoneware with the natural appearance of quartzite."
+    },
+    "intro": {
+      "el": "Η Walks/1.0 επανερμηνεύει την αισθητική του χαλαζίτη, ενός εξαιρετικά ανθεκτικού μεταμορφωσιγενούς πετρώματος, συχνά με σχιστή επιφάνεια, που χρησιμοποιείται ευρέως σε διάφορους τομείς των κατασκευών και στη βιομηχανία πυρίμαχων υλικών.",
+      "en": "Walks/1.0 reinterprets the aesthetics of quartzite, an extremely resistant type of metamorphic rock, often split-faced, and widely used in various areas of construction and the refractory industry."
+    },
+    "source": "Florim, Walks/1.0 collection page (en): the summary from the storytelling title («The natural appearance of quartzite at the service of design») and the articles' production type («Fine porcelain stoneware»); the intro is the paragraph «Walks/1.0 reinterprets the aesthetics of quartzite …», as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Grip": "Grip",
+    "Matte Soft": "Matte Soft",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Grip - R11",
+      "id": "grip-r11",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft - R9",
+      "id": "matte-soft-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "White",
+      "image": "raw/images/products/White/728750_01.jpg",
+      "surfaces": [
+        "Matte Soft - R9"
+      ],
+      "proof": "Collection page data: the colour card «White» shows this photograph, titled «Walks/1.0 White 60X60 Soft 728750»; it is the photograph of article 728750 («White 60x60 cm - Matte Soft»), the size table's 60x60 cm 9 mm Matte Soft - R9 code of White. Checked by build_florim.py."
+    },
+    {
+      "option": "Beige",
+      "image": "raw/images/products/Beige/728753_01.jpg",
+      "surfaces": [
+        "Matte Soft - R9"
+      ],
+      "proof": "Collection page data: the colour card «Beige» shows this photograph, titled «Walks/1.0 Beige 60X60 Soft 728753»; it is the photograph of article 728753 («Beige 60x60 cm - Matte Soft»), the size table's 60x60 cm 9 mm Matte Soft - R9 code of Beige. Checked by build_florim.py."
+    },
+    {
+      "option": "Gray",
+      "image": "raw/images/products/Gray/728752.1.jpg",
+      "surfaces": [
+        "Matte Soft - R9"
+      ],
+      "proof": "Collection page data: the colour card «Gray» shows this photograph, titled «Walks/1.0 Gray 60X60 Soft 728752»; it is the photograph of article 728752 («Gray 60x60 cm - Matte Soft»), the size table's 60x60 cm 9 mm Matte Soft - R9 code of Gray. Checked by build_florim.py."
+    },
+    {
+      "option": "Black",
+      "image": "raw/images/products/Black/728754_01.jpg",
+      "surfaces": [
+        "Matte Soft - R9"
+      ],
+      "proof": "Collection page data: the colour card «Black» shows this photograph, titled «Walks/1.0 Black 60X60 Soft 728754»; it is the photograph of article 728754 («Black 60x60 cm - Matte Soft»), the size table's 60x60 cm 9 mm Matte Soft - R9 code of Black. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF pages 9, 10, 12, 18, 22, 23, 24, 28 and 30)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "outdoor # 2 CM (cat_walks.pdf, PDF page 36)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/002_amb.jpg",
+      "alt": {
+        "el": "Βεράντα πισίνας με ξαπλώστρες δίπλα στη θάλασσα, πλάι σε μπλε γυάλινο τοίχο, σε Walks/1.0 White 60x60 cm Grip, 20 mm",
+        "en": "A pool terrace with sun loungers by the sea, beside a blue glass wall, in Walks/1.0 White 60x60 cm Grip, 20 mm"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/001_amb.jpg",
+      "alt": {
+        "el": "Βεράντα δίπλα σε γυάλινο τοίχο, με σεζλόνγκ, τη θάλασσα και μια πισίνα στο βάθος, σε Walks/1.0 White 60x120 cm Grip",
+        "en": "A terrace beside a glass wall, with a deckchair, the sea and a pool beyond, in Walks/1.0 White 60x120 cm Grip"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/cat_walks.pdf",
+      "label": {
+        "el": "Κατάλογος Walks/1.0",
+        "en": "Walks/1.0 catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1589 - WALKS 1.0 - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Walks/1.0 (αγγλικά)",
+        "en": "Walks/1.0 technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, WALKS/1.0 - Technical Features: σελίδα 1, 9 mm (MATTE SOFT, MATTE)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, WALKS/1.0 - Technical Features: page 1, 9 mm (MATTE SOFT, MATTE); page 2, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm MATTE SOFT",
+        "note": "1589 - WALKS 1.0 - Technical Features.pdf, PDF page 1 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm MATTE",
+        "note": "1589 - WALKS 1.0 - Technical Features.pdf, PDF page 1 (9 mm MATTE), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Modulo listello sfalsato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "L-Shaped Element": {
+        "el": "Γωνιακό τεμάχιο",
+        "en": "L-shaped element"
+      },
+      "Corner Step": {
+        "el": "Γωνιακό σκαλοπάτι",
+        "en": "Corner step"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Walks/1.0 Beige Modulo Listello Sfalsato-21X40 Naturale 728781»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "L-Shaped Element": "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Corner Step": "Every Corner Step row prints the same drawing (gradino angolo.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Walks/1.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's pool terrace White 60x60 cm Grip, 20 mm (740558), the head's terrace White 60x120 cm Grip (742827). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has none.",
+    "The catalogue's code tables (cat_walks.pdf, printed 09/2020, PDF page 34) are drawn without text and were read on the rendered page: they print the page's codes of the 60x120, 40x80, 60x60 and 30x60 cm tiles under «NATURALE / MATTE», of the 60x120 and 40x80 cm under «SOFT», and every special piece's; the table's 60x60 and 30x60 cm «SOFT» columns run off the page's edge, so their eight codes (728750, 728752 to 728754, 728759 to 728762) have no second source, nor have the decors (Modulo listello sfalsato, Mosaic 3x3) or the 20 mm slabs' codes, which the catalogue does not print (its outdoor page, PDF page 36, prints the 2 cm 60x60 and 40x120 cm slabs without codes).",
+    "Uses: floor as the catalogue's captions print it; outdoor from the catalogue's «outdoor # 2 CM» page (PDF page 36), which prints the 2 cm slab's direct installation on grass or over gravel, on a sand-cement screed and on fixed or adjustable feet.",
+    "The technical table is the sheet's (WALKS/1.0 - Technical Features): a cell is empty where its page prints no such row (the pendulum test on the 9 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The catalogue also prints quarter rounds (1x20 and 1x21) and the Wave pool edges (762862, 762872, 762867), which the page does not print: not shown."
+  ],
+  "flags": [
+    "The catalogue the page offers (cat_walks.pdf, printed 09/2020) prints every Walks/1.0 tile and special piece 10 mm thick («10 mm 3/8\"» over its product and special codes, PDF page 34), where the page and the technical features sheet (1589 - WALKS 1.0 - Technical Features, PDF page 1) print 9 mm; the 20 mm slabs agree (the catalogue's «2 CM»). The size rows and pieces show the page's 9 mm, as printed, and this flag keeps the record unpublished, with its products, until the maker or the owner says which is right.",
+    "The page prints the 9 mm R11 surface «Grip - R11» (its titles «… - Grip»), while the technical features sheet heads its R11 column «MATTE» (PDF page 1), the 2020 catalogue prints the same codes under «NATURALE / MATTE» (PDF page 34), and the page data's own article names and descriptions print «NAT.» and «Matte Naturale» (742827 «WALKS 1.0 WHITE NAT.60X120 RETT», 728784 «Gradino White Matte Naturale»). The record shows «Grip - R11», as the page prints it, and this flag keeps it unpublished until the maker or the owner says which name is right."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm', '20 mm']}.",
+    "Batch a, 2026-12-06: setting photographs seen on per/WALKS10/contact.jpg and each choice at full size; card 002_amb.jpg (pool terrace), head the page's cover 001_amb.jpg; no band (no setting photograph reaches 1.75).",
+    "Cross-check by eye (the code tables have no text layer, PDF page 34 rendered at 110 dpi): all 24 base-tile codes the visible table prints and all 16 special-piece codes equal the page's, colour for colour and size for size; the eight «SOFT» 60x60 and 30x60 codes, the twelve decor codes and the four 20 mm codes are not printed there. Two differences, flagged rather than withheld (round 24's Pottery and Stardust, shown with one printed value and flagged): the catalogue's 10 mm against the page's and the current sheet's 9 mm, and the R11 surface's name. Withholding every 9 mm code would leave the record only its four 20 mm slabs.",
+    "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
+    "Uses: «outdoor» from per/WALKS10/readings.json (PDF page 36, the page's title «outdoor # 2 CM», the only English the text layer holds there; its installation lines are glyphs without text), verified by build_florim.py. Look: stone (quartzite)."
+  ]
+}

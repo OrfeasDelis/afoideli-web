@@ -1,0 +1,152 @@
+{
+  "id": "florim-walks10-corner-step",
+  "slug": "florim-walks10-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Walks/1.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WALKS10/raw/documents/cat_walks.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1c4b5c8-2353-4bb2-8ad2-d6942215bdd8/pdf/cat_walks.pdf",
+      "page": "PDF pages 9, 36",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WALKS/1.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WALKS10/raw/documents/1589 - WALKS 1.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ae27e83-b4bf-4d85-b8cc-20569f6a0b74/pdf/1589%20-%20WALKS%201.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Walks/1.0, certificate (PDF)",
+      "file": "scraping/FLORIM/WALKS10/raw/documents/Walks 1.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a543be0d-a2cf-4c04-a94f-28208e27e3e6/pdf/Walks%201.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/walks10",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Corner Step row prints the same drawing (gradino angolo.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Corner Step",
+  "brand": "florim",
+  "collection": "florim-walks10",
+  "category": "tiles",
+  "type": {
+    "el": "Γωνιακό σκαλοπάτι",
+    "en": "Corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x33x3",
+      "thickness": 9,
+      "codes": {
+        "beige": "728790",
+        "black": "728792",
+        "gray": "728791",
+        "white": "728788"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "beige",
+      "name": "Beige",
+      "swatch": "/media/florim/walks10/728753-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "728790",
+        "en": "728790"
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": "/media/florim/walks10/728754-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "728792",
+        "en": "728792"
+      }
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "swatch": "/media/florim/walks10/728752-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "728791",
+        "en": "728791"
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/walks10/728750-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "728788",
+        "en": "728788"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x33x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Grip"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-walks10-corner-step/gradino-angolo.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Corner Step, γωνιακό σκαλοπάτι",
+        "en": "Corner Step, corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-walks10-corner-step/gradino-angolo.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Corner Step, γωνιακό σκαλοπάτι",
+        "en": "Corner Step, corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
