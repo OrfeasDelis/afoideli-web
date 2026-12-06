@@ -92,7 +92,9 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   const alt = (file: string) => {
     if (shared !== undefined) return { el: `${name}, ${lowerFirst(type.el)}`, en: `${name}, ${lowerFirst(type.en)}` };
     const row = rows.find((candidate) => imageOf(candidate) === file);
-    const shown = row === undefined ? name : `${name} ${row.colour}${several && row.decor.surface ? ` ${row.decor.surface}` : ""}`;
+    // The surface follows the colour unless the colour's printed name already holds it («Talc Matt», Matt: «Talc Matt»).
+    const surface = several && row?.decor.surface && !printsWords(row.colour, row.decor.surface, { anyCase: true }) ? ` ${row.decor.surface}` : "";
+    const shown = row === undefined ? name : `${name} ${row.colour}${surface}`;
     return { el: `${shown}, ${lowerFirst(type.el)}`, en: `${shown}, ${lowerFirst(type.en)}` };
   };
   const gallery = images.map((file) => {

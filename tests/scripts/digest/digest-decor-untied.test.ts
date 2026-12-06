@@ -1,7 +1,8 @@
 // A decor row whose photograph, seen, shows another row (a page that prints one card's photograph on another card, as
 // WOW Design's Raster Grid M Off White and Nouvelle Vague Old White): the sidecar unties it by the row's code, with the
-// note why, and its finish shows no picture, as a row printed without one. Every value here is invented; none is a
-// supplier's.
+// note why, and its finish shows no picture, as a row printed without one. And a decor's alt text names the surface after
+// the colour only where the colour's printed name does not already hold it («Talc Matt» in Matt is not «Talc Matt Matt»).
+// Every value here is invented; none is a supplier's.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
@@ -64,5 +65,31 @@ describe("a decor row the sidecar unties from the photograph it is printed with"
     ["a code named twice", [...UNTIED, ...UNTIED], /site\.json: decorProducts\.untied: names each code once/],
   ])("refuses %s", (_, untied, message) => {
     expect(() => tile(COLLECTED, sidecar(untied))).toThrow(message);
+  });
+});
+
+describe("a decor's alt text", () => {
+  // A family whose rows name its own variants, one of which carries a surface word, as Nouvelle's «Talc Matt».
+  const VARIANTS = edited(TILE_COLLECTED, (c) => {
+    Object.assign(c.collection, { decors: [row("Tessera Vague Talc Matte", "TV01", "images/vague-talc.jpg", "Matte", "Tessera Vague"), row("Tessera Vague Old White", "TV02", "images/vague-old.jpg", "Glossy", "Tessera Vague")] });
+    c.collection.images.push(picture("images/vague-talc.jpg"), picture("images/vague-old.jpg"));
+  });
+  const SIDE = edited(TILE_SIDECAR, (s) => {
+    Object.assign(s, {
+      decorProducts: {
+        by: "family",
+        types: { "Tessera Vague": { el: "Διακοσμητικό", en: "Decor" } },
+        imageMode: "isolated",
+        proof: "Each card prints its own photograph.",
+        variants: { "Tessera Vague": { names: ["Talc Matte", "Old White"], proof: "The cards print «Talc Matte» and «Old White»." } },
+      },
+    });
+    Object.assign(s.glossary, { Glossy: "Γυαλιστερή", Matte: "Ματ" });
+  });
+
+  it("names the surface after the colour once: not again where the colour's printed name holds it", () => {
+    const [vague] = tile(VARIANTS, SIDE).products;
+    expect(vague?.gallery.map((image) => image.alt.en)).toEqual(["Tessera Vague Talc Matte, decor", "Tessera Vague Old White Glossy, decor"]);
+    expect(vague?.gallery.map((image) => image.alt.el)).toEqual(["Tessera Vague Talc Matte, διακοσμητικό", "Tessera Vague Old White Glossy, διακοσμητικό"]);
   });
 });
