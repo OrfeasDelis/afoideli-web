@@ -1,0 +1,413 @@
+{
+  "id": "wow-design-terre",
+  "slug": "wow-design-terre",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TERRE, catalogue (PDF)",
+      "file": "scraping/WOW/TERRE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/Catalogo-Terre.pdf",
+      "page": "PDF pages 1, 2, 4, 5, 6, 7, 28, 29, 30",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TERRE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TERRE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TERRE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/terre/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue prints «Designed by» over the WOW mark (PDF page 30); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every size row and of both Terre Neuve products is the catalogue's (PDF page 28, Dimensional Features; PDF page 29, the drawings «TERRE» and «TERRE SQUARE & TERRE NEUVE», 8,5 mm / 0.33 in).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes pages (PDF pages 4 and 5) print every colour and Terre Neuve combination the cards print, and no other: the gloss colours with their finish («White Gloss» …), the combinations with a space where the cards print a hyphen («Wheat Cloud», the cards «Wheat-Cloud»).",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states its first two sentences, beside the catalogue's non-slip row (R10, CLASS 2, DCOF >0,42, «Except GLOSS & TERRE NEUVE»).",
+    "The page's finish filter also prints «R11 Non-Slip (Matt)», which no card prints; the catalogue classes the collection R10, except the gloss colours and Terre Neuve (PDF page 28).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The page prints «Terre Neuve Available in the USA - October 2026»; the record states no availability.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 6) with the caption «Floor: Terre Square Smoke Gloss, Terre Sienna 70% & Smoke Gloss 30% (Random composition)» and «Wall: Terre Smoke Gloss», and the hero's bar (PDF page 7) with «Wall: Terre Neuve Half Sienna Mist 25% & Terre Square Sienna 75%» and «Floor: Terre Square Sienna», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 28); the record has no field for them. The cards' references (W12, W16, W25) are printed on no packing sheet: the catalogue prints them as price codes («06. PRICE CODE», PDF page 28: TERRE W12, TERRE SQUARE W16, TERRE NEUVE W25); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Terre collection page (en) and catalogue TERRE: the summary from the catalogue's technical features (PDF page 28, «Porcelain tiles … for interior and exterior floors and walls.») and its introduction (PDF page 2, «Clay surfaces», «Clay and gloss coexist», «Available in square and rectangular formats»); the intro is the catalogue's introduction (PDF page 2): its first sentence and its fourth, as printed. The page's own paragraphs («Its clay textures carry the imprint of craftsmanship…») and its line «Terre Neuve Available in the USA - October 2026» are not used.) and awaits the owner's review."
+  ],
+  "name": "Terre",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με επιφάνειες πηλού και γυαλιστερές, σε τετράγωνο και ορθογώνιο σχήμα, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with clay and gloss surfaces, in square and rectangular formats, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Terre σχεδιάστηκε ως ένα τοπίο ύλης, όπου ο πηλός, το σμάλτο και η ορυκτή ύλη ενώνονται στρώση στρώση, σαν γεωλογικά στρώματα, αποκαλύπτοντας υφές, χρώματα και αποχρώσεις. Σε τετράγωνο και ορθογώνιο σχήμα, η Terre επιτρέπει επιφάνειες με ρυθμό, αντίθεση και χαρακτήρα.",
+    "en": "Terre is conceived as a material landscape, where clay, glaze and mineral matter come together layer by layer, like geological strata, revealing textures, colors and nuances. Available in square and rectangular formats, Terre allows for the creation of surfaces with rhythm, contrast and character."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    },
+    {
+      "el": "Terre Neuve Mix: 7 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Terre Neuve Mix: 7 different patterns randomly mixed within the box"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "7x28 cm / 2.5”x11” · 11,6x11,6 cm / 4.6”x4.6”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "swatch": "/media/wow-design/terre/138758-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sienna",
+      "name": "Sienna",
+      "swatch": "/media/wow-design/terre/138759-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "umber",
+      "name": "Umber",
+      "swatch": "/media/wow-design/terre/138760-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/terre/138761-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "turquoise",
+      "name": "Turquoise",
+      "swatch": "/media/wow-design/terre/138762-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pale-blue",
+      "name": "Pale Blue",
+      "swatch": "/media/wow-design/terre/138763-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke",
+      "swatch": "/media/wow-design/terre/138764-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "chestnut",
+      "name": "Chestnut",
+      "swatch": "/media/wow-design/terre/138765-4.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "7x28 cm / 2.5”x11”",
+        "thickness": 8.5,
+        "codes": {
+          "wheat": "138750",
+          "sienna": "138751",
+          "umber": "138752"
+        }
+      },
+      {
+        "format": "Terre Square: 11,6x11,6 cm / 4.6”x4.6”",
+        "thickness": 8.5,
+        "codes": {
+          "wheat": "138758",
+          "sienna": "138759",
+          "umber": "138760"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "7x28 cm / 2.5”x11”",
+        "thickness": 8.5,
+        "codes": {
+          "white": "138753",
+          "turquoise": "138754",
+          "pale-blue": "138755",
+          "smoke": "138756",
+          "chestnut": "138757"
+        }
+      },
+      {
+        "format": "Terre Square: 11,6x11,6 cm / 4.6”x4.6”",
+        "thickness": 8.5,
+        "codes": {
+          "white": "138761",
+          "turquoise": "138762",
+          "pale-blue": "138763",
+          "smoke": "138764",
+          "chestnut": "138765"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/terre/amb03-smoke-cmyk.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Μπάνιο με γκρι μπανιέρα: ο τοίχος σε πλακάκια Terre Smoke Gloss σε οριζόντια τοποθέτηση, με ευθυγραμμισμένους αρμούς, και το δάπεδο σε Terre Sienna και Smoke Gloss σε ψαροκόκαλο",
+        "en": "A bathroom with a grey bath: the wall in Terre Smoke Gloss tiles laid horizontally, joints aligned, and the floor in Terre Sienna and Smoke Gloss laid in herringbone"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/terre/terre-neuve-half-sienna-mist-terre-square-sienna-white.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Μπαρ εστιατορίου με πλεκτά κρεμαστά φωτιστικά: το μπαρ και μια κολόνα σε Terre Neuve Half Sienna Mist και Terre Square Sienna που σχηματίζουν διαγώνιες ρίγες, και το δάπεδο σε Terre Square Sienna",
+        "en": "A restaurant bar with woven pendant lamps: the bar and a column in Terre Neuve Half Sienna Mist and Terre Square Sienna drawing diagonal stripes, and the floor in Terre Square Sienna"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/terre/terre-y-terre-neuve-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Terre, μονόχρωμα και με μοτίβα, σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Terre tiles, plain and patterned, in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "TERRE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος TERRE, σελίδα PDF 28 (σελίδα 52 του καταλόγου)",
+      "en": "WOW, catalogue TERRE, PDF page 28 (catalogue page 52)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "Terre: 69 mm +/- 0,9 mm x 278,8 mm +/- 1,6 mm x 8,5 mm+/- 0,5 mm; Terre Square & Terre Neuve: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· > 1300 N",
+            "en": "Minimum 35 N/mm2; > 1300 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 5: White Gloss; PEI 4: Wheat & Sienna; PEI 3: Umber, Terre Neuve, Turquoise Gloss & Pale Blue Gloss; PEI 2: Smoke Gloss & Chestnut Gloss"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R10· CLASS 2· DCOF >0,42· εκτός από τα γυαλιστερά και τα TERRE NEUVE",
+            "en": "R10; CLASS 2; DCOF >0,42; Except GLOSS & TERRE NEUVE"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V1: White Gloss; V3: Turquoise Gloss, Chestnut Gloss, Pale Blue Gloss & Smoke Gloss; V5: Wheat, Sienna & Umber"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Terre",
+        "en": "Terre catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Terre",
+        "en": "Terre packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

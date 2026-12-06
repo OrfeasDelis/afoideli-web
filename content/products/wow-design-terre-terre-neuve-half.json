@@ -1,0 +1,300 @@
+{
+  "id": "wow-design-terre-terre-neuve-half",
+  "slug": "wow-design-terre-terre-neuve-half",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TERRE, catalogue (PDF)",
+      "file": "scraping/WOW/TERRE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/Catalogo-Terre.pdf",
+      "page": "PDF pages 1, 2, 4, 5, 6, 7, 28, 29, 30",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TERRE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TERRE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TERRE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/terre/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Wheat-Cloud», «Wheat-Mist», «Wheat-Storm», «Sienna-Cloud», «Sienna-Mist», «Sienna-Storm», «Umber-Cloud», «Umber-Mist», «Umber-Storm»). The cards of the group «TERRE NEUVE HALF» print the labels «Wheat-Cloud», «Wheat-Mist», «Wheat-Storm», «Sienna-Cloud», «Sienna-Mist», «Sienna-Storm», «Umber-Cloud», «Umber-Mist», «Umber-Storm», which are not colours of the collection's plain tiles: each is the finish's own name (collection page, the cards' colour line).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Terre Neuve Half",
+  "brand": "wow-design",
+  "collection": "wow-design-terre",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "11,6x11,6cm / 4.6”x4.6”",
+      "thickness": 8.5,
+      "codes": {
+        "wheat-cloud": "141627",
+        "wheat-mist": "141610",
+        "wheat-storm": "141616",
+        "sienna-cloud": "141613",
+        "sienna-mist": "141609",
+        "sienna-storm": "141615",
+        "umber-cloud": "141612",
+        "umber-mist": "141608",
+        "umber-storm": "141614"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "wheat-cloud",
+      "name": "Wheat-Cloud",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141627",
+        "en": "141627"
+      },
+      "image": 0
+    },
+    {
+      "id": "wheat-mist",
+      "name": "Wheat-Mist",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141610",
+        "en": "141610"
+      },
+      "image": 1
+    },
+    {
+      "id": "wheat-storm",
+      "name": "Wheat-Storm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141616",
+        "en": "141616"
+      },
+      "image": 2
+    },
+    {
+      "id": "sienna-cloud",
+      "name": "Sienna-Cloud",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141613",
+        "en": "141613"
+      },
+      "image": 3
+    },
+    {
+      "id": "sienna-mist",
+      "name": "Sienna-Mist",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141609",
+        "en": "141609"
+      },
+      "image": 4
+    },
+    {
+      "id": "sienna-storm",
+      "name": "Sienna-Storm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141615",
+        "en": "141615"
+      },
+      "image": 5
+    },
+    {
+      "id": "umber-cloud",
+      "name": "Umber-Cloud",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141612",
+        "en": "141612"
+      },
+      "image": 6
+    },
+    {
+      "id": "umber-mist",
+      "name": "Umber-Mist",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141608",
+        "en": "141608"
+      },
+      "image": 7
+    },
+    {
+      "id": "umber-storm",
+      "name": "Umber-Storm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141614",
+        "en": "141614"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11,6x11,6cm / 4.6”x4.6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "Gloss, Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-wheat-cloud-3.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Half Wheat-Cloud, διακοσμητικό",
+        "en": "Terre Neuve Half Wheat-Cloud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-wheat-mist-4.webp",
+      "width": 522,
+      "height": 524,
+      "alt": {
+        "el": "Terre Neuve Half Wheat-Mist, διακοσμητικό",
+        "en": "Terre Neuve Half Wheat-Mist, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-wheat-storm-3.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Half Wheat-Storm, διακοσμητικό",
+        "en": "Terre Neuve Half Wheat-Storm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-sienna-cloud-3.webp",
+      "width": 522,
+      "height": 524,
+      "alt": {
+        "el": "Terre Neuve Half Sienna-Cloud, διακοσμητικό",
+        "en": "Terre Neuve Half Sienna-Cloud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-sienna-mist-3.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Half Sienna-Mist, διακοσμητικό",
+        "en": "Terre Neuve Half Sienna-Mist, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-sienna-storm-3.webp",
+      "width": 522,
+      "height": 524,
+      "alt": {
+        "el": "Terre Neuve Half Sienna-Storm, διακοσμητικό",
+        "en": "Terre Neuve Half Sienna-Storm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-umber-cloud-3.webp",
+      "width": 522,
+      "height": 524,
+      "alt": {
+        "el": "Terre Neuve Half Umber-Cloud, διακοσμητικό",
+        "en": "Terre Neuve Half Umber-Cloud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-umber-mist-3.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Half Umber-Mist, διακοσμητικό",
+        "en": "Terre Neuve Half Umber-Mist, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-umber-storm-3.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Half Umber-Storm, διακοσμητικό",
+        "en": "Terre Neuve Half Umber-Storm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-half/half-wheat-cloud-3.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Half Wheat-Cloud, διακοσμητικό",
+        "en": "Terre Neuve Half Wheat-Cloud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

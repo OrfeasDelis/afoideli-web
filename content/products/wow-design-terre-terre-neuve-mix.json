@@ -1,0 +1,162 @@
+{
+  "id": "wow-design-terre-terre-neuve-mix",
+  "slug": "wow-design-terre-terre-neuve-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TERRE, catalogue (PDF)",
+      "file": "scraping/WOW/TERRE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/Catalogo-Terre.pdf",
+      "page": "PDF pages 1, 2, 4, 5, 6, 7, 28, 29, 30",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TERRE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TERRE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TERRE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/terre/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Wheat-Mist», «Sienna-Cloud», «Umber-Storm»). The cards of the group «TERRE NEUVE MIX» print the labels «Wheat-Mist», «Sienna-Cloud», «Umber-Storm», which are not colours of the collection's plain tiles: each is the finish's own name (collection page, the cards' colour line).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Terre Neuve Mix",
+  "brand": "wow-design",
+  "collection": "wow-design-terre",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "11,6x11,6cm / 4.6”x4.6”",
+      "thickness": 8.5,
+      "codes": {
+        "wheat-mist": "141619",
+        "sienna-cloud": "141621",
+        "umber-storm": "141623"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "wheat-mist",
+      "name": "Wheat-Mist",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141619",
+        "en": "141619"
+      },
+      "image": 0
+    },
+    {
+      "id": "sienna-cloud",
+      "name": "Sienna-Cloud",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141621",
+        "en": "141621"
+      },
+      "image": 1
+    },
+    {
+      "id": "umber-storm",
+      "name": "Umber-Storm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "141623",
+        "en": "141623"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11,6x11,6cm / 4.6”x4.6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "Gloss, Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-mix/mix-wheat-mist-9.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Mix Wheat-Mist, διακοσμητικό",
+        "en": "Terre Neuve Mix Wheat-Mist, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-mix/mix-sienna-cloud-7.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Mix Sienna-Cloud, διακοσμητικό",
+        "en": "Terre Neuve Mix Sienna-Cloud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-mix/mix-umber-storm-12.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Mix Umber-Storm, διακοσμητικό",
+        "en": "Terre Neuve Mix Umber-Storm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-terre-terre-neuve-mix/mix-wheat-mist-9.webp",
+      "width": 524,
+      "height": 522,
+      "alt": {
+        "el": "Terre Neuve Mix Wheat-Mist, διακοσμητικό",
+        "en": "Terre Neuve Mix Wheat-Mist, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

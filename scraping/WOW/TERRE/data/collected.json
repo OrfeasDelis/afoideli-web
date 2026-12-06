@@ -38,6 +38,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/terre/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=28"
       }
     ],
     "colours": [
@@ -118,7 +123,7 @@
       {
         "name": null,
         "size": "7x28 cm / 2.5”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -150,7 +155,7 @@
       {
         "name": null,
         "size": "7x28 cm / 2.5”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -188,7 +193,7 @@
       {
         "name": "Terre Square",
         "size": "11,6x11,6 cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -220,7 +225,7 @@
       {
         "name": "Terre Square",
         "size": "11,6x11,6 cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -262,7 +267,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141627",
@@ -283,7 +288,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141610",
@@ -304,7 +309,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141616",
@@ -325,7 +330,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141613",
@@ -346,7 +351,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141609",
@@ -367,7 +372,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141615",
@@ -388,7 +393,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141612",
@@ -409,7 +414,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141608",
@@ -430,7 +435,7 @@
         "family": "Terre Neuve Half",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141614",
@@ -451,7 +456,7 @@
         "family": "Terre Neuve Mix",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141619",
@@ -472,7 +477,7 @@
         "family": "Terre Neuve Mix",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141621",
@@ -493,7 +498,7 @@
         "family": "Terre Neuve Mix",
         "kind": "variant",
         "size": "11,6x11,6cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss, Matt",
         "code": "141623",
@@ -510,7 +515,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Terre: 69 mm +/- 0,9 mm x 278,8 mm +/- 1,6 mm x 8,5 mm+/- 0,5 mm; Terre Square & Terre Neuve: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; > 1300 N",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 5: White Gloss; PEI 4: Wheat & Sienna; PEI 3: Umber, Terre Neuve, Turquoise Gloss & Pale Blue Gloss; PEI 2: Smoke Gloss & Chestnut Gloss",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "value": "R10; CLASS 2; DCOF >0,42; Except GLOSS & TERRE NEUVE",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V1: White Gloss; V3: Turquoise Gloss, Chestnut Gloss, Pale Blue Gloss & Smoke Gloss; V5: Wheat, Sienna & Umber",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=28"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -2789,7 +2867,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/11/Catalogo-Terre.pdf",
-        "title": null,
+        "title": "TERRE",
         "kind": "catalogue",
         "pages": 31,
         "textFile": "documents/text/catalogue.txt",
@@ -3883,6 +3961,17 @@
           "printed": "Terre Neuve Mix    11,6x11,6 cm       38         9,47 kg     0,507 m2           102          51,714 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=28",
+      "catalogue.pdf#page=29",
+      "catalogue.pdf#page=30"
     ]
   },
   "products": [],
@@ -3896,6 +3985,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «TERRE» (PDF page 1) and the packing sheet's «TERRE PACKING»; the thickness from the technical table's Dimensional Features (PDF page 28, catalogue page 52), its two lines «Terre: …» and «Terre Square & Terre Neuve: …», each ending «8,5 mm+/- 0,5 mm», and the drawings (PDF page 29, catalogue page 54) «TERRE» and «TERRE SQUARE & TERRE NEUVE», each 8,5 mm (0.33 in).",
+    "Technical table: PDF page 28 (catalogue page 52), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», under the bold line «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (collected among the features, its «whith» as printed); one row per printed feature, the English label, the specification and the norm as printed; a cell's lines joined by «; » (the dimensional cell's two lines; «Minimum 35 N/mm2» and «> 1300 N»; the PEI cell's four; the non-slip cell's «R10», «CLASS 2», «DCOF >0,42» and its italic «Except GLOSS & TERRE NEUVE»; the tone cell's three; the non-slip norm's «UNE-EN 16165:2022» and «ANSI A137.1:2012»), the norms' wrapped lines («UNE-EN ISO» / «10545-2:2019») joined by a space; superscripts and subscripts written inline («N/mm2», «Eb»); the labels printed on two or three lines («Dimensional / Features», «Modulus of / rupture», «Household / products / resistance», «Chemical / resistance») read as one. The frost row prints the crazing row's norm «UNE-EN ISO 10545-11:1997», kept as printed. The row «Porcelain body» prints «-» in both cells.",
+    "Cites: PDF page 1 (the cover's title), page 2 (the introduction the copy follows), page 4 (sizes, colours and finishes: «TERRE 7x28 cm / 2.5”x11”» and «TERRE SQUARE 11,6x11,6 cm / 4.6”x4.6”», each in Wheat, Sienna, Umber, White Gloss, Chestnut Gloss, Turquoise Gloss, Pale Blue Gloss and Smoke Gloss, beside the price codes W12 and W16), page 5 («TERRE NEUVE HALF» in Wheat Cloud, Wheat Mist, Wheat Storm, Sienna Cloud, Sienna Mist, Sienna Storm, Umber Cloud, Umber Mist, Umber Storm; «TERRE NEUVE MIX» in Wheat Mist *, Sienna Cloud *, Umber Storm *, «* 7 different patterns randomly mixed within the box»; both 11,6x11,6 cm, W25), page 6 (the card's bathroom and its caption), page 7 (the hero's bar and its caption), page 28 (the technical table, the packing table and «06. PRICE CODE»: TERRE W12, TERRE SQUARE W16, TERRE NEUVE W25), page 29 (the drawings' thickness) and page 30 («Designed by» over the WOW mark, «©2026 WOW Tiles, S.L.»).",
+    "Packing: the packing sheet prints Terre Neuve Half and Terre Neuve Mix at 9,47 kg per box and Terre at 52,704 m² per pallet; the catalogue's packing table (PDF page 28) prints TERRE NEUVE at 9,91 kg and TERRE at 52,70 m². The record has no packing field; noted only."
   ]
 }
