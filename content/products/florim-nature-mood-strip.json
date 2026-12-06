@@ -1,0 +1,238 @@
+{
+  "id": "florim-nature-mood-strip",
+  "slug": "florim-nature-mood-strip",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Nature Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Cat_Nature_Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83c145c8-f05c-4745-b0f4-7252f40198ef/pdf/Cat_Nature_Mood.pdf",
+      "page": "PDF pages 7, 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURE MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/2339 - NATURE MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1f5399c-d8bf-42f0-bae7-099f297d2c8a/pdf/2339%20-%20NATURE%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Nature Mood, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Nature Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52407667-21f8-470c-b24f-6f9d7f8b8027/pdf/Nature%20Mood.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/nature-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («01», «02», «03», «04», «05», «06»). The rows of «Strip» print no colour of the collection as the colour list writes it: each title names its row by «01», «02», «03», «04», «05», «06» (collection page data, e.g. «Strip 01 - Matte PTV», code 775387).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Strip",
+  "brand": "florim",
+  "collection": "florim-nature-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4x120",
+      "thickness": 6,
+      "codes": {
+        "01": "775387",
+        "02": "775388",
+        "03": "775389",
+        "04": "775390",
+        "05": "775391",
+        "06": "775392"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "01",
+      "name": "01",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775387",
+        "en": "775387"
+      },
+      "image": 0
+    },
+    {
+      "id": "02",
+      "name": "02",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775388",
+        "en": "775388"
+      },
+      "image": 1
+    },
+    {
+      "id": "03",
+      "name": "03",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775389",
+        "en": "775389"
+      },
+      "image": 2
+    },
+    {
+      "id": "04",
+      "name": "04",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775390",
+        "en": "775390"
+      },
+      "image": 3
+    },
+    {
+      "id": "05",
+      "name": "05",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775391",
+        "en": "775391"
+      },
+      "image": 4
+    },
+    {
+      "id": "06",
+      "name": "06",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775392",
+        "en": "775392"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-nature-mood-strip/775387.webp",
+      "width": 1600,
+      "height": 62,
+      "alt": {
+        "el": "Strip 01, διακοσμητικό",
+        "en": "Strip 01, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-nature-mood-strip/775388.webp",
+      "width": 1600,
+      "height": 60,
+      "alt": {
+        "el": "Strip 02, διακοσμητικό",
+        "en": "Strip 02, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-nature-mood-strip/775389.webp",
+      "width": 1600,
+      "height": 56,
+      "alt": {
+        "el": "Strip 03, διακοσμητικό",
+        "en": "Strip 03, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-nature-mood-strip/775390.webp",
+      "width": 1600,
+      "height": 59,
+      "alt": {
+        "el": "Strip 04, διακοσμητικό",
+        "en": "Strip 04, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-nature-mood-strip/775391.webp",
+      "width": 1600,
+      "height": 58,
+      "alt": {
+        "el": "Strip 05, διακοσμητικό",
+        "en": "Strip 05, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-nature-mood-strip/775392.webp",
+      "width": 1600,
+      "height": 60,
+      "alt": {
+        "el": "Strip 06, διακοσμητικό",
+        "en": "Strip 06, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-nature-mood-strip/775387.webp",
+      "width": 1600,
+      "height": 62,
+      "alt": {
+        "el": "Strip 01, διακοσμητικό",
+        "en": "Strip 01, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

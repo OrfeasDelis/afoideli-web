@@ -1,0 +1,326 @@
+{
+  "id": "florim-nature-mood-step",
+  "slug": "florim-nature-mood-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Nature Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Cat_Nature_Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83c145c8-f05c-4745-b0f4-7252f40198ef/pdf/Cat_Nature_Mood.pdf",
+      "page": "PDF pages 7, 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURE MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/2339 - NATURE MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1f5399c-d8bf-42f0-bae7-099f297d2c8a/pdf/2339%20-%20NATURE%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Nature Mood, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Nature Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52407667-21f8-470c-b24f-6f9d7f8b8027/pdf/Nature%20Mood.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/nature-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-nature-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "glacier-glossy": "775503",
+        "glacier-matte-ptv": "775508",
+        "glacier-matte-silk": "786028",
+        "mountain-peak-glossy": "775506",
+        "mountain-peak-matte-ptv": "775511",
+        "mountain-peak-matte-silk": "786031",
+        "rainforest-glossy": "775505",
+        "rainforest-matte-ptv": "775510",
+        "rainforest-matte-silk": "786030",
+        "riverbed-glossy": "775507",
+        "riverbed-matte-ptv": "775512",
+        "riverbed-matte-silk": "786032",
+        "tundra-glossy": "775504",
+        "tundra-matte-ptv": "775509",
+        "tundra-matte-silk": "786029"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "glacier-glossy",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented",
+      "note": {
+        "el": "775503",
+        "en": "775503"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "glacier-matte-ptv",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented",
+      "note": {
+        "el": "775508",
+        "en": "775508"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "glacier-matte-silk",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented",
+      "note": {
+        "el": "786028",
+        "en": "786028"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "mountain-peak-glossy",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented",
+      "note": {
+        "el": "775506",
+        "en": "775506"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "mountain-peak-matte-ptv",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented",
+      "note": {
+        "el": "775511",
+        "en": "775511"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "mountain-peak-matte-silk",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented",
+      "note": {
+        "el": "786031",
+        "en": "786031"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "rainforest-glossy",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented",
+      "note": {
+        "el": "775505",
+        "en": "775505"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "rainforest-matte-ptv",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented",
+      "note": {
+        "el": "775510",
+        "en": "775510"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "rainforest-matte-silk",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented",
+      "note": {
+        "el": "786030",
+        "en": "786030"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "riverbed-glossy",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented",
+      "note": {
+        "el": "775507",
+        "en": "775507"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "riverbed-matte-ptv",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented",
+      "note": {
+        "el": "775512",
+        "en": "775512"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "riverbed-matte-silk",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented",
+      "note": {
+        "el": "786032",
+        "en": "786032"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "tundra-glossy",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented",
+      "note": {
+        "el": "775504",
+        "en": "775504"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "tundra-matte-ptv",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented",
+      "note": {
+        "el": "775509",
+        "en": "775509"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "tundra-matte-silk",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented",
+      "note": {
+        "el": "786029",
+        "en": "786029"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-nature-mood-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-nature-mood-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
