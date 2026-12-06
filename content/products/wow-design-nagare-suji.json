@@ -1,0 +1,184 @@
+{
+  "id": "wow-design-nagare-suji",
+  "slug": "wow-design-nagare-suji",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, NAGARE, catalogue (PDF)",
+      "file": "scraping/WOW/NAGARE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Nagare-baja.pdf",
+      "page": "PDF pages 3, 5, 8, 21, 23, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, NAGARE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/NAGARE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/NAGARE_PACKING.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/nagare/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Suji",
+  "brand": "wow-design",
+  "collection": "wow-design-nagare",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5,8x11,6cm / 2.2”x4.5”",
+      "thickness": 10.7,
+      "codes": {
+        "kaolin": "142571",
+        "russet": "142573",
+        "abyss": "142572",
+        "verdant": "142574"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "kaolin",
+      "name": "Kaolin",
+      "swatch": "/media/wow-design/nagare/142567-4.webp",
+      "status": "documented",
+      "note": {
+        "el": "142571",
+        "en": "142571"
+      },
+      "image": 0
+    },
+    {
+      "id": "russet",
+      "name": "Russet",
+      "swatch": "/media/wow-design/nagare/142569-4.webp",
+      "status": "documented",
+      "note": {
+        "el": "142573",
+        "en": "142573"
+      },
+      "image": 1
+    },
+    {
+      "id": "abyss",
+      "name": "Abyss",
+      "swatch": "/media/wow-design/nagare/142568-4.webp",
+      "status": "documented",
+      "note": {
+        "el": "142572",
+        "en": "142572"
+      },
+      "image": 2
+    },
+    {
+      "id": "verdant",
+      "name": "Verdant",
+      "swatch": "/media/wow-design/nagare/142570-4.webp",
+      "status": "documented",
+      "note": {
+        "el": "142574",
+        "en": "142574"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5,8x11,6cm / 2.2”x4.5”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-nagare-suji/142571-4.webp",
+      "width": 246,
+      "height": 492,
+      "alt": {
+        "el": "Suji Kaolin, τρισδιάστατο διακοσμητικό",
+        "en": "Suji Kaolin, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nagare-suji/142573-2.webp",
+      "width": 246,
+      "height": 492,
+      "alt": {
+        "el": "Suji Russet, τρισδιάστατο διακοσμητικό",
+        "en": "Suji Russet, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nagare-suji/142572-4.webp",
+      "width": 246,
+      "height": 492,
+      "alt": {
+        "el": "Suji Abyss, τρισδιάστατο διακοσμητικό",
+        "en": "Suji Abyss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-nagare-suji/142574-8.webp",
+      "width": 246,
+      "height": 492,
+      "alt": {
+        "el": "Suji Verdant, τρισδιάστατο διακοσμητικό",
+        "en": "Suji Verdant, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-nagare-suji/142571-4.webp",
+      "width": 246,
+      "height": 492,
+      "alt": {
+        "el": "Suji Kaolin, τρισδιάστατο διακοσμητικό",
+        "en": "Suji Kaolin, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

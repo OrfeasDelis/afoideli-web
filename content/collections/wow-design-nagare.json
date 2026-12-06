@@ -1,0 +1,334 @@
+{
+  "id": "wow-design-nagare",
+  "slug": "wow-design-nagare",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, NAGARE, catalogue (PDF)",
+      "file": "scraping/WOW/NAGARE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Nagare-baja.pdf",
+      "page": "PDF pages 3, 5, 8, 21, 23, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, NAGARE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/NAGARE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/NAGARE_PACKING.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/nagare/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 26); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10,7 mm of the size row and of Suji is the catalogue's (PDF page 25, the drawings «NAGARE» and «SUJI»); its technical table prints the faces only (PDF page 24).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints every colour and size the cards print, and no other; it prints no finish word, the cards print «GLOSS».",
+    "No slip resistance is printed: the uses table prints «N/A» beside «Anti-Slip (DCOF)» and «PEI»; the catalogue's table has no slip row and prints «Not Apply» for abrasive resistance (PDF page 24); neither floor use is marked.",
+    "The catalogue's line above its table names «interior and exterior floors and walls» (PDF page 24); the page's uses table marks no floor use, and the record's applications follow the page.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The page opens with the notice «Available in the USA in February 2027»; the record does not state availability.",
+    "The catalogue's warning that the artisanal reactive glazes vary in tone, texture and surface finish between pieces and are lead-free (PDF page 5, with examples on PDF page 23), and its grout colours for each colour (PDF page 23), are not stated by the record.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue on a spread (PDF page 8) whose caption reads «Nagare Abyss 42% / Suji Abyss 58% (Random composition)», and the hero's (PDF page 21) with «Nagare Kaolin 10% & Suji Kaolin 90% (Random composition)», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W28, W32) are printed on no packing sheet; the catalogue prints them as price codes (PDF page 24, «07. PRICE CODE»).",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Nagare collection page (en) and catalogue NAGARE: the summary from the page's paragraphs («Japanese inspiration runs through Nagare», «built around four shades»), its PRODUCT line «PORCELAIN BODY», the catalogue's «The reactive glazes» (PDF page 3) and the uses table's marked walls and pool; the intro's first sentence is the first of the page's paragraph on the four shades, its last sentence («The interplay between these two extremes …») left out, the second the catalogue's introduction (PDF page 3); the page's opening notice «Available in the USA in February 2027» is left out; nothing corrected.) and awaits the owner's review."
+  ],
+  "name": "Nagare",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο ιαπωνικής έμπνευσης σε τέσσερις αποχρώσεις με αντιδραστικά σμάλτα, για εσωτερικούς και εξωτερικούς τοίχους και πισίνες.",
+    "en": "Porcelain tiles of Japanese inspiration in four reactive-glazed shades, for indoor and outdoor walls and pools."
+  },
+  "intro": {
+    "el": "Η συλλογή βασίζεται σε τέσσερις αποχρώσεις: τρεις βαθιούς, σκούρους, σχεδόν ορυκτούς τόνους που θυμίζουν μελάνι sumi, βρεγμένη πέτρα και λακαρισμένες επιφάνειες, σε αντίθεση με ένα φωτεινό λευκό που φέρνει φως και ηρεμία. Τα αντιδραστικά σμάλτα κάνουν κάθε κομμάτι να εξελίσσεται διαφορετικά κατά το ψήσιμο.",
+    "en": "The collection is built around four shades: three deep, dark, almost mineral tones that evoke sumi ink, wet stone, and lacquered surfaces, contrasted with a luminous white that introduces light and stillness. The reactive glazes make each piece evolve differently during firing."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Suji: οκτώ διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Suji: eight different reliefs randomly mixed within the box"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5,8x11,6cm / 2.2”x4.5”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "kaolin",
+      "name": "Kaolin",
+      "swatch": "/media/wow-design/nagare/142567-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "russet",
+      "name": "Russet",
+      "swatch": "/media/wow-design/nagare/142569-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "abyss",
+      "name": "Abyss",
+      "swatch": "/media/wow-design/nagare/142568-4.webp",
+      "status": "documented"
+    },
+    {
+      "id": "verdant",
+      "name": "Verdant",
+      "swatch": "/media/wow-design/nagare/142570-4.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10.7
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "5,8x11,6cm / 2.2”x4.5”",
+        "thickness": 10.7,
+        "codes": {
+          "kaolin": "142567",
+          "russet": "142569",
+          "abyss": "142568",
+          "verdant": "142570"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "pool"
+  ],
+  "thickness": [
+    10.7
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/nagare/amb10-abyss-1-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Εσοχή κουζίνας με πλακάκια Nagare Abyss και Suji Abyss σε τυχαία ανάμειξη, επίπεδα και ραβδωτά σκούρα μπλε γυαλιστερά πλακάκια σε κάθετη τοποθέτηση, με χάρτινο επιτραπέζιο φωτιστικό με πιέτες, τσαγιέρα σε στρογγυλό δίσκο και σκούρο βάζο με κλαδιά πάνω σε πέτρινο πάγκο, πάνω από ξύλινα ντουλάπια",
+        "en": "A kitchen alcove tiled in Nagare Abyss and Suji Abyss mixed at random, flat and ribbed dark blue glossy tiles laid vertically, with a pleated paper table lamp, a teapot on a round tray and a dark vase of branches on a stone worktop above wooden cupboards"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/nagare/amb12-ok-cmyk-copia.webp",
+      "width": 1500,
+      "height": 1041,
+      "alt": {
+        "el": "Τοίχος κουζίνας με πλακάκια Nagare Kaolin και Suji Kaolin σε τυχαία ανάμειξη, ανοιχτόχρωμα επίπεδα και ραβδωτά πλακάκια σε κάθετη τοποθέτηση σε κάναβο, πάνω από πέτρινο πάγκο με νεροχύτη και μαύρη μπαταρία, κάτω από ξύλινο ράφι με σκούρα σκεύη και μια βεντάλια",
+        "en": "A kitchen wall in Nagare Kaolin and Suji Kaolin mixed at random, pale flat and ribbed tiles laid vertically in a stacked grid above a stone worktop with a sink and a black tap, under a wooden shelf with dark vessels and a fan"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/nagare/paneles-nagare-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Όρθια πάνελ με πλακάκια σε μπλε, λευκό, πράσινο και καφέ, σε διαφορετικά ύψη σαν σειρά από πύργους, πάνω σε ξύλινη βάση σε μαύρο φόντο",
+        "en": "Upright panels of tiles in blue, white, green and brown, of different heights like a row of towers, standing on a wooden plinth against a black ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NAGARE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος NAGARE, σελίδα PDF 24 (σελίδα 44 του καταλόγου)",
+      "en": "WOW, catalogue NAGARE, PDF page 24 (catalogue page 44)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "57,5 mm +/- 0,5 mm x 115,8 mm +/- 0,9 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ελάχιστο 1300 N",
+            "en": "Minimum 35 N/mm2; Minimum 1300 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "Δεν εφαρμόζεται",
+            "en": "Not Apply"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V1"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Nagare",
+        "en": "Nagare catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Nagare",
+        "en": "Nagare packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/nagare/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=24"
       }
     ],
     "colours": [
@@ -78,7 +83,7 @@
       {
         "name": null,
         "size": "5,8x11,6cm / 2.2”x4.5”",
-        "thickness": null,
+        "thickness": "10,7 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -117,7 +122,7 @@
         "family": "Suji",
         "kind": "variant",
         "size": "5,8x11,6cm / 2.2”x4.5”",
-        "thickness": null,
+        "thickness": "10,7 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142571",
@@ -138,7 +143,7 @@
         "family": "Suji",
         "kind": "variant",
         "size": "5,8x11,6cm / 2.2”x4.5”",
-        "thickness": null,
+        "thickness": "10,7 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142573",
@@ -159,7 +164,7 @@
         "family": "Suji",
         "kind": "variant",
         "size": "5,8x11,6cm / 2.2”x4.5”",
-        "thickness": null,
+        "thickness": "10,7 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142572",
@@ -180,7 +185,7 @@
         "family": "Suji",
         "kind": "variant",
         "size": "5,8x11,6cm / 2.2”x4.5”",
-        "thickness": null,
+        "thickness": "10,7 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "142574",
@@ -197,7 +202,74 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "57,5 mm +/- 0,5 mm x 115,8 mm +/- 0,9 mm",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Minimum 1300 N",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "Not Apply",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V1",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=24"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -1089,7 +1161,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/Catalogo-Nagare-baja.pdf",
-        "title": null,
+        "title": "NAGARE",
         "kind": "catalogue",
         "pages": 27,
         "textFile": "documents/text/catalogue.txt",
@@ -1520,6 +1592,14 @@
           "printed": "Suji              5,8x11,6 cm       60         9,00 kg      0,404 m2         85          34,340 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=21",
+      "catalogue.pdf#page=23",
+      "catalogue.pdf#page=25"
     ]
   },
   "products": [],
@@ -1533,6 +1613,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «NAGARE» (PDF page 1) and the packing sheet's «NAGARE PACKING»; the thickness, 10,7 mm for the size row and the Suji rows alike, on PDF page 25 (the drawings «NAGARE» and «SUJI», each 10,7 mm / 0.42 in), since the technical table prints the faces only; the technical table, PDF page 24 (catalogue page 44), «05. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», eleven rows, one row per printed feature: the English label, the norm and the specification as printed, the two lines of the modulus cell joined by «; », each norm wrapped over two lines joined by a space; the subscript of «Eb» written inline; the frost row's norm printed «10545-11:1997», as the crazing row's; «Not Apply» as printed in the abrasion row; the row «Porcelain tile» prints «-» in both cells beside the body's icon. The table prints no slip-resistance row.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 24), is collected among the features, as printed; the page's uses table marks no floor use (the record's applications follow the page).",
+    "The right half of the spread (PDF page 24, catalogue page 45) prints «06. PACKING» as a QR code only and «07. PRICE CODE»: NAGARE W28, SUJI W32, the references the cards print.",
+    "Cites: PDF page 3 (the introduction the copy quotes: «The reactive glazes make each piece evolve differently during firing.»), page 5 (sizes, colours and finishes: NAGARE and SUJI* 5,8x11,6 cm / 2.2”x4.5” in Kaolin, Russet, Verdant and Abyss; «* Suji has 8 different reliefs randomly mixed within the box.»; the warning on the reactive glazes, «The reactive glazes used are lead-free.»), page 8 (the photograph the record's card shows: the spread's detail is captioned «Nagare Abyss 42% / Suji Abyss 58% (Random composition)»), page 21 (the photograph the record's hero shows, captioned «Nagare Kaolin 10% & Suji Kaolin 90% (Random composition)»), page 23 (grouting recommendations per colour and the reactive glazes' surface characteristics) and page 25 (the drawings' thickness)."
   ]
 }
