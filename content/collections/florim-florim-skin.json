@@ -492,7 +492,10 @@
         },
         "norm": "ISO 10545-20",
         "values": [
-          "Average value 6,2 m"
+          {
+            "el": "Μέση τιμή 6,2 m",
+            "en": "Average value 6,2 m"
+          }
         ]
       },
       {
@@ -502,7 +505,10 @@
         },
         "norm": "UNI EN 13501-1",
         "values": [
-          "Class A2 s1,d0"
+          {
+            "el": "Κλάση A2 s1,d0",
+            "en": "Class A2 s1,d0"
+          }
         ]
       }
     ]
