@@ -1,27 +1,45 @@
 {
   "slug": "wow-design-casbah",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, με λεία ματ επιφάνεια που δεν αντανακλά το φως, για εσωτερικούς τοίχους και ντους.",
+      "en": "Dry-pressed white body ceramic tiles with a smooth matt finish surface which does not reflect the light, for indoor walls and showers."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή είναι φόρος τιμής σε ένα κλασικό έργο της ισπανικής αρχιτεκτονικής, τη «La muralla roja» του Ricardo Bofill στο Calpe του Alicante. Εμπνέεται από την αραβική μεσογειακή αρχιτεκτονική, ως ερμηνεία ενός παραδοσιακού kasbah.",
+      "en": "Tribute to a classic in Spanish architecture called “La muralla roja” by Ricardo Bofill based in Calpe, Alicante. Inspired by arab mediterranean architecture, as an interpretation of a traditional Kasbah."
     },
-    "source": "TODO",
+    "source": "WOW, Casbah collection page (en) and catalogue CASBAH: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 13), the page's last paragraph («over a really smooth matt finish surface which does not reflect the light», «really» trimmed) and the uses table («Indoor Wall», «Showers & Steam S.»); the intro is the page's first two paragraphs, printed the same on the catalogue's cover (PDF page 1); spelling corrected: «arquitecture» → «architecture» (twice).",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "3 χρώματα",
       "en": "3 colours"
+    },
+    {
+      "el": "Casbah Decor Mix: έξι διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Casbah Decor Mix: six different relief randomly mixed within the box"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+    "Edge": "Τελείωμα",
+    "Matt": "Ματ",
+    "MATT": "Ματ"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -67,18 +85,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Casbah-Sand-Casbah-Decor-Mix-Sand_.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με εντοιχισμένη μπανιέρα κάτω από μεγάλο παράθυρο, με τους τοίχους σε πλακάκια Casbah Sand και Casbah Decor Mix Sand, λεία και ανάγλυφα, σε ευθεία τοποθέτηση",
+        "en": "A bathroom with a built-in bath under a large window, its walls in Casbah Sand and Casbah Decor Mix Sand tiles, plain and in relief, laid straight"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Casbah-Terracota-Casbah-Decor-Mix-Terracota_.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με ελεύθερη μπανιέρα, ψάθινο κρεμαστό φωτιστικό και ελιά σε γλάστρα, με τον τοίχο και την εσοχή-ράφι σε πλακάκια Casbah Terracotta και Casbah Decor Mix Terracotta και το δάπεδο σε πλακάκια Stardust Pebbles Ivory",
+        "en": "A bathroom with a free-standing bath, a wicker pendant lamp and a potted olive tree, its wall and shelf niche in Casbah Terracotta and Casbah Decor Mix Terracotta tiles and its floor in Stardust Pebbles Ivory tiles"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/PANELES-CASBAH-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Casbah σε τρία χρώματα, λεία και ανάγλυφα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Casbah tiles in three colours, plain and in relief, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -87,15 +113,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Casbah",
+        "en": "Casbah catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Casbah",
+        "en": "Casbah packing"
       }
     }
   ],
@@ -103,8 +129,8 @@
     "by": "family",
     "types": {
       "Casbah Decor Mix": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -114,7 +140,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands, and the catalogue «* Available in all Casbah Colours» (PDF page 3): the piece is made in the collection's colours, which the record lists."
       },
       "FINISHES": {
         "key": "surface",
@@ -129,6 +155,15 @@
           "el": "Μέγεθος",
           "en": "Size"
         }
+      }
+    },
+    "items": {
+      "Casbah Edge": {
+        "unknown": [
+          "The card prints «All colours»; the catalogue prints «* Available in all Casbah Colours» under «CASBAH EDGE* 0,8 x 12,5 cm / 0.31” x 5”» (PDF page 3).",
+          "Its thickness is not shown: the drawing «Casbah Edge» (PDF page 14) prints 8 mm (0.31 in), 125 mm long.",
+          "The card prints the reference «(WS3)», the catalogue's price code table «WS2» for Casbah Edge (PDF page 14); no price data is shown."
+        ]
       }
     }
   },
@@ -170,15 +205,57 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the size row is the catalogue's (PDF page 14, the drawing «Casbah», 8,5 mm / 0.33 in), and so is Casbah Decor Mix's 10 mm, its drawings' thickness across the relief (8,5 mm at its face); the technical table's Dimensional Features (PDF page 13) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour and size the cards print, the colour «Terracotta» spelled «Terracota», and no finish word (the cards print «MATT»; the catalogue's introduction, PDF page 1, speaks of «a really smooth matt finish surface»).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 6) with the caption «Casbah Sand / Casbah Decor Mix Sand», and the hero's (PDF page 7) with «Casbah Terracota / Casbah Decor Mix Terracota / Casbah Edge Terracota / Floor Tiles: Stardust Pebbles Ivory», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 14); the record has no field for them. The cards' references (W12, W16, WS3) are printed on no packing sheet: the catalogue prints them as price codes («07. PRICE CODE / CÒDICO DE TARIFA», PDF page 14: W12 Casbah, W16 Casbah Decor Mix, WS2 Casbah Edge, where the edge's card prints «(WS3)»); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
-    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
-    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirmed in phase 2 (12,5x12,5).",
+    "Phase 2 (2026-12-06), builder d: sub null, as Bejmat's: the page and the catalogue name an architecture (La muralla roja, a Kasbah, «geometry of cubic lines»), not one of the site's looks; «Terracotta» is a colour here.",
+    "Facts: 3 colours, the page's «3 COLOURS» and the catalogue's Talc, Sand, Terracota (PDF page 3); the catalogue's line under «CASBAH DECOR MIX», «Six different relief randomly mixed within the box» (PDF page 3), as printed («relief»), because a buyer cannot choose the relief. The uses table prints no caveat.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»).",
+    "Decor type: «Decor», as GLOSSARY.md writes decor mixes (MAPPING.md lists «Casbah Decor Mix» among the decors), though the catalogue calls its pieces «relief»; the owner may prefer «3D decor».",
+    "Media seen 2026-12-06 in a contact sheet of the 19 settings and the head's photograph, matched with the catalogue's captioned pages (PDF pages 4 to 12), then each choice at 900 px: card Casbah-Sand-Casbah-Decor-Mix-Sand_.jpg (a sand bathroom with a built-in bath under a window; catalogue PDF page 6, «Casbah Sand / Casbah Decor Mix Sand»), hero Casbah-Terracota-Casbah-Decor-Mix-Terracota_.jpg (a terracotta bathroom with a free-standing bath; PDF page 7, «Casbah Terracota / Casbah Decor Mix Terracota / Casbah Edge Terracota / Floor Tiles: Stardust Pebbles Ivory»), both square; wide PANELES-CASBAH-scaled.jpg (the page's opening photograph, six panels on a plinth, 2560×1440: the band). The file names are no proof: each choice was matched to its captioned page by eye.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; labels in GLOSSARY.md's Greek and glossary-b.md's «Αντοχή σε κάμψη και φορτίο θραύσης» for the two-line modulus label; the modulus cell's Greek in glossary-d.md; the row «White Body» («-», no norm) left out as Bejmat's «Porcelain body».",
+    "Cross-check (per/CASBAH/crosscheck.json): 4 of 6 codes' colour, size and series printed together on the catalogue's PDF page 3; the other two, 129482 (Casbah Terracotta) and 129488 (Casbah Decor Mix Terracotta), are printed there too, the colour spelled «Terracota» as in every caption of the catalogue: a spelling, not a missing colour (looked at on the rendered page). No code is printed in the catalogue; it prints no finish word beside the colours.",
+    "Option images: each colour's picture is its own plain tile's card photograph (129480_TALC_LISO, 129481_SAND_LISO, 129482), seen: a flat tile in its colour. The decor rows' photographs (129486_TALC_4, casbah_0029_CASBAH_Decor-Sand-1, 129488_TERRACOTA_6) each show a relief tile in the row's colour.",
+    "Casbah Edge: the code-less trim, type «Edge» in glossary-b.md's Greek («Τελείωμα»); its photograph (CasbahEdge.jpg) shows a white edge piece."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος CASBAH, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue CASBAH, PDF page 13 (catalogue page 25)"
+    },
+    "columns": [
+      {
+        "heading": "CASBAH",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White Body",
+        "note": "The row prints «-» beside the body's icon, and no norm; the record's material line states the body."
+      }
+    ]
+  }
 }

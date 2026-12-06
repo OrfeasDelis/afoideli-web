@@ -38,6 +38,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/casbah/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=13"
       }
     ],
     "colours": [
@@ -76,7 +81,7 @@
       {
         "name": null,
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -112,7 +117,7 @@
         "family": "Casbah Decor Mix",
         "kind": "decor",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "129486",
@@ -133,7 +138,7 @@
         "family": "Casbah Decor Mix",
         "kind": "decor",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "129487",
@@ -154,7 +159,7 @@
         "family": "Casbah Decor Mix",
         "kind": "decor",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "129488",
@@ -171,7 +176,62 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "124,3 mm +/- 0,75 mm x 124,3 mm +/- 0,75mm",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "",
+        "value": "V1",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "White Body",
+        "norm": "",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=13"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -754,7 +814,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/04/CASBAH.pdf",
-        "title": null,
+        "title": "CASBAH",
         "kind": "catalogue",
         "pages": 15,
         "textFile": "documents/text/catalogue.txt",
@@ -1136,6 +1196,13 @@
           "printed": "Casbah Edge        0,8x12,5 cm        10        0,219 kg    1,24 m          200           248 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=14"
     ]
   },
   "products": [
@@ -1199,6 +1266,9 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «CASBAH» (PDF page 1, which prints the introduction under it) and the packing sheet's «CASBAH PACKING»; the thickness on PDF page 14 (catalogue page 26), the technical drawings: «Casbah» 8,5 mm (0.33 in), «Casbah Decor Mix» 8,5 mm at its face and 10 mm (0.39 in) across its relief, «Casbah Edge» 8 mm (0.31 in) (a piece without a code: no size row takes it).",
+    "Technical table: PDF page 13 (catalogue page 25), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», under the bold line «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (collected among the features); one row per printed feature, the English label, the specification and the norm as printed; the label printed on two lines «Modulus of rupture and / breaking strength» read as one label; its cell's two lines joined by «; », with their Spanish «mínimo» and the superscript «2» of «N/mm2» written inline, as the extracted text gives it; the rows «Tone variation» and «White Body» print no norm (an empty cell, held as \"\"); the row «White Body» prints «-» beside its icon. No frost or non-slip row is printed.",
+    "Cites: PDF page 1 (the introduction the copy quotes, the page's paragraphs as the cover prints them), page 3 (sizes, colours and the special piece: «CASBAH 12,5x12,5 cm», «CASBAH DECOR MIX 12,5x12,5 cm» with «Six different relief randomly mixed within the box», each in Talc, Sand, Terracota; «CASBAH EDGE* 0,8 x 12,5 cm», «* Available in all Casbah Colours»), page 6 (the card's bathroom, captioned «Casbah Sand / Casbah Decor Mix Sand»), page 7 (the hero's bathroom, captioned «Casbah Terracota / Casbah Decor Mix Terracota / Casbah Edge Terracota / Floor Tiles: Stardust Pebbles Ivory») and page 14 (the drawings' thickness; the packing table; «07. PRICE CODE / CÒDICO DE TARIFA»: W12 Casbah, W16 Casbah Decor Mix, WS2 Casbah Edge)."
   ]
 }

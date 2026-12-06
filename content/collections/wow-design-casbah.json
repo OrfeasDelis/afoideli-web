@@ -1,0 +1,295 @@
+{
+  "id": "wow-design-casbah",
+  "slug": "wow-design-casbah",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, CASBAH, catalogue (PDF)",
+      "file": "scraping/WOW/CASBAH/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/04/CASBAH.pdf",
+      "page": "PDF pages 1, 3, 6, 7, 13, 14",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CASBAH PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CASBAH/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CASBAH_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/casbah/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row is the catalogue's (PDF page 14, the drawing «Casbah», 8,5 mm / 0.33 in), and so is Casbah Decor Mix's 10 mm, its drawings' thickness across the relief (8,5 mm at its face); the technical table's Dimensional Features (PDF page 13) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour and size the cards print, the colour «Terracotta» spelled «Terracota», and no finish word (the cards print «MATT»; the catalogue's introduction, PDF page 1, speaks of «a really smooth matt finish surface»).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 6) with the caption «Casbah Sand / Casbah Decor Mix Sand», and the hero's (PDF page 7) with «Casbah Terracota / Casbah Decor Mix Terracota / Casbah Edge Terracota / Floor Tiles: Stardust Pebbles Ivory», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 14); the record has no field for them. The cards' references (W12, W16, WS3) are printed on no packing sheet: the catalogue prints them as price codes («07. PRICE CODE / CÒDICO DE TARIFA», PDF page 14: W12 Casbah, W16 Casbah Decor Mix, WS2 Casbah Edge, where the edge's card prints «(WS3)»); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Casbah collection page (en) and catalogue CASBAH: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 13), the page's last paragraph («over a really smooth matt finish surface which does not reflect the light», «really» trimmed) and the uses table («Indoor Wall», «Showers & Steam S.»); the intro is the page's first two paragraphs, printed the same on the catalogue's cover (PDF page 1); spelling corrected: «arquitecture» → «architecture» (twice).) and awaits the owner's review."
+  ],
+  "name": "Casbah",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, με λεία ματ επιφάνεια που δεν αντανακλά το φως, για εσωτερικούς τοίχους και ντους.",
+    "en": "Dry-pressed white body ceramic tiles with a smooth matt finish surface which does not reflect the light, for indoor walls and showers."
+  },
+  "intro": {
+    "el": "Η συλλογή είναι φόρος τιμής σε ένα κλασικό έργο της ισπανικής αρχιτεκτονικής, τη «La muralla roja» του Ricardo Bofill στο Calpe του Alicante. Εμπνέεται από την αραβική μεσογειακή αρχιτεκτονική, ως ερμηνεία ενός παραδοσιακού kasbah.",
+    "en": "Tribute to a classic in Spanish architecture called “La muralla roja” by Ricardo Bofill based in Calpe, Alicante. Inspired by arab mediterranean architecture, as an interpretation of a traditional Kasbah."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Casbah Decor Mix: έξι διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Casbah Decor Mix: six different relief randomly mixed within the box"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12,5x12,5cm / 5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "talc",
+      "name": "Talc",
+      "swatch": "/media/wow-design/casbah/129480-talc-liso.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/casbah/129481-sand-liso.webp",
+      "status": "documented"
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "/media/wow-design/casbah/129482.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "12,5x12,5cm / 5\"x5\"",
+        "thickness": 8.5,
+        "codes": {
+          "talc": "129480",
+          "sand": "129481",
+          "terracotta": "129482"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/casbah/casbah-sand-casbah-decor-mix-sand.webp",
+      "width": 1500,
+      "height": 1500,
+      "alt": {
+        "el": "Μπάνιο με εντοιχισμένη μπανιέρα κάτω από μεγάλο παράθυρο, με τους τοίχους σε πλακάκια Casbah Sand και Casbah Decor Mix Sand, λεία και ανάγλυφα, σε ευθεία τοποθέτηση",
+        "en": "A bathroom with a built-in bath under a large window, its walls in Casbah Sand and Casbah Decor Mix Sand tiles, plain and in relief, laid straight"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/casbah/casbah-terracota-casbah-decor-mix-terracota.webp",
+      "width": 1500,
+      "height": 1500,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα, ψάθινο κρεμαστό φωτιστικό και ελιά σε γλάστρα, με τον τοίχο και την εσοχή-ράφι σε πλακάκια Casbah Terracotta και Casbah Decor Mix Terracotta και το δάπεδο σε πλακάκια Stardust Pebbles Ivory",
+        "en": "A bathroom with a free-standing bath, a wicker pendant lamp and a potted olive tree, its wall and shelf niche in Casbah Terracotta and Casbah Decor Mix Terracotta tiles and its floor in Stardust Pebbles Ivory tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/casbah/paneles-casbah-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Casbah σε τρία χρώματα, λεία και ανάγλυφα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Casbah tiles in three colours, plain and in relief, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "CASBAH"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος CASBAH, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue CASBAH, PDF page 13 (catalogue page 25)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "124,3 mm +/- 0,75 mm x 124,3 mm +/- 0,75mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "",
+        "values": [
+          "V1"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Casbah",
+        "en": "Casbah catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Casbah",
+        "en": "Casbah packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
