@@ -1,0 +1,617 @@
+{
+  "id": "florim-chimera",
+  "slug": "florim-chimera",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Chimera - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/60d90fe9-ac51-406e-8efb-d57e082c5ca1/pdf/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "page": "PDF page 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Chimera - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/chimera_composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/154c5722-77f8-4748-b2d7-cb7f55bc6b6a/pdf/chimera_composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, CHIMERA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/2265 - CHIMERA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2f743e80-0102-4621-a145-f339e5a4703c/pdf/2265%20-%20CHIMERA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/chimera",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Elena Salmistraro as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Chimera's author's book) on its size table, PDF page 63, with the colour, size and finish the page gives it; read on the rendered page, since the table prints the sizes as column heads. The Decoro Ritmo 60x120 rows «A» and «B» are told apart there by their drawings.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 63), whose legend prints «Wall application» and «Floor application»: it marks the slabs for wall and floor and the decors for the wall only.",
+    "The technical table is the sheet's (CHIMERA - Technical Features: one 6 mm page, MATTE and GLOSSY columns, each row printed across both). The sheet prints under its table «The data in the table do not apply to decorated products»: the table speaks for the plain slabs, not for the decors. It prints no slip resistance.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's barber's shop Colore Bianco 120x240 cm (769430) and Decoro Colore Bianco (769443, 769494); the head's café hall Radici Beige 120x240 cm (769426) and Decoro Radici Beige (769439, 769484).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Chimera collection page (en): the summary from the third paragraph («Originating from four graphic themes named Empatia, Radici, Ritmo, and Colore, this family of large slabs …»), the decor rows and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph, its two sentences as printed) and awaits the owner's review."
+  ],
+  "name": "Chimera",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "decorative",
+  "summary": {
+    "el": "Μεγάλες πλάκες από λεπτόκοκκο γρες πορσελανάτο σε τέσσερα γραφικά θέματα, Empatia, Radici, Ritmo και Colore, το καθένα με τα διακοσμητικά του.",
+    "en": "Large slabs of fine porcelain stoneware in four graphic themes, Empatia, Radici, Ritmo and Colore, each with its decors."
+  },
+  "intro": {
+    "el": "Η μυθολογική μορφή της Χίμαιρας περιγράφει σχεδόν τέλεια τη διακοσμητική έμπνευση της ομώνυμης κεραμικής συλλογής που σχεδίασε η Elena Salmistraro. Με αφετηρία τέσσερα γραφικά θέματα, τα Empatia, Radici, Ritmo και Colore, αυτή η οικογένεια μεγάλων πλακών ξεχωρίζει για την έντονη οπτική της εξωστρέφεια, με θέματα που συνδυάζουν διαφορετικούς κώδικες γραμμής και χρώματος με αποκόμματα από την όψη της πέτρας, των υφασμάτων και των δερμάτων.",
+    "en": "The mythological figure of the Chimera lends itself to describing almost perfectly the decorative inspiration behind the namesake ceramic collection designed by Elena Salmistraro. Originating from four graphic themes named Empatia, Radici, Ritmo, and Colore, this family of large slabs is distinguished by a marked visual extroversion, with subjects that blend different codes of stroke and color with cutouts derived from the surface appearance of stones, fabrics, and leathers."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends a 2 mm grout joint for single-format layouts and a 3 mm grout joint when combining different formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Elena Salmistraro"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "empatia-bianco",
+      "name": "Empatia Bianco",
+      "swatch": "/media/florim/chimera/769460-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "empatia-nero",
+      "name": "Empatia Nero",
+      "swatch": "/media/florim/chimera/769462-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "radici-beige",
+      "name": "Radici Beige",
+      "swatch": "/media/florim/chimera/769464-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "radici-grigio",
+      "name": "Radici Grigio",
+      "swatch": "/media/florim/chimera/769465-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ritmo-beige",
+      "name": "Ritmo Beige",
+      "swatch": "/media/florim/chimera/769466-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ritmo-azzurro",
+      "name": "Ritmo Azzurro",
+      "swatch": "/media/florim/chimera/769467-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "colore-bianco",
+      "name": "Colore Bianco",
+      "swatch": "/media/florim/chimera/769468-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "colore-grigio",
+      "name": "Colore Grigio",
+      "swatch": "/media/florim/chimera/769469-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "empatia-bianco": "769423",
+          "empatia-nero": "769425",
+          "radici-beige": "769426",
+          "radici-grigio": "769427",
+          "ritmo-beige": "769428",
+          "ritmo-azzurro": "769429",
+          "colore-bianco": "769430",
+          "colore-grigio": "769431"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "empatia-bianco": "769461",
+          "empatia-nero": "769463",
+          "radici-beige": "769464",
+          "radici-grigio": "769465",
+          "ritmo-beige": "769466",
+          "ritmo-azzurro": "769467",
+          "colore-bianco": "769468",
+          "colore-grigio": "769469"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "empatia-bianco": "769471",
+          "empatia-nero": "769473",
+          "radici-beige": "769474",
+          "radici-grigio": "769475",
+          "ritmo-beige": "769477",
+          "ritmo-azzurro": "769476",
+          "colore-bianco": "769478",
+          "colore-grigio": "769479"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "empatia-bianco": "769415",
+          "empatia-nero": "769424"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "empatia-bianco": "769460",
+          "empatia-nero": "769462"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "empatia-bianco": "769470",
+          "empatia-nero": "769472"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "empatia-bianco": {
+      "glossy": {
+        "src": "/media/florim/chimera/769460-01.webp",
+        "swatch": "/media/florim/chimera/769460-01.webp"
+      }
+    },
+    "empatia-nero": {
+      "glossy": {
+        "src": "/media/florim/chimera/769462-01.webp",
+        "swatch": "/media/florim/chimera/769462-01.webp"
+      }
+    },
+    "radici-beige": {
+      "matte": {
+        "src": "/media/florim/chimera/769464-01.webp",
+        "swatch": "/media/florim/chimera/769464-01.webp"
+      }
+    },
+    "radici-grigio": {
+      "matte": {
+        "src": "/media/florim/chimera/769465-01.webp",
+        "swatch": "/media/florim/chimera/769465-01.webp"
+      }
+    },
+    "ritmo-beige": {
+      "matte": {
+        "src": "/media/florim/chimera/769466-01.webp",
+        "swatch": "/media/florim/chimera/769466-01.webp"
+      }
+    },
+    "ritmo-azzurro": {
+      "matte": {
+        "src": "/media/florim/chimera/769467-01.webp",
+        "swatch": "/media/florim/chimera/769467-01.webp"
+      }
+    },
+    "colore-bianco": {
+      "matte": {
+        "src": "/media/florim/chimera/769468-01.webp",
+        "swatch": "/media/florim/chimera/769468-01.webp"
+      }
+    },
+    "colore-grigio": {
+      "matte": {
+        "src": "/media/florim/chimera/769469-01.webp",
+        "swatch": "/media/florim/chimera/769469-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/chimera/cedit-barberia-001-3.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Κουρείο με καρέκλες κουρέα γύρω από πάγκο σε Chimera Decoro Colore Bianco 120x240 και 60x120 cm, το δάπεδο σε Colore Bianco 120x240 cm Matte",
+        "en": "A barber's shop with barber chairs around a counter in Chimera Decoro Colore Bianco 120x240 and 60x120 cm, the floor in Colore Bianco 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/chimera/01-chimera-03-mod-04-3-senzatracciati.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Μακριά αίθουσα καφέ με ψηλά παράθυρα, σιδερένια ελικοειδή σκάλα, γκρι καναπέδες και πολυθρόνες, το δάπεδο σε Chimera Radici Beige 120x240 cm Matte, το κάτω μέρος των τοίχων σε Decoro Radici Beige 120x240 και 60x120 cm",
+        "en": "A long café hall with tall windows, an iron spiral staircase, grey sofas and armchairs, the floor in Chimera Radici Beige 120x240 cm Matte, the lower walls in Decoro Radici Beige 120x240 and 60x120 cm"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, CHIMERA - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)",
+      "en": "Florim, CHIMERA - Technical Features: page 1, 6 mm (MATTE, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LB"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Chimera",
+        "en": "Chimera catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Chimera (αγγλικά)",
+        "en": "Chimera technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
