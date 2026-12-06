@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-raster",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με μικρά, ομοιόμορφα pixel διατεταγμένα σε κάνναβο, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles of tiny, uniform sized pixels arranged in a grid, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Raster είναι μια δομή δεδομένων σε μορφή πίνακα, φτιαγμένη από μικροσκοπικά pixel ίδιου μεγέθους διατεταγμένα σε κάνναβο, που χρησιμοποιείται για τη δημιουργία σύνθετων συνθέσεων.",
+      "en": "Raster is a matrix data structure, made up of a collection of tiny, uniform sized pixels arranged in a grid, used to create complex compositions."
     },
-    "source": "TODO",
+    "source": "WOW, Raster collection page (en) and catalogue RASTER: the summary from the catalogue's technical features (PDF page 23, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and the page's paragraph («tiny, uniform sized pixels arranged in a grid»); the intro is the page's third sentence, printed also in the catalogue's introduction (PDF page 2), as printed; the slogan («Ongoing design evolution»), «Architecture speaks of space, form, place & function.» and «Teaming up with Wow creative thinking, chromatic choice and an easy installation method, the essence of this collection is revealed.» left out.",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,24 @@
       "en": "8 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Matt": "Ματ",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "PEI 4 : Chalk & Off White; PEI 3: Clay, Ash & Mud; PEI 2: Moss, Deep Blue & Basalt": "PEI 4 : Chalk & Off White· PEI 3: Clay, Ash & Mud· PEI 2: Moss, Deep Blue & Basalt",
+    "R10 / CLASS 2; DCOF >0,42": "R10 / CLASS 2· DCOF >0,42"
+  },
   "optionImages": [
     {
       "option": "Chalk",
@@ -116,18 +133,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb18_Grid-S-Clay-Lines-M-Clay-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Αυλή με μικρή πισίνα· το δάπεδο, το περίζωμα της πισίνας και τα σκαλοπάτια με πλακάκια Raster Grid S και Lines M Clay",
+        "en": "A patio with a small pool, its floor, the pool's surround and the steps in Raster Grid S and Lines M Clay tiles"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/AMB02_Grid-S-Chalk-Deep-Blue-Grid-M-Chalk-Deep-Blue-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κουζίνα με πλακάκια Raster Grid S και Grid M σε Chalk και Deep Blue στο δάπεδο, σε ένα υπερυψωμένο πλατύσκαλο, στους τοίχους και στη νησίδα",
+        "en": "A kitchen with Raster Grid S and Grid M tiles in Chalk and Deep Blue on the floor, a raised platform, the walls and the island"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/RASTEROK-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Raster σε διάφορα χρώματα και μοτίβα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Raster tiles in several colours and patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -136,15 +161,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Raster",
+        "en": "Raster catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Raster",
+        "en": "Raster packing"
       }
     }
   ],
@@ -152,20 +177,20 @@
     "by": "family",
     "types": {
       "Lines S": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       },
       "Grid S": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       },
       "Lines M": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       },
       "Grid M": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -198,15 +223,63 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 25); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of every piece is the catalogue's (PDF page 23, Dimensional Features; PDF page 24, the four technical drawings under «RASTER»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every piece, colour and size the cards print, and no other, and prints no finish: the «MATT» of every card is the page's.",
+    "The page's Grid M Off White card (131395) shows the Grid M Chalk card's photograph (131358.jpg, an even surface, where the other Off White cards and the catalogue's Grid M Off White, PDF page 4, show a clouded one): the Grid M product's Off White finish shows that photograph, described as Grid M Chalk, until a photograph of its own is collected.",
+    "The uses table prints «Anti-Slip (DCOF) >0.67 DCOF», a higher figure than the catalogue's «DCOF >0,42» (PDF page 23): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's kitchen is printed in the catalogue (PDF page 12) with the caption «Grid S Chalk & Deep Blue / Grid M Chalk & Deep Blue» and the card's patio (PDF page 10) with «Grid S Clay 50% / Lines M Clay 50%», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The catalogue's «RAL COLOURS» page (PDF page 22) prints an approximate RAL reference for each colour, «for guidance only»: the record does not show them.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference (W20) is printed on no packing sheet: the catalogue's «09. PRICE CODE» (PDF page 24) prints it as the collection's price code, which the record does not show.",
+    "The «Installation» and «Pieces» ZIP files and the «Installation Video» are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look of the site's tile sub-categories; Raster is a matt porcelain tile grooved into lines or a grid (the page's «pixels arranged in a grid»), which «patterned» or «decorative» might hold, but neither source uses those words. The owner decides.",
+    "No plain tile: every card is a Lines S, Grid S, Lines M or Grid M piece (MAPPING.md), so the record's colours are the cards' eight single-colour labels and every code is a decor product's; the facts count 8 colours as the page's «8 COLOURS» and the catalogue's sizes page (PDF page 4) print them.",
+    "Copy: the summary joins the catalogue's features line and the page's «pixels arranged in a grid»; the intro is one printed sentence, the rest of the page's paragraph being a slogan and praise of the maker.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Decor types: the four families are grooved patterns of one 15x15 tile (the catalogue's drawings, PDF page 24), named by the page and the catalogue only by their names: «Decor» (Διακοσμητικό), the glossary's type for patterned tiles printed as decors.",
+    "Media seen 2026-12-06 in a contact sheet of the 29 settings and the two head photographs, then each choice at 900 px: hero AMB02 (a kitchen in Grid S and Grid M, Chalk and Deep Blue, square 960 px, the catalogue's PDF page 12, captioned), card Amb18 (a patio with a pool in Grid S and Lines M Clay, square 960 px, PDF page 10, captioned), wide RASTEROK-scaled.jpg (the page's opening photograph, 2560×1440: the band). Every settings photograph is square (741–1200 px): no landscape hero exists. RASTER-1.jpg (865×431, a close-up) is not shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take GLOSSARY.md's Greek; the PEI and non-slip cells keep their printed words (colour names, classes) with «· » for «; ».",
+    "Cross-check (per/RASTER/crosscheck.json): 32 of 32 codes' series, colour and size printed together on the catalogue's PDF page 4; the catalogue prints no finish word: «MATT» is the website's. No code is printed in the catalogue.",
+    "Option images: each colour's picture is its Lines S card's photograph (the skeleton's choice, the first of its cards), seen in a contact sheet of the 8 pictures and the 32 decor photographs: each shows its colour. The Grid M Off White card's photograph is Grid M Chalk's (131358.jpg, the same file on both cards): the digest ties a decor row's picture from collected.json and no sidecar key unties one row, so the Off White finish shows it; unknown says so (reported to the coordinator)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος RASTER, σελίδα PDF 23 (σελίδα 42 του καταλόγου)",
+      "en": "WOW, catalogue RASTER, PDF page 23 (catalogue page 42)"
+    },
+    "columns": [
+      {
+        "heading": "RASTER",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain body",
+        "note": "The row prints «-» in both its cells beside the «P» icon; the record's material line states the body."
+      }
+    ]
+  }
 }

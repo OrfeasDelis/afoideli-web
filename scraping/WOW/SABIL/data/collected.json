@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/sabil/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=24"
       }
     ],
     "colours": [
@@ -92,7 +97,7 @@
       {
         "name": null,
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -133,7 +138,7 @@
       {
         "name": "Sabil Fit",
         "size": "2,8x15 cm / 1.2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -178,7 +183,7 @@
         "family": "Sabil Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141994",
@@ -195,7 +200,7 @@
         "family": "Sabil Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141995",
@@ -212,7 +217,7 @@
         "family": "Sabil Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141996",
@@ -229,7 +234,7 @@
         "family": "Sabil Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141997",
@@ -246,7 +251,7 @@
         "family": "Sabil Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141998",
@@ -263,7 +268,7 @@
         "family": "Sabil Pixel",
         "kind": "mosaic",
         "size": "15x15 cm / 6”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141999",
@@ -276,7 +281,80 @@
         "packing": null
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Sabil: 48 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Sabil Fit: 28 mm +/- 0,5 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Sabil Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4 : Flour; PEI 3: Vanilla, Viridian & Cloud; PEI 2: Jungle & Ultramarine",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "value": "CLASS 0; DCOF <0,42",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V3: Flour & Vanilla; V4: Viridian, Cloud & Ultramarine; V5: Jungle",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=24"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -1405,7 +1483,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/09/Catalogo-Sabil-baja.pdf",
-        "title": null,
+        "title": "SABIL",
         "kind": "catalogue",
         "pages": 27,
         "textFile": "documents/text/catalogue.txt",
@@ -2111,6 +2189,14 @@
           "printed": "Rounded Edge       1,1x15          20        0,43 kg     2,95 m          429           1.265,55 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=13",
+      "catalogue.pdf#page=21",
+      "catalogue.pdf#page=25"
     ]
   },
   "products": [
@@ -2174,6 +2260,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «SABIL» (PDF page 1) and the packing sheet's «SABIL PACKING»; the thickness, 8,5 mm for Sabil, Sabil Fit and Sabil Pixel, on PDF page 24 (Dimensional Features, each line ending «x 8,5 mm+/- 0,5 mm») and PDF page 25 (catalogue page 46, the drawings «SABIL FIT», «SABIL» and «SABIL PIXEL», 8,5 mm / 0.33 in each; «SABIL ROUNDED EDGE» 148 mm by 11 mm / 0.43 in, with 11 mm / 0.43 in beside its profile).",
+    "Technical table: PDF page 24 (catalogue page 44), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», 12 rows, one per printed feature: the English label, the norm (two printed lines of one norm joined by a space, two norms by «; ») and the specification as printed; the printed lines of one cell joined by «; » (Dimensional Features, Modulus of rupture, Abrasive resistance, Non-slip value, Tone variation); the superscript of «N/mm²» written «N/mm2» and the subscript of «Eb» inline, as Bejmat's; the space before the colon of «PEI 4 :» kept as printed; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells beside the «P» icon.",
+    "The bold line above the table, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 24, as printed: «whith»), is collected among the features.",
+    "Cites: PDF page 2 (the catalogue's introduction, which the copy quotes), pages 4 and 5 (catalogue pages 4–7, «01. SIZES, COLOURS AND FINISHES»: «SABIL FIT 2,8x15 cm / 1.2”x6”» and «SABIL 5x15 cm / 2”x6”», each in Flour, Vanilla, Cloud, Viridian, Jungle and Ultramarine, «SABIL ROUNDED EDGE 1,1x15 cm / 0.5”x6”» «Available in all colours.», and «SABIL PIXEL 15x15 cm / 6”x6”» in the six colours), page 13 (the bathroom the record's card shows, captioned «Sabil Flour / Sabil Fit Vanilla»), page 21 (the pool room the record's hero shows, captioned «Sabil Fit Ultramarine 36% & Sabil Ultramarine 64% / Floor & Pool: Sabil Pixel Ultramarine») and page 25 (the drawings' thickness)."
   ]
 }

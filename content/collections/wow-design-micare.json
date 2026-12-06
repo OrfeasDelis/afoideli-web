@@ -1,0 +1,433 @@
+{
+  "id": "wow-design-micare",
+  "slug": "wow-design-micare",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MICARE, catalogue (PDF)",
+      "file": "scraping/WOW/MICARE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/12/MICARE-CAT_WEB.pdf",
+      "page": "PDF pages 3, 5, 17, 21, 22",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, MICARE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MICARE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MICARE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/micare/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 23); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the Micare tiles and the Micare Canale pieces and the 9 mm of the Micare Rim pieces are the catalogue's technical drawings «MICARE», «MICARE CANALE» and «MICARE RIM» (PDF page 22); its technical table's Dimensional Features row (PDF page 21) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 3) prints every colour and size the cards print, and no other, and prints no finish: the «GLOSS» of every card is the page's.",
+    "Neither source gives a slip-resistance value: the uses table prints «Anti-Slip (DCOF)» «NA», and the catalogue's technical table (PDF page 21) has no non-slip row.",
+    "The uses table prints a PEI row «3 PEI» for the whole collection; the catalogue prints «PEI 3: Linen Light, Linen Medium & Linen Dark» (PDF page 21) and no class for the other colours: the record shows the catalogue's row as printed.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's bedroom is printed in the catalogue (PDF page 5) with the caption «Micare Ambar Medium 40%, Ambar Dark 40% & Linen Medium 20% / Floor: Micare Linen Medium / (Random composition)» and the card's bathroom (PDF page 17) with «Micare Linen Light 69% & Linen Dark 25% / Micare Rim Linen Dark 6% / Floor: Micare Linen Medium / Sink: Micare Rim Linen Dark 83% & Micare Canale Linen Dark 17%», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints 51,20 m² per pallet for MICARE RIM where the catalogue's packing table prints 38,40 m2 (75 boxes of 0,512 m2, PDF page 21). The cards' references (W27, W30) are printed on no packing sheet: the catalogue's «06. PRICE CODE» table (PDF page 21) prints them as the models' price codes (MICARE W27, MICARE CANALE and MICARE RIM W30), which the record does not show.",
+    "The «Installation» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Micare collection page (en) and catalogue MICARE: the summary from the page's paragraph («a glaze that reveals mineral sparkles and subtle dark specks») and the catalogue's technical features (PDF page 21, «Dry-pressed porcelain tiles … for interior and exterior floors and walls», «floors and» left out, since the catalogue recommends Linen as the only colour for floors, PDF page 3, as the page's «Only Linen»); the intro is the page's two paragraphs: the first's sentence «Micare is built on that idea: a glaze …» trimmed of «that idea:» (the idea is the slogan before it, «There are surfaces that don’t need relief to stand out. Light is enough.», left out), the second's first sentence as printed.) and awaits the owner's review."
+  ],
+  "name": "Micare",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με υάλωμα που αναδεικνύει ορυκτές λάμψεις και λεπτές σκούρες κουκκίδες, για εσωτερικούς και εξωτερικούς τοίχους.",
+    "en": "Porcelain tiles with a glaze that reveals mineral sparkles and subtle dark specks, for interior and exterior walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Micare βασίζεται σε ένα υάλωμα που αποκαλύπτει ορυκτές λάμψεις και λεπτές σκούρες κουκκίδες, οι οποίες εμφανίζονται και χάνονται ανάλογα με τη γωνία θέασης. Διατίθεται σε τρεις εντάσεις που διαφέρουν μόνο ως προς την περιεκτικότητα σε ορυκτά, και επιτρέπει να ρυθμίζεται η λάμψη και η οπτική ένταση χωρίς να αλλάζει η υφή στην αφή.",
+    "en": "Micare is built on a glaze that reveals mineral sparkles and subtle dark specks that appear and disappear depending on the viewing angle. Available in three intensities that vary only in their mineral content, it allows you to modulate brightness and visual impact without altering the texture to the touch."
+  },
+  "facts": [
+    {
+      "el": "18 χρώματα",
+      "en": "18 colours"
+    },
+    {
+      "el": "Εσωτερικά και εξωτερικά δάπεδα: μόνο Linen",
+      "en": "Indoor and outdoor floors: only Linen"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν. Τα μικρά μεγέθη και οι αρμοί μπορεί να βελτιώσουν την πρόσφυση, αλλά το προϊόν δεν είναι αντιολισθητικό.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 cm / 2”x6”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "linen-light",
+      "name": "Linen Light",
+      "swatch": "/media/wow-design/micare/139762-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "linen-medium",
+      "name": "Linen Medium",
+      "swatch": "/media/wow-design/micare/139863-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "linen-dark",
+      "name": "Linen Dark",
+      "swatch": "/media/wow-design/micare/139864-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "alpi-light",
+      "name": "Alpi Light",
+      "swatch": "/media/wow-design/micare/139867-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "alpi-medium",
+      "name": "Alpi Medium",
+      "swatch": "/media/wow-design/micare/139868-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "alpi-dark",
+      "name": "Alpi Dark",
+      "swatch": "/media/wow-design/micare/139869-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ambar-light",
+      "name": "Ambar Light",
+      "swatch": "/media/wow-design/micare/139763-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ambar-medium",
+      "name": "Ambar Medium",
+      "swatch": "/media/wow-design/micare/139865-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ambar-dark",
+      "name": "Ambar Dark",
+      "swatch": "/media/wow-design/micare/139866-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "saffron-light",
+      "name": "Saffron Light",
+      "swatch": "/media/wow-design/micare/141276-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "saffron-medium",
+      "name": "Saffron Medium",
+      "swatch": "/media/wow-design/micare/141277-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "saffron-dark",
+      "name": "Saffron Dark",
+      "swatch": "/media/wow-design/micare/141278-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "midnight-light",
+      "name": "Midnight Light",
+      "swatch": "/media/wow-design/micare/141279-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "midnight-medium",
+      "name": "Midnight Medium",
+      "swatch": "/media/wow-design/micare/141280-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "midnight-dark",
+      "name": "Midnight Dark",
+      "swatch": "/media/wow-design/micare/141281-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "evergreen-light",
+      "name": "Evergreen Light",
+      "swatch": "/media/wow-design/micare/141282-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "evergreen-medium",
+      "name": "Evergreen Medium",
+      "swatch": "/media/wow-design/micare/141283-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "evergreen-dark",
+      "name": "Evergreen Dark",
+      "swatch": "/media/wow-design/micare/141284-3.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "5x15 cm / 2”x6”",
+        "thickness": 8.5,
+        "codes": {
+          "linen-light": "139762",
+          "linen-medium": "139863",
+          "linen-dark": "139864",
+          "alpi-light": "139867",
+          "alpi-medium": "139868",
+          "alpi-dark": "139869",
+          "ambar-light": "139763",
+          "ambar-medium": "139865",
+          "ambar-dark": "139866",
+          "saffron-light": "141276",
+          "saffron-medium": "141277",
+          "saffron-dark": "141278",
+          "midnight-light": "141279",
+          "midnight-medium": "141280",
+          "midnight-dark": "141281",
+          "evergreen-light": "141282",
+          "evergreen-medium": "141283",
+          "evergreen-dark": "141284"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/micare/amb14-linen-light-linen-dark-linen-mediu-rim-linen-dark-canale-linen-dark-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Μπάνιο με καμπύλο τοίχο από πλακάκια Micare Linen Light, Linen Dark και Micare Rim Linen Dark σε κάθετη τοποθέτηση, βάση νιπτήρα επενδυμένη με Micare Rim και Micare Canale Linen Dark, και πλακάκια Micare Linen Medium στο δάπεδο",
+        "en": "A bathroom with a curved wall of Micare Linen Light, Linen Dark and Micare Rim Linen Dark tiles laid upright, a basin pedestal clad in Micare Rim and Micare Canale Linen Dark, and Micare Linen Medium tiles on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/micare/amb04-ambar-medium-ambar-dark-linen-medium-1.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Υπνοδωμάτιο με τοίχο από πλακάκια Micare Ambar Medium, Ambar Dark και Linen Medium σε οριζόντια τοποθέτηση και τυχαία σύνθεση πίσω από το κρεβάτι, και πλακάκια Micare Linen Medium στο δάπεδο",
+        "en": "A bedroom with a wall of Micare Ambar Medium, Ambar Dark and Linen Medium tiles laid horizontally in a random composition behind the bed, and Micare Linen Medium tiles on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/micare/paneles-micare-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Micare σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Micare tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "MICARE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος MICARE, σελίδα PDF 21 (σελίδα 40 του καταλόγου)",
+      "en": "WOW, catalogue MICARE, PDF page 21 (catalogue page 40)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "48,0 mm +/- 0,5 mm x 148,0 mm +/- 0,9 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ελάχιστο 1300 N",
+            "en": "Minimum 35 N/mm2; Minimum 1300 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 3: Linen Light, Linen Medium & Linen Dark"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V1"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Micare",
+        "en": "Micare catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Micare",
+        "en": "Micare packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

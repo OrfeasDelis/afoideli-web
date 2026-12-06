@@ -1,0 +1,115 @@
+{
+  "id": "wow-design-marble-marble-pixel",
+  "slug": "wow-design-marble-marble-pixel",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MARBLE | WELLNESS, catalogue (PDF)",
+      "file": "scraping/WOW/MARBLE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/MARBLE-web-baja.pdf",
+      "page": "PDF pages 1, 3, 4, 6, 8, 9, 14, 15",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, WELLNESS MARBLE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MARBLE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_MARBLE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/marble/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Marble Pixel",
+  "brand": "wow-design",
+  "collection": "wow-design-marble",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6\"x6\"",
+      "thickness": 8.5,
+      "codes": {
+        "green": "142012"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/marble/132925-marble-green.webp",
+      "status": "documented",
+      "note": {
+        "el": "142012",
+        "en": "142012"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ, αντιολισθητικό R11 (ματ)",
+        "en": "Matt, R11 Non-Slip (Matt)"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-marble-marble-pixel/142012-marble-green.webp",
+      "width": 561,
+      "height": 562,
+      "alt": {
+        "el": "Marble Pixel Green, ψηφιδωτό",
+        "en": "Marble Pixel Green, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-marble-marble-pixel/142012-marble-green.webp",
+      "width": 561,
+      "height": 562,
+      "alt": {
+        "el": "Marble Pixel Green, ψηφιδωτό",
+        "en": "Marble Pixel Green, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

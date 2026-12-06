@@ -1,0 +1,86 @@
+{
+  "id": "wow-design-fez-rounded-edge",
+  "slug": "wow-design-fez-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/fez/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «All Colous (No metallics)» (as printed); the catalogue prints «Available in all colours.» under «ROUNDED EDGE FEZ 0.43”x5” / 1,1x12,5 cm» (PDF page 4), and names it «Fez Bullnose» in its price codes (PDF page 20).",
+    "Its photograph (RoundedEdge_15.jpg) is on the page as fetched in a browser, not in the saved copy; it shows a white piece with a rounded profile, its file's name proving nothing about its colour.",
+    "The page prints no thickness for it; the catalogue's drawing «ROUNDED EDGE FEZ» (PDF page 20) prints 125 mm, 35 mm / 1.38 in, and 11 mm / 0.43 in beside its profile: a piece without a code has no size row to carry it.",
+    "It has no article code: the card prints «(WS3)», which the catalogue prints as the price code of «Fez Bullnose» (PDF page 20).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-fez",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1,1x12,5cm / 0.43\"x5\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-fez-rounded-edge/roundededge-15.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα FEZ, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+        "en": "A FEZ Rounded Edge piece, a slim length with a rounded profile, photographed in white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-fez-rounded-edge/roundededge-15.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα FEZ, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+        "en": "A FEZ Rounded Edge piece, a slim length with a rounded profile, photographed in white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

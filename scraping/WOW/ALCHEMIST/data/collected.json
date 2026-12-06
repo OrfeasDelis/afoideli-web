@@ -23,6 +23,16 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/alchemist/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "lang": "en",
+        "text": "Two complementary profiles, a minimalistic one and a bevelled that enhances the glazes properties, both in six estimulating colours for your senses.",
+        "sourceUrl": "catalogue.pdf#page=1"
       }
     ],
     "colours": [
@@ -61,7 +71,7 @@
       {
         "name": null,
         "size": "5.2x16 cm / 2”x6.3”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -97,7 +107,7 @@
         "family": "Alchemist Bevel",
         "kind": "variant",
         "size": "5.2x16 cm / 2”x6.3”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124119",
@@ -118,7 +128,7 @@
         "family": "Alchemist Bevel",
         "kind": "variant",
         "size": "5.2x16 cm / 2”x6.3”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124122",
@@ -139,7 +149,7 @@
         "family": "Alchemist Bevel",
         "kind": "variant",
         "size": "5.2x16 cm / 2”x6.3”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124123",
@@ -156,7 +166,50 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "52 mm +/- 0,75 mm x 160 mm +/- 0,5 % x 8,5 mm +/- 0,5 mm; 52 mm +/- 0,75 mm x 160 mm +/- 0,5 % x 11 mm +/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=12"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -463,7 +516,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/02/ALCHEMIST_web-1.pdf",
-        "title": null,
+        "title": "ALCHEMIST",
         "kind": "catalogue",
         "pages": 15,
         "textFile": "documents/text/catalogue.txt",
@@ -827,6 +880,12 @@
           "printed": "Rounded Edge               1,1x16 cm        10        0,25kg      1,6 m          200           320 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=13"
     ]
   },
   "products": [
@@ -890,6 +949,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «ALCHEMIST» (PDF page 1) and the packing sheet's «ALCHEMIST PACKING»; the thickness on PDF page 12 (Dimensional Features, two lines: 8,5 mm and 11 mm) and PDF page 13 (catalogue page 24, «05. TECHNICAL DRAWINGS»: two drawings without names, a flat face 8,5 mm / 0.33” and a bevelled face 11 mm / 0.43”, both 52 mm × 160 mm): 8,5 mm for the Alchemist tiles, 11 mm for Alchemist Bevel.",
+    "Technical table: PDF page 12 (catalogue page 23), «04. TECHNICAL FEATURES / CARACTERÍSTICAS TÉCNICAS», the white-body table, 7 rows, one per printed feature: the English label (the modulus row's two lines joined by a space), the norm (its two printed lines joined by a space) and the specification as printed, its printed lines joined by «; »; the superscript of «N/mm²» written «N/mm2» and the subscript of «Eb» inline; «mínimo» as printed (Spanish). The table prints no frost, slip, tone or body row.",
+    "The bold line above the table (PDF page 12) and the introduction's sentence on the two profiles (PDF page 1, as printed: «estimulating») are collected among the features.",
+    "Cites: PDF page 1 (the catalogue's introduction, which the copy quotes), page 3 (catalogue pages 4–5, «01. SIZES, COLOURS AND FINISHES»: «ALCHEMIST 5,2x16 cm / 2”x6.3”», «White body / Pasta blanca», Silk, Primrose and Pool and their Bevels, «ROUNDED EDGE 1,1x16 cm / 0.4”x6.3”» «Available in all Colours», and the bar photograph the record's card shows, captioned «Bar Tiles Primrose Bevel / Wall Tiles Silk / Floor Tiles Concrete Strip Light Grey Love Affairs Collection»), page 7 (the dining room the record's hero shows, captioned «Pool») and page 13 (the drawings' thickness)."
   ]
 }

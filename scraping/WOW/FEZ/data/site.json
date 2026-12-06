@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-fez",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια λευκής μάζας σε γυαλιστερά, ματ και μεταλλικά φινιρίσματα, για εσωτερικούς τοίχους.",
+      "en": "White body tiles in gloss, matt and metallic finishes, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Υπόκλιση στην αυτοκρατορική πόλη του Μαρόκου Φεζ και στη χειροτεχνία της, που θεωρείται ζωντανός πολιτιστικός θησαυρός. Σχεδιασμένα με παραδοσιακή προσέγγιση, που συνδυάζει ομορφιά και πρακτικότητα, ταιριάζουν σε κάθε προσεγμένο χώρο.",
+      "en": "Curtsey to the Imperial Moroccan city of Fez and its craft skills, considered as an alive cultural treasure. Designed with a traditional approach, that combines beauty and practicality, they are suitable for any neat environment."
     },
-    "source": "TODO",
+    "source": "WOW, FEZ collection page (en) and catalogue FEZ: the summary names the page's PRODUCT line («WHITE BODY»), its finishes («GLOSS», «MATT») and its paragraph's «metallics in steel and copper», and the uses table's one wall use («Indoor Wall»); the intro is the page's first paragraph, printed also as the catalogue's introduction (PDF page 3), as printed but for «worldwide famous» before «craft skills», left out as praise; the second paragraph («How to choose between the range of suggestive colours? … Twenty delightful alternatives full of life.») left out.",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,21 @@
       "en": "11 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+    "Pass; (Except metallic finishes)": "Επιτυχής· (εκτός από τα μεταλλικά φινιρίσματα)",
+    "GHA; (Except metallic finishes)": "GHA· (εκτός από τα μεταλλικά φινιρίσματα)",
+    "Class 5": "Κλάση 5",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "GLOSS, MATT": "Γυαλιστερό, ματ"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -120,18 +134,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/10-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με τοίχο από πλακάκια Fez Emerald Gloss σε κάθετη τοποθέτηση πίσω από έπιπλο με νιπτήρα και στρογγυλό καθρέφτη, και δάπεδο από πλακάκια Cottage Grey (συλλογή Cottage)",
+        "en": "A bathroom with a wall of Fez Emerald Gloss tiles laid upright behind a vanity and a round mirror, and a floor of Cottage Grey tiles (Cottage collection)"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/7-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με τοίχο από πλακάκια Fez Ocean Gloss σε οριζόντια, σταυρωτή τοποθέτηση πίσω από ελεύθερη μπανιέρα, και δάπεδο από πλακάκια Cottage White (συλλογή Cottage)",
+        "en": "A bathroom with a wall of Fez Ocean Gloss tiles laid horizontally in a staggered pattern behind a freestanding bath, and a floor of Cottage White tiles (Cottage collection)"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/PANELES_FEZ_ALTA_ok-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια FEZ σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of FEZ tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -140,15 +162,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος FEZ",
+        "en": "FEZ catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία FEZ",
+        "en": "FEZ packing"
       }
     }
   ],
@@ -156,7 +178,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All Colous (No metallics)», as printed, where a tile's colour stands: the piece is made in the collection's colours but the metallic Copper and Steel, which the record lists (the catalogue prints «Available in all colours.», PDF page 4)."
       },
       "FINISHES": {
         "key": "surface",
@@ -170,6 +192,22 @@
         "label": {
           "el": "Μέγεθος",
           "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Rounded Edge": {
+        "unknown": [
+          "The card prints «All Colous (No metallics)» (as printed); the catalogue prints «Available in all colours.» under «ROUNDED EDGE FEZ 0.43”x5” / 1,1x12,5 cm» (PDF page 4), and names it «Fez Bullnose» in its price codes (PDF page 20).",
+          "Its photograph (RoundedEdge_15.jpg) is on the page as fetched in a browser, not in the saved copy; it shows a white piece with a rounded profile, its file's name proving nothing about its colour.",
+          "The page prints no thickness for it; the catalogue's drawing «ROUNDED EDGE FEZ» (PDF page 20) prints 125 mm, 35 mm / 1.38 in, and 11 mm / 0.43 in beside its profile: a piece without a code has no size row to carry it.",
+          "It has no article code: the card prints «(WS3)», which the catalogue prints as the price code of «Fez Bullnose» (PDF page 20)."
+        ],
+        "alts": {
+          "images/page/RoundedEdge_15.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα FEZ, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+            "en": "A FEZ Rounded Edge piece, a slim length with a rounded profile, photographed in white"
+          }
         }
       }
     }
@@ -206,15 +244,54 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2021 Tendencias Cerámicas, PDF page 21).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 10 mm of every size row is the catalogue's technical drawing «FEZ» (PDF page 20); its technical table's Dimensional Features row (PDF page 19) prints none.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, finish and size the cards print, and no other: Copper and Steel in gloss only.",
+    "The uses table marks Indoor Wall and «Showers & Steam S.», for which the site has no use; it marks no outdoor wall, floor or pool use, and prints no slip or PEI row for the white body; the catalogue's technical table (PDF page 19) has none either.",
+    "The photographs print no captions on the page; the hero's bathroom is printed in the catalogue (PDF page 8) with the caption «Fez Ocean Gloss / Floor tiles Cottage White by Cottage Collection» and the card's bathroom (PDF page 5) with «Fez Emerald Gloss / Floor tiles: Cottage Grey by Cottage Collection», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints 42 pieces, 5,59 kg and 0,328 m² per box and 120 boxes per pallet for Fez, where the catalogue's packing table (2021) prints 62 pieces, 8,25 kg and 0,484 m² per box and 102 boxes per pallet (PDF page 20). The cards' references (W21, W36, WS3) are printed on no packing sheet: the catalogue's «07. PRICE CODE / CÓDIGO DE TARIFA» (PDF page 20) prints them as price codes (Fez W21, Fez Steel & Copper W36, Fez Bullnose WS3), which the record does not show.",
+    "The catalogue states that the collection «has been designed with a strong chromatic variation between pieces» and that the tiles should be checked before installation (PDF page 19), and prints «*Different colour shades randomly mixed within the box.» (PDF page 4).",
+    "The «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look of the site's tile sub-categories; FEZ is a white-body glazed wall tile after Moroccan craft, in gloss, matt and metallic glazes. The owner decides.",
+    "Facts: 11 colours as the page's «11 COLOURS» prints them (nine colours in gloss and matt, Copper and Steel in gloss; the catalogue's sizes page, PDF page 4); the paragraph's «Twenty delightful alternatives» counts the 20 colour-and-finish combinations the codes give. No floor use is marked, so no caveat.",
+    "Copy: the summary is composed of printed words (the page's body, finishes and «metallics», the uses table's «Indoor Wall»), since no printed sentence names both; «Curtsey» kept as printed (a word, not a slip); «worldwide famous» and «delightful» left out as praise.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body», «Λευκή μάζα»).",
+    "Rounded Edge: the code-less piece (WS3) as batch b's trims: type «Rounded Edge» (Στρογγυλεμένο τελείωμα, glossary-b.md), its «All Colous (No metallics)» left out with the reason, its «GLOSS, MATT» finish (glossary-b.md), the drawing's measures and the catalogue's other name for it («Fez Bullnose») in its unknown, and an alt text written once its photograph was seen.",
+    "Media seen 2026-12-06 in a contact sheet of the 27 settings and the two head photographs, then each choice at 700 px: hero 7-1.jpg (a bathroom in Ocean Gloss, 2000×1125, landscape: the tile page opens it across its width, the catalogue's PDF page 8, captioned), card 10-1.jpg (a bathroom in Emerald Gloss, 1500×2000, PDF page 5, captioned), wide PANELES_FEZ_ALTA_ok-scaled.jpg (the page's opening photograph, 2560×1441: the band). The square Fez_White, Fez_Grey_Matt2-1 and Fez_GraphiteMatt photographs are printed in no catalogue page: no caption ties their colours.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; the labels take GLOSSARY.md's Greek and glossary-b.md's «Modulus of rupture and breaking strength»; the modulus cell and «Class 5» the Greek batches b and d wrote; «(Except metallic finishes)» its own (glossary-e.md). No row is left out.",
+    "Cross-check (per/FEZ/crosscheck.json): 20 of 20 codes' colour, finish, size and series printed together on the catalogue's PDF page 4. No code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's choice, a matt card where there is one, else the gloss), seen in a contact sheet of the 11 pictures: each shows its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος FEZ, σελίδα PDF 19 (σελίδα 35 του καταλόγου)",
+      "en": "WOW, catalogue FEZ, PDF page 19 (catalogue page 35)"
+    },
+    "columns": [
+      {
+        "heading": "FEZ",
+        "value": "value"
+      }
+    ]
+  }
 }

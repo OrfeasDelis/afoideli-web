@@ -23,6 +23,21 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/pottery/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "lang": "en",
+        "text": "Different patterns randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=4"
+      },
+      {
+        "lang": "en",
+        "text": "Pottery Collection has been designed with a V2 chromatic variation between pieces. Prior to any installation, range of tiles should be checked by the client. No claims will be accepted after installation.",
+        "sourceUrl": "catalogue.pdf#page=12"
       }
     ],
     "colours": [
@@ -68,7 +83,7 @@
       {
         "name": null,
         "size": "5x15 cm / 2\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -103,7 +118,7 @@
       {
         "name": "Pottery Square",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -139,7 +154,7 @@
         "family": "Cosmic",
         "kind": "variant",
         "size": "5x15 cm / 2\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123893",
@@ -160,7 +175,7 @@
         "family": "Cosmic",
         "kind": "variant",
         "size": "5x15 cm / 2\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123894",
@@ -181,7 +196,7 @@
         "family": "Cosmic",
         "kind": "variant",
         "size": "5x15 cm / 2\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123895",
@@ -202,7 +217,7 @@
         "family": "Cosmic Square",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123887",
@@ -223,7 +238,7 @@
         "family": "Cosmic Square",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123888",
@@ -244,7 +259,7 @@
         "family": "Cosmic Square",
         "kind": "variant",
         "size": "15x15 cm / 6\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123889",
@@ -261,7 +276,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm+/- 5 %; 148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 2: Graphite; PEI 3: Grey; PEI 3: Natural; Gold (No comply)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA; Gold (No comply)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": ">3",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R10 / CLASS 1; DCOF >0,42; (only Pottery and Pottery Square)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V2",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=12"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -1113,7 +1201,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoPottery.pdf",
-        "title": null,
+        "title": "POTTERY",
         "kind": "catalogue",
         "pages": 15,
         "textFile": "documents/text/catalogue.txt",
@@ -1695,6 +1783,13 @@
           "printed": "15x15 cm         22        10,55 kg     0,482 m2         100         48,200 m2 / Cosmic Square"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=13"
     ]
   },
   "products": [],
@@ -1708,6 +1803,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «POTTERY» (PDF page 1) and the packing sheet's «POTTERY PACKING»; the thickness the catalogue prints twice and differently: 8,5 mm (± 5 %) in the technical table's Dimensional Features for both shapes (PDF page 12, catalogue page 21) and 10 mm / 0.39” in the drawings «POTTERY» and «POTTERY SQUARE» (PDF page 13, catalogue page 22). The rows take the table's 8,5 mm, the value the record's own technical table shows; the sidecar flags the conflict.",
+    "Technical table: PDF page 12 (catalogue page 21), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», 12 rows, one per printed feature: the English label, the norm (two printed lines of one norm joined by a space, two norms by «; ») and the specification as printed, its printed lines joined by «; » (Dimensional Features, Modulus of rupture, Abrasive resistance, Chemical resistance, Non-slip value); the superscript of «N/mm²» written «N/mm2» and the subscript of «Eb» inline, as Bejmat's; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells beside the «P» icon.",
+    "The bold line above the table (PDF page 12, as printed: «whith»), the sizes page's «Different patterns randomly mixed within the box» (PDF page 4) and the recommendations' «CHROMATIC VARIATION» paragraph (PDF page 12) are collected among the features.",
+    "Cites: PDF page 2 (the catalogue's introduction, which the copy quotes), page 4 (catalogue pages 4–5, «01. SIZES, COLOURS AND FINISHES»: «POTTERY SQUARE 15x15 cm / 6”x6”» and «COSMIC SQUARE 15x15 cm / 6”x6”» in Natural, Grey and Graphite, «POTTERY 5x15 cm / 2”x6”» in Natural, Grey, Graphite and Gold, «COSMIC 5x15 cm / 2”x6”» in Natural, Grey and Graphite), page 6 (the bar the record's hero shows, captioned «Pottery Grey / Cosmic Grey / Pottery Square Natural»), page 7 (the washbasin the record's card shows, captioned «Pottery Natural & Gold / Cosmic Natural») and page 13 (the drawings' 10 mm, the other thickness)."
   ]
 }

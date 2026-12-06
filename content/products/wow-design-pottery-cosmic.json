@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-pottery-cosmic",
+  "slug": "wow-design-pottery-cosmic",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, POTTERY, catalogue (PDF)",
+      "file": "scraping/WOW/POTTERY/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoPottery.pdf",
+      "page": "PDF pages 2, 4, 6, 7, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, POTTERY PACKING, packing list (PDF)",
+      "file": "scraping/WOW/POTTERY/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/POTTERY_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/pottery/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Cosmic",
+  "brand": "wow-design",
+  "collection": "wow-design-pottery",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x15 cm / 2\"x6\"",
+      "thickness": 8.5,
+      "codes": {
+        "natural": "123893",
+        "grey": "123894",
+        "graphite": "123895"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "natural",
+      "name": "Natural",
+      "swatch": "/media/wow-design/pottery/123884.webp",
+      "status": "documented",
+      "note": {
+        "el": "123893",
+        "en": "123893"
+      },
+      "image": 0
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/pottery/123885.webp",
+      "status": "documented",
+      "note": {
+        "el": "123894",
+        "en": "123894"
+      },
+      "image": 1
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/pottery/123886.webp",
+      "status": "documented",
+      "note": {
+        "el": "123895",
+        "en": "123895"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 cm / 2\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-pottery-cosmic/123893-animaciones-0006-fondo.webp",
+      "width": 900,
+      "height": 291,
+      "alt": {
+        "el": "Cosmic Natural, διακοσμητικό",
+        "en": "Cosmic Natural, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pottery-cosmic/123894-animacion-0006-fondo.webp",
+      "width": 900,
+      "height": 306,
+      "alt": {
+        "el": "Cosmic Grey, διακοσμητικό",
+        "en": "Cosmic Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-pottery-cosmic/123895-animacion-0006-fondo.webp",
+      "width": 900,
+      "height": 306,
+      "alt": {
+        "el": "Cosmic Graphite, διακοσμητικό",
+        "en": "Cosmic Graphite, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-pottery-cosmic/123893-animaciones-0006-fondo.webp",
+      "width": 900,
+      "height": 291,
+      "alt": {
+        "el": "Cosmic Natural, διακοσμητικό",
+        "en": "Cosmic Natural, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

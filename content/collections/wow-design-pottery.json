@@ -1,0 +1,365 @@
+{
+  "id": "wow-design-pottery",
+  "slug": "wow-design-pottery",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, POTTERY, catalogue (PDF)",
+      "file": "scraping/WOW/POTTERY/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoPottery.pdf",
+      "page": "PDF pages 2, 4, 6, 7, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, POTTERY PACKING, packing list (PDF)",
+      "file": "scraping/WOW/POTTERY/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/POTTERY_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/pottery/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2020 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The thickness is in conflict within the catalogue (the record's flag): 8,5 mm in its technical table (PDF page 12), 10 mm in its drawings (PDF page 13); the page prints none.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every colour and size the cards print, and no other, and prints no finish: the «MATT» of every card is the page's. Gold is printed in the 5x15 cm size only.",
+    "The uses table prints «Anti-Slip (DCOF)» «<0.42 Cosmic» and «>0.53 Pottery»; the catalogue prints «R10 / CLASS 1» and «DCOF >0,42» «(only Pottery and Pottery Square)» (PDF page 12): the record shows the catalogue's row as printed and not the page's figures.",
+    "The uses table also marks «Showers & Steam S.» (except Gold), for which the site has no use.",
+    "The photographs print no captions on the page; the hero's bar is printed in the catalogue (PDF page 6) with the caption «Pottery Grey / Cosmic Grey / Pottery Square Natural» and the card's washbasin (PDF page 7) with «Pottery Natural & Gold / Cosmic Natural», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints no row for Pottery Gold; the catalogue's packing table does (PDF page 13). The cards' references (W25, W18, WS6, W27, W21) are printed on no packing sheet, and this catalogue prints no price-code table.",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, catalogue POTTERY and Pottery collection page (en): the summary from the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls») and its introduction («Thick textures, austere and simple decorations», PDF page 2); the intro is the introduction's first two sentences as printed (PDF page 2; the page prints the first), spelling corrected: «porperties» → «properties».) and awaits the owner's review."
+  ],
+  "flags": [
+    "The catalogue prints two thicknesses for the same tiles: 8,5 mm (± 5 %) in its technical table's Dimensional Features for the 5x15 and 15x15 cm shapes (PDF page 12) and 10 mm / 0.39” in its technical drawings «POTTERY» and «POTTERY SQUARE» (PDF page 13); the page prints none. The record shows the table's 8,5 mm, for every size row and the Cosmic decors, until the maker says which is right."
+  ],
+  "name": "Pottery",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με έντονες υφές και λιτά, απλά διακοσμητικά, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with thick textures and austere, simple decorations, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από τη χειροτεχνία και από το κομμάτι της ιαπωνικής κουλτούρας που είναι αγκυρωμένο στην κεραμική, η οποία ανέδειξε τις ιδιότητες και τις φυσικές μορφές του πηλού. Καλλιτεχνική καθαρότητα, προτίμηση στα λιγότερο επεξεργασμένα φυσικά υλικά και μια παρθένα φρεσκάδα.",
+    "en": "Inspired in Crafts and the part of the Japanese culture anchored in Pottery, that emphasized the properties and natural forms of clay. Artistic purity, a taste for less treated natural materials and pristine freshness."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Δάπεδα, ντουζιέρες και πισίνα: εκτός από Gold",
+      "en": "Floors, showers and pool: except Gold"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x15 cm / 2\"x6\" · 15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "natural",
+      "name": "Natural",
+      "swatch": "/media/wow-design/pottery/123884.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/pottery/123885.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/pottery/123886.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "swatch": "/media/wow-design/pottery/123896.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "5x15 cm / 2\"x6\"",
+        "thickness": 8.5,
+        "codes": {
+          "natural": "123890",
+          "grey": "123891",
+          "graphite": "123892",
+          "gold": "123896"
+        }
+      },
+      {
+        "format": "Pottery Square: 15x15 cm / 6\"x6\"",
+        "thickness": 8.5,
+        "codes": {
+          "natural": "123884",
+          "grey": "123885",
+          "graphite": "123886"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/pottery/1-41.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Νιπτήρας σε έπιπλο με ψάθινες πόρτες, μπροστά σε τοίχο από πλακάκια Pottery Natural και Gold και Cosmic Natural σε κάθετη τοποθέτηση",
+        "en": "A washbasin on a cabinet with cane doors, in front of a wall of Pottery Natural and Gold and Cosmic Natural tiles laid upright"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/pottery/2-44.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπαρ με καμπύλη πρόσοψη επενδυμένη με πλακάκια Pottery Grey και Cosmic Grey σε κάθετη τοποθέτηση, και πλακάκια Pottery Square Natural στον τοίχο και στο δάπεδο",
+        "en": "A bar whose curved front is clad in Pottery Grey and Cosmic Grey tiles laid upright, with Pottery Square Natural tiles on the wall and floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/pottery/pottery-norm-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Pottery και Cosmic σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Pottery and Cosmic tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "POTTERY"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος POTTERY, σελίδα PDF 12 (σελίδα 21 του καταλόγου)",
+      "en": "WOW, catalogue POTTERY, PDF page 12 (catalogue page 21)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          {
+            "el": "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm+/- 5 %· 148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %",
+            "en": "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm+/- 5 %; 148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 2: Graphite· PEI 3: Grey· PEI 3: Natural· Gold (δεν συμμορφώνεται)",
+            "en": "PEI 2: Graphite; PEI 3: Grey; PEI 3: Natural; Gold (No comply)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          {
+            "el": "GHA· Gold (δεν συμμορφώνεται)",
+            "en": "GHA; Gold (No comply)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          ">3"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R10 / CLASS 1· DCOF >0,42· (μόνο Pottery και Pottery Square)",
+            "en": "R10 / CLASS 1; DCOF >0,42; (only Pottery and Pottery Square)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V2"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Pottery",
+        "en": "Pottery catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Pottery",
+        "en": "Pottery packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

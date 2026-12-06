@@ -28,6 +28,21 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fez/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "lang": "en",
+        "text": "*Different colour shades randomly mixed within the box.",
+        "sourceUrl": "catalogue.pdf#page=4"
+      },
+      {
+        "lang": "en",
+        "text": "Fez Collection has been designed with a strong chromatic variation between pieces. Prior to any installation, range of tiles should be checked by the client. No claims will be accepted after installation.",
+        "sourceUrl": "catalogue.pdf#page=19"
       }
     ],
     "colours": [
@@ -129,7 +144,7 @@
       {
         "name": null,
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -179,7 +194,7 @@
       {
         "name": null,
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -234,7 +249,50 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "62 mm +/- 0,75 mm x 125 mm +/- 0,75 mm",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass; (Except metallic finishes)",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA; (Except metallic finishes)",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=19"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1005,7 +1063,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoFez_.pdf",
-        "title": null,
+        "title": "FEZ",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -1747,6 +1805,13 @@
           "printed": "Rounded Edge   1,1x12,5 cm       40        0,60 kg     4,96 m         200           992 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=20"
     ]
   },
   "products": [
@@ -1810,6 +1875,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «FEZ» (PDF page 1) and the packing sheet's «FEZ PACKING»; the thickness, 10 mm, on PDF page 20 (catalogue page 36, «05. TECHNICAL DRAWINGS»: «FEZ» 62 mm × 125 mm, 10 mm / 0.39 in; «ROUNDED EDGE FEZ» 125 mm, 35 mm / 1.38 in and 11 mm / 0.43 in beside its profile); the technical table's Dimensional Features row prints no thickness.",
+    "Technical table: PDF page 19 (catalogue page 35), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», the white-body table, 7 rows, one per printed feature: the English label (the modulus row's two lines «Modulus of rupture and» / «breaking strength» joined by a space), the norm (its two printed lines «UNE-EN ISO» and «10545-…» joined by a space; the text layer cuts them at the page's edge, the rendered page prints them whole) and the specification as printed, two printed lines of one cell joined by «; » (the modulus row, «Pass» over «(Except metallic finishes)», «GHA» over «(Except metallic finishes)»); the superscript of «N/mm²» written «N/mm2» and the subscript of «Eb» inline; «mínimo» as printed (Spanish). The table prints no frost, slip, tone or body row.",
+    "The bold line above the table («Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)», PDF page 19), the sizes page's note «*Different colour shades randomly mixed within the box.» (PDF page 4) and the recommendations' «STRONG CHROMATIC VARIATION» paragraph (PDF page 19) are collected among the features, as printed.",
+    "Cites: PDF page 3 (the catalogue's introduction, which the copy quotes), page 4 (catalogue page 4, «02. SIZES, COLOURS AND FINISHES»: «FEZ* 2.5”x5” / 6,2x12,5 cm» with Mint, Emerald, Aqua, Ocean, Mustard, White, Warm, Grey and Graphite, each «Gloss» and «Matt», «FEZ STEEL & COPPER» with «Copper Gloss» and «Steel Gloss», and «ROUNDED EDGE FEZ 0.43”x5” / 1,1x12,5 cm» «Available in all colours.»), page 5 (the green bathroom the record's card shows, captioned «Fez Emerald Gloss / Floor tiles: Cottage Grey by Cottage Collection»), page 8 (the blue bathroom the record's hero shows, captioned «Fez Ocean Gloss / Floor tiles Cottage White by Cottage Collection») and page 20 (the drawings' thickness)."
   ]
 }

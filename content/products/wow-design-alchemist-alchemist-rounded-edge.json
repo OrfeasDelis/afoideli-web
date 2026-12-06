@@ -1,0 +1,86 @@
+{
+  "id": "wow-design-alchemist-alchemist-rounded-edge",
+  "slug": "wow-design-alchemist-alchemist-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/alchemist/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «Todos los colores» (Spanish, as printed); the catalogue prints «Available in all Colours / Disponible en todos los colores» under «ROUNDED EDGE 1,1x16 cm / 0.4”x6.3”» (PDF page 3).",
+    "Its photograph is the card's own and shows a white piece; the card names no colour for it.",
+    "No thickness is printed for it: the catalogue's drawings (PDF page 13) show the two tiles only.",
+    "It has no article code: the card prints «(WS3)», which the catalogue prints as the Rounded Edge's price code (PDF page 13).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Alchemist Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-alchemist",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "GLOSS"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1.1x16 cm / 0.4”x6.3”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-alchemist-alchemist-rounded-edge/alchemistrounded.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Alchemist, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+        "en": "An Alchemist Rounded Edge piece, a slim length with a rounded profile, photographed in white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-alchemist-alchemist-rounded-edge/alchemistrounded.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Alchemist, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+        "en": "An Alchemist Rounded Edge piece, a slim length with a rounded profile, photographed in white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-alchemist",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια λευκής μάζας σε γυαλιστερά, διάφανα σμάλτα, σε επίπεδο και λοξοτμημένο προφίλ, για εσωτερικούς τοίχους.",
+      "en": "White body tiles in shiny, translucent glazes, in a minimalistic and a bevelled profile, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Alchemist είναι κεραμική στην ουσία της, με κύρια αρχή την εφαρμογή του χρώματος. Παρουσιάζουμε μια παλέτα χρωμάτων γυαλιστερών και διάφανων, ειδικά αναπτυγμένη ώστε να αψηφά τους νόμους της βαρύτητας, καθώς το σμάλτο συσσωρεύεται στο ψηλό ανάγλυφο αντί για τις χαμηλότερες περιοχές.",
+      "en": "Alchemist collection, is ceramic in essence where the colour application is its main premise. We present a colour chart shiny, translucent and specially developed to defy the laws of gravity, for its glaze accumulation effect in the high relief instead of the lower areas."
     },
-    "source": "TODO",
+    "source": "WOW, catalogue ALCHEMIST and Alchemist collection page (en): the summary names the page's PRODUCT line («WHITE BODY»), the catalogue's introduction («shinny, translucid», «a minimalistic one and a bevelled», PDF page 1) and the uses table's one wall use («Indoor Wall»); the intro is the introduction's second and third sentences (PDF page 1; the page prints the second), spelling corrected: «shinny» → «shiny», «translucid» → «translucent»; «Alchemy is the transmutation of matter …», «both in six estimulating colours for your senses» and the slogan left out.",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,22 @@
       "en": "3 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+    "Pass": "Επιτυχής",
+    "Class 5": "Κλάση 5",
+    "Gloss": "Γυαλιστερό",
+    "GLOSS": "Γυαλιστερό",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "52 mm +/- 0,75 mm x 160 mm +/- 0,5 % x 8,5 mm +/- 0,5 mm; 52 mm +/- 0,75 mm x 160 mm +/- 0,5 % x 11 mm +/- 0,5 mm": "52 mm +/- 0,75 mm x 160 mm +/- 0,5 % x 8,5 mm +/- 0,5 mm· 52 mm +/- 0,75 mm x 160 mm +/- 0,5 % x 11 mm +/- 0,5 mm"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -67,18 +82,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/primrose-bevel-silk.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πάγκος καφέ με στρογγυλεμένο άκρο, επενδυμένος με πλακάκια Primrose Bevel σε κάθετη τοποθέτηση, με πλακάκια Silk στον τοίχο και πλακάκια Concrete Strip Light Grey (συλλογή Love Affairs) στο δάπεδο",
+        "en": "A café counter with a rounded end, clad in Primrose Bevel tiles laid upright, with Silk tiles on the wall and Concrete Strip Light Grey tiles (Love Affairs collection) on the floor"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/pool.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τραπεζαρία με τοίχο και καμπύλη κολόνα επενδυμένα με πλακάκια Alchemist Pool σε κάθετη τοποθέτηση",
+        "en": "A dining room with a wall and a curved column clad in Alchemist Pool tiles laid upright"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/alchemist-2026-scaled.jpg",
+      "alt": {
+        "el": "Όρθια πάνελ με πλακάκια σε λευκό, ροζ και απαλό γαλάζιο, πάνω σε ξύλινη βάση, σε μαύρο φόντο",
+        "en": "Upright panels of tiles in white, pink and pale blue, standing on a wooden plinth against a black background"
       },
       "caption": "none"
     }
@@ -87,15 +110,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Alchemist",
+        "en": "Alchemist catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Alchemist",
+        "en": "Alchemist packing"
       }
     }
   ],
@@ -103,8 +126,8 @@
     "by": "family",
     "types": {
       "Alchemist Bevel": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       }
     },
     "imageMode": "isolated",
@@ -114,7 +137,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «Todos los colores» (Spanish for «All colours»), as printed, where a tile's colour stands: the piece is made in the collection's colours, which the record lists (the catalogue: «Available in all Colours / Disponible en todos los colores», PDF page 3)."
       },
       "FINISHES": {
         "key": "surface",
@@ -128,6 +151,22 @@
         "label": {
           "el": "Μέγεθος",
           "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Alchemist Rounded Edge": {
+        "unknown": [
+          "The card prints «Todos los colores» (Spanish, as printed); the catalogue prints «Available in all Colours / Disponible en todos los colores» under «ROUNDED EDGE 1,1x16 cm / 0.4”x6.3”» (PDF page 3).",
+          "Its photograph is the card's own and shows a white piece; the card names no colour for it.",
+          "No thickness is printed for it: the catalogue's drawings (PDF page 13) show the two tiles only.",
+          "It has no article code: the card prints «(WS3)», which the catalogue prints as the Rounded Edge's price code (PDF page 13)."
+        ],
+        "alts": {
+          "images/products/alchemistRounded.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα Alchemist, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+            "en": "An Alchemist Rounded Edge piece, a slim length with a rounded profile, photographed in white"
+          }
         }
       }
     }
@@ -170,15 +209,57 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L., PDF page 14).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the Alchemist tiles and the 11 mm of the Alchemist Bevel pieces are the catalogue's (PDF page 12, the two lines of Dimensional Features; PDF page 13, two drawings printed without names: the bevelled tile 11 mm, the flat one 8,5 mm).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes page (PDF page 3) prints every colour and piece the cards print, and no other, and prints no finish: the «GLOSS» of every card is the page's.",
+    "The catalogue's introduction prints the two profiles «both in six estimulating colours» (PDF page 1), and its packing and price-code tables name a fourth colour, Sage (PDF page 13); its sizes page (PDF page 3), the packing sheet and the website print three, Silk, Primrose and Pool, which the record shows.",
+    "The uses table marks Indoor Wall and «Showers & Steam S.», for which the site has no use; it marks no outdoor, floor or pool use, and prints no slip or PEI row for the white body; the catalogue's technical table (PDF page 12) has none either.",
+    "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 3) with «Bar Tiles Primrose Bevel / Wall Tiles Silk / Floor Tiles Concrete Strip Light Grey Love Affairs Collection» and the hero's dining room (PDF page 7) with «Pool», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, whose m² per box (0,502 and 0,402) differ from the catalogue's packing table (0,499 and 0,399, PDF page 13); the record has no field for them. The cards' references (W14, W18, WS3) are printed on no packing sheet: the catalogue prints them under the colours and the Rounded Edge on its sizes page (PDF page 3) and, under «07. PRICE CODE / CÓDIGO DE TARIFA» (PDF page 13), as price codes (W14 the tiles, W18 the Bevels, WS3 the Rounded Edge), which the record does not show.",
+    "The «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look of the site's tile sub-categories; Alchemist is a white-body gloss glaze in a flat and a bevelled profile. The owner decides.",
+    "Facts: 3 colours as the page's «3 COLOURS» and the catalogue's sizes page (PDF page 3) print them; the introduction's «six» colours and the tables' Sage are in unknown. No floor use is marked, so no caveat.",
+    "Copy: the summary is composed of printed words (the body, the introduction's glazes and profiles, the uses table's wall); the intro is two printed sentences, «shinny» and «translucid» corrected.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body», «Λευκή μάζα»).",
+    "Decor type: «Alchemist Bevel», the bevelled profile, 11 mm against the flat tile's 8,5 mm, whose glaze the catalogue says gathers «in the high relief» (PDF page 1): «3D decor» (Τρισδιάστατο διακοσμητικό), as batch b typed the 11 mm «3DB Bevel».",
+    "Alchemist Rounded Edge: the code-less piece (WS3) as batch b's trims: type «Rounded Edge» (Στρογγυλεμένο τελείωμα, glossary-b.md), its «Todos los colores» left out with the reason, its «GLOSS» finish, and an alt text written once its photograph was seen.",
+    "Media seen 2026-12-06 in a contact sheet of the 13 settings, then the three choices and the Rounded Edge's photograph at 550 px: hero pool.jpg (a dining room in Pool, 2000×1429, the only landscape setting; the catalogue's PDF page 7, captioned «Pool»), card primrose-bevel-silk.jpg (a café counter, square 2000 px, the sizes page's photograph, PDF page 3, captioned by role), wide alchemist-2026-scaled.jpg (the page's opening photograph, 2560×1440, ratio 1.78: the band; it names no colour, so its alt text names none).",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; the labels take GLOSSARY.md's Greek and glossary-b.md's «Modulus of rupture and breaking strength»; the modulus cell and «Class 5» the Greek batches b and d wrote. No row is left out.",
+    "Cross-check (per/ALCHEMIST/crosscheck.json): 6 of 6 codes' colour, piece and size printed together on the catalogue's PDF pages 3 and 13. No article code is printed in the catalogue.",
+    "The catalogue's packing table in inches (PDF page 13) also prints two rows of another collection's, «Pottery & Cosmic» and «Pottery Square & Cosmic Square»: not Alchemist's, not shown.",
+    "Thickness tie seen 2026-12-06 in the drawings of PDF page 13: the bevelled face is drawn with 11 mm (0.43”), the flat face with 8,5 mm (0.33”).",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's choice), seen in a contact sheet of the 3 pictures and the 4 product photographs: each shows its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος ALCHEMIST, σελίδα PDF 12 (σελίδα 23 του καταλόγου)",
+      "en": "WOW, catalogue ALCHEMIST, PDF page 12 (catalogue page 23)"
+    },
+    "columns": [
+      {
+        "heading": "ALCHEMIST",
+        "value": "value"
+      }
+    ]
+  }
 }

@@ -1,0 +1,87 @@
+{
+  "id": "wow-design-bits-bits-edge",
+  "slug": "wow-design-bits-bits-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/bits/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «All colours»; the catalogue prints «* Available in all Bits Colours» under «EDGE 0,8x11, 6 cm / 0.31”x4.6”» (PDF page 3).",
+    "Its photograph is the card's own, a white piece; its file is named «edgeAntique.jpg», which proves nothing about what it shows.",
+    "The page prints no thickness for it; the catalogue's drawing «Bits Edge» (PDF page 15) prints 8,5 mm / 0.33 in beside its profile and 8 mm / 0.31 in across it: a piece without a code has no size row to carry it.",
+    "The page's group «Bits Edge» is subtitled «WHITE BODY», where the page's PRODUCT line prints «PORCELAIN BODY»; the catalogue prints no body for the piece.",
+    "It has no article code: the card prints «(WS3)», which the catalogue prints as the piece's price code (PDF page 14). The packing sheet prints no row for it; the catalogue's packing table does (PDF page 14), in pieces and linear metres.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Bits Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-bits",
+  "category": "tiles",
+  "type": {
+    "el": "Τελείωμα",
+    "en": "Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "0,8x11,6cm / 0.31\"x4.6\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-bits-bits-edge/edgeantique.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Τελείωμα Bits Edge, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+        "en": "A Bits Edge piece, a slim length with a rounded profile, photographed in white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-bits-bits-edge/edgeantique.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Τελείωμα Bits Edge, λεπτό κομμάτι με στρογγυλεμένο προφίλ, φωτογραφημένο σε λευκό",
+        "en": "A Bits Edge piece, a slim length with a rounded profile, photographed in white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

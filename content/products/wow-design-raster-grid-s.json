@@ -1,0 +1,276 @@
+{
+  "id": "wow-design-raster-grid-s",
+  "slug": "wow-design-raster-grid-s",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, RASTER, catalogue (PDF)",
+      "file": "scraping/WOW/RASTER/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/07/CATALOGO-RASTER.pdf",
+      "page": "PDF pages 2, 4, 10, 12, 19, 23, 24",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, RASTER PACKING, packing list (PDF)",
+      "file": "scraping/WOW/RASTER/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/RASTER_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/raster/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Grid S",
+  "brand": "wow-design",
+  "collection": "wow-design-raster",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6\"x6\"",
+      "thickness": 8.5,
+      "codes": {
+        "chalk": "131364",
+        "ash": "131365",
+        "mud": "131366",
+        "moss": "131367",
+        "deep-blue": "131368",
+        "basalt": "131369",
+        "clay": "131396",
+        "off-white": "131397"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/raster/131376.webp",
+      "status": "documented",
+      "note": {
+        "el": "131364",
+        "en": "131364"
+      },
+      "image": 0
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "swatch": "/media/wow-design/raster/131377.webp",
+      "status": "documented",
+      "note": {
+        "el": "131365",
+        "en": "131365"
+      },
+      "image": 1
+    },
+    {
+      "id": "mud",
+      "name": "Mud",
+      "swatch": "/media/wow-design/raster/131378.webp",
+      "status": "documented",
+      "note": {
+        "el": "131366",
+        "en": "131366"
+      },
+      "image": 2
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/raster/131379.webp",
+      "status": "documented",
+      "note": {
+        "el": "131367",
+        "en": "131367"
+      },
+      "image": 3
+    },
+    {
+      "id": "deep-blue",
+      "name": "Deep Blue",
+      "swatch": "/media/wow-design/raster/131380.webp",
+      "status": "documented",
+      "note": {
+        "el": "131368",
+        "en": "131368"
+      },
+      "image": 4
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/raster/131381.webp",
+      "status": "documented",
+      "note": {
+        "el": "131369",
+        "en": "131369"
+      },
+      "image": 5
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "swatch": "/media/wow-design/raster/131400.webp",
+      "status": "documented",
+      "note": {
+        "el": "131396",
+        "en": "131396"
+      },
+      "image": 6
+    },
+    {
+      "id": "off-white",
+      "name": "Off White",
+      "swatch": "/media/wow-design/raster/off-white-lines-s.webp",
+      "status": "documented",
+      "note": {
+        "el": "131397",
+        "en": "131397"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131364.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Chalk, διακοσμητικό",
+        "en": "Grid S Chalk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131365.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Ash, διακοσμητικό",
+        "en": "Grid S Ash, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131366.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Mud, διακοσμητικό",
+        "en": "Grid S Mud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131367.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Moss, διακοσμητικό",
+        "en": "Grid S Moss, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131368.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Deep Blue, διακοσμητικό",
+        "en": "Grid S Deep Blue, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131369.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Basalt, διακοσμητικό",
+        "en": "Grid S Basalt, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131396.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Clay, διακοσμητικό",
+        "en": "Grid S Clay, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131397.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Off White, διακοσμητικό",
+        "en": "Grid S Off White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-raster-grid-s/131364.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Grid S Chalk, διακοσμητικό",
+        "en": "Grid S Chalk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

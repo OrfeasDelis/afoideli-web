@@ -1,27 +1,58 @@
 {
   "slug": "wow-design-trencadis",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο σε διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles in different reliefs randomly mixed within the box, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κατασκευαστική τεχνική που ανέπτυξε ο Γκαουντί στη Βαρκελώνη. Χαρακτηρίζεται από τη χρήση ακανόνιστων θραυσμάτων διαφόρων υλικών για τη δημιουργία αφηρημένων ψηφιδωτών, εμπνευσμένων από τη μεσογειακή παράδοση.",
+      "en": "Constructive technique developed by Gaudí in Barcelona. It is characterized by the use of irregular fragments of various materials to create abstract mosaics inspired by Mediterranean tradition."
     },
-    "source": "TODO",
+    "source": "WOW, catalogue TRENCADIS and Trencadis collection page (en): the summary from the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls») and its sizes page («different reliefs randomly mixed within the box», PDF page 3); the intro is the catalogue's introduction (PDF page 1, the page's paragraph as printed), its first two sentences, the first trimmed of «Unique»; the third («This technique stands out in famous works such as Park Güell …») and the slogan left out.",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "4 χρώματα",
       "en": "4 colours"
+    },
+    {
+      "el": "Gaudi: τέσσερα διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Gaudi: four different reliefs randomly mixed within the box"
+    },
+    {
+      "el": "Guell: οκτώ διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Guell: eight different reliefs randomly mixed within the box"
+    },
+    {
+      "el": "Ντουζιέρες και πισίνα: μόνο με εποξειδικό αρμόστοκο",
+      "en": "Showers and pool: only with epoxy grout"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Matt": "Ματ",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "PEI 5: Chalk; PEI 4: Artic; PEI 3: Rila; PEI 2: Basalt": "PEI 5: Chalk· PEI 4: Artic· PEI 3: Rila· PEI 2: Basalt",
+    "R11 / CLASS 3 / DCOF >0,60: Rila; R10 / CLASS 2 / DCOF >0,42: Artic, Chalk & Basalt": "R11 / CLASS 3 / DCOF >0,60: Rila· R10 / CLASS 2 / DCOF >0,42: Artic, Chalk & Basalt",
+    "V4: Rila; V3: Artic; V2: Chalk & Basalt": "V4: Rila· V3: Artic· V2: Chalk & Basalt",
+    "GAUDI: 253,6 mm +/- 1,7 mm x 253,6 mm +/- 1,7 mm; GUELL: 69,7 mm +/- 1,7 mm x 280,5 mm +/- 2,0 mm": "GAUDI: 253,6 mm +/- 1,7 mm x 253,6 mm +/- 1,7 mm· GUELL: 69,7 mm +/- 1,7 mm x 280,5 mm +/- 2,0 mm"
+  },
   "optionImages": [
     {
       "option": "Chalk",
@@ -93,18 +124,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Guell-Chalk-copia-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Υπνοδωμάτιο με πλακάκια Guell Chalk στο κάτω μέρος του τοίχου πίσω από το κρεβάτι και στο δάπεδο",
+        "en": "A bedroom with Guell Chalk tiles on the lower wall behind the bed and on the floor"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Amb08_Gaudi-Artic-copia-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Χώρος με καμάρες και σκάλα, με δάπεδο από πλακάκια Gaudi Artic με σχέδιο από ακανόνιστα θραύσματα",
+        "en": "A space with arches and a staircase, its floor in Gaudi Artic tiles patterned with irregular fragments"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/TRENCADIS-2-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Trencadis σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Trencadis tiles in several colours, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -113,15 +152,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Trencadis",
+        "en": "Trencadis catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Trencadis",
+        "en": "Trencadis packing"
       }
     }
   ],
@@ -129,12 +168,12 @@
     "by": "family",
     "types": {
       "Gaudi": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       },
       "Guell": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       }
     },
     "imageMode": "isolated",
@@ -168,15 +207,63 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2024 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 10 mm of both pieces is the catalogue's technical drawings «GAUDI» and «GUELL» (PDF page 13); its technical table's Dimensional Features row (PDF page 12) prints none.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 3) prints both pieces in Chalk, Artic, Rila and Basalt, and no other, and prints no finish: the «MATT» of every card is the page's.",
+    "The uses table prints «Anti-Slip (DCOF)» «DCOF >0,60» for the collection; the catalogue prints «R11 / CLASS 3 / DCOF >0,60» for Rila and «R10 / CLASS 2 / DCOF >0,42» for Artic, Chalk and Basalt (PDF page 12): the record shows the catalogue's row as printed.",
+    "The uses table's PEI row prints «2 Mud, Coal & Basalt», «3 Rila, Ash & Sand», «4 Artic» and «5 Chalk», naming Mud, Coal, Ash and Sand, which this collection does not print; the catalogue prints PEI 5 Chalk, 4 Artic, 3 Rila and 2 Basalt (PDF page 12), which the record shows.",
+    "The uses table also marks «Showers & Steam S.» («Only with epoxy grout»), for which the site has no use.",
+    "The photographs print no captions on the page; the hero's hall is printed in the catalogue (PDF page 4) with the caption «Gaudi Artic» and the card's bedroom (PDF page 10) with «Guell Chalk», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W27, W20) are printed on no packing sheet: the catalogue's «05. PRICE CODE» (PDF page 12) prints them as the pieces' price codes (GAUDI W27, GUELL W20), which the record does not show.",
+    "The page's paragraph opens with «Available in the USA - Summer 2025», a notice the record does not show.",
+    "The «Pieces» and «Installation» ZIP files and the two videos (the «Installation Video» and the page's loop) are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look of the site's tile sub-categories; Trencadis reproduces Gaudí's broken-tile technique in porcelain relief pieces. The owner decides («artistic» or «decorative» may fit).",
+    "No plain tile: every card is a Gaudi or a Guell piece (MAPPING.md), so the record's colours are the cards' four single-colour labels, pictured by their Gaudi cards' photographs; the facts count 4 colours as the page's «4 COLOURS» and the catalogue's sizes page (PDF page 3) print them, the reliefs' counts as the catalogue prints them under each piece, and the uses table's «(Only with epoxy grout)» under Showers and Pool, in its words.",
+    "Piece types: «3D decor» (Τρισδιάστατο διακοσμητικό), GLOSSARY.md's type for pieces the catalogue calls reliefs («Four different reliefs», «Eight different reliefs», PDF page 3).",
+    "Copy: the summary joins the catalogue's features line and its reliefs' note; the intro is the introduction's first two sentences, «Unique» and the «famous works» sentence left out as praise.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Media seen 2026-12-06 in a contact sheet of the 9 settings and the head's photograph, then each choice at 800 px and in the catalogue's rendered pages: hero Amb08 (a hall with arches and a staircase, square 2000 px, the catalogue's PDF page 4, captioned «Gaudi Artic»), card Guell-Chalk (a bedroom, square 2000 px, PDF page 10, captioned), wide TRENCADIS-2-scaled.jpg (the page's opening photograph, 2560×1440: the band). Every settings photograph is square.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take GLOSSARY.md's Greek; the dimensional, PEI, non-slip and tone cells keep their printed names, classes and figures, with «· » for «; ».",
+    "Cross-check (per/TRENCADIS/crosscheck.json): 8 of 8 codes' piece, colour and size printed together on the catalogue's PDF page 3. No code is printed in the catalogue.",
+    "Option images: each colour's picture is its Gaudi card's photograph (the skeleton's choice, the largest of its cards), seen in a contact sheet of the 4 pictures and the 8 piece photographs: each shows its colour; the Artic card's file is named «0007_Fondo.jpg», which proves nothing, but it shows the Artic piece the catalogue prints (PDF page 3)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος TRENCADIS, σελίδα PDF 12 (σελίδα 22 του καταλόγου)",
+      "en": "WOW, catalogue TRENCADIS, PDF page 12 (catalogue page 22)"
+    },
+    "columns": [
+      {
+        "heading": "TRENCADIS",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain tile",
+        "note": "The row prints «-» in both its cells beside the «P» icon; the record's material line states the body."
+      }
+    ]
+  }
 }
