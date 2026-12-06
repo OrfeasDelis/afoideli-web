@@ -1,0 +1,563 @@
+{
+  "slug": "florim-buildtech20",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο με τον μπρουταλισμό του τσιμέντου και τη ζωντάνια των έντονων χρωμάτων.",
+      "en": "Porcelain stoneware with the brutalism of cement and the expressive vigor of bold colors."
+    },
+    "intro": {
+      "el": "Η συλλογή διευρύνει το σχεδιαστικό της φάσμα με μια νέα πρόταση που συνδυάζει δυναμικά την ουδετερότητα του τσιμέντου με την τόλμη των κορεσμένων χρωμάτων για την αρχιτεκτονική. Στα τέσσερα χρώματα White, Bone, Mud και Coal προστίθενται συμπαγή χρώματα μεγάλης χρωματικής έντασης, που τονίζουν τον «μπρουταλισμό» τους.",
+      "en": "The collection expands its design range through a new proposal promoting the powerful coupling of the neutrality of cement with the boldness of saturated colors destined for architecture. All four colors White, Bone, Mud, and Coal are joined by solid colors with strong chromatic intensity that emphasize their \"brutality\"."
+    },
+    "source": "Florim, Buildtech/2.0 collection page (en): the summary from the storytelling title («The brutalism of cement and the expressive vigor of bold colors») and the articles' production types («Fine porcelain stoneware», «Decorated porcelain stoneware»); the intro is the second sentence of the paragraph «Buildtech/, container of porcelain stoneware …» and the paragraph «All four colors White, Bone, Mud, and Coal …», as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "14 χρώματα",
+      "en": "14 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Τα Bold Colors, διακοσμημένο γρες πορσελανάτο, προορίζονται μόνο για επένδυση εσωτερικών τοίχων, και τοίχων ντουζιέρας.",
+      "en": "The Bold Colors, decorated porcelain stoneware, are intended only for covering indoor walls, shower walls included."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (CE) · διακοσμημένο γρες πορσελανάτο (Bold Colors)",
+        "en": "Fine porcelain stoneware (CE) · Decorated porcelain stoneware (Bold Colors)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte Soft": "Matte Soft",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class A (12° ≤ α < 18°)": "Κλάση A (12° ≤ α < 18°)",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 4": "Κλάση 4",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte PTV - R10 + PTV",
+      "id": "matte-ptv-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft - R9",
+      "id": "matte-soft-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11",
+      "id": "grip-r11",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Build White CE",
+      "image": "raw/images/products/Build White CE/766116_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Build White CE» shows this photograph, titled «Buildtech/2.0 Build White CE 120X120 Naturale - 766116»; it is the photograph of article 766116 («Build White CE 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Build White CE. Checked by build_florim.py."
+    },
+    {
+      "option": "Build Bone CE",
+      "image": "raw/images/products/Build Bone CE/766118_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Build Bone CE» shows this photograph, titled «Buildtech/2.0 Build Bone CE 120X120 Naturale - 766118»; it is the photograph of article 766118 («Build Bone CE 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Build Bone CE. Checked by build_florim.py."
+    },
+    {
+      "option": "Build Mud CE",
+      "image": "raw/images/products/Build Mud CE/766119_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Build Mud CE» shows this photograph, titled «Buildtech/2.0 Build Mud CE 120X120 Naturale - 766119»; it is the photograph of article 766119 («Build Mud CE 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Build Mud CE. Checked by build_florim.py."
+    },
+    {
+      "option": "Build Coal CE",
+      "image": "raw/images/products/Build Coal CE/766120_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Build Coal CE» shows this photograph, titled «Buildtech/2.0 Build Coal CE 120X120 Naturale - 766120»; it is the photograph of article 766120 («Build Coal CE 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Build Coal CE. Checked by build_florim.py."
+    },
+    {
+      "option": "Cream",
+      "image": "raw/images/products/Cream/766869.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cream» shows this photograph, titled «Buildtech/2.0 Cream 120X120 Naturale - 766869»; it is the photograph of article 766869 («Cream 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Cream. Checked by build_florim.py."
+    },
+    {
+      "option": "Mustard",
+      "image": "raw/images/products/Mustard/766868.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Mustard» shows this photograph, titled «Buildtech/2.0 Mustard 120X120 Naturale - 766868»; it is the photograph of article 766868 («Mustard 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Mustard. Checked by build_florim.py."
+    },
+    {
+      "option": "Scarlet",
+      "image": "raw/images/products/Scarlet/766872.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Scarlet» shows this photograph, titled «Buildtech/2.0 Scarlet 120X120 Naturale - 766872»; it is the photograph of article 766872 («Scarlet 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Scarlet. Checked by build_florim.py."
+    },
+    {
+      "option": "Crimson",
+      "image": "raw/images/products/Crimson/766873.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Crimson» shows this photograph, titled «Buildtech/2.0 Crimson 120X120 Naturale - 766873»; it is the photograph of article 766873 («Crimson 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Crimson. Checked by build_florim.py."
+    },
+    {
+      "option": "Fuchsia",
+      "image": "raw/images/products/Fuchsia/766875.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Fuchsia» shows this photograph, titled «Buildtech/2.0 Fuchsia 120X120 Naturale - 766875»; it is the photograph of article 766875 («Fuchsia 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Fuchsia. Checked by build_florim.py."
+    },
+    {
+      "option": "Burgundy",
+      "image": "raw/images/products/Burgundy/766874.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Burgundy» shows this photograph, titled «Buildtech/2.0 Burgundy 120X120 Naturale - 766874»; it is the photograph of article 766874 («Burgundy 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Burgundy. Checked by build_florim.py."
+    },
+    {
+      "option": "Sky",
+      "image": "raw/images/products/Sky/766871.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Sky» shows this photograph, titled «Buildtech/2.0 Sky 120X120 Naturale - 766871»; it is the photograph of article 766871 («Sky 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Sky. Checked by build_florim.py."
+    },
+    {
+      "option": "Midnight",
+      "image": "raw/images/products/Midnight/766870.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Midnight» shows this photograph, titled «Buildtech/2.0 Midnight 120X120 Naturale - 766870»; it is the photograph of article 766870 («Midnight 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Midnight. Checked by build_florim.py."
+    },
+    {
+      "option": "Teal",
+      "image": "raw/images/products/Teal/766866.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Teal» shows this photograph, titled «Buildtech/2.0 Teal 120X120 Naturale - 766866»; it is the photograph of article 766866 («Teal 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Teal. Checked by build_florim.py."
+    },
+    {
+      "option": "Bottle",
+      "image": "raw/images/products/Bottle/766877.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bottle» shows this photograph, titled «Buildtech/2.0 Bottle 120X120 Glossy - 766877»; it is the photograph of article 766877 («Bottle 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Bottle. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 11, 12, 14, 16, 17, 19, 20, 21 and 23)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 14 and 21)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Buildtech .pdf, PDF page 31)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/15_1827_015.jpg",
+      "alt": {
+        "el": "Μπάνιο με δύο νιπτήρες σε μακρύ ράφι μπροστά σε κόκκινο τοίχο και γυάλινη ντουζιέρα, σε Buildtech/2.0 Build Bone CE 120x120 cm και Burgundy 120x280 cm, Ματ",
+        "en": "A bathroom with two basins on a long shelf before a red wall and a glazed shower, in Buildtech/2.0 Build Bone CE 120x120 cm and Burgundy 120x280 cm, Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/01_1827_001.jpg",
+      "alt": {
+        "el": "Γραφείο με μακρύ λευκό τραπέζι εργασίας, υπολογιστές και λευκές καρέκλες μπροστά σε βιβλιοθήκες και πράσινο τοίχο, σε Buildtech/2.0 Build Mud CE 120x120 cm και Teal 120x280 cm, Ματ",
+        "en": "An office with a long white desk, computers and white chairs before bookshelves and a green wall, in Buildtech/2.0 Build Mud CE 120x120 cm and Teal 120x280 cm, Matte"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/09_1827_009.jpg",
+      "alt": {
+        "el": "Ενιαίος χώρος με κουζίνα, τραπεζαρία και καναπέ μπροστά σε τζαμαρία με θέα σε δασωμένο λόφο, σε Buildtech/2.0 Build White CE 120x120 cm Ματ",
+        "en": "An open living space with a kitchen, a dining table and a sofa before a glazed wall over a wooded hillside, in Buildtech/2.0 Build White CE 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Buildtech .pdf",
+      "label": {
+        "el": "Κατάλογος Buildtech/2.0",
+        "en": "Buildtech/2.0 catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1827 - BUILDTECH-2.0 - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Buildtech/2.0 (αγγλικά)",
+        "en": "Buildtech/2.0 technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, BUILDTECH-2.0 - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE PTV)· σελίδα 2, 9 mm (MATTE, MATTE PTV, MATTE SOFT, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, BUILDTECH-2.0 - Technical Features: page 1, 6 mm (MATTE, MATTE PTV); page 2, 9 mm (MATTE, MATTE PTV, MATTE SOFT, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE PTV",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE PTV), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SOFT",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE PTV",
+        "note": "1827 - BUILDTECH-2.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE PTV), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo muretto sfalsato 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Buildtech/2.0 Build Bone Ce Mosaico_3X3-30X30 Naturale 767495»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "withheld": [
+    {
+      "code": "767497",
+      "note": "767497 is not shown: the page prints it for the Mosaic 3x3 in Build Coal CE, 30x30, 9 mm, Matte, while the catalogue's code table (Cat_Buildtech .pdf, PDF page 29) prints «749497» in that cell, the Build Coal CE MATTE row of «mosaico tessere 3x3». Withheld until the two agree on the code."
+    }
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Buildtech/2.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Build Bone CE 120x120 cm (766118) and Burgundy 120x280 cm (766854), the head's office Build Mud CE 120x120 cm (766119) and Teal 120x280 cm (766846), the band's living space Build White CE 120x120 cm (766116).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 31), which prints the 20 mm tile's direct installation on grass or over gravel. The Bold Colors' restriction to indoor walls is the catalogue's decorated-tiles page (PDF page 43), which also advises against covering fireplaces or stoves with them; one of the catalogue's photographs is captioned «fireplace: bottle matte 120x280» (PDF page 9), a use the record does not name.",
+    "The technical table is the sheet's (BUILDTECH-2.0 - Technical Features), whose pages print the fine porcelain stoneware only (the CE colours: 6 mm MATTE and MATTE PTV, 9 mm, 20 mm): it has no page for the Bold Colors' decorated porcelain stoneware, whose technical values the record does not show. A cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page, high concentrations of acids and alkali on the 6 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The catalogue's code tables (PDF pages 29 and 30) also print pieces the page does not: a listello sfalsato 21x40 in every CE colour and surface (767502 to 767510), the mattoncino in Build Mud CE and Build Coal CE Matte (767513, 767514) and three corner steps (767538, 767539, 767547). The record shows what the page prints."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Decorated porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm'], 'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch a, 2026-12-06: setting photographs seen on per/BUILDTECH20/contact.jpg and each choice at full size; card 15_1827_015.jpg (bathroom), head the page's cover 01_1827_001.jpg (office), band 09_1827_009.jpg (4096x1556, 2.63, the widest; 11_1827_011.jpg at 1.78 is the other).",
+    "Withheld: 767497 (Mosaic 3x3 Build Coal CE Matte), printed «749497» in the catalogue's cell (PDF page 29). Every other decor and special-piece code agrees with the catalogue's tables (9 mm on PDF page 29, 6 mm on PDF page 30).",
+    "Facts: the Bold Colors' use restriction from the catalogue's PDF page 43 («Slabs decorated by innovative hand techniques intended only for covering indoor walls», «The material can also be used to cover the walls of showers»), cited through per/BUILDTECH20/readings.json. Key fact: the production types by colour group (CE fine, Bold Colors decorated), as the size rows print them.",
+    "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
+    "Uses: «outdoor» from per/BUILDTECH20/readings.json (PDF page 31, «Direct installation on grass»), verified by build_florim.py. Look: concrete («The brutalism of cement», «the neutrality of cement»)."
+  ]
+}

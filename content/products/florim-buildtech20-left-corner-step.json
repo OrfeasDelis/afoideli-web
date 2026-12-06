@@ -1,0 +1,224 @@
+{
+  "id": "florim-buildtech20-left-corner-step",
+  "slug": "florim-buildtech20-left-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Buildtech/2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Cat_Buildtech .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/95eb99bc-50f8-4ae5-b498-8cc843d7931e/pdf/Cat_Buildtech%20.pdf",
+      "page": "PDF pages 7, 31, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, BUILDTECH-2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/1827 - BUILDTECH-2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/63257bb2-1017-428e-b15a-7fac4b4e6bdd/pdf/1827%20-%20BUILDTECH-2.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c657b11a-bf02-403b-87f5-af08853ecbcd/pdf/Buildtech%202.0%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/79ffe41e-f1ce-4dac-83a5-9e8ee1c4b24b/pdf/Buildtech%202.0%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Magnum (6 mm) - Bold Colors, certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (6 mm) Bold Colors.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa7871dd-fe6f-4407-ab16-6db890233f9e/pdf/Buildtech%202.0%20%286%20mm%29%20Bold%20Colors.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d75b08f6-1782-45af-9072-3b0663ca9965/pdf/Buildtech%202.0%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/buildtech20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Left Corner Step",
+  "brand": "florim",
+  "collection": "florim-buildtech20",
+  "category": "tiles",
+  "type": {
+    "el": "Αριστερό γωνιακό σκαλοπάτι",
+    "en": "Left corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "build-bone-ce-matte-naturale": "767545",
+        "build-bone-ce-matte-soft": "767549",
+        "build-coal-ce-matte-soft": "767551",
+        "build-mud-ce-matte-naturale": "767546",
+        "build-mud-ce-matte-soft": "767550",
+        "build-white-ce-matte-naturale": "767544",
+        "build-white-ce-matte-soft": "767548"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "build-bone-ce-matte-naturale",
+      "name": "Build Bone CE",
+      "swatch": "/media/florim/buildtech20/766118-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767545",
+        "en": "767545"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "build-bone-ce-matte-soft",
+      "name": "Build Bone CE",
+      "swatch": "/media/florim/buildtech20/766118-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767549",
+        "en": "767549"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "build-coal-ce-matte-soft",
+      "name": "Build Coal CE",
+      "swatch": "/media/florim/buildtech20/766120-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767551",
+        "en": "767551"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "build-mud-ce-matte-naturale",
+      "name": "Build Mud CE",
+      "swatch": "/media/florim/buildtech20/766119-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767546",
+        "en": "767546"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "build-mud-ce-matte-soft",
+      "name": "Build Mud CE",
+      "swatch": "/media/florim/buildtech20/766119-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767550",
+        "en": "767550"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "build-white-ce-matte-naturale",
+      "name": "Build White CE",
+      "swatch": "/media/florim/buildtech20/766116-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767544",
+        "en": "767544"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "build-white-ce-matte-soft",
+      "name": "Build White CE",
+      "swatch": "/media/florim/buildtech20/766116-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767548",
+        "en": "767548"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-buildtech20-left-corner-step/gradino-angolo-sinistro.webp",
+      "width": 1134,
+      "height": 285,
+      "alt": {
+        "el": "Left Corner Step, αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left Corner Step, left corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-buildtech20-left-corner-step/gradino-angolo-sinistro.webp",
+      "width": 1134,
+      "height": 285,
+      "alt": {
+        "el": "Left Corner Step, αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left Corner Step, left corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

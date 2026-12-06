@@ -1,0 +1,1350 @@
+{
+  "id": "florim-buildtech20",
+  "slug": "florim-buildtech20",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Buildtech/2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Cat_Buildtech .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/95eb99bc-50f8-4ae5-b498-8cc843d7931e/pdf/Cat_Buildtech%20.pdf",
+      "page": "PDF pages 7, 31, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, BUILDTECH-2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/1827 - BUILDTECH-2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/63257bb2-1017-428e-b15a-7fac4b4e6bdd/pdf/1827%20-%20BUILDTECH-2.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c657b11a-bf02-403b-87f5-af08853ecbcd/pdf/Buildtech%202.0%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/79ffe41e-f1ce-4dac-83a5-9e8ee1c4b24b/pdf/Buildtech%202.0%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Magnum (6 mm) - Bold Colors, certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (6 mm) Bold Colors.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa7871dd-fe6f-4407-ab16-6db890233f9e/pdf/Buildtech%202.0%20%286%20mm%29%20Bold%20Colors.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Buildtech/2.0 Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BUILDTECH20/raw/documents/Buildtech 2.0 (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d75b08f6-1782-45af-9072-3b0663ca9965/pdf/Buildtech%202.0%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/buildtech20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Buildtech/2.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Build Bone CE 120x120 cm (766118) and Burgundy 120x280 cm (766854), the head's office Build Mud CE 120x120 cm (766119) and Teal 120x280 cm (766846), the band's living space Build White CE 120x120 cm (766116).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 31), which prints the 20 mm tile's direct installation on grass or over gravel. The Bold Colors' restriction to indoor walls is the catalogue's decorated-tiles page (PDF page 43), which also advises against covering fireplaces or stoves with them; one of the catalogue's photographs is captioned «fireplace: bottle matte 120x280» (PDF page 9), a use the record does not name.",
+    "The technical table is the sheet's (BUILDTECH-2.0 - Technical Features), whose pages print the fine porcelain stoneware only (the CE colours: 6 mm MATTE and MATTE PTV, 9 mm, 20 mm): it has no page for the Bold Colors' decorated porcelain stoneware, whose technical values the record does not show. A cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page, high concentrations of acids and alkali on the 6 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The catalogue's code tables (PDF pages 29 and 30) also print pieces the page does not: a listello sfalsato 21x40 in every CE colour and surface (767502 to 767510), the mattoncino in Build Mud CE and Build Coal CE Matte (767513, 767514) and three corner steps (767538, 767539, 767547). The record shows what the page prints.",
+    "767497 is not shown: the page prints it for the Mosaic 3x3 in Build Coal CE, 30x30, 9 mm, Matte, while the catalogue's code table (Cat_Buildtech .pdf, PDF page 29) prints «749497» in that cell, the Build Coal CE MATTE row of «mosaico tessere 3x3». Withheld until the two agree on the code.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Buildtech/2.0 collection page (en): the summary from the storytelling title («The brutalism of cement and the expressive vigor of bold colors») and the articles' production types («Fine porcelain stoneware», «Decorated porcelain stoneware»); the intro is the second sentence of the paragraph «Buildtech/, container of porcelain stoneware …» and the paragraph «All four colors White, Bone, Mud, and Coal …», as printed) and awaits the owner's review."
+  ],
+  "name": "Buildtech/2.0",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Γρες πορσελανάτο με τον μπρουταλισμό του τσιμέντου και τη ζωντάνια των έντονων χρωμάτων.",
+    "en": "Porcelain stoneware with the brutalism of cement and the expressive vigor of bold colors."
+  },
+  "intro": {
+    "el": "Η συλλογή διευρύνει το σχεδιαστικό της φάσμα με μια νέα πρόταση που συνδυάζει δυναμικά την ουδετερότητα του τσιμέντου με την τόλμη των κορεσμένων χρωμάτων για την αρχιτεκτονική. Στα τέσσερα χρώματα White, Bone, Mud και Coal προστίθενται συμπαγή χρώματα μεγάλης χρωματικής έντασης, που τονίζουν τον «μπρουταλισμό» τους.",
+    "en": "The collection expands its design range through a new proposal promoting the powerful coupling of the neutrality of cement with the boldness of saturated colors destined for architecture. All four colors White, Bone, Mud, and Coal are joined by solid colors with strong chromatic intensity that emphasize their \"brutality\"."
+  },
+  "facts": [
+    {
+      "el": "14 χρώματα",
+      "en": "14 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Τα Bold Colors, διακοσμημένο γρες πορσελανάτο, προορίζονται μόνο για επένδυση εσωτερικών τοίχων, και τοίχων ντουζιέρας.",
+      "en": "The Bold Colors, decorated porcelain stoneware, are intended only for covering indoor walls, shower walls included."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm · 30x60 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (CE) · διακοσμημένο γρες πορσελανάτο (Bold Colors)",
+        "en": "Fine porcelain stoneware (CE) · Decorated porcelain stoneware (Bold Colors)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "build-white-ce",
+      "name": "Build White CE",
+      "swatch": "/media/florim/buildtech20/766116-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "build-bone-ce",
+      "name": "Build Bone CE",
+      "swatch": "/media/florim/buildtech20/766118-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "build-mud-ce",
+      "name": "Build Mud CE",
+      "swatch": "/media/florim/buildtech20/766119-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "build-coal-ce",
+      "name": "Build Coal CE",
+      "swatch": "/media/florim/buildtech20/766120-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "/media/florim/buildtech20/766869.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "swatch": "/media/florim/buildtech20/766868.webp",
+      "status": "documented"
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet",
+      "swatch": "/media/florim/buildtech20/766872.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson",
+      "swatch": "/media/florim/buildtech20/766873.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fuchsia",
+      "name": "Fuchsia",
+      "swatch": "/media/florim/buildtech20/766875.webp",
+      "status": "documented"
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "swatch": "/media/florim/buildtech20/766874.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "/media/florim/buildtech20/766871.webp",
+      "status": "documented"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "swatch": "/media/florim/buildtech20/766870.webp",
+      "status": "documented"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": "/media/florim/buildtech20/766866.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bottle",
+      "name": "Bottle",
+      "swatch": "/media/florim/buildtech20/766877.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766859",
+          "mustard": "766858",
+          "scarlet": "766862",
+          "crimson": "766863",
+          "fuchsia": "766865",
+          "burgundy": "766864",
+          "sky": "766861",
+          "midnight": "766860",
+          "teal": "766856",
+          "bottle": "766857"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766674",
+          "mustard": "766672",
+          "scarlet": "766677",
+          "crimson": "766678",
+          "fuchsia": "766680",
+          "burgundy": "766679",
+          "sky": "766676",
+          "midnight": "766675",
+          "teal": "766668",
+          "bottle": "766671"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766879",
+          "mustard": "766878",
+          "scarlet": "766882",
+          "crimson": "766883",
+          "fuchsia": "766885",
+          "burgundy": "766884",
+          "sky": "766881",
+          "midnight": "766880",
+          "teal": "766876",
+          "bottle": "766877"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766900",
+          "mustard": "766899",
+          "scarlet": "766903",
+          "crimson": "766904",
+          "fuchsia": "766906",
+          "burgundy": "766905",
+          "sky": "766902",
+          "midnight": "766901",
+          "teal": "766897",
+          "bottle": "766898"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766849",
+          "mustard": "766848",
+          "scarlet": "766852",
+          "crimson": "766853",
+          "fuchsia": "766855",
+          "burgundy": "766854",
+          "sky": "766851",
+          "midnight": "766850",
+          "teal": "766846",
+          "bottle": "766847"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766660",
+          "mustard": "766659",
+          "scarlet": "766663",
+          "crimson": "766665",
+          "fuchsia": "766667",
+          "burgundy": "766666",
+          "sky": "766662",
+          "midnight": "766661",
+          "teal": "766657",
+          "bottle": "766658"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766869",
+          "mustard": "766868",
+          "scarlet": "766872",
+          "crimson": "766873",
+          "fuchsia": "766875",
+          "burgundy": "766874",
+          "sky": "766871",
+          "midnight": "766870",
+          "teal": "766866",
+          "bottle": "766867"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cream": "766890",
+          "mustard": "766889",
+          "scarlet": "766893",
+          "crimson": "766894",
+          "fuchsia": "766896",
+          "burgundy": "766895",
+          "sky": "766892",
+          "midnight": "766891",
+          "teal": "766886",
+          "bottle": "766888"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "build-white-ce": "766110",
+          "build-bone-ce": "766112",
+          "build-mud-ce": "766113",
+          "build-coal-ce": "766114"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "build-white-ce": "766121",
+          "build-bone-ce": "766123",
+          "build-mud-ce": "766124",
+          "build-coal-ce": "766125"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765240",
+          "build-bone-ce": "765241",
+          "build-mud-ce": "765242",
+          "build-coal-ce": "765243"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765276",
+          "build-bone-ce": "765277",
+          "build-mud-ce": "765278",
+          "build-coal-ce": "765279"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765292",
+          "build-bone-ce": "765293",
+          "build-mud-ce": "765294",
+          "build-coal-ce": "765295"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "build-white-ce": "766105",
+          "build-bone-ce": "766107",
+          "build-mud-ce": "766108",
+          "build-coal-ce": "766109"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "build-white-ce": "766116",
+          "build-bone-ce": "766118",
+          "build-mud-ce": "766119",
+          "build-coal-ce": "766120"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "build-white-ce": "766131",
+          "build-bone-ce": "766133",
+          "build-mud-ce": "766134",
+          "build-coal-ce": "766135"
+        }
+      }
+    ],
+    "matte-soft-r9": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765236",
+          "build-bone-ce": "765237",
+          "build-mud-ce": "765238",
+          "build-coal-ce": "765239"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765248",
+          "build-bone-ce": "765249",
+          "build-mud-ce": "765250",
+          "build-coal-ce": "765251"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765268",
+          "build-bone-ce": "765269",
+          "build-mud-ce": "765270",
+          "build-coal-ce": "765271"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765284",
+          "build-bone-ce": "765285",
+          "build-mud-ce": "765286",
+          "build-coal-ce": "765287"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765232",
+          "build-bone-ce": "765233",
+          "build-mud-ce": "765234",
+          "build-coal-ce": "765235"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765280",
+          "build-bone-ce": "765281",
+          "build-mud-ce": "765282",
+          "build-coal-ce": "765283"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765264",
+          "build-bone-ce": "765265",
+          "build-mud-ce": "765266",
+          "build-coal-ce": "765267"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765244",
+          "build-bone-ce": "765245",
+          "build-mud-ce": "765246",
+          "build-coal-ce": "765247"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765272",
+          "build-bone-ce": "765273",
+          "build-mud-ce": "765274",
+          "build-coal-ce": "765275"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "build-white-ce": "765288",
+          "build-bone-ce": "765289",
+          "build-mud-ce": "765290",
+          "build-coal-ce": "765291"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "build-white-ce": "765296",
+          "build-bone-ce": "765297",
+          "build-mud-ce": "765298",
+          "build-coal-ce": "765299"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "build-white-ce": {
+      "matte-r9": {
+        "src": "/media/florim/buildtech20/766116-01.webp",
+        "swatch": "/media/florim/buildtech20/766116-01.webp"
+      }
+    },
+    "build-bone-ce": {
+      "matte-r9": {
+        "src": "/media/florim/buildtech20/766118-01.webp",
+        "swatch": "/media/florim/buildtech20/766118-01.webp"
+      }
+    },
+    "build-mud-ce": {
+      "matte-r9": {
+        "src": "/media/florim/buildtech20/766119-01.webp",
+        "swatch": "/media/florim/buildtech20/766119-01.webp"
+      }
+    },
+    "build-coal-ce": {
+      "matte-r9": {
+        "src": "/media/florim/buildtech20/766120-01.webp",
+        "swatch": "/media/florim/buildtech20/766120-01.webp"
+      }
+    },
+    "cream": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766869.webp",
+        "swatch": "/media/florim/buildtech20/766869.webp"
+      }
+    },
+    "mustard": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766868.webp",
+        "swatch": "/media/florim/buildtech20/766868.webp"
+      }
+    },
+    "scarlet": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766872.webp",
+        "swatch": "/media/florim/buildtech20/766872.webp"
+      }
+    },
+    "crimson": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766873.webp",
+        "swatch": "/media/florim/buildtech20/766873.webp"
+      }
+    },
+    "fuchsia": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766875.webp",
+        "swatch": "/media/florim/buildtech20/766875.webp"
+      }
+    },
+    "burgundy": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766874.webp",
+        "swatch": "/media/florim/buildtech20/766874.webp"
+      }
+    },
+    "sky": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766871.webp",
+        "swatch": "/media/florim/buildtech20/766871.webp"
+      }
+    },
+    "midnight": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766870.webp",
+        "swatch": "/media/florim/buildtech20/766870.webp"
+      }
+    },
+    "teal": {
+      "matte": {
+        "src": "/media/florim/buildtech20/766866.webp",
+        "swatch": "/media/florim/buildtech20/766866.webp"
+      }
+    },
+    "bottle": {
+      "glossy": {
+        "src": "/media/florim/buildtech20/766877.webp",
+        "swatch": "/media/florim/buildtech20/766877.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/buildtech20/15-1827-015.webp",
+      "width": 1308,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με δύο νιπτήρες σε μακρύ ράφι μπροστά σε κόκκινο τοίχο και γυάλινη ντουζιέρα, σε Buildtech/2.0 Build Bone CE 120x120 cm και Burgundy 120x280 cm, Ματ",
+        "en": "A bathroom with two basins on a long shelf before a red wall and a glazed shower, in Buildtech/2.0 Build Bone CE 120x120 cm and Burgundy 120x280 cm, Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/buildtech20/01-1827-001.webp",
+      "width": 1600,
+      "height": 1441,
+      "alt": {
+        "el": "Γραφείο με μακρύ λευκό τραπέζι εργασίας, υπολογιστές και λευκές καρέκλες μπροστά σε βιβλιοθήκες και πράσινο τοίχο, σε Buildtech/2.0 Build Mud CE 120x120 cm και Teal 120x280 cm, Ματ",
+        "en": "An office with a long white desk, computers and white chairs before bookshelves and a green wall, in Buildtech/2.0 Build Mud CE 120x120 cm and Teal 120x280 cm, Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/buildtech20/09-1827-009.webp",
+      "width": 1600,
+      "height": 608,
+      "alt": {
+        "el": "Ενιαίος χώρος με κουζίνα, τραπεζαρία και καναπέ μπροστά σε τζαμαρία με θέα σε δασωμένο λόφο, σε Buildtech/2.0 Build White CE 120x120 cm Ματ",
+        "en": "An open living space with a kitchen, a dining table and a sofa before a glazed wall over a wooded hillside, in Buildtech/2.0 Build White CE 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm MATTE PTV",
+      "9 mm MATTE",
+      "9 mm MATTE PTV",
+      "9 mm MATTE SOFT",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, BUILDTECH-2.0 - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE PTV)· σελίδα 2, 9 mm (MATTE, MATTE PTV, MATTE SOFT, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, BUILDTECH-2.0 - Technical Features: page 1, 6 mm (MATTE, MATTE PTV); page 2, 9 mm (MATTE, MATTE PTV, MATTE SOFT, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "HA",
+          "HA",
+          "HB",
+          "HA",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Buildtech/2.0",
+        "en": "Buildtech/2.0 catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Buildtech/2.0 (αγγλικά)",
+        "en": "Buildtech/2.0 technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
