@@ -1,0 +1,325 @@
+{
+  "id": "wow-design-3d-bars-3db-bevel",
+  "slug": "wow-design-3d-bars-3db-bevel",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, 3D BARS, catalogue (PDF)",
+      "file": "scraping/WOW/3D-BARS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/3DBARS-CAT_low.pdf",
+      "page": "PDF pages 2, 4, 7, 8, 17, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, 3D BARS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/3D-BARS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/3D_BARS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/3d-bars/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "3DB Bevel",
+  "brand": "wow-design",
+  "collection": "wow-design-3d-bars",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12,5x25 / 5”x10”",
+      "thickness": 11,
+      "codes": {
+        "quartz-gloss": "135547",
+        "quartz-matt": "135546",
+        "jade-gloss": "135550",
+        "pearl-gloss": "135553",
+        "topaz-matt": "135554",
+        "saphire-gloss": "135552",
+        "emerald-gloss": "135551",
+        "onix-gloss": "135549",
+        "onix-matt": "135548"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "quartz-gloss",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/3d-bars/135537.webp",
+      "status": "documented",
+      "note": {
+        "el": "135547",
+        "en": "135547"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 0
+    },
+    {
+      "id": "quartz-matt",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/3d-bars/135537.webp",
+      "status": "documented",
+      "note": {
+        "el": "135546",
+        "en": "135546"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 1
+    },
+    {
+      "id": "jade-gloss",
+      "name": "Jade",
+      "swatch": "/media/wow-design/3d-bars/135541.webp",
+      "status": "documented",
+      "note": {
+        "el": "135550",
+        "en": "135550"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 2
+    },
+    {
+      "id": "pearl-gloss",
+      "name": "Pearl",
+      "swatch": "/media/wow-design/3d-bars/135544.webp",
+      "status": "documented",
+      "note": {
+        "el": "135553",
+        "en": "135553"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 3
+    },
+    {
+      "id": "topaz-matt",
+      "name": "Topaz",
+      "swatch": "/media/wow-design/3d-bars/135545.webp",
+      "status": "documented",
+      "note": {
+        "el": "135554",
+        "en": "135554"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 4
+    },
+    {
+      "id": "saphire-gloss",
+      "name": "Saphire",
+      "swatch": "/media/wow-design/3d-bars/135542.webp",
+      "status": "documented",
+      "note": {
+        "el": "135552",
+        "en": "135552"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 5
+    },
+    {
+      "id": "emerald-gloss",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/3d-bars/135543.webp",
+      "status": "documented",
+      "note": {
+        "el": "135551",
+        "en": "135551"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    },
+    {
+      "id": "onix-gloss",
+      "name": "Onix",
+      "swatch": "/media/wow-design/3d-bars/135540.webp",
+      "status": "documented",
+      "note": {
+        "el": "135549",
+        "en": "135549"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 7
+    },
+    {
+      "id": "onix-matt",
+      "name": "Onix",
+      "swatch": "/media/wow-design/3d-bars/135540.webp",
+      "status": "documented",
+      "note": {
+        "el": "135548",
+        "en": "135548"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12,5x25 / 5”x10”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135547.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Quartz Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Quartz Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135546.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Quartz Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Quartz Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135550.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Jade Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Jade Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135553.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Pearl Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Pearl Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135554.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Topaz Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Topaz Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135552.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Saphire Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Saphire Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135551.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Emerald Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Emerald Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135549.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Onix Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Onix Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135548.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Onix Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Onix Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-bevel/135547.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Bevel Quartz Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Bevel Quartz Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,27 +1,44 @@
 {
   "slug": "wow-design-3d-bars",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, από μικρές τρισδιάστατες ψηφίδες, γυαλιστερά και ματ, για εσωτερικούς τοίχους.",
+      "en": "Dry-pressed white body ceramic tiles composed of small 3D tesserae, in gloss and matt, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή συνδυάζει γεωμετρία μικρής κλίμακας με επιφάνειες που αλλάζουν με το φως και τη σκιά. Κάθε κομμάτι αποτελείται από μικρές τρισδιάστατες ψηφίδες, ικανές να μεταμορφώσουν κάθε χώρο με γυαλιστερά και ματ φινιρίσματα.",
+      "en": "This collection merges small-scale geometry with surfaces that transform with light and shadow. Each piece is composed of small 3D tesserae, capable of transforming any space with gloss and matte finishes."
     },
-    "source": "TODO",
+    "source": "WOW, 3D Bars collection page (en) and catalogue 3D BARS: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 17), the page's second paragraph («composed of small 3D tesserae», «gloss and matte») and the uses table («Indoor Wall»); the intro is the page's first two paragraphs, printed the same in the catalogue's introduction (PDF page 2), the first trimmed of its opening «Inspired by the most impressive reliefs and paying tribute to the pieces that have defined our brand’s success,»",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "7 χρώματα",
       "en": "7 colours"
+    },
+    {
+      "el": "Για τη σωστή ευθυγράμμιση των αρμών, συνιστάται να τοποθετούνται όλα τα κομμάτια προς την ίδια κατεύθυνση. Γι’ αυτό, στην πίσω πλευρά του κομματιού ένα βέλος δείχνει τον προσανατολισμό του.",
+      "en": "To ensure correct alignment of the joints, we recommend that all pieces be placed in the same direction. To do this, on the back of the piece there is an arrow that indicates the orientation of the piece."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Class 5": "Κλάση 5",
+    "Gloss": "Γυαλιστερό",
+    "Matt": "Ματ"
+  },
   "optionImages": [
     {
       "option": "Quartz",
@@ -84,18 +101,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/0002_AMB08_Diamond-Quartz-Matt.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος καφέ με ανάγλυφα πλακάκια 3DB Diamond Quartz Matt πάνω από πράσινους επενδυμένους πάγκους, με κρεμαστά φωτιστικά και μικρά τραπέζια, και δάπεδο από πλακάκια Solid S και XL Moss",
+        "en": "A café wall in 3DB Diamond Quartz Matt relief tiles above green upholstered benches, with pendant lamps and small tables, over a floor of Solid S and XL Moss tiles"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/0000_Amb16_Bevel-Saphire-Gloss.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοξωτή εσοχή με τοίχο από ανάγλυφα πλακάκια 3DB Bevel Sapphire Gloss, με μικρό τραπέζι, δύο σκαμπό και φωτιστικό τοίχου",
+        "en": "An arched alcove with a wall in 3DB Bevel Sapphire Gloss relief tiles, a small table, two stools and a wall lamp"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/3DBARS_PANELES_WEB-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια 3D Bars σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of 3D Bars tiles in several colours, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -104,15 +129,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος 3D Bars",
+        "en": "3D Bars catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία 3D Bars",
+        "en": "3D Bars packing"
       }
     }
   ],
@@ -120,12 +145,12 @@
     "by": "family",
     "types": {
       "3DB Diamond": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       },
       "3DB Bevel": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       }
     },
     "imageMode": "isolated",
@@ -158,15 +183,62 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last text page prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no plain tile: every card is a piece of 3DB Diamond or 3DB Bevel, so both are the collection's products and its colours are their single-colour labels, each pictured by its 3DB Diamond card.",
+    "The page prints no thickness: the 11 mm of every 3DB Diamond and 3DB Bevel row is the catalogue's (PDF page 19, the technical drawings «3DB Diamond» and «3DB Bevel», 11 mm / 0.43 in); the technical table's Dimensional Features (PDF page 17) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, finish, size and series the cards print, and no other.",
+    "The cards print the colour «Saphire»; the catalogue prints «Sapphire» (PDF pages 4 and 7), which the hero's alt text follows from its caption: the record keeps the cards' name.",
+    "The page's characteristics block prints «9 COLOURS», counting Quartz and Onix in matt and in gloss; the catalogue prints nine colour-and-finish names for each of 3DB Bevel and 3DB Diamond (PDF page 4): the record counts 7 colours.",
+    "The page's group heading prints «3DS BEVEL» over cards whose series is «3DB Bevel», which the catalogue prints «3DB BEVEL» (PDF page 4): the record names the product «3DB Bevel».",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 8) with the caption «3DB Diamond Quartz Matt / Floor: Solid S & XL Moss (Solid Collection)», and the hero's alcove (PDF page 7) with «3DB Bevel Sapphire Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' reference (W34) is printed on no packing sheet: the catalogue prints it as the price code (PDF pages 4 and 18).",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null: the page and the catalogue name no look in the taxonomy's words (pieces «composed of small 3D tesserae»); the owner may choose one.",
+    "Facts: 7 colours, the cards' single-colour labels (Quartz, Jade, Pearl, Topaz, Saphire, Emerald, Onix); the page's «9 COLOURS» named in unknown; the catalogue's warning on laying every piece in one direction (PDF page 18), whole sentences as printed. No floor use is marked, so no caveat.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»), Greek as GLOSSARY.md.",
+    "Media seen 2026-12-06 in a contact sheet of the 26 settings and the head's two page photographs, then each choice at 900 px: card 0002_AMB08_Diamond-Quartz-Matt.jpg (a café wall, square; the catalogue's PDF page 8, captioned «3DB Diamond Quartz Matt / Floor: Solid S & XL Moss (Solid Collection)»), hero 0000_Amb16_Bevel-Saphire-Gloss.jpg (an arched alcove, square: set beside the head; the catalogue's PDF page 7, captioned «3DB Bevel Sapphire Gloss ►»), wide 3DBARS_PANELES_WEB-scaled.jpg (the page's opening photograph, 2560×1441: the band). The catalogue prints most captions beside the facing still life; the bathroom of PDF page 10 was not chosen, its caption («3DB Bevel Quartz Matt») standing under the still life. The other page photograph, 3dbars-2.jpg (865×431), is too narrow for the band. No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and «Class 5» take the glossary's Greek; the dimensional cell keeps its head «3D Bars» as printed; the row «White body» is left out (two «-» cells).",
+    "Cross-check (per/3D-BARS/crosscheck.json): 16 of 18 codes ok and 2 «colour not printed» (135542, 135552, the Saphire cards): the catalogue prints the colour «Sapphire» (PDF pages 4 and 7), a spelling, not a missing colour; all 18 codes' colour, finish, size and series printed together on PDF page 4; no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own 3DB Diamond card photograph (the skeleton's), each looked at in the product contact sheet: every one shows its colour; the 3DB Bevel rows' photographs show their row's colour and finish.",
+    "Types: 3DB Diamond and 3DB Bevel «3D decor» (GLOSSARY.md), the page's «small 3D tesserae»; their drawings' relief 11 mm."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος 3D BARS, σελίδα PDF 17 (σελίδα 30 του καταλόγου)",
+      "en": "WOW, catalogue 3D BARS, PDF page 17 (catalogue page 30)"
+    },
+    "columns": [
+      {
+        "heading": "3D BARS",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White body",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

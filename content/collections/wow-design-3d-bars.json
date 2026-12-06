@@ -1,0 +1,294 @@
+{
+  "id": "wow-design-3d-bars",
+  "slug": "wow-design-3d-bars",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, 3D BARS, catalogue (PDF)",
+      "file": "scraping/WOW/3D-BARS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/3DBARS-CAT_low.pdf",
+      "page": "PDF pages 2, 4, 7, 8, 17, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, 3D BARS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/3D-BARS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/3D_BARS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/3d-bars/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last text page prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no plain tile: every card is a piece of 3DB Diamond or 3DB Bevel, so both are the collection's products and its colours are their single-colour labels, each pictured by its 3DB Diamond card.",
+    "The page prints no thickness: the 11 mm of every 3DB Diamond and 3DB Bevel row is the catalogue's (PDF page 19, the technical drawings «3DB Diamond» and «3DB Bevel», 11 mm / 0.43 in); the technical table's Dimensional Features (PDF page 17) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, finish, size and series the cards print, and no other.",
+    "The cards print the colour «Saphire»; the catalogue prints «Sapphire» (PDF pages 4 and 7), which the hero's alt text follows from its caption: the record keeps the cards' name.",
+    "The page's characteristics block prints «9 COLOURS», counting Quartz and Onix in matt and in gloss; the catalogue prints nine colour-and-finish names for each of 3DB Bevel and 3DB Diamond (PDF page 4): the record counts 7 colours.",
+    "The page's group heading prints «3DS BEVEL» over cards whose series is «3DB Bevel», which the catalogue prints «3DB BEVEL» (PDF page 4): the record names the product «3DB Bevel».",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 8) with the caption «3DB Diamond Quartz Matt / Floor: Solid S & XL Moss (Solid Collection)», and the hero's alcove (PDF page 7) with «3DB Bevel Sapphire Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' reference (W34) is printed on no packing sheet: the catalogue prints it as the price code (PDF pages 4 and 18).",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, 3D Bars collection page (en) and catalogue 3D BARS: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 17), the page's second paragraph («composed of small 3D tesserae», «gloss and matte») and the uses table («Indoor Wall»); the intro is the page's first two paragraphs, printed the same in the catalogue's introduction (PDF page 2), the first trimmed of its opening «Inspired by the most impressive reliefs and paying tribute to the pieces that have defined our brand’s success,») and awaits the owner's review."
+  ],
+  "name": "3D Bars",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, από μικρές τρισδιάστατες ψηφίδες, γυαλιστερά και ματ, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles composed of small 3D tesserae, in gloss and matt, for indoor walls."
+  },
+  "intro": {
+    "el": "Η συλλογή συνδυάζει γεωμετρία μικρής κλίμακας με επιφάνειες που αλλάζουν με το φως και τη σκιά. Κάθε κομμάτι αποτελείται από μικρές τρισδιάστατες ψηφίδες, ικανές να μεταμορφώσουν κάθε χώρο με γυαλιστερά και ματ φινιρίσματα.",
+    "en": "This collection merges small-scale geometry with surfaces that transform with light and shadow. Each piece is composed of small 3D tesserae, capable of transforming any space with gloss and matte finishes."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Για τη σωστή ευθυγράμμιση των αρμών, συνιστάται να τοποθετούνται όλα τα κομμάτια προς την ίδια κατεύθυνση. Γι’ αυτό, στην πίσω πλευρά του κομματιού ένα βέλος δείχνει τον προσανατολισμό του.",
+      "en": "To ensure correct alignment of the joints, we recommend that all pieces be placed in the same direction. To do this, on the back of the piece there is an arrow that indicates the orientation of the piece."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "quartz",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/3d-bars/135537.webp",
+      "status": "documented"
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "swatch": "/media/wow-design/3d-bars/135541.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "swatch": "/media/wow-design/3d-bars/135544.webp",
+      "status": "documented"
+    },
+    {
+      "id": "topaz",
+      "name": "Topaz",
+      "swatch": "/media/wow-design/3d-bars/135545.webp",
+      "status": "documented"
+    },
+    {
+      "id": "saphire",
+      "name": "Saphire",
+      "swatch": "/media/wow-design/3d-bars/135542.webp",
+      "status": "documented"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/3d-bars/135543.webp",
+      "status": "documented"
+    },
+    {
+      "id": "onix",
+      "name": "Onix",
+      "swatch": "/media/wow-design/3d-bars/135540.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/3d-bars/0002-amb08-diamond-quartz-matt.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Τοίχος καφέ με ανάγλυφα πλακάκια 3DB Diamond Quartz Matt πάνω από πράσινους επενδυμένους πάγκους, με κρεμαστά φωτιστικά και μικρά τραπέζια, και δάπεδο από πλακάκια Solid S και XL Moss",
+        "en": "A café wall in 3DB Diamond Quartz Matt relief tiles above green upholstered benches, with pendant lamps and small tables, over a floor of Solid S and XL Moss tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/3d-bars/0000-amb16-bevel-saphire-gloss.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Τοξωτή εσοχή με τοίχο από ανάγλυφα πλακάκια 3DB Bevel Sapphire Gloss, με μικρό τραπέζι, δύο σκαμπό και φωτιστικό τοίχου",
+        "en": "An arched alcove with a wall in 3DB Bevel Sapphire Gloss relief tiles, a small table, two stools and a wall lamp"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/3d-bars/3dbars-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 901,
+      "alt": {
+        "el": "Πάνελ με πλακάκια 3D Bars σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of 3D Bars tiles in several colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "3D BARS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος 3D BARS, σελίδα PDF 17 (σελίδα 30 του καταλόγου)",
+      "en": "WOW, catalogue 3D BARS, PDF page 17 (catalogue page 30)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "3D Bars; 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 12 N/mm2; ≥ 600 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V1"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος 3D Bars",
+        "en": "3D Bars catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία 3D Bars",
+        "en": "3D Bars packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

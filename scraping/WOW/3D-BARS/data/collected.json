@@ -33,6 +33,16 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/3d-bars/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "lang": "en",
+        "text": "WARNING! To ensure correct alignment of the joints, we recommend that all pieces be placed in the same direction. To do this, on the back of the piece there is an arrow that indicates the orientation of the piece.",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -94,7 +104,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "135537",
@@ -115,7 +125,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135538",
@@ -136,7 +146,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135541",
@@ -157,7 +167,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135544",
@@ -178,7 +188,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "135545",
@@ -199,7 +209,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135542",
@@ -220,7 +230,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135543",
@@ -241,7 +251,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135540",
@@ -262,7 +272,7 @@
         "family": "3DB Diamond",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "135539",
@@ -283,7 +293,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135547",
@@ -304,7 +314,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "135546",
@@ -325,7 +335,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135550",
@@ -346,7 +356,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135553",
@@ -367,7 +377,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "135554",
@@ -388,7 +398,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135552",
@@ -409,7 +419,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135551",
@@ -430,7 +440,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "135549",
@@ -451,7 +461,7 @@
         "family": "3DB Bevel",
         "kind": "variant",
         "size": "12,5x25 / 5”x10”",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "135548",
@@ -468,7 +478,62 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "3D Bars; 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 12 N/mm2; ≥ 600 N",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V1",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "White body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=17"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1135,7 +1200,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/3DBARS-CAT_low.pdf",
-        "title": null,
+        "title": "3D BARS",
         "kind": "catalogue",
         "pages": 21,
         "textFile": "documents/text/catalogue.txt",
@@ -1793,6 +1858,14 @@
           "printed": "3DB Bevel       12,5x25         13        6,450 kg    0,406 m2          138         56,028 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=18",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [],
@@ -1806,6 +1879,12 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; PDF pages 1-2 single, each later PDF page a spread of two catalogue pages): the cover's title «3D BARS» (PDF page 1) and the packing sheet's «3D BARS PACKING»; the thickness, 11 mm for every 3DB Diamond and 3DB Bevel row (all 12,5x25 cm), on PDF page 19 (catalogue page 34, the drawings «3DB Diamond» and «3DB Bevel», 11 mm / 0.43 in), since the technical table's Dimensional Features prints none.",
+    "Technical table, PDF page 17 (catalogue page 30), «03. TECHNICAL FEATURES», one row per printed feature: the English label (two printed lines of a label joined by a space), the norm's two lines joined by a space, the specification as printed, two lines of one cell joined by «; » (the dimensional cell's head «3D Bars» and its measure; the modulus cell's two values), the superscript and the subscript of «Eb» written inline; «Tone variation» prints «-» as its norm; the row «White body» prints «-» in both cells beside the body's icon.",
+    "Features: the bold line above the table (PDF page 17) and the «WARNING! ¡ATENCIÓN!» of PDF page 18 (catalogue page 32) on laying the pieces in one direction, as printed.",
+    "The sizes page (PDF page 4) and the inspiration captions (PDF page 7) print «Sapphire», where the cards print «Saphire» (and the colour filter's swatch file «sapphir»): one colour, spelt two ways; the record keeps the cards' «Saphire». The catalogue prints «3DB BEVEL» (PDF page 4), the page's group heading «3DS BEVEL» over cards whose series is «3DB Bevel».",
+    "The catalogue's price-code table (PDF page 18) prints W34 for 3DB BEVEL and 3DB DIAMOND, the reference the cards print in brackets after the code; not collected (no price data is shown).",
+    "Cites: PDF page 2 (the introduction, the same text as the page's paragraphs, which the copy quotes), page 4 (catalogue pages 4-5: «3DB BEVEL 12,5x25 cm / 5”x10”» and «3DB DIAMOND 12,5x25 cm / 5”x10”», each in Quartz Matt and Gloss, Topaz Matt, Onix Matt and Gloss, Jade Gloss, Pearl Gloss, Sapphire Gloss and Emerald Gloss), page 7 (the alcove the hero shows, captioned «3DB Bevel Sapphire Gloss ►»), page 8 (the café the card shows, captioned «3DB Diamond Quartz Matt / Floor: Solid S & XL Moss (Solid Collection)»), page 18 (the warning the facts state) and page 19 (the drawings' thickness)."
   ]
 }
