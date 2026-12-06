@@ -1,0 +1,279 @@
+{
+  "id": "florim-rilievi-rilievo-3",
+  "slug": "florim-rilievi-rilievo-3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Rilievi - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/CEDIT_libro-autore-RILIEVI_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/249a43af-2c57-4718-b8a6-1b0544bb9959/pdf/CEDIT_libro-autore-RILIEVI_2021.pdf",
+      "page": "PDF page 58",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Rilievi - Composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/composizioni_decori_rilievi_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ad21161f-9cdf-461a-bb96-8fa525196783/pdf/composizioni_decori_rilievi_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Rilievi - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/avvertenze-decori_rilievi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76b23755-b18c-429c-8f33-886f40ab771f/pdf/avvertenze-decori_rilievi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, RILIEVI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/1885 - RILIEVI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/11081336-d750-49fe-ae9e-96cb9d0d4776/pdf/1885%20-%20RILIEVI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Rilievi - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/composizioni_decori_rilievi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cc7f5a2-ef32-4272-90a0-6a48bcf26b24/pdf/composizioni_decori_rilievi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Rilievi, certificate (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/leed_rilievi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/11111173-71a0-4ba4-aebd-24e244239100/pdf/leed_rilievi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rilievi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Ardesia», «Bosco», «Cadmio», «Ciliegia», «Oltremare», «Ombra», «Tortora»). The rows of «Rilievo #3» print no colour of the collection as the colour list writes it: each title names its row by «Ardesia», «Bosco», «Cadmio», «Ciliegia», «Oltremare», «Ombra», «Tortora» (collection page data, e.g. «Rilievo #3 Ardesia - Matte», code 760372).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Rilievo #3",
+  "brand": "florim",
+  "collection": "florim-rilievi",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "36x36",
+      "thickness": 50,
+      "codes": {
+        "ardesia": "760372",
+        "bosco": "760371",
+        "cadmio": "760375",
+        "ciliegia": "760374",
+        "oltremare": "760373",
+        "ombra": "760369",
+        "tortora": "760370"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ardesia",
+      "name": "Ardesia",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760372",
+        "en": "760372"
+      },
+      "image": 0
+    },
+    {
+      "id": "bosco",
+      "name": "Bosco",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760371",
+        "en": "760371"
+      },
+      "image": 1
+    },
+    {
+      "id": "cadmio",
+      "name": "Cadmio",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760375",
+        "en": "760375"
+      },
+      "image": 2
+    },
+    {
+      "id": "ciliegia",
+      "name": "Ciliegia",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760374",
+        "en": "760374"
+      },
+      "image": 3
+    },
+    {
+      "id": "oltremare",
+      "name": "Oltremare",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760373",
+        "en": "760373"
+      },
+      "image": 4
+    },
+    {
+      "id": "ombra",
+      "name": "Ombra",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760369",
+        "en": "760369"
+      },
+      "image": 5
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "760370",
+        "en": "760370"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "36x36"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760372.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Ardesia, διακοσμητικό",
+        "en": "Rilievo #3 Ardesia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760371.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Bosco, διακοσμητικό",
+        "en": "Rilievo #3 Bosco, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760375.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Cadmio, διακοσμητικό",
+        "en": "Rilievo #3 Cadmio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760374.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Ciliegia, διακοσμητικό",
+        "en": "Rilievo #3 Ciliegia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760373.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Oltremare, διακοσμητικό",
+        "en": "Rilievo #3 Oltremare, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760369.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Ombra, διακοσμητικό",
+        "en": "Rilievo #3 Ombra, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760370.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Tortora, διακοσμητικό",
+        "en": "Rilievo #3 Tortora, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-rilievi-rilievo-3/760372.webp",
+      "width": 1063,
+      "height": 1063,
+      "alt": {
+        "el": "Rilievo #3 Ardesia, διακοσμητικό",
+        "en": "Rilievo #3 Ardesia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
