@@ -32,7 +32,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Trinity»). The rows of «Trinity» print no colour of the collection as the colour list writes it: each title names its row by «Trinity» (collection page data, e.g. «Trinity - Glossy», code 775658).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Trinity»). Trinity's one row (775658) is titled «Trinity - Glossy», which names no colour of the collection; the page data's colour field gives it Heritage Azure, and the catalogue prints it as «Heritage azure», GLOSSY, beside its code (Cat_Heritage Luxe .pdf, PDF page 79): its finish is named by the decor's own name, as the title prints it.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Trinity",
