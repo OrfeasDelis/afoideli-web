@@ -1,0 +1,184 @@
+{
+  "id": "wow-design-trencadis-guell",
+  "slug": "wow-design-trencadis-guell",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TRENCADIS, catalogue (PDF)",
+      "file": "scraping/WOW/TRENCADIS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/TRENCADIS_web-1.pdf",
+      "page": "PDF pages 1, 3, 4, 10, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TRENCADIS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TRENCADIS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TRENCADIS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/trencadis/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Guell",
+  "brand": "wow-design",
+  "collection": "wow-design-trencadis",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7x28 / 2.5”x11”",
+      "thickness": 10,
+      "codes": {
+        "chalk": "137023",
+        "basalt": "137022",
+        "artic": "137020",
+        "rila": "137016"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/trencadis/0006-134260.webp",
+      "status": "documented",
+      "note": {
+        "el": "137023",
+        "en": "137023"
+      },
+      "image": 0
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/trencadis/0003-134263.webp",
+      "status": "documented",
+      "note": {
+        "el": "137022",
+        "en": "137022"
+      },
+      "image": 1
+    },
+    {
+      "id": "artic",
+      "name": "Artic",
+      "swatch": "/media/wow-design/trencadis/0007-fondo.webp",
+      "status": "documented",
+      "note": {
+        "el": "137020",
+        "en": "137020"
+      },
+      "image": 2
+    },
+    {
+      "id": "rila",
+      "name": "Rila",
+      "swatch": "/media/wow-design/trencadis/0002-134266.webp",
+      "status": "documented",
+      "note": {
+        "el": "137016",
+        "en": "137016"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7x28 / 2.5”x11”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-trencadis-guell/137023.webp",
+      "width": 1600,
+      "height": 410,
+      "alt": {
+        "el": "Guell Chalk, τρισδιάστατο διακοσμητικό",
+        "en": "Guell Chalk, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-trencadis-guell/137022.webp",
+      "width": 1600,
+      "height": 400,
+      "alt": {
+        "el": "Guell Basalt, τρισδιάστατο διακοσμητικό",
+        "en": "Guell Basalt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-trencadis-guell/137020.webp",
+      "width": 1600,
+      "height": 402,
+      "alt": {
+        "el": "Guell Artic, τρισδιάστατο διακοσμητικό",
+        "en": "Guell Artic, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-trencadis-guell/137016.webp",
+      "width": 1600,
+      "height": 402,
+      "alt": {
+        "el": "Guell Rila, τρισδιάστατο διακοσμητικό",
+        "en": "Guell Rila, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-trencadis-guell/137023.webp",
+      "width": 1600,
+      "height": 410,
+      "alt": {
+        "el": "Guell Chalk, τρισδιάστατο διακοσμητικό",
+        "en": "Guell Chalk, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

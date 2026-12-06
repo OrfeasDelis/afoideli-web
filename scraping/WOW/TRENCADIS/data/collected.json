@@ -38,6 +38,21 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/trencadis/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "lang": "en",
+        "text": "Four different reliefs randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=3"
+      },
+      {
+        "lang": "en",
+        "text": "Eight different reliefs randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=3"
       }
     ],
     "colours": [
@@ -78,7 +93,7 @@
         "family": "Gaudi",
         "kind": "variant",
         "size": "25,5x25,5 / 10”x10”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137006",
@@ -99,7 +114,7 @@
         "family": "Gaudi",
         "kind": "variant",
         "size": "25,5x25,5 / 10”x10”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137012",
@@ -120,7 +135,7 @@
         "family": "Gaudi",
         "kind": "variant",
         "size": "25,5x25,5 / 10”x10”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137503",
@@ -141,7 +156,7 @@
         "family": "Gaudi",
         "kind": "variant",
         "size": "25,5x25,5 / 10”x10”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "134266",
@@ -162,7 +177,7 @@
         "family": "Guell",
         "kind": "variant",
         "size": "7x28 / 2.5”x11”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137023",
@@ -183,7 +198,7 @@
         "family": "Guell",
         "kind": "variant",
         "size": "7x28 / 2.5”x11”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137022",
@@ -204,7 +219,7 @@
         "family": "Guell",
         "kind": "variant",
         "size": "7x28 / 2.5”x11”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137020",
@@ -225,7 +240,7 @@
         "family": "Guell",
         "kind": "variant",
         "size": "7x28 / 2.5”x11”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "137016",
@@ -242,7 +257,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "GAUDI: 253,6 mm +/- 1,7 mm x 253,6 mm +/- 1,7 mm; GUELL: 69,7 mm +/- 1,7 mm x 280,5 mm +/- 2,0 mm",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 5: Chalk; PEI 4: Artic; PEI 3: Rila; PEI 2: Basalt",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "value": "R11 / CLASS 3 / DCOF >0,60: Rila; R10 / CLASS 2 / DCOF >0,42: Artic, Chalk & Basalt",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V4: Rila; V3: Artic; V2: Chalk & Basalt",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=12"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -549,7 +637,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/TRENCADIS_web-1.pdf",
-        "title": null,
+        "title": "TRENCADIS",
         "kind": "catalogue",
         "pages": 14,
         "textFile": "documents/text/catalogue.txt",
@@ -960,6 +1048,13 @@
           "printed": "Guell              7x28 cm          25        10,82 kg    0,490 m2          96         47,040 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=10",
+      "catalogue.pdf#page=13"
     ]
   },
   "products": [],
@@ -973,6 +1068,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «TRENCADIS» (PDF page 1) and the packing sheet's «TRENCADIS PACKING»; the thickness, 10 mm for both pieces, on PDF page 13 (catalogue page 24, «06. TECHNICAL DRAWINGS»: «GAUDI» 255 mm × 255 mm and «GUELL» 70 mm × 280 mm, 10 mm / 0.39 in each); the technical table's Dimensional Features row prints no thickness.",
+    "Technical table: PDF page 12 (catalogue page 22), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», 12 rows, one per printed feature: the English label, the norm (its printed lines joined by a space, two norms by «; »: the non-slip row's «UNE-EN ISO» / «16165:2022» / «ANSI A137.1:2012») and the specification as printed, its printed lines joined by «; » (Dimensional Features, Modulus of rupture, Abrasive resistance, Non-slip value, Tone variation); the subscript of «Eb» inline; the modulus cell prints «N/mm2» here; the frost row's norm printed «10545-11:1997», as the crazing row's; the last row «Porcelain tile» prints «-» in both cells beside the «P» icon.",
+    "The bold line above the table (PDF page 12) and the sizes page's two notes, «Four different reliefs randomly mixed within the box» under GAUDI and «Eight different reliefs randomly mixed within the box» under GUELL (PDF page 3), are collected among the features.",
+    "Cites: PDF page 1 (the catalogue's introduction, which the intro quotes), page 3 (catalogue pages 4–5, «01. SIZES, COLOURS AND FINISHES»: «GAUDI 25,5x25,5 cm / 10”x10”» and «GUELL 7x28 cm / 2.5”x11”», each in Chalk, Artic, Rila and Basalt, with the reliefs' notes), page 4 (the hall the record's hero shows, captioned «Gaudi Artic»), page 10 (the bedroom the record's card shows, captioned «Guell Chalk») and page 13 (the drawings' thickness)."
   ]
 }

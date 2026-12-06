@@ -1,0 +1,333 @@
+{
+  "id": "wow-design-trencadis",
+  "slug": "wow-design-trencadis",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TRENCADIS, catalogue (PDF)",
+      "file": "scraping/WOW/TRENCADIS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/TRENCADIS_web-1.pdf",
+      "page": "PDF pages 1, 3, 4, 10, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TRENCADIS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TRENCADIS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TRENCADIS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/trencadis/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2024 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of both pieces is the catalogue's technical drawings «GAUDI» and «GUELL» (PDF page 13); its technical table's Dimensional Features row (PDF page 12) prints none.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 3) prints both pieces in Chalk, Artic, Rila and Basalt, and no other, and prints no finish: the «MATT» of every card is the page's.",
+    "The uses table prints «Anti-Slip (DCOF)» «DCOF >0,60» for the collection; the catalogue prints «R11 / CLASS 3 / DCOF >0,60» for Rila and «R10 / CLASS 2 / DCOF >0,42» for Artic, Chalk and Basalt (PDF page 12): the record shows the catalogue's row as printed.",
+    "The uses table's PEI row prints «2 Mud, Coal & Basalt», «3 Rila, Ash & Sand», «4 Artic» and «5 Chalk», naming Mud, Coal, Ash and Sand, which this collection does not print; the catalogue prints PEI 5 Chalk, 4 Artic, 3 Rila and 2 Basalt (PDF page 12), which the record shows.",
+    "The uses table also marks «Showers & Steam S.» («Only with epoxy grout»), for which the site has no use.",
+    "The photographs print no captions on the page; the hero's hall is printed in the catalogue (PDF page 4) with the caption «Gaudi Artic» and the card's bedroom (PDF page 10) with «Guell Chalk», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W27, W20) are printed on no packing sheet: the catalogue's «05. PRICE CODE» (PDF page 12) prints them as the pieces' price codes (GAUDI W27, GUELL W20), which the record does not show.",
+    "The page's paragraph opens with «Available in the USA - Summer 2025», a notice the record does not show.",
+    "The «Pieces» and «Installation» ZIP files and the two videos (the «Installation Video» and the page's loop) are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, catalogue TRENCADIS and Trencadis collection page (en): the summary from the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls») and its sizes page («different reliefs randomly mixed within the box», PDF page 3); the intro is the catalogue's introduction (PDF page 1, the page's paragraph as printed), its first two sentences, the first trimmed of «Unique»; the third («This technique stands out in famous works such as Park Güell …») and the slogan left out.) and awaits the owner's review."
+  ],
+  "name": "Trencadis",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο σε διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles in different reliefs randomly mixed within the box, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Κατασκευαστική τεχνική που ανέπτυξε ο Γκαουντί στη Βαρκελώνη. Χαρακτηρίζεται από τη χρήση ακανόνιστων θραυσμάτων διαφόρων υλικών για τη δημιουργία αφηρημένων ψηφιδωτών, εμπνευσμένων από τη μεσογειακή παράδοση.",
+    "en": "Constructive technique developed by Gaudí in Barcelona. It is characterized by the use of irregular fragments of various materials to create abstract mosaics inspired by Mediterranean tradition."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Gaudi: τέσσερα διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Gaudi: four different reliefs randomly mixed within the box"
+    },
+    {
+      "el": "Guell: οκτώ διαφορετικά ανάγλυφα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Guell: eight different reliefs randomly mixed within the box"
+    },
+    {
+      "el": "Ντουζιέρες και πισίνα: μόνο με εποξειδικό αρμόστοκο",
+      "en": "Showers and pool: only with epoxy grout"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/trencadis/0006-134260.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/trencadis/0003-134263.webp",
+      "status": "documented"
+    },
+    {
+      "id": "artic",
+      "name": "Artic",
+      "swatch": "/media/wow-design/trencadis/0007-fondo.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rila",
+      "name": "Rila",
+      "swatch": "/media/wow-design/trencadis/0002-134266.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "tile",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/trencadis/guell-chalk-copia-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Υπνοδωμάτιο με πλακάκια Guell Chalk στο κάτω μέρος του τοίχου πίσω από το κρεβάτι και στο δάπεδο",
+        "en": "A bedroom with Guell Chalk tiles on the lower wall behind the bed and on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/trencadis/amb08-gaudi-artic-copia-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Χώρος με καμάρες και σκάλα, με δάπεδο από πλακάκια Gaudi Artic με σχέδιο από ακανόνιστα θραύσματα",
+        "en": "A space with arches and a staircase, its floor in Gaudi Artic tiles patterned with irregular fragments"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/trencadis/trencadis-2-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Trencadis σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Trencadis tiles in several colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "TRENCADIS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος TRENCADIS, σελίδα PDF 12 (σελίδα 22 του καταλόγου)",
+      "en": "WOW, catalogue TRENCADIS, PDF page 12 (catalogue page 22)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          {
+            "el": "GAUDI: 253,6 mm +/- 1,7 mm x 253,6 mm +/- 1,7 mm· GUELL: 69,7 mm +/- 1,7 mm x 280,5 mm +/- 2,0 mm",
+            "en": "GAUDI: 253,6 mm +/- 1,7 mm x 253,6 mm +/- 1,7 mm; GUELL: 69,7 mm +/- 1,7 mm x 280,5 mm +/- 2,0 mm"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 5: Chalk· PEI 4: Artic· PEI 3: Rila· PEI 2: Basalt",
+            "en": "PEI 5: Chalk; PEI 4: Artic; PEI 3: Rila; PEI 2: Basalt"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R11 / CLASS 3 / DCOF >0,60: Rila· R10 / CLASS 2 / DCOF >0,42: Artic, Chalk & Basalt",
+            "en": "R11 / CLASS 3 / DCOF >0,60: Rila; R10 / CLASS 2 / DCOF >0,42: Artic, Chalk & Basalt"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          {
+            "el": "V4: Rila· V3: Artic· V2: Chalk & Basalt",
+            "en": "V4: Rila; V3: Artic; V2: Chalk & Basalt"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Trencadis",
+        "en": "Trencadis catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Trencadis",
+        "en": "Trencadis packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

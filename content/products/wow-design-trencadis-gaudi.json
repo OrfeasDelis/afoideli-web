@@ -1,0 +1,184 @@
+{
+  "id": "wow-design-trencadis-gaudi",
+  "slug": "wow-design-trencadis-gaudi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TRENCADIS, catalogue (PDF)",
+      "file": "scraping/WOW/TRENCADIS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/TRENCADIS_web-1.pdf",
+      "page": "PDF pages 1, 3, 4, 10, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TRENCADIS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TRENCADIS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TRENCADIS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/trencadis/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Gaudi",
+  "brand": "wow-design",
+  "collection": "wow-design-trencadis",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "25,5x25,5 / 10”x10”",
+      "thickness": 10,
+      "codes": {
+        "chalk": "137006",
+        "basalt": "137012",
+        "artic": "137503",
+        "rila": "134266"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/trencadis/0006-134260.webp",
+      "status": "documented",
+      "note": {
+        "el": "137006",
+        "en": "137006"
+      },
+      "image": 0
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/trencadis/0003-134263.webp",
+      "status": "documented",
+      "note": {
+        "el": "137012",
+        "en": "137012"
+      },
+      "image": 1
+    },
+    {
+      "id": "artic",
+      "name": "Artic",
+      "swatch": "/media/wow-design/trencadis/0007-fondo.webp",
+      "status": "documented",
+      "note": {
+        "el": "137503",
+        "en": "137503"
+      },
+      "image": 2
+    },
+    {
+      "id": "rila",
+      "name": "Rila",
+      "swatch": "/media/wow-design/trencadis/0002-134266.webp",
+      "status": "documented",
+      "note": {
+        "el": "134266",
+        "en": "134266"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "25,5x25,5 / 10”x10”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/trencadis/0006-134260.webp",
+      "width": 1491,
+      "height": 1487,
+      "alt": {
+        "el": "Gaudi Chalk, τρισδιάστατο διακοσμητικό",
+        "en": "Gaudi Chalk, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/trencadis/0003-134263.webp",
+      "width": 1491,
+      "height": 1487,
+      "alt": {
+        "el": "Gaudi Basalt, τρισδιάστατο διακοσμητικό",
+        "en": "Gaudi Basalt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/trencadis/0007-fondo.webp",
+      "width": 1491,
+      "height": 1487,
+      "alt": {
+        "el": "Gaudi Artic, τρισδιάστατο διακοσμητικό",
+        "en": "Gaudi Artic, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/trencadis/0002-134266.webp",
+      "width": 1491,
+      "height": 1487,
+      "alt": {
+        "el": "Gaudi Rila, τρισδιάστατο διακοσμητικό",
+        "en": "Gaudi Rila, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/trencadis/0006-134260.webp",
+      "width": 1491,
+      "height": 1487,
+      "alt": {
+        "el": "Gaudi Chalk, τρισδιάστατο διακοσμητικό",
+        "en": "Gaudi Chalk, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
