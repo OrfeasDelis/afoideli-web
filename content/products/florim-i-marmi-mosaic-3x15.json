@@ -1,0 +1,338 @@
+{
+  "id": "florim-i-marmi-mosaic-3x15",
+  "slug": "florim-i-marmi-mosaic-3x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Marmi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/I Marmi-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42e1959d-591d-4f8d-adcc-c4bacd2aea50/pdf/I%20Marmi-cat-09-2026.pdf",
+      "page": "PDF pages 12, 18, 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I MARMI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc260400-ed9b-4c7b-bf73-eb97822d84b5/pdf/2615%20-%20EN%20-%20I%20MARMI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile, certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/544ab713-79fa-424b-b3a7-98e8a4085ca6/pdf/Etoile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99bde337-6aa8-4875-ad7d-2c64a75c257d/pdf/Etoile%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-marmi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x15",
+  "brand": "florim",
+  "collection": "florim-i-marmi",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "br-che-capraia-glossy": "767572",
+        "calacatta-gold-glossy": "750721",
+        "calacatta-gold-matte": "753299",
+        "charming-amber-glossy": "756312",
+        "charming-amber-matte": "756306",
+        "statuario-glossy": "748340",
+        "statuario-matte-soft": "748339",
+        "toile-cr-me-glossy": "761849",
+        "toile-cr-me-matte": "761845"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "br-che-capraia-glossy",
+      "name": "Brèche Capraia",
+      "swatch": "/media/florim/i-marmi/765762-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767572",
+        "en": "767572"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "calacatta-gold-glossy",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "750721",
+        "en": "750721"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 1
+    },
+    {
+      "id": "calacatta-gold-matte",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753299",
+        "en": "753299"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 2
+    },
+    {
+      "id": "charming-amber-glossy",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756312",
+        "en": "756312"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 3
+    },
+    {
+      "id": "charming-amber-matte",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756306",
+        "en": "756306"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 4
+    },
+    {
+      "id": "statuario-glossy",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "748340",
+        "en": "748340"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 5
+    },
+    {
+      "id": "statuario-matte-soft",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "748339",
+        "en": "748339"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 6
+    },
+    {
+      "id": "toile-cr-me-glossy",
+      "name": "Étoile Crème",
+      "swatch": "/media/florim/i-marmi/761751-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761849",
+        "en": "761849"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 7
+    },
+    {
+      "id": "toile-cr-me-matte",
+      "name": "Étoile Crème",
+      "swatch": "/media/florim/i-marmi/761751-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761845",
+        "en": "761845"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/767572.webp",
+      "width": 1539,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Brèche Capraia Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Brèche Capraia Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/750721.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x15 Calacatta Gold Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Calacatta Gold Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/753299.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Calacatta Gold Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Calacatta Gold Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/756312.webp",
+      "width": 1599,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Charming Amber Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Charming Amber Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/756306.webp",
+      "width": 1599,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Charming Amber Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Charming Amber Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/748340.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x15 Statuario Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Statuario Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/748339.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x15 Statuario Matte Soft, ψηφιδωτό",
+        "en": "Mosaic 3x15 Statuario Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/761845.webp",
+      "width": 1599,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Étoile Crème Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Étoile Crème Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/761845.webp",
+      "width": 1599,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Étoile Crème Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Étoile Crème Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-i-marmi-mosaic-3x15/767572.webp",
+      "width": 1539,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Brèche Capraia Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Brèche Capraia Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

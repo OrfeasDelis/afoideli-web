@@ -1,0 +1,377 @@
+{
+  "id": "florim-heritage-luxe-skirting-board-9-mm",
+  "slug": "florim-heritage-luxe-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Heritage Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Cat_Heritage Luxe .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9f45364-40db-4dc5-badf-3061735c0d23/pdf/Cat_Heritage%20Luxe%20.pdf",
+      "page": "PDF pages 8, 52",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, HERITAGE LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/2338 - HERITAGE LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aeceed7a-db66-4352-8c43-da8bf625d742/pdf/2338%20-%20HERITAGE%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Heritage Luxe, certificate (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Heritage Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9283d193-b7a2-4056-8693-62c2ea63f17e/pdf/Heritage%20Luxe.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/heritage-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-heritage-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "heritage-aqua-glossy": "775672",
+        "heritage-aqua-matte-ptv": "775666",
+        "heritage-azure-glossy": "775667",
+        "heritage-azure-matte-ptv": "775661",
+        "heritage-brown-glossy": "775670",
+        "heritage-brown-matte-ptv": "775664",
+        "heritage-cloud-glossy": "775668",
+        "heritage-cloud-matte-ptv": "775662",
+        "heritage-emerald-glossy": "775669",
+        "heritage-emerald-matte-ptv": "775663",
+        "heritage-flame-glossy": "775671",
+        "heritage-flame-matte-ptv": "775665"
+      }
+    },
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "heritage-aqua-matte-silk": "786026",
+        "heritage-azure-matte-silk": "786023",
+        "heritage-brown-matte-silk": "786024",
+        "heritage-cloud-matte-silk": "786022",
+        "heritage-emerald-matte-silk": "786025",
+        "heritage-flame-matte-silk": "786027"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "heritage-aqua-glossy",
+      "name": "Heritage Aqua",
+      "swatch": "/media/florim/heritage-luxe/774841-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775672",
+        "en": "775672"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "heritage-aqua-matte-ptv",
+      "name": "Heritage Aqua",
+      "swatch": "/media/florim/heritage-luxe/774841-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775666",
+        "en": "775666"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "heritage-aqua-matte-silk",
+      "name": "Heritage Aqua",
+      "swatch": "/media/florim/heritage-luxe/774841-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "786026",
+        "en": "786026"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "heritage-azure-glossy",
+      "name": "Heritage Azure",
+      "swatch": "/media/florim/heritage-luxe/774837-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775667",
+        "en": "775667"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "heritage-azure-matte-ptv",
+      "name": "Heritage Azure",
+      "swatch": "/media/florim/heritage-luxe/774837-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775661",
+        "en": "775661"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "heritage-azure-matte-silk",
+      "name": "Heritage Azure",
+      "swatch": "/media/florim/heritage-luxe/774837-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "786023",
+        "en": "786023"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "heritage-brown-glossy",
+      "name": "Heritage Brown",
+      "swatch": "/media/florim/heritage-luxe/774839-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775670",
+        "en": "775670"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "heritage-brown-matte-ptv",
+      "name": "Heritage Brown",
+      "swatch": "/media/florim/heritage-luxe/774839-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775664",
+        "en": "775664"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "heritage-brown-matte-silk",
+      "name": "Heritage Brown",
+      "swatch": "/media/florim/heritage-luxe/774839-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "786024",
+        "en": "786024"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "heritage-cloud-glossy",
+      "name": "Heritage Cloud",
+      "swatch": "/media/florim/heritage-luxe/774838-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775668",
+        "en": "775668"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "heritage-cloud-matte-ptv",
+      "name": "Heritage Cloud",
+      "swatch": "/media/florim/heritage-luxe/774838-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775662",
+        "en": "775662"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "heritage-cloud-matte-silk",
+      "name": "Heritage Cloud",
+      "swatch": "/media/florim/heritage-luxe/774838-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "786022",
+        "en": "786022"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "heritage-emerald-glossy",
+      "name": "Heritage Emerald",
+      "swatch": "/media/florim/heritage-luxe/774840-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775669",
+        "en": "775669"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "heritage-emerald-matte-ptv",
+      "name": "Heritage Emerald",
+      "swatch": "/media/florim/heritage-luxe/774840-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775663",
+        "en": "775663"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "heritage-emerald-matte-silk",
+      "name": "Heritage Emerald",
+      "swatch": "/media/florim/heritage-luxe/774840-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "786025",
+        "en": "786025"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "heritage-flame-glossy",
+      "name": "Heritage Flame",
+      "swatch": "/media/florim/heritage-luxe/774842-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775671",
+        "en": "775671"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "heritage-flame-matte-ptv",
+      "name": "Heritage Flame",
+      "swatch": "/media/florim/heritage-luxe/774842-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775665",
+        "en": "775665"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "heritage-flame-matte-silk",
+      "name": "Heritage Flame",
+      "swatch": "/media/florim/heritage-luxe/774842-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "786027",
+        "en": "786027"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "4,6x60 · 4,6x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/heritage-luxe/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/heritage-luxe/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

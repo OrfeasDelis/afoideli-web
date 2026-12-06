@@ -1,0 +1,177 @@
+{
+  "id": "florim-la-roche-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-la-roche-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, La Roche - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/Cat_La Roche.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b88a9388-0f06-4d39-8068-581bf6831ca9/pdf/Cat_La%20Roche.pdf",
+      "page": "PDF pages 9, 16, 49",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LA ROCHE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/1754 - LA ROCHE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1f2ef29c-6790-4292-ac93-6d446cb893e3/pdf/1754%20-%20LA%20ROCHE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED La Roche Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/La Roche (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1143d420-bcda-4fec-9071-cd86928dabea/pdf/La%20Roche%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED La Roche Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/La Roche Outdoor (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dcaa58f6-dd4e-45ff-a8c4-e89c16290dc3/pdf/La%20Roche%20Outdoor%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED La Roche, certificate (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/La Roche.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f133834-89bc-4a06-b0c9-f39997305dd0/pdf/La%20Roche.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/la-roche",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-la-roche",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "la-roche-blanc": "747795",
+        "la-roche-ecru": "747796",
+        "la-roche-grey": "747797"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "la-roche-blanc",
+      "name": "La Roche Blanc",
+      "swatch": "/media/florim/la-roche/744493-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747795",
+        "en": "747795"
+      },
+      "image": 0
+    },
+    {
+      "id": "la-roche-ecru",
+      "name": "La Roche Ecru",
+      "swatch": "/media/florim/la-roche/744495-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747796",
+        "en": "747796"
+      },
+      "image": 1
+    },
+    {
+      "id": "la-roche-grey",
+      "name": "La Roche Grey",
+      "swatch": "/media/florim/la-roche/744494-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747797",
+        "en": "747797"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Matte Soft"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-la-roche-staggered-wall-module-magnum-7-5x15/747795.webp",
+      "width": 1600,
+      "height": 1269,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 La Roche Blanc, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 La Roche Blanc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-la-roche-staggered-wall-module-magnum-7-5x15/747796.webp",
+      "width": 1600,
+      "height": 1269,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 La Roche Ecru, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 La Roche Ecru, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-la-roche-staggered-wall-module-magnum-7-5x15/747797.webp",
+      "width": 1600,
+      "height": 1269,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 La Roche Grey, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 La Roche Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-la-roche-staggered-wall-module-magnum-7-5x15/747795.webp",
+      "width": 1600,
+      "height": 1269,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 La Roche Blanc, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 La Roche Blanc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

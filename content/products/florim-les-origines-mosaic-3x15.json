@@ -1,0 +1,311 @@
+{
+  "id": "florim-les-origines-mosaic-3x15",
+  "slug": "florim-les-origines-mosaic-3x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Les Origines - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Cat_Les Origines.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4ad259e-99f3-4fe8-ac18-cc3948c567b6/pdf/Cat_Les%20Origines.pdf",
+      "page": "PDF pages 7, 9, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LES ORIGINES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/2274 - LES ORIGINES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cd51e8e9-6ba1-4a66-ae74-93902007c2e5/pdf/2274%20-%20LES%20ORIGINES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/58021f7d-5ad1-4182-811a-30b5d010b791/pdf/Les%20Origines%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines, certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87eb75b3-5998-40a3-99c0-5f53f5c264f2/pdf/Les%20Origines%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/les-origines",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x15",
+  "brand": "florim",
+  "collection": "florim-les-origines",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "origines-argent-glossy": "770355",
+        "origines-argent-matte": "770351",
+        "origines-blanc-glossy": "770357",
+        "origines-blanc-matte": "770353",
+        "origines-ombre-dor-e-glossy": "770356",
+        "origines-ombre-dor-e-matte": "770352",
+        "origines-or-glossy": "770358",
+        "origines-or-matte": "770354"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "origines-argent-glossy",
+      "name": "Origines Argent",
+      "swatch": "/media/florim/les-origines/769959-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770355",
+        "en": "770355"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "origines-argent-matte",
+      "name": "Origines Argent",
+      "swatch": "/media/florim/les-origines/769959-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770351",
+        "en": "770351"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "origines-blanc-glossy",
+      "name": "Origines Blanc",
+      "swatch": "/media/florim/les-origines/769961-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770357",
+        "en": "770357"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "origines-blanc-matte",
+      "name": "Origines Blanc",
+      "swatch": "/media/florim/les-origines/769961-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770353",
+        "en": "770353"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "origines-ombre-dor-e-glossy",
+      "name": "Origines Ombre Dorée",
+      "swatch": "/media/florim/les-origines/769960-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770356",
+        "en": "770356"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "origines-ombre-dor-e-matte",
+      "name": "Origines Ombre Dorée",
+      "swatch": "/media/florim/les-origines/769960-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770352",
+        "en": "770352"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "origines-or-glossy",
+      "name": "Origines Or",
+      "swatch": "/media/florim/les-origines/769962-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770358",
+        "en": "770358"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "origines-or-matte",
+      "name": "Origines Or",
+      "swatch": "/media/florim/les-origines/769962-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770354",
+        "en": "770354"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770351.webp",
+      "width": 1539,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Argent Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Argent Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770351.webp",
+      "width": 1539,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Argent Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Argent Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770353.webp",
+      "width": 1541,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Blanc Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Blanc Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770353.webp",
+      "width": 1541,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Blanc Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Blanc Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770352.webp",
+      "width": 1541,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Ombre Dorée Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Ombre Dorée Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770352.webp",
+      "width": 1541,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Ombre Dorée Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Ombre Dorée Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770354.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Or Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Or Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770354.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Or Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Or Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-les-origines-mosaic-3x15/770351.webp",
+      "width": 1539,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Origines Argent Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Origines Argent Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

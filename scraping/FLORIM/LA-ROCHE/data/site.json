@@ -1,0 +1,467 @@
+{
+  "slug": "florim-la-roche",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο με τη γαλλική γοητεία μιας πέτρας με πυκνές στρωματώσεις.",
+      "en": "Fine porcelain stoneware with the French charm of a stone dense with stratifications."
+    },
+    "intro": {
+      "el": "Η La Roche είναι ένα προϊόν με επιφάνεια που χαρακτηρίζεται από χρωματικές διακυμάνσεις και έντονα γνωρίσματα που δείχνουν το πέρασμα του χρόνου.",
+      "en": "La Roche is a product with a surface characterized by chromatic variations and decisive traits that connote the passing of time."
+    },
+    "source": "Florim, La Roche collection page (en): the summary from the third paragraph («Florim explores the French charm of a stone dense with stratifications: La Roche.») and the articles' production type («Fine porcelain stoneware»); the intro is the fifth paragraph's first sentence as printed, without «the charm of a protagonist but without excesses»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte Soft": "Matte Soft",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Grip": "Grip",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 3": "Κλάση 3",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class A (12° ≤ α < 18°)": "Κλάση A (12° ≤ α < 18°)",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft - R9",
+      "id": "matte-soft-r9",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "La Roche Blanc",
+      "image": "raw/images/products/La Roche Blanc/744493_01.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «La Roche Blanc» shows this photograph, titled «La Roche La Roche Blanc 120X120 Smooth 744493»; it is the photograph of article 744493 («La Roche Blanc 120x120 cm - Matte Soft»), the size table's 120x120 cm 6 mm Matte Soft code of La Roche Blanc. Checked by build_florim.py."
+    },
+    {
+      "option": "La Roche Ecru",
+      "image": "raw/images/products/La Roche Ecru/744495_01.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «La Roche Ecru» shows this photograph, titled «La Roche La Roche Ecru 120X120 Smooth 744495»; it is the photograph of article 744495 («La Roche Ecru 120x120 cm - Matte Soft»), the size table's 120x120 cm 6 mm Matte Soft code of La Roche Ecru. Checked by build_florim.py."
+    },
+    {
+      "option": "La Roche Grey",
+      "image": "raw/images/products/La Roche Grey/744494_01.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «La Roche Grey» shows this photograph, titled «La Roche La Roche Grey 120X120 Smooth 744494»; it is the photograph of article 744494 («La Roche Grey 120x120 cm - Matte Soft»), the size table's 120x120 cm 6 mm Matte Soft code of La Roche Grey. Checked by build_florim.py."
+    },
+    {
+      "option": "La Roche Mud",
+      "image": "raw/images/products/La Roche Mud/742713_01.jpg",
+      "surfaces": [
+        "Matte Soft - R9"
+      ],
+      "proof": "Collection page data: the colour card «La Roche Mud» shows this photograph, titled «La Roche La Roche Mud 80X80 Smooth 742713»; it is the photograph of article 742713 («La Roche Mud 80x80 cm - Matte Soft»), the size table's 80x80 cm 9 mm Matte Soft - R9 code of La Roche Mud. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF pages 9, 13, 14, 23, 27, 31, 34 and 40)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall (catalogue captions, PDF pages 16, 17, 19, 21, 31, 33, 34, 37 and 40)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_La Roche.pdf, PDF page 49)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/017_amb.jpg",
+      "alt": {
+        "el": "Κουζίνα με σκούρα ντουλάπια και ξύλινη επένδυση που οδηγεί σε τραπεζαρία με σκαλιστές καρέκλες, με δάπεδο La Roche Blanc 60x120 cm Ματ",
+        "en": "A kitchen of dark units and wooden panelling leading to a dining table with carved chairs, the floor in La Roche Blanc 60x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/1754_023.jpg",
+      "alt": {
+        "el": "Σκεπαστή βεράντα με θέα στην εξοχή και δωμάτιο που ανοίγει σε αυτήν, με πολυθρόνα, πτυσσόμενη καρέκλα με πλεκτό κάθισμα και χάρτινο κρεμαστό φωτιστικό, με δάπεδο μέσα και έξω La Roche Grey 40x80 cm Ματ",
+        "en": "A covered terrace over the countryside and a room opening onto it, with an armchair, a folding chair with a woven seat and a paper pendant lamp, the floor inside and out in La Roche Grey 40x80 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_La Roche.pdf",
+      "label": {
+        "el": "Κατάλογος La Roche",
+        "en": "La Roche catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1754 - LA ROCHE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά La Roche (αγγλικά)",
+        "en": "La Roche technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, LA ROCHE - Technical Features: σελίδα 1, 6 mm (MATTE SOFT)· σελίδα 2, 9 mm (MATTE, GRIP, MATTE SOFT)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, LA ROCHE - Technical Features: page 1, 6 mm (MATTE SOFT); page 2, 9 mm (MATTE, GRIP, MATTE SOFT); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "20 mm GRIP",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints «Average value 140 N/mm3», left out (technical.leaveOut)."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SOFT",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Shod ramp slipperiness",
+        "column": "6 mm MATTE SOFT",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 1 (6 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "6 mm MATTE SOFT",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 1 (6 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE SOFT",
+        "note": "1754 - LA ROCHE - Technical Features.pdf, PDF page 1 (6 mm MATTE SOFT), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Modulo listello sfalsato mix": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico 5x5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo muretto 3D inclinato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 1,5x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "L-Shaped Element": {
+        "el": "Γωνιακό τεμάχιο",
+        "en": "L-shaped element"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «La Roche La Roche Blanc Modulo Listello Sfalsato Mix-21X40 Naturale Anticata - Strutturata 742236»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "L-Shaped Element": "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Right Corner Step": {
+        "names": [
+          "La Roche Ecrù"
+        ],
+        "proof": "Three of the colours the rows of «Right Corner Step» print are the colour list's (La Roche Blanc, La Roche Grey, La Roche Mud); the fourth row's title prints «La Roche Ecrù» (collection page data, «Right Corner Step La Roche Ecrù - Matte Naturale», code 742257), where the colour list and the size table print «La Roche Ecru»: that finish is named as its title prints it."
+      },
+      "Skirting Board": {
+        "names": [
+          "La Roche Ecrù"
+        ],
+        "proof": "Three of the colours the rows of «Skirting Board» print are the colour list's (La Roche Blanc, La Roche Grey, La Roche Mud); the fourth row's title prints «La Roche Ecrù» (collection page data, «Skirting La Roche Ecrù - Matte Naturale», code 745450), where the colour list and the size table print «La Roche Ecru»: that finish is named as its title prints it."
+      },
+      "Left Corner Step": {
+        "names": [
+          "La Roche Ecrù"
+        ],
+        "proof": "Three of the colours the rows of «Left Corner Step» print are the colour list's (La Roche Blanc, La Roche Grey, La Roche Mud); the fourth row's title prints «La Roche Ecrù» (collection page data, «Left Corner Step La Roche Ecrù - Matte Naturale», code 742261), where the colour list and the size table print «La Roche Ecru»: that finish is named as its title prints it."
+      },
+      "Step": {
+        "names": [
+          "La Roche Ecrù"
+        ],
+        "proof": "Three of the colours the rows of «Step» print are the colour list's (La Roche Blanc, La Roche Grey, La Roche Mud); the fourth row's title prints «La Roche Ecrù» (collection page data, «Step La Roche Ecrù - Matte Naturale», code 742253), where the colour list and the size table print «La Roche Ecru»: that finish is named as its title prints it."
+      },
+      "L-Shaped Element": {
+        "names": [
+          "La Roche Ecrù"
+        ],
+        "proof": "Three of the colours the rows of «L-Shaped Element» print are the colour list's (La Roche Blanc, La Roche Grey, La Roche Mud); the fourth row's title prints «La Roche Ecrù» (collection page data, «L Element La Roche Ecrù - Grip», code 742249), where the colour list and the size table print «La Roche Ecru»: that finish is named as its title prints it."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for La Roche.",
+    "The colour list and the size table print «La Roche Ecru», the special pieces' titles «La Roche Ecrù»: those finishes are named as their titles print them, as Artifact's «Aged White» pieces are.",
+    "The catalogue prints the 9 mm matte tiles, decors and special pieces as «MATTE (ANTICATO)» and explains «“Antique finish” means tiles with an uneven edge» (Cat_La Roche.pdf, PDF page 45), under the heading «SQUADRATO - SQUARED»; the page data prints every size «Rectified (single caliber)», which the record states. The uneven edge is not stated.",
+    "The catalogue's special-trims table (PDF page 45) prints the L-shaped element 15,2x30,4x4 cm, as «elemento Elle strutturato», where the page data prints 15x30x4 cm and the surface Grip: the record shows the page's nominal size and surface.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's kitchen, La Roche Blanc 60x120 cm Matte (741767); the head's terrace and room, the page's cover, La Roche Grey 40x80 cm Matte (742040). No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «LA ROCHE OUTDOOR» page (PDF page 49), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (LA ROCHE - Technical Features): page 1, 6 mm (MATTE SOFT); page 2, 9 mm (MATTE, GRIP, MATTE SOFT); page 3, 20 mm (GRIP). A cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages; the shod and barefoot ramps and the pendulum test on the 6 mm page); «-» is shown as printed (on the 9 mm page, the barefoot ramp of MATTE SOFT and the pendulum test of MATTE and MATTE SOFT), and so is the 20 mm page's «Compliant» for the breaking strength. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch c, 2026-12-06: setting photographs seen on per/LA-ROCHE/contact.jpg and the candidates at 1000 px. Card 017_amb.jpg (Florim's list: La Roche Blanc 60x120 cm Matte), its floor laid in one size; 005_amb.jpg, which the skeleton might have taken, shows a floor of squares and strips while its list names Ecru 40x80 alone. Hero 1754_023.jpg, the page's cover. Every setting photograph is 1.5 or narrower: no band.",
+    "Variant names: the tool proposed «Ecrù»; the sidecar names the whole colour as the titles print it, «La Roche Ecrù», as Artifact's variants are the titles' «Aged White», so that the four finishes read alike. --check-sidecar names decorProducts.variants for this reason.",
+    "Cross-check 42/79: the 37 «differ» are the code tables (PDF pages 41 to 44), which set each colour's name on two lines («LA ROCHE» / «BLANC»), and the special trims (PDF page 45), which print the L-shaped element 15,2x30,4x4; read on the rendered pages, every code stands in its colour's row and its size's column.",
+    "The caption warnings («floolru:» and the like) are floor and wall captions whose text layer is interleaved with the running title «LUXURY DESIGN / LA ROCHE / n».",
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+  ]
+}

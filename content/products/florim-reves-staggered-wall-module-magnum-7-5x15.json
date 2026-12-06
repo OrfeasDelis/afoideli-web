@@ -1,0 +1,311 @@
+{
+  "id": "florim-reves-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-reves-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rêves - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Cat_Reves.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2be2b5cb-0ef1-4c42-bc49-f8ed03774bd3/pdf/Cat_Reves.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RÊVES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/2273 - EN - RÊVES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da3a6b01-d061-4ed4-850b-54497e0b3b7b/pdf/2273%20-%20EN%20-%20R%C3%8AVES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves, certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/74aa5444-2666-4bb9-9017-f49299e613de/pdf/Reves%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e14563ac-8150-42ed-b639-496d85bb01b2/pdf/Reves%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/reves",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-reves",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "r-ve-bleu-glossy": "770278",
+        "r-ve-bleu-matte": "770274",
+        "r-ve-choco-glossy": "770279",
+        "r-ve-choco-matte": "770275",
+        "r-ve-noisette-glossy": "770280",
+        "r-ve-noisette-matte": "770276",
+        "r-ve-perle-glossy": "770281",
+        "r-ve-perle-matte": "770277"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "r-ve-bleu-glossy",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770278",
+        "en": "770278"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "r-ve-bleu-matte",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770274",
+        "en": "770274"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "r-ve-choco-glossy",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770279",
+        "en": "770279"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "r-ve-choco-matte",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770275",
+        "en": "770275"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "r-ve-noisette-glossy",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770280",
+        "en": "770280"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "r-ve-noisette-matte",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770276",
+        "en": "770276"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "r-ve-perle-glossy",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770281",
+        "en": "770281"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "r-ve-perle-matte",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770277",
+        "en": "770277"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770274.webp",
+      "width": 1600,
+      "height": 1362,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Bleu Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Bleu Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770274.webp",
+      "width": 1600,
+      "height": 1362,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Bleu Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Bleu Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770275.webp",
+      "width": 1600,
+      "height": 1360,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Choco Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Choco Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770275.webp",
+      "width": 1600,
+      "height": 1360,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Choco Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Choco Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770276.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Noisette Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Noisette Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770276.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Noisette Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Noisette Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770277.webp",
+      "width": 1600,
+      "height": 1367,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Perle Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Perle Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770277.webp",
+      "width": 1600,
+      "height": 1367,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Perle Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Perle Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-reves-staggered-wall-module-magnum-7-5x15/770274.webp",
+      "width": 1600,
+      "height": 1362,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Rêve Bleu Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Rêve Bleu Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

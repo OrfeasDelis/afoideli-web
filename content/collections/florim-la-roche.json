@@ -1,0 +1,840 @@
+{
+  "id": "florim-la-roche",
+  "slug": "florim-la-roche",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, La Roche - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/Cat_La Roche.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b88a9388-0f06-4d39-8068-581bf6831ca9/pdf/Cat_La%20Roche.pdf",
+      "page": "PDF pages 9, 16, 49",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LA ROCHE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/1754 - LA ROCHE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1f2ef29c-6790-4292-ac93-6d446cb893e3/pdf/1754%20-%20LA%20ROCHE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED La Roche Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/La Roche (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1143d420-bcda-4fec-9071-cd86928dabea/pdf/La%20Roche%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED La Roche Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/La Roche Outdoor (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dcaa58f6-dd4e-45ff-a8c4-e89c16290dc3/pdf/La%20Roche%20Outdoor%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED La Roche, certificate (PDF)",
+      "file": "scraping/FLORIM/LA-ROCHE/raw/documents/La Roche.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f133834-89bc-4a06-b0c9-f39997305dd0/pdf/La%20Roche.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/la-roche",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for La Roche.",
+    "The colour list and the size table print «La Roche Ecru», the special pieces' titles «La Roche Ecrù»: those finishes are named as their titles print them, as Artifact's «Aged White» pieces are.",
+    "The catalogue prints the 9 mm matte tiles, decors and special pieces as «MATTE (ANTICATO)» and explains «“Antique finish” means tiles with an uneven edge» (Cat_La Roche.pdf, PDF page 45), under the heading «SQUADRATO - SQUARED»; the page data prints every size «Rectified (single caliber)», which the record states. The uneven edge is not stated.",
+    "The catalogue's special-trims table (PDF page 45) prints the L-shaped element 15,2x30,4x4 cm, as «elemento Elle strutturato», where the page data prints 15x30x4 cm and the surface Grip: the record shows the page's nominal size and surface.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's kitchen, La Roche Blanc 60x120 cm Matte (741767); the head's terrace and room, the page's cover, La Roche Grey 40x80 cm Matte (742040). No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «LA ROCHE OUTDOOR» page (PDF page 49), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (LA ROCHE - Technical Features): page 1, 6 mm (MATTE SOFT); page 2, 9 mm (MATTE, GRIP, MATTE SOFT); page 3, 20 mm (GRIP). A cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages; the shod and barefoot ramps and the pendulum test on the 6 mm page); «-» is shown as printed (on the 9 mm page, the barefoot ramp of MATTE SOFT and the pendulum test of MATTE and MATTE SOFT), and so is the 20 mm page's «Compliant» for the breaking strength. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, La Roche collection page (en): the summary from the third paragraph («Florim explores the French charm of a stone dense with stratifications: La Roche.») and the articles' production type («Fine porcelain stoneware»); the intro is the fifth paragraph's first sentence as printed, without «the charm of a protagonist but without excesses») and awaits the owner's review."
+  ],
+  "name": "La Roche",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με τη γαλλική γοητεία μιας πέτρας με πυκνές στρωματώσεις.",
+    "en": "Fine porcelain stoneware with the French charm of a stone dense with stratifications."
+  },
+  "intro": {
+    "el": "Η La Roche είναι ένα προϊόν με επιφάνεια που χαρακτηρίζεται από χρωματικές διακυμάνσεις και έντονα γνωρίσματα που δείχνουν το πέρασμα του χρόνου.",
+    "en": "La Roche is a product with a surface characterized by chromatic variations and decisive traits that connote the passing of time."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · 40x80 cm · 60x60 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "la-roche-blanc",
+      "name": "La Roche Blanc",
+      "swatch": "/media/florim/la-roche/744493-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "la-roche-ecru",
+      "name": "La Roche Ecru",
+      "swatch": "/media/florim/la-roche/744495-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "la-roche-grey",
+      "name": "La Roche Grey",
+      "swatch": "/media/florim/la-roche/744494-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "la-roche-mud",
+      "name": "La Roche Mud",
+      "swatch": "/media/florim/la-roche/742713-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-soft": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "la-roche-blanc": "744488",
+          "la-roche-ecru": "744490",
+          "la-roche-grey": "744489"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "la-roche-blanc": "744493",
+          "la-roche-ecru": "744495",
+          "la-roche-grey": "744494"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "la-roche-blanc": "744498",
+          "la-roche-ecru": "744500",
+          "la-roche-grey": "744499"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "la-roche-blanc": "741767",
+          "la-roche-ecru": "741784",
+          "la-roche-grey": "741785",
+          "la-roche-mud": "741786"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "la-roche-blanc": "742211",
+          "la-roche-ecru": "742212",
+          "la-roche-grey": "742213",
+          "la-roche-mud": "742214"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "la-roche-blanc": "742038",
+          "la-roche-ecru": "742039",
+          "la-roche-grey": "742040",
+          "la-roche-mud": "742041"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "la-roche-blanc": "742034",
+          "la-roche-ecru": "742035",
+          "la-roche-grey": "742036",
+          "la-roche-mud": "742037"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "la-roche-blanc": "742714",
+          "la-roche-ecru": "742716",
+          "la-roche-grey": "742715",
+          "la-roche-mud": "742717"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "la-roche-ecru": "744629",
+          "la-roche-grey": "744630"
+        }
+      }
+    ],
+    "matte-soft-r9": [
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "la-roche-blanc": "742710",
+          "la-roche-ecru": "742712",
+          "la-roche-grey": "742711",
+          "la-roche-mud": "742713"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "la-roche-blanc": {
+      "matte-soft": {
+        "src": "/media/florim/la-roche/744493-01.webp",
+        "swatch": "/media/florim/la-roche/744493-01.webp"
+      }
+    },
+    "la-roche-ecru": {
+      "matte-soft": {
+        "src": "/media/florim/la-roche/744495-01.webp",
+        "swatch": "/media/florim/la-roche/744495-01.webp"
+      }
+    },
+    "la-roche-grey": {
+      "matte-soft": {
+        "src": "/media/florim/la-roche/744494-01.webp",
+        "swatch": "/media/florim/la-roche/744494-01.webp"
+      }
+    },
+    "la-roche-mud": {
+      "matte-soft-r9": {
+        "src": "/media/florim/la-roche/742713-01.webp",
+        "swatch": "/media/florim/la-roche/742713-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/la-roche/017-amb.webp",
+      "width": 1043,
+      "height": 1600,
+      "alt": {
+        "el": "Κουζίνα με σκούρα ντουλάπια και ξύλινη επένδυση που οδηγεί σε τραπεζαρία με σκαλιστές καρέκλες, με δάπεδο La Roche Blanc 60x120 cm Ματ",
+        "en": "A kitchen of dark units and wooden panelling leading to a dining table with carved chairs, the floor in La Roche Blanc 60x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/la-roche/1754-023.webp",
+      "width": 1600,
+      "height": 1068,
+      "alt": {
+        "el": "Σκεπαστή βεράντα με θέα στην εξοχή και δωμάτιο που ανοίγει σε αυτήν, με πολυθρόνα, πτυσσόμενη καρέκλα με πλεκτό κάθισμα και χάρτινο κρεμαστό φωτιστικό, με δάπεδο μέσα και έξω La Roche Grey 40x80 cm Ματ",
+        "en": "A covered terrace over the countryside and a room opening onto it, with an armchair, a folding chair with a woven seat and a paper pendant lamp, the floor inside and out in La Roche Grey 40x80 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE SOFT",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "9 mm MATTE SOFT",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, LA ROCHE - Technical Features: σελίδα 1, 6 mm (MATTE SOFT)· σελίδα 2, 9 mm (MATTE, GRIP, MATTE SOFT)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, LA ROCHE - Technical Features: page 1, 6 mm (MATTE SOFT); page 2, 9 mm (MATTE, GRIP, MATTE SOFT); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LA",
+          "LB",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB",
+          "HA",
+          "HA",
+          "HB",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R9 (6° < α ≤ 10°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "",
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος La Roche",
+        "en": "La Roche catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά La Roche (αγγλικά)",
+        "en": "La Roche technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "id": "florim-i-marmi-step",
+  "slug": "florim-i-marmi-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Marmi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/I Marmi-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42e1959d-591d-4f8d-adcc-c4bacd2aea50/pdf/I%20Marmi-cat-09-2026.pdf",
+      "page": "PDF pages 12, 18, 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I MARMI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc260400-ed9b-4c7b-bf73-eb97822d84b5/pdf/2615%20-%20EN%20-%20I%20MARMI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile, certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/544ab713-79fa-424b-b3a7-98e8a4085ca6/pdf/Etoile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99bde337-6aa8-4875-ad7d-2c64a75c257d/pdf/Etoile%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-marmi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Breche Capraia», «I Marmi Creme»). The rows of «Step» print the colour list's names but for two titles: «Breche Capraia» (collection page data, «Step Breche Capraia - Glossy», code 767592) where the colour list prints «Brèche Capraia», and «I Marmi Creme» («Step I Marmi Creme - Glossy», code 761837) for the colour list's «Étoile Crème»; those finishes are named as their titles print them.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-i-marmi",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "breche-capraia-glossy": "767592",
+        "calacatta-gold-glossy": "750723",
+        "calacatta-gold-matte-naturale": "753301",
+        "charming-amber-glossy": "756342",
+        "charming-amber-matte-naturale": "756336",
+        "i-marmi-creme-glossy": "761837",
+        "i-marmi-creme-matte-naturale": "761833",
+        "statuario-glossy": "748345",
+        "statuario-matte-soft": "748344"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "breche-capraia-glossy",
+      "name": "Breche Capraia",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "767592",
+        "en": "767592"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calacatta-gold-glossy",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "750723",
+        "en": "750723"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calacatta-gold-matte-naturale",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753301",
+        "en": "753301"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "charming-amber-glossy",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756342",
+        "en": "756342"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "charming-amber-matte-naturale",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756336",
+        "en": "756336"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "i-marmi-creme-glossy",
+      "name": "I Marmi Creme",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "761837",
+        "en": "761837"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "i-marmi-creme-matte-naturale",
+      "name": "I Marmi Creme",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "761833",
+        "en": "761833"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "statuario-glossy",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "748345",
+        "en": "748345"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "statuario-matte-soft",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "748344",
+        "en": "748344"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-i-marmi-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-i-marmi-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

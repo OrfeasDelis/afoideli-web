@@ -1,0 +1,183 @@
+{
+  "id": "florim-ardoise-skirting-board",
+  "slug": "florim-ardoise-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Ardoise - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/cat_ardoise.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cf7da8f-20f0-4f28-9ca8-ad98d8555fe4/pdf/cat_ardoise.pdf",
+      "page": "PDF pages 8, 11, 22, 47",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ARDOISE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/1713 - ARDOISE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/907ee0ea-a461-4035-aaed-ee9a61e72768/pdf/1713%20-%20ARDOISE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Ardoise, certificate (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/Ardoise.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a91be7f8-c32e-430c-b6d8-736a6c94dd84/pdf/Ardoise.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Ardoise Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/Ardoise (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32d4f0ad-6f48-45c9-9672-a1ecf5c1b492/pdf/Ardoise%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/ardoise",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-ardoise",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "blanc": "745427",
+        "ecr": "745428",
+        "gris": "745429",
+        "ivoire": "745430",
+        "noir": "745431",
+        "plomb": "745432"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "swatch": "/media/florim/ardoise/745924-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745427",
+        "en": "745427"
+      }
+    },
+    {
+      "id": "ecr",
+      "name": "Ecrù",
+      "swatch": "/media/florim/ardoise/745925-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745428",
+        "en": "745428"
+      }
+    },
+    {
+      "id": "gris",
+      "name": "Gris",
+      "swatch": "/media/florim/ardoise/745926-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745429",
+        "en": "745429"
+      }
+    },
+    {
+      "id": "ivoire",
+      "name": "Ivoire",
+      "swatch": "/media/florim/ardoise/738712-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745430",
+        "en": "745430"
+      }
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "swatch": "/media/florim/ardoise/745927-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745431",
+        "en": "745431"
+      }
+    },
+    {
+      "id": "plomb",
+      "name": "Plomb",
+      "swatch": "/media/florim/ardoise/738715-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745432",
+        "en": "745432"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-ardoise-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-ardoise-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,925 @@
+{
+  "id": "florim-reves",
+  "slug": "florim-reves",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rêves - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Cat_Reves.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2be2b5cb-0ef1-4c42-bc49-f8ed03774bd3/pdf/Cat_Reves.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RÊVES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/2273 - EN - RÊVES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da3a6b01-d061-4ed4-850b-54497e0b3b7b/pdf/2273%20-%20EN%20-%20R%C3%8AVES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves, certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/74aa5444-2666-4bb9-9017-f49299e613de/pdf/Reves%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e14563ac-8150-42ed-b639-496d85bb01b2/pdf/Reves%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/reves",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Rêves.",
+    "Production type: the page data prints «Fine porcelain stoneware» for the 160x320 cm tiles of Rêve Perle, Bleu, Noisette, Choco, Rose and Jade and «Glazed porcelain stoneware» for every other tile, Rêve Doré's and Rêve Eucalypto's 160x320 cm among them, so the record shows two 160x320 cm rows, each named by its production type; the technical sheet heads its 6 and 9 mm pages «Glazed Porcelain Stoneware» (group BIa GL), and the catalogue's code tables (Cat_Reves.pdf, PDF pages 47 to 54) «Coloured body porcelain stoneware» for every size of the six colours they print. Which is right is a question for Florim.",
+    "The catalogue prints neither Rêve Doré nor Rêve Eucalypto: their 36 tiles and 8 skirting boards have no second source, and 32 of their tiles print no photograph of their own; each colour is pictured by its colour card's photograph, as the page shows it.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's kitchen, Rêve Perle 120x120 cm Matte (769906) and 120x280 cm Glossy (769926); the head's room, the page's cover, Rêve Noisette 120x240 cm Matte (769913). No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: floor, wall and table top (shown as worktop, as Glam Luxe's and SensiTerre's are) as the catalogue's captions print them; its «washbasin» (PDF page 23) and «staircase» (PDF page 30) captions, whose text layer runs into the page's running title, name no use of the site, as SensiTerre's do not.",
+    "The technical table is the sheet's (RÊVES - Technical Features): page 1, 6 mm, and page 2, 9 mm, each in MATTE and GLOSSY. The 9 mm page prints the flatness row's label in Italian and the 6 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (the release of hazardous substances and the BCRA friction on the 9 mm page). The GLOSSY columns print «-» for the dynamic coefficient of friction, shown as printed, and the surface abrasion is printed as a class per colour, shown as printed («Dorè» where the colour list prints «Doré»).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Rêves collection page (en): the summary from the third paragraph («Inspired by the ancient and refined beauty of alabaster …»), the fifth («Soft veining and subtle color contrasts …») and «porcelain stoneware», which the page data's production types and both documents print; the intro is the sixth paragraph as printed up to «radiate light») and awaits the owner's review."
+  ],
+  "name": "Rêves",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο εμπνευσμένο από την αρχαία και εκλεπτυσμένη ομορφιά του αλάβαστρου, με απαλές φλεβώσεις και διακριτικές χρωματικές αντιθέσεις.",
+    "en": "Porcelain stoneware inspired by the ancient and refined beauty of alabaster, with soft veining and subtle color contrasts."
+  },
+  "intro": {
+    "el": "Η συλλογή προσφέρεται για διάφορες υφολογικές ερμηνείες: τα ζεστά χρώματα σε ματ φινίρισμα δημιουργούν φυσικές και χαλαρωτικές ατμόσφαιρες, ενώ οι τόνοι του περλέ και του μπλε εκπέμπουν φως.",
+    "en": "The collection lends itself to various stylistic interpretations: warm colors in a matte finish define natural and relaxing atmospheres, while pearl and blue tones radiate light."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 80x180 cm · 30x60 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο · λεπτόκοκκο γρες πορσελανάτο (160x320 cm, έξι χρώματα)",
+        "en": "Glazed porcelain stoneware · Fine porcelain stoneware (160x320 cm, six colours)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "r-ve-perle",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-dor",
+      "name": "Rêve Doré",
+      "swatch": "/media/florim/reves/reve-dore-b-mgp-1400x3100-t6-m0-cmykh-ens24.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-bleu",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-noisette",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-choco",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-rose",
+      "name": "Rêve Rose",
+      "swatch": "/media/florim/reves/774497-06.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-jade",
+      "name": "Rêve Jade",
+      "swatch": "/media/florim/reves/774495-03.webp",
+      "status": "documented"
+    },
+    {
+      "id": "r-ve-eucalypto",
+      "name": "Rêve Eucalypto",
+      "swatch": "/media/florim/reves/reve-eucalyptus-h-mgp-1400x3120-t7-m0-cmyk-ens24.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6,
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "Fine porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769943",
+          "r-ve-bleu": "769940",
+          "r-ve-noisette": "769942",
+          "r-ve-choco": "769941",
+          "r-ve-rose": "774489",
+          "r-ve-jade": "774487"
+        }
+      },
+      {
+        "format": "Glazed porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-dor": "794077",
+          "r-ve-eucalypto": "794078"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769926",
+          "r-ve-dor": "793927",
+          "r-ve-bleu": "769923",
+          "r-ve-noisette": "769925",
+          "r-ve-choco": "769924",
+          "r-ve-rose": "774483",
+          "r-ve-jade": "774481",
+          "r-ve-eucalypto": "793928"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769918",
+          "r-ve-dor": "794081",
+          "r-ve-bleu": "769915",
+          "r-ve-noisette": "769917",
+          "r-ve-choco": "769916",
+          "r-ve-rose": "774493",
+          "r-ve-jade": "774491",
+          "r-ve-eucalypto": "794082"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769910",
+          "r-ve-dor": "794085",
+          "r-ve-bleu": "769907",
+          "r-ve-noisette": "769909",
+          "r-ve-choco": "769908",
+          "r-ve-rose": "774497",
+          "r-ve-jade": "774495",
+          "r-ve-eucalypto": "794086"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769935",
+          "r-ve-dor": "794089",
+          "r-ve-bleu": "769932",
+          "r-ve-noisette": "769934",
+          "r-ve-choco": "769933",
+          "r-ve-rose": "774501",
+          "r-ve-jade": "774499",
+          "r-ve-eucalypto": "794090"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "769816",
+          "r-ve-dor": "794049",
+          "r-ve-bleu": "769817",
+          "r-ve-noisette": "769818",
+          "r-ve-choco": "769819",
+          "r-ve-rose": "775000",
+          "r-ve-jade": "774999",
+          "r-ve-eucalypto": "794050"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "770421",
+          "r-ve-dor": "794045",
+          "r-ve-bleu": "770422",
+          "r-ve-noisette": "770423",
+          "r-ve-choco": "770424",
+          "r-ve-rose": "774995",
+          "r-ve-jade": "774994",
+          "r-ve-eucalypto": "794046"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "769808",
+          "r-ve-dor": "794057",
+          "r-ve-bleu": "769809",
+          "r-ve-noisette": "769810",
+          "r-ve-choco": "769811",
+          "r-ve-eucalypto": "794058"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "769800",
+          "r-ve-dor": "794053",
+          "r-ve-bleu": "769801",
+          "r-ve-noisette": "769802",
+          "r-ve-choco": "769803",
+          "r-ve-eucalypto": "794054"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "Fine porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769939",
+          "r-ve-bleu": "769936",
+          "r-ve-noisette": "769938",
+          "r-ve-choco": "769937",
+          "r-ve-rose": "774488",
+          "r-ve-jade": "774485"
+        }
+      },
+      {
+        "format": "Glazed porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-dor": "794079",
+          "r-ve-eucalypto": "794080"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769922",
+          "r-ve-dor": "794075",
+          "r-ve-bleu": "769919",
+          "r-ve-noisette": "769921",
+          "r-ve-choco": "769920",
+          "r-ve-rose": "774482",
+          "r-ve-jade": "774480",
+          "r-ve-eucalypto": "794076"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769914",
+          "r-ve-dor": "794083",
+          "r-ve-bleu": "769911",
+          "r-ve-noisette": "769913",
+          "r-ve-choco": "769912",
+          "r-ve-rose": "774492",
+          "r-ve-jade": "774490",
+          "r-ve-eucalypto": "794084"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769906",
+          "r-ve-dor": "794087",
+          "r-ve-bleu": "769903",
+          "r-ve-noisette": "769905",
+          "r-ve-choco": "769904",
+          "r-ve-rose": "774496",
+          "r-ve-jade": "774494",
+          "r-ve-eucalypto": "794088"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "r-ve-perle": "769931",
+          "r-ve-dor": "794091",
+          "r-ve-bleu": "769928",
+          "r-ve-noisette": "769930",
+          "r-ve-choco": "769929",
+          "r-ve-rose": "774500",
+          "r-ve-jade": "774498",
+          "r-ve-eucalypto": "794092"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "769812",
+          "r-ve-dor": "794051",
+          "r-ve-bleu": "769813",
+          "r-ve-noisette": "769814",
+          "r-ve-choco": "769815",
+          "r-ve-rose": "774998",
+          "r-ve-jade": "774996",
+          "r-ve-eucalypto": "794052"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "770417",
+          "r-ve-dor": "794047",
+          "r-ve-bleu": "770418",
+          "r-ve-noisette": "770419",
+          "r-ve-choco": "770420",
+          "r-ve-rose": "774993",
+          "r-ve-jade": "774992",
+          "r-ve-eucalypto": "794048"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "769804",
+          "r-ve-dor": "794059",
+          "r-ve-bleu": "769805",
+          "r-ve-noisette": "769806",
+          "r-ve-choco": "769807",
+          "r-ve-eucalypto": "794060"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "r-ve-perle": "769795",
+          "r-ve-dor": "794055",
+          "r-ve-bleu": "769796",
+          "r-ve-noisette": "769797",
+          "r-ve-choco": "769798",
+          "r-ve-eucalypto": "794056"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "r-ve-perle": {
+      "glossy": {
+        "src": "/media/florim/reves/769910-01.webp",
+        "swatch": "/media/florim/reves/769910-01.webp"
+      }
+    },
+    "r-ve-bleu": {
+      "glossy": {
+        "src": "/media/florim/reves/769907-08.webp",
+        "swatch": "/media/florim/reves/769907-08.webp"
+      }
+    },
+    "r-ve-noisette": {
+      "glossy": {
+        "src": "/media/florim/reves/769909-04.webp",
+        "swatch": "/media/florim/reves/769909-04.webp"
+      }
+    },
+    "r-ve-choco": {
+      "glossy": {
+        "src": "/media/florim/reves/769908-02.webp",
+        "swatch": "/media/florim/reves/769908-02.webp"
+      }
+    },
+    "r-ve-rose": {
+      "glossy": {
+        "src": "/media/florim/reves/774497-06.webp",
+        "swatch": "/media/florim/reves/774497-06.webp"
+      }
+    },
+    "r-ve-jade": {
+      "glossy": {
+        "src": "/media/florim/reves/774495-03.webp",
+        "swatch": "/media/florim/reves/774495-03.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "worktop"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/reves/amb-6b-perle-120x120-120x280.webp",
+      "width": 1106,
+      "height": 1600,
+      "alt": {
+        "el": "Κουζίνα με νησίδα και ντουλάπια από σκούρο ξύλο και ράφι με κεραμικά, σε Rêves Rêve Perle 120x120 cm Ματ και Rêve Perle 120x280 cm Γυαλιστερή",
+        "en": "A kitchen with a dark wooden island and cabinets and a shelf of ceramics, in Rêves Rêve Perle 120x120 cm Matte and Rêve Perle 120x280 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/reves/amb-2c-noisette-120x240.webp",
+      "width": 1600,
+      "height": 1126,
+      "alt": {
+        "el": "Χώρος με λευκή αιωρούμενη σκάλα, τραπέζι με λευκές καρέκλες και μεγάλο τζάμι προς τον κήπο και την πισίνα, με δάπεδο Rêves Rêve Noisette 120x240 cm Ματ",
+        "en": "A room with a white floating staircase, a dining table with white chairs and a large window onto the garden and pool, the floor in Rêves Rêve Noisette 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm GLOSSY",
+      "9 mm MATTE",
+      "9 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, RÊVES - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)· σελίδα 2, 9 mm (MATTE, GLOSSY)",
+      "en": "Florim, RÊVES - Technical Features: page 1, 6 mm (MATTE, GLOSSY); page 2, 9 mm (MATTE, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          {
+            "el": "Perle κλάση 4 | Bleu κλάση 4 | Noisette κλάση 4 | Dorè κλάση 4 | Jade κλάση 3 | Rose κλάση 3 | Choco κλάση 3 | Eucalypto κλάση 3",
+            "en": "Perle Class 4 | Bleu Class 4 | Noisette Class 4 | Dorè Class 4 | Jade Class 3 | Rose Class 3 | Choco Class 3 | Eucalypto Class 3"
+          },
+          {
+            "el": "Perle κλάση 4 | Bleu κλάση 4 | Noisette κλάση 4 | Dorè κλάση 4 | Jade κλάση 3 | Rose κλάση 3 | Eucalypto κλάση 3 | Choco κλάση 2",
+            "en": "Perle Class 4 | Bleu Class 4 | Noisette Class 4 | Dorè Class 4 | Jade Class 3 | Rose Class 3 | Eucalypto Class 3 | Choco Class 2"
+          },
+          {
+            "el": "Perle κλάση 4 | Bleu κλάση 4 | Noisette κλάση 4 | Dorè κλάση 4 | Jade κλάση 3 | Rose κλάση 3 | Choco κλάση 3 | Eucalypto κλάση 3",
+            "en": "Perle Class 4 | Bleu Class 4 | Noisette Class 4 | Dorè Class 4 | Jade Class 3 | Rose Class 3 | Choco Class 3 | Eucalypto Class 3"
+          },
+          {
+            "el": "Perle κλάση 4 | Bleu κλάση 4 | Noisette κλάση 4 | Dorè κλάση 4 | Jade κλάση 3 | Rose κλάση 3 | Eucalypto κλάση 3 | Choco κλάση 2",
+            "en": "Perle Class 4 | Bleu Class 4 | Noisette Class 4 | Dorè Class 4 | Jade Class 3 | Rose Class 3 | Eucalypto Class 3 | Choco Class 2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Rêves",
+        "en": "Rêves catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rêves (αγγλικά)",
+        "en": "Rêves technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

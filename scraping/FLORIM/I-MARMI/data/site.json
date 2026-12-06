@@ -1,0 +1,453 @@
+{
+  "slug": "florim-i-marmi",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μάρμαρα με διαφορετική προέλευση, χαρακτήρα και εκφραστική ένταση, σε εφυαλωμένο γρες πορσελανάτο.",
+      "en": "Marbles with different origins, characters and expressive intensity, in glazed porcelain stoneware."
+    },
+    "intro": {
+      "el": "Έντονες φλεβώσεις, φωτεινά φόντα, βαθιές χρωματικές πινελιές και γραφικές κινήσεις φέρνουν διαφορετικές ταυτότητες μαζί σε μια ενιαία αφήγηση. Κάθε πρόταση διατηρεί τη δική της προσωπικότητα, ενώ ισορροπεί με τις άλλες μέσα από αντιθέσεις, συγγένειες και δυνατότητες συνδυασμού.",
+      "en": "Bold veining, luminous backgrounds, deep chromatic accents and graphic movements bring different identities together within a single narrative. Each proposal retains its own personality, while finding balance with the others through contrasts, affinities and pairing possibilities."
+    },
+    "source": "Florim, I Marmi collection page (en): the summary from the second paragraph («Marbles with different origins, characters and expressive intensity …») and the articles' production type («Glazed porcelain stoneware»); the intro is the fourth paragraph as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ",
+    "Matte Soft": "Matte Soft",
+    "Mix": "Mix",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Class 3": "Κλάση 3",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "CALACATTA GOLD CLASS 4 | ETOILE CREME CLASS 4 | ETOILE ILLUSION CLASS 4 | ETOILE SYMPHONIE CLASS 3 | CHARMING AMBER CLASS 2": "CALACATTA GOLD ΚΛΑΣΗ 4 | ETOILE CREME ΚΛΑΣΗ 4 | ETOILE ILLUSION ΚΛΑΣΗ 4 | ETOILE SYMPHONIE ΚΛΑΣΗ 3 | CHARMING AMBER ΚΛΑΣΗ 2",
+    "STATUARIO CLASS 4": "STATUARIO ΚΛΑΣΗ 4",
+    "ETOILE CREME CLASS 4 | ETOILE ILLUSION CLASS 4 | ETOILE SYMPHONIE CLASS 3 | STATUARIO CLASS 4 | CALACATTA GOLD CLASS 4 | BRECHE CAPRAIA CLASS 4 | CHARMING AMBER CLASS 2": "ETOILE CREME ΚΛΑΣΗ 4 | ETOILE ILLUSION ΚΛΑΣΗ 4 | ETOILE SYMPHONIE ΚΛΑΣΗ 3 | STATUARIO ΚΛΑΣΗ 4 | CALACATTA GOLD ΚΛΑΣΗ 4 | BRECHE CAPRAIA ΚΛΑΣΗ 4 | CHARMING AMBER ΚΛΑΣΗ 2",
+    "CALACATTA GOLD 4 | ETOILE CREME CLASS 4 | CHARMING AMBER CLASS 2": "CALACATTA GOLD 4 | ETOILE CREME ΚΛΑΣΗ 4 | CHARMING AMBER ΚΛΑΣΗ 2",
+    "ETOILE CREME CLASS 4 | STATUARIO CLASS 4 | CALACATTA GOLD CLASS 4 | BRECHE CAPRAIA CLASS 4 | CHARMING AMBER CLASS 2": "ETOILE CREME ΚΛΑΣΗ 4 | STATUARIO ΚΛΑΣΗ 4 | CALACATTA GOLD ΚΛΑΣΗ 4 | BRECHE CAPRAIA ΚΛΑΣΗ 4 | CHARMING AMBER ΚΛΑΣΗ 2"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Statuario",
+      "image": "raw/images/products/Statuario/746604_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Statuario» shows this photograph, titled «I Classici Statuario 120X120 Glossy 746604»; it is the photograph of article 746604 («Statuario 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Statuario. Checked by build_florim.py."
+    },
+    {
+      "option": "Calacatta Gold",
+      "image": "raw/images/products/Calacatta Gold/750702_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Calacatta Gold» shows this photograph, titled «I Classici Calacatta Gold 120X120 Glossy 750702»; it is the photograph of article 750702 («Calacatta Gold 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Calacatta Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Brèche Capraia",
+      "image": "raw/images/products/Brèche Capraia/765762_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Brèche Capraia» shows this photograph, titled «Les Bijoux Brèche Capraia 120X120 Glossy - 765762»; it is the photograph of article 765762 («Brèche Capraia 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Brèche Capraia. Checked by build_florim.py."
+    },
+    {
+      "option": "Étoile Crème",
+      "image": "raw/images/products/Étoile Crème/761751_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Étoile Crème» shows this photograph, titled «Étoile Étoile Crème 120X120 Glossy 761751»; it is the photograph of article 761751 («I Marmi Étoile Crème 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Étoile Crème. Checked by build_florim.py."
+    },
+    {
+      "option": "Étoile Symphonie",
+      "image": "raw/images/products/Étoile Symphonie/761753_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Étoile Symphonie» shows this photograph, titled «Étoile Étoile Symphonie 120X120 Glossy 761753»; it is the photograph of article 761753 («I Marmi Étoile Symphonie 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Étoile Symphonie. Checked by build_florim.py."
+    },
+    {
+      "option": "Charming Amber",
+      "image": "raw/images/products/Charming Amber/756392_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Charming Amber» shows this photograph, titled «Prexious Charming Amber 120X120 Glossy 756392»; it is the photograph of article 756392 («Charming Amber 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Charming Amber. Checked by build_florim.py."
+    },
+    {
+      "option": "Étoile Illusion",
+      "image": "raw/images/products/Étoile Illusion/761754_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Étoile Illusion» shows this photograph, titled «Étoile Étoile Illusion 120X120 Glossy 761754»; it is the photograph of article 761754 («I Marmi Étoile Illusion 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Étoile Illusion. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 12, 14, 16, 20, 22, 24, 26, 28, 30, 32, 34, 36, 41, 42, 44, 48, 54 and 57)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 18, 34, 38, 41 and 46)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "washbasin (catalogue captions, PDF page 51)",
+      "as": []
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/014_amb.jpg",
+      "alt": {
+        "el": "Τοίχος σε I Marmi Étoile Illusion 120x240 cm Γυαλιστερή με φωτισμένη εσοχή-ράφι με μαύρα βάζα",
+        "en": "A wall in I Marmi Étoile Illusion 120x240 cm Glossy with a lit shelf recess holding black vases"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/page/etoile-de-rex_cop.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο με τοίχους από λευκό μάρμαρο με φλεβώσεις, κρεβάτι με κίτρινα μαξιλάρια και μαύρο αρθρωτό φωτιστικό, σε I Marmi",
+        "en": "A bedroom with white veined marble walls, a bed with yellow cushions and a black jointed lamp, in I Marmi"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/I Marmi-cat-09-2026.pdf",
+      "label": {
+        "el": "Κατάλογος I Marmi",
+        "en": "I Marmi catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά I Marmi (αγγλικά)",
+        "en": "I Marmi technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, I MARMI - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE SOFT, GLOSSY)· σελίδα 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)",
+      "en": "Florim, I MARMI - Technical Features: page 1, 6 mm (MATTE, MATTE SOFT, GLOSSY); page 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2615 - EN - I MARMI - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SOFT",
+        "note": "2615 - EN - I MARMI - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "2615 - EN - I MARMI - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "field": "label",
+        "printed": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "use": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "note": "The 9 mm page (PDF page 2) prints the flatness row's label in Italian, the 6 mm page (PDF page 1) in English, each between the orthogonality and the surface-quality rows under ISO 10545-2: one row, shown under the English label."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaic 3x15": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico 3D 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico mix 3d 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board 4,6x80": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 4,6x60": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «I Classici Calacatta Gold Modulo Muretto Sfalsato_7,5X15-30X30 Glossy 750871»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 4,6x80": "Every Skirting Board 4,6x80 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 4,6x60": "Every Skirting Board 4,6x60 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Step": {
+        "names": [
+          "Breche Capraia",
+          "I Marmi Creme"
+        ],
+        "proof": "The rows of «Step» print the colour list's names but for two titles: «Breche Capraia» (collection page data, «Step Breche Capraia - Glossy», code 767592) where the colour list prints «Brèche Capraia», and «I Marmi Creme» («Step I Marmi Creme - Glossy», code 761837) for the colour list's «Étoile Crème»; those finishes are named as their titles print them."
+      },
+      "Skirting Board 4,6x80": {
+        "names": [
+          "Breche Capraia"
+        ],
+        "proof": "The one row of «Skirting Board 4,6x80» prints «Breche Capraia» (collection page data, «Skirting Breche Capraia - Glossy», code 767634), where the colour list prints «Brèche Capraia»: that finish is named as its title prints it, as the 4,6x60 cm skirting board's is."
+      },
+      "Skirting Board 4,6x60": {
+        "names": [
+          "Breche Capraia",
+          "I Marmi Creme"
+        ],
+        "proof": "The rows of «Skirting Board 4,6x60» print the colour list's names but for two titles: «Breche Capraia» (collection page data, «Skirting Breche Capraia - Glossy», code 767582) where the colour list prints «Brèche Capraia», and «I Marmi Creme» («Skirting I Marmi Creme - Glossy», code 761857) for the colour list's «Étoile Crème»; those finishes are named as their titles print them."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "withheld": [
+    {
+      "code": "794153",
+      "note": "794153: the page data prints it among the special pieces as «Skirting Breche Capraia - Glossy» (description «Battiscopa Breche Capraia Glossy», the skirting board's drawing), in a family «Fondo» (background tile) at 60x60 cm 9 mm, a size its size table prints for no Brèche Capraia tile; the catalogue's code table (I Marmi-cat-09-2026.pdf, PDF page 63) prints it as the 60x60 cm Glossy tile of Brèche Capraia, beside the 60x120 cm 766333. Withheld until Florim says what the article is."
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for I Marmi.",
+    "The catalogue (I Marmi-cat-09-2026.pdf) prints no 80x80 cm tile and no 6 mm skirting board: Statuario's 746587 and 746591, Calacatta Gold's 750715 and 753297, and Brèche Capraia's 4,6x80 cm skirting board 767634 have no second source; the page prints them.",
+    "The special pieces' titles print «Breche Capraia» where the colour list prints «Brèche Capraia», and «I Marmi Creme» for «Étoile Crème»: those finishes are named as their titles print them, as Artifact's «Aged White» pieces are.",
+    "The page data gives Mosaico mix 3d 3x3 (Charming Amber, Étoile Crème) and Mosaico 3D 3x3's Calacatta Gold no photograph: the first shows a card without a picture, as Kronos's Piasentina Stone Mosaico Mix and WOW's Glow Edge do, and the second's Calacatta Gold finish shows none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's wall, I Marmi Étoile Illusion 120x240 cm Glossy (761742). The head's photograph, the page's cover, is one for which Florim lists no product: its alt text names the collection only. No setting photograph but the cover is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: wall and floor as the catalogue's captions print them; its «washbasin» (PDF page 51) and «bathtub» (PDF page 48) captions name no use of the site, as SensiTerre's do not.",
+    "The technical table is the sheet's (I MARMI - Technical Features): page 1, 6 mm, and page 2, 9 mm, each in MATTE, MATTE SOFT and GLOSSY. The 9 mm page prints the flatness row's label in Italian and the 6 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page). The surface abrasion is printed as a class per colour, in capitals, and shown as printed (the 9 mm MATTE cell's «CALACATTA GOLD 4» without «CLASS»); «-» and the water absorption's «Compliant» are shown as printed."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Glazed porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch c, 2026-12-06: setting photographs seen on per/I-MARMI/contact.jpg and the choices at 1000 px; card 014_amb.jpg (Florim's list: Étoile Illusion 120x240 cm Glossy, 761742); hero etoile-de-rex_cop.jpg, the page's cover (2.62, Florim's list empty). 0171_031.jpg, the skeleton's card, shows mostly black marble and a gold mosaic of other collections, its list naming only Calacatta Gold.",
+    "«Fondo» (794153, RECIPE 3.7): the catalogue settles it as a tile, the page data prints it as a skirting board; the record cannot show it as a size row, so it is withheld, and decorProducts.types, shared and variants drop «Fondo» (--check-sidecar names them for this reason).",
+    "Variant names: the tool proposed «Skirting Breche Capraia» for the one-row Skirting Board 4,6x80; the sidecar names it «Breche Capraia», the colour as the title prints it, as the 4,6x60 cm family's (--check-sidecar names decorProducts.variants).",
+    "Cross-check 109/126, then read row by row on the code tables (PDF pages 58 to 65): every code stands in its colour's row, size's column and surface's line; 794153 stands in Brèche Capraia's 60x60 cm Glossy cell (withheld); the 12 «differ» are Charming Amber's, whose name the tables set on two lines; the five «not printed» are the 80x80 cm tiles and the 6 mm skirting board.",
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+  ]
+}

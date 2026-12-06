@@ -1,0 +1,394 @@
+{
+  "slug": "florim-les-origines",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Τέσσερις ποικιλίες λευκού μαρμάρου σε γρες πορσελανάτο, σε αποχρώσεις αντικέ χρυσού, ελεφαντόδοντου, περλέ γκρι και γραφίτη.",
+      "en": "Four varieties of white marble in porcelain stoneware, in shades of antique gold, ivory, pearly gray, and graphite."
+    },
+    "intro": {
+      "el": "Ο φωτεινός και διαχρονικός σχεδιασμός της συλλογής εκφράζεται σε πολλές υφολογικές ερμηνείες, από το κλασικό ως το μινιμαλιστικό, φτάνοντας στους ζεστούς και φυσικούς τόνους του σκανδιναβικού σχεδιασμού.",
+      "en": "The luminous and timeless design of the collection can be expressed in multiple stylistic interpretations, from classic to minimal, reaching the warm and natural tones of Nordic design."
+    },
+    "source": "Florim, Les Origines collection page (en): the summary from the fifth paragraph («… four refined varieties of white marble», without «refined»), the sixth («… shades of antique gold, ivory, pearly gray, and graphite …») and «porcelain stoneware», which the page data's production types and both documents print; the intro is the fourth paragraph as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Mix": "Mix",
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Blanc Class 5 | Or Class 5 | Argent Class 4 | Ombre Dorèe Class 4": "Blanc κλάση 5 | Or κλάση 5 | Argent κλάση 4 | Ombre Dorèe κλάση 4"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Origines Or",
+      "image": "raw/images/products/Origines Or/769962_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Origines Or» shows this photograph, titled «Les Origines Origines Or 120X120 Glossy - 769962»; it is the photograph of article 769962 («Origines Or 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Origines Or. Checked by build_florim.py."
+    },
+    {
+      "option": "Origines Argent",
+      "image": "raw/images/products/Origines Argent/769959_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Origines Argent» shows this photograph, titled «Les Origines Origines Argent 120X120 Glossy - 769959»; it is the photograph of article 769959 («Origines Argent 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Origines Argent. Checked by build_florim.py."
+    },
+    {
+      "option": "Origines Blanc",
+      "image": "raw/images/products/Origines Blanc/769961_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Origines Blanc» shows this photograph, titled «Les Origines Origines Blanc 120X120 Glossy - 769961»; it is the photograph of article 769961 («Origines Blanc 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Origines Blanc. Checked by build_florim.py."
+    },
+    {
+      "option": "Origines Ombre Dorée",
+      "image": "raw/images/products/Origines Ombre Dorée/769960_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Origines Ombre Dorée» shows this photograph, titled «Les Origines Origines Ombre Dorée 120X120 Glossy - 769960»; it is the photograph of article 769960 («Origines Ombre Dorée 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Origines Ombre Dorée. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 11, 13, 14, 31 and 33)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 9, 13, 14, 19, 21, 23, 25, 26, 27, 28 and 30)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "table top (catalogue captions, PDF page 21)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Amb 1A Blanc 80x180.jpg",
+      "alt": {
+        "el": "Χώρος με λευκό τοίχο από τούβλο, ανάκλιντρο σε χρώμα κάμελ, ξύλινο ντουλάπι και τραπεζαρία, με δάπεδο Les Origines Origines Blanc 80x180 cm Ματ",
+        "en": "A room with a whitewashed brick wall, a camel lounge chair, a wooden cupboard and a dining table, the floor in Les Origines Origines Blanc 80x180 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Amb 5A argent 120x120.jpg",
+      "alt": {
+        "el": "Καθιστικό με τζαμαρίες προς το δάσος, σκούρο καναπέ, στρογγυλό χαμηλό τραπέζι και ξύλινη πολυθρόνα, με δάπεδο Les Origines Origines Argent 120x120 cm Ματ",
+        "en": "A living room glazed towards the woods, with a dark sofa, a round low table and a wooden armchair, the floor in Les Origines Origines Argent 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Les Origines.pdf",
+      "label": {
+        "el": "Κατάλογος Les Origines",
+        "en": "Les Origines catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2274 - LES ORIGINES - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Les Origines (αγγλικά)",
+        "en": "Les Origines technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, LES ORIGINES - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)· σελίδα 2, 9 mm (MATTE, GLOSSY)",
+      "en": "Florim, LES ORIGINES - Technical Features: page 1, 6 mm (MATTE, GLOSSY); page 2, 9 mm (MATTE, GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2274 - LES ORIGINES - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "2274 - LES ORIGINES - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "9 mm MATTE",
+        "note": "2274 - LES ORIGINES - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "9 mm GLOSSY",
+        "note": "2274 - LES ORIGINES - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "field": "label",
+        "printed": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "use": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "note": "The 9 mm page (PDF page 2) prints the flatness row's label in Italian, the 6 mm page (PDF page 1) in English, each between the orthogonality and the surface-quality rows under ISO 10545-2: one row, shown under the English label."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaic 3x15": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Les Origines Origines Argent Modulo Muretto Sfalsato_7,5X15-30X30 Glossy 770379»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Skirting Board 9 mm": {
+        "names": [
+          "Origines Ombre Doree"
+        ],
+        "proof": "The rows of «Skirting Board 9 mm» print the colour list's names but for Origines Ombre Dorée, whose titles print «Origines Ombre Doree», without the accent (collection page data, «Skirting Origines Ombre Doree - Glossy», code 770364): those finishes are named as their titles print them."
+      },
+      "Skirting Board 6 mm": {
+        "names": [
+          "Origines Ombre Doree"
+        ],
+        "proof": "The rows of «Skirting Board 6 mm» print the colour list's names but for Origines Ombre Dorée, whose titles print «Origines Ombre Doree», without the accent (collection page data, «Skirting Origines Ombre Doree - Glossy», code 770396): those finishes are named as their titles print them."
+      },
+      "Step": {
+        "names": [
+          "Origines Ombre Doree"
+        ],
+        "proof": "The rows of «Step» print the colour list's names but for Origines Ombre Dorée, whose titles print «Origines Ombre Doree», without the accent (collection page data, «Step Origines Ombre Doree - Glossy», code 770372): those finishes are named as their titles print them."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Les Origines.",
+    "Production type: the page data prints «Glazed porcelain stoneware» for every tile, and the technical sheet heads its 6 and 9 mm pages «Glazed Porcelain Stoneware» (group BIa GL); the catalogue's code tables (Cat_Les Origines.pdf, PDF pages 35 to 40) are headed «Coloured body porcelain stoneware». The record states the page's and the sheet's; the difference is a question for Florim.",
+    "The special pieces' titles print «Origines Ombre Doree» where the colour list prints «Origines Ombre Dorée»: those finishes are named as their titles print them, as Artifact's «Aged White» pieces are.",
+    "The page data gives Mosaic 3x3's four rows no photograph: the product shows a card without a picture, as Kronos's Piasentina Stone Mosaico Mix and WOW's Glow Edge do.",
+    "A photograph names a product only where Florim's list for that photograph names it, and its file name the same colour and size: the card's room, Origines Blanc 80x180 cm Matte (770435); the head's living room, the page's cover, Origines Argent 120x120 cm Matte (769955). No setting photograph is at least 1.75 times as wide as tall, so the record has no band; «Les-Origines-De-Rex - ambientata 02», whose Florim list names an article of another collection (FILATI VAGUE VANIGLIA), is not used.",
+    "Uses: floor, wall and table top (shown as worktop, as Glam Luxe's and SensiTerre's are) as the catalogue's captions print them.",
+    "The technical table is the sheet's (LES ORIGINES - Technical Features): page 1, 6 mm, and page 2, 9 mm, each in MATTE and GLOSSY. The 9 mm page prints the flatness row's label in Italian and the 6 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (the release of hazardous substances and the BCRA friction on the 9 mm page). The surface abrasion is printed as a class per colour and shown as printed («Ombre Dorèe»); «-» is shown as printed."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Glazed porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch c, 2026-12-06: setting photographs seen on per/LES-ORIGINES/contact.jpg and the choices at 850 px; card «Amb 1A Blanc 80x180.jpg» (0.67; Florim's list and the file name: Origines Blanc 80x180 cm Matte), hero «Amb 5A argent 120x120.jpg», the page's cover (Origines Argent 120x120 cm Matte). Every setting photograph is 1.5 or narrower: no band.",
+    "Variant names: the tool proposed «Ombre Doree»; the sidecar names the whole colour as the titles print it, «Origines Ombre Doree», so that the four finishes read alike (--check-sidecar names decorProducts.variants).",
+    "Cross-check 116/116, and read again row by row on the code tables (PDF pages 35 to 40): every code stands in its colour's row, size's column and surface's line.",
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+  ]
+}

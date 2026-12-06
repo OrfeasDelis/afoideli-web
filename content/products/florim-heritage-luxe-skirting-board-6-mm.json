@@ -1,0 +1,177 @@
+{
+  "id": "florim-heritage-luxe-skirting-board-6-mm",
+  "slug": "florim-heritage-luxe-skirting-board-6-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Heritage Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Cat_Heritage Luxe .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9f45364-40db-4dc5-badf-3061735c0d23/pdf/Cat_Heritage%20Luxe%20.pdf",
+      "page": "PDF pages 8, 52",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, HERITAGE LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/2338 - HERITAGE LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aeceed7a-db66-4352-8c43-da8bf625d742/pdf/2338%20-%20HERITAGE%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Heritage Luxe, certificate (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Heritage Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9283d193-b7a2-4056-8693-62c2ea63f17e/pdf/Heritage%20Luxe.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/heritage-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 6 mm",
+  "brand": "florim",
+  "collection": "florim-heritage-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "heritage-aqua": "775696",
+        "heritage-azure": "775691",
+        "heritage-brown": "775694",
+        "heritage-cloud": "775692",
+        "heritage-emerald": "775693",
+        "heritage-flame": "775695"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "heritage-aqua",
+      "name": "Heritage Aqua",
+      "swatch": "/media/florim/heritage-luxe/774841-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775696",
+        "en": "775696"
+      }
+    },
+    {
+      "id": "heritage-azure",
+      "name": "Heritage Azure",
+      "swatch": "/media/florim/heritage-luxe/774837-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775691",
+        "en": "775691"
+      }
+    },
+    {
+      "id": "heritage-brown",
+      "name": "Heritage Brown",
+      "swatch": "/media/florim/heritage-luxe/774839-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775694",
+        "en": "775694"
+      }
+    },
+    {
+      "id": "heritage-cloud",
+      "name": "Heritage Cloud",
+      "swatch": "/media/florim/heritage-luxe/774838-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775692",
+        "en": "775692"
+      }
+    },
+    {
+      "id": "heritage-emerald",
+      "name": "Heritage Emerald",
+      "swatch": "/media/florim/heritage-luxe/774840-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775693",
+        "en": "775693"
+      }
+    },
+    {
+      "id": "heritage-flame",
+      "name": "Heritage Flame",
+      "swatch": "/media/florim/heritage-luxe/774842-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775695",
+        "en": "775695"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/heritage-luxe/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/heritage-luxe/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

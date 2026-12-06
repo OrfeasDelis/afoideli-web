@@ -1,0 +1,468 @@
+{
+  "slug": "florim-i-filati",
+  "category": "tiles",
+  "sub": "decorative",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μεγάλες διακοσμημένες πλάκες γρες πορσελανάτο, που δημιούργησε η Florim σε συνεργασία με τη Rubelli και θυμίζουν την αιωνόβια τέχνη του μεταξιού.",
+      "en": "Large decorated porcelain stoneware slabs, created by Florim in collaboration with Rubelli, that evoke the centuries-old art of silk."
+    },
+    "intro": {
+      "el": "Η χρήση διαφορετικών υφασμάτων ως προς την ποιότητα, το πάχος και το χρώμα δίνει ένα μεγάλο εύρος προτάσεων, που διαφέρουν στη διακόσμηση, την υφή, τις αποχρώσεις και το φινίρισμα.",
+      "en": "The use of different fabrics in terms of quality, thickness and color, facilitates a wide range of proposals differing in the variety of decoration, texture, shades and finish."
+    },
+    "source": "Florim, I Filati collection page (en): the summary from the third paragraph («I Filati, the collection created by Florim in collaboration with Rubelli, evokes the sense of craftsmanship of the centuries-old art of silk with large ceramic slabs …») and the articles' production type («Decorated porcelain stoneware»); the intro is the fourth paragraph as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "34 χρώματα",
+      "en": "34 colours"
+    },
+    {
+      "el": "Διακοσμημένες πλάκες σχεδιασμένες μόνο για επένδυση εσωτερικών τοίχων.",
+      "en": "Decorated panels designed exclusively for tiling interior walls."
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Διακοσμημένο γρες πορσελανάτο",
+        "en": "Decorated porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 3": "Κλάση 3",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Reaction-to-fire performance": "Αντίδραση στη φωτιά"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Lady Hamilton Vaniglia",
+      "image": "raw/images/products/Lady Hamilton Vaniglia/767075.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Lady Hamilton Vaniglia» shows this photograph, titled «I Filati Lady Hamilton Vaniglia 120X240 Naturale - 767075»; it is the photograph of article 767075 («Lady Hamilton Vaniglia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Lady Hamilton Vaniglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Lady Hamilton Cipria",
+      "image": "raw/images/products/Lady Hamilton Cipria/767076.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Lady Hamilton Cipria» shows this photograph, titled «I Filati Lady Hamilton Cipria 120X240 Naturale - 767076»; it is the photograph of article 767076 («Lady Hamilton Cipria 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Lady Hamilton Cipria. Checked by build_florim.py."
+    },
+    {
+      "option": "Lady Hamilton Turchese",
+      "image": "raw/images/products/Lady Hamilton Turchese/767077.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Lady Hamilton Turchese» shows this photograph, titled «I Filati Lady Hamilton Turchese 120X240 Naturale - 767077»; it is the photograph of article 767077 («Lady Hamilton Turchese 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Lady Hamilton Turchese. Checked by build_florim.py."
+    },
+    {
+      "option": "Lady Hamilton Amaranto",
+      "image": "raw/images/products/Lady Hamilton Amaranto/767078.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Lady Hamilton Amaranto» shows this photograph, titled «I Filati Lady Hamilton Amaranto 120X240 Naturale - 767078»; it is the photograph of article 767078 («Lady Hamilton Amaranto 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Lady Hamilton Amaranto. Checked by build_florim.py."
+    },
+    {
+      "option": "Funny Girl Vaniglia",
+      "image": "raw/images/products/Funny Girl Vaniglia/767079.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Funny Girl Vaniglia» shows this photograph, titled «I Filati Funny Girl Vaniglia 120X240 Naturale - 767079»; it is the photograph of article 767079 («Funny Girl Vaniglia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Funny Girl Vaniglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Funny Girl Cipria",
+      "image": "raw/images/products/Funny Girl Cipria/767080.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Funny Girl Cipria» shows this photograph, titled «I Filati Funny Girl Cipria 120X240 Naturale - 767080»; it is the photograph of article 767080 («Funny Girl Cipria 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Funny Girl Cipria. Checked by build_florim.py."
+    },
+    {
+      "option": "Funny Girl Turchese",
+      "image": "raw/images/products/Funny Girl Turchese/767081.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Funny Girl Turchese» shows this photograph, titled «I Filati Funny Girl Turchese 120X240 Naturale - 767081»; it is the photograph of article 767081 («Funny Girl Turchese 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Funny Girl Turchese. Checked by build_florim.py."
+    },
+    {
+      "option": "Funny Girl Granata",
+      "image": "raw/images/products/Funny Girl Granata/767083.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Funny Girl Granata» shows this photograph, titled «I Filati Funny Girl Granata 120X240 Naturale - 767083»; it is the photograph of article 767083 («Funny Girl Granata 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Funny Girl Granata. Checked by build_florim.py."
+    },
+    {
+      "option": "Dorian Gray Rugiada",
+      "image": "raw/images/products/Dorian Gray Rugiada/767084.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Dorian Gray Rugiada» shows this photograph, titled «I Filati Dorian Gray Rugiada 120X240 Naturale - 767084»; it is the photograph of article 767084 («Dorian Gray Rugiada 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Dorian Gray Rugiada. Checked by build_florim.py."
+    },
+    {
+      "option": "Dorian Gray Glicine",
+      "image": "raw/images/products/Dorian Gray Glicine/767085.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Dorian Gray Glicine» shows this photograph, titled «I Filati Dorian Gray Glicine 120X240 Naturale - 767085»; it is the photograph of article 767085 («Dorian Gray Glicine 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Dorian Gray Glicine. Checked by build_florim.py."
+    },
+    {
+      "option": "Dorian Gray Fiordaliso",
+      "image": "raw/images/products/Dorian Gray Fiordaliso/767086.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Dorian Gray Fiordaliso» shows this photograph, titled «I Filati Dorian Gray Fiordaliso 120X240 Naturale - 767086»; it is the photograph of article 767086 («Dorian Gray Fiordaliso 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Dorian Gray Fiordaliso. Checked by build_florim.py."
+    },
+    {
+      "option": "Bestegui Avorio Antico",
+      "image": "raw/images/products/Bestegui Avorio Antico/767087.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Bestegui Avorio Antico» shows this photograph, titled «I Filati Bestegui Avorio Antico 120X240 Naturale - 767087»; it is the photograph of article 767087 («Bestegui Avorio Antico 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Bestegui Avorio Antico. Checked by build_florim.py."
+    },
+    {
+      "option": "Bestegui Ambra",
+      "image": "raw/images/products/Bestegui Ambra/767088.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Bestegui Ambra» shows this photograph, titled «I Filati Bestegui Ambra 120X240 Naturale - 767088»; it is the photograph of article 767088 («Bestegui Ambra 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Bestegui Ambra. Checked by build_florim.py."
+    },
+    {
+      "option": "Bestegui Granata",
+      "image": "raw/images/products/Bestegui Granata/767089.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Bestegui Granata» shows this photograph, titled «I Filati Bestegui Granata 120X240 Naturale - 767089»; it is the photograph of article 767089 («Bestegui Granata 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Bestegui Granata. Checked by build_florim.py."
+    },
+    {
+      "option": "Bestegui Blu di Prussia",
+      "image": "raw/images/products/Bestegui Blu di Prussia/767090.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Bestegui Blu di Prussia» shows this photograph, titled «I Filati Bestegui Blu di Prussia 120X240 Naturale - 767090»; it is the photograph of article 767090 («Bestegui Blu Di Prussia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Bestegui Blu di Prussia. Checked by build_florim.py."
+    },
+    {
+      "option": "Goldfinger Rugiada",
+      "image": "raw/images/products/Goldfinger Rugiada/767099.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Goldfinger Rugiada» shows this photograph, titled «I Filati Goldfinger Rugiada 120X240 Naturale - 767099»; it is the photograph of article 767099 («Goldfinger Rugiada 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Goldfinger Rugiada. Checked by build_florim.py."
+    },
+    {
+      "option": "Goldfinger Glicine",
+      "image": "raw/images/products/Goldfinger Glicine/767100.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Goldfinger Glicine» shows this photograph, titled «I Filati Goldfinger Glicine 120X240 Naturale - 767100»; it is the photograph of article 767100 («Goldfinger Glicine 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Goldfinger Glicine. Checked by build_florim.py."
+    },
+    {
+      "option": "Goldfinger Acquamarina",
+      "image": "raw/images/products/Goldfinger Acquamarina/767101.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Goldfinger Acquamarina» shows this photograph, titled «I Filati Goldfinger Acquamarina 120X240 Naturale - 767101»; it is the photograph of article 767101 («Goldfinger Acquamarina 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Goldfinger Acquamarina. Checked by build_florim.py."
+    },
+    {
+      "option": "Goldfinger Granata",
+      "image": "raw/images/products/Goldfinger Granata/767102.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Goldfinger Granata» shows this photograph, titled «I Filati Goldfinger Granata 120X240 Naturale - 767102»; it is the photograph of article 767102 («Goldfinger Granata 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Goldfinger Granata. Checked by build_florim.py."
+    },
+    {
+      "option": "San Marco Avorio Antico",
+      "image": "raw/images/products/San Marco Avorio Antico/767095.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «San Marco Avorio Antico» shows this photograph, titled «I Filati San Marco Avorio Antico 120X240 Naturale - 767095»; it is the photograph of article 767095 («San Marco Avorio Antico 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of San Marco Avorio Antico. Checked by build_florim.py."
+    },
+    {
+      "option": "San Marco Ambra",
+      "image": "raw/images/products/San Marco Ambra/767096.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «San Marco Ambra» shows this photograph, titled «I Filati San Marco Ambra 120X240 Naturale - 767096»; it is the photograph of article 767096 («San Marco Ambra 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of San Marco Ambra. Checked by build_florim.py."
+    },
+    {
+      "option": "San Marco Granata",
+      "image": "raw/images/products/San Marco Granata/767097.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «San Marco Granata» shows this photograph, titled «I Filati San Marco Granata 120X240 Naturale - 767097»; it is the photograph of article 767097 («San Marco Granata 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of San Marco Granata. Checked by build_florim.py."
+    },
+    {
+      "option": "San Marco Blu di Prussia",
+      "image": "raw/images/products/San Marco Blu di Prussia/767098.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «San Marco Blu di Prussia» shows this photograph, titled «I Filati San Marco Blu di Prussia 120X240 Naturale - 767098»; it is the photograph of article 767098 («San Marco Blu Di Prussia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of San Marco Blu di Prussia. Checked by build_florim.py."
+    },
+    {
+      "option": "Vague Vaniglia",
+      "image": "raw/images/products/Vague Vaniglia/767106.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Vague Vaniglia» shows this photograph, titled «I Filati Vague Vaniglia 120X240 Naturale - 767106»; it is the photograph of article 767106 («Vague Vaniglia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Vague Vaniglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Vague Cipria",
+      "image": "raw/images/products/Vague Cipria/767107.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Vague Cipria» shows this photograph, titled «I Filati Vague Cipria 120X240 Naturale - 767107»; it is the photograph of article 767107 («Vague Cipria 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Vague Cipria. Checked by build_florim.py."
+    },
+    {
+      "option": "Vague Giada",
+      "image": "raw/images/products/Vague Giada/767108.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Vague Giada» shows this photograph, titled «I Filati Vague Giada 120X240 Naturale - 767108»; it is the photograph of article 767108 («Vague Giada 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Vague Giada. Checked by build_florim.py."
+    },
+    {
+      "option": "Vague Scarlatto",
+      "image": "raw/images/products/Vague Scarlatto/767109.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Vague Scarlatto» shows this photograph, titled «I Filati Vague Scarlatto 120X240 Naturale - 767109»; it is the photograph of article 767109 («Vague Scarlatto 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Vague Scarlatto. Checked by build_florim.py."
+    },
+    {
+      "option": "Happy Hour Vaniglia",
+      "image": "raw/images/products/Happy Hour Vaniglia/767217.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Happy Hour Vaniglia» shows this photograph, titled «I Filati Happy Hour Vaniglia 120X240 Naturale - 767217»; it is the photograph of article 767217 («Happy Hour Vaniglia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Happy Hour Vaniglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Happy Hour Cipria",
+      "image": "raw/images/products/Happy Hour Cipria/767218.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Happy Hour Cipria» shows this photograph, titled «I Filati Happy Hour Cipria 120X240 Naturale - 767218»; it is the photograph of article 767218 («Happy Hour Cipria 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Happy Hour Cipria. Checked by build_florim.py."
+    },
+    {
+      "option": "Happy Hour Giada",
+      "image": "raw/images/products/Happy Hour Giada/767219.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Happy Hour Giada» shows this photograph, titled «I Filati Happy Hour Giada 120X240 Naturale - 767219»; it is the photograph of article 767219 («Happy Hour Giada 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Happy Hour Giada. Checked by build_florim.py."
+    },
+    {
+      "option": "Happy Hour Scarlatto",
+      "image": "raw/images/products/Happy Hour Scarlatto/767220.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Happy Hour Scarlatto» shows this photograph, titled «I Filati Happy Hour Scarlatto 120X240 Naturale - 767220»; it is the photograph of article 767220 («Happy Hour Scarlatto 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Happy Hour Scarlatto. Checked by build_florim.py."
+    },
+    {
+      "option": "Op Art Vaniglia",
+      "image": "raw/images/products/Op Art Vaniglia/767103.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Op Art Vaniglia» shows this photograph, titled «I Filati Op Art Vaniglia 120X240 Naturale - 767103»; it is the photograph of article 767103 («Op Art Vaniglia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Op Art Vaniglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Op Art Cipria",
+      "image": "raw/images/products/Op Art Cipria/767104.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Op Art Cipria» shows this photograph, titled «I Filati Op Art Cipria 120X240 Naturale - 767104»; it is the photograph of article 767104 («Op Art Cipria 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Op Art Cipria. Checked by build_florim.py."
+    },
+    {
+      "option": "Op Art Tè Verde",
+      "image": "raw/images/products/Op Art Tè Verde/767105.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Op Art Tè Verde» shows this photograph, titled «I Filati Op Art Tè Verde 120X240 Naturale - 767105»; it is the photograph of article 767105 («Op Art Tè Verde 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of Op Art Tè Verde. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 14, 17, 19, 21, 23, 25, 31, 38, 39, 41, 43, 47, 49, 51, 53 and 57)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 41, 43, 49, 51 and 57)",
+      "as": []
+    },
+    {
+      "from": "Decorated panels designed exclusively for tiling interior walls. (Cat_I filati.pdf, PDF page 83)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/2016_009.jpg",
+      "alt": {
+        "el": "Τοίχος υπνοδωματίου σε I Filati Dorian Gray Fiordaliso 120x280 cm Ματ πίσω από κρεβάτι με πράσινο βελούδινο κεφαλάρι και σφαιρικό κρεμαστό φωτιστικό",
+        "en": "A bedroom wall in I Filati Dorian Gray Fiordaliso 120x280 cm Matte behind a bed with a green velvet headboard and a globe pendant lamp"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/2016_006.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο πίσω από μεταλλικά τζάμια, με τοίχο σε I Filati Lady Hamilton Amaranto 120x280 cm Ματ πίσω από γκρι κρεβάτι",
+        "en": "A bedroom behind glazed steel partitions, its wall in I Filati Lady Hamilton Amaranto 120x280 cm Matte behind a grey bed"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_I filati.pdf",
+      "label": {
+        "el": "Κατάλογος I Filati",
+        "en": "I Filati catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2016 - EN - I FILATI - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά I Filati (αγγλικά)",
+        "en": "I Filati technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, I FILATI - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, I FILATI - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for I Filati; the page names Rubelli as Florim's partner for the collection, which the copy states as printed.",
+    "The page prints one 60x120 cm code per colour (9000202 to 9000235), which no catalogue page prints; the catalogue's code tables (Cat_I filati.pdf, PDF pages 63 to 80) print four 60x120 cm codes per colour, «60x120 A» to «D» (Lady Hamilton Vaniglia: 767110, 769124, 769125, 769126), none of which the page prints. The record shows the page's range.",
+    "Uses: wall, as the catalogue's captions print it and as its «Decorated panels designed exclusively for tiling interior walls.» (PDF pages 83 and 84) states, which the record shows as a fact; the technical sheet prints the same in Italian. The catalogue's «floor:» captions (PDF pages 41, 43, 49, 51 and 57) name the floors of another collection (Les Bijoux), not I Filati, and give it no use.",
+    "The technical sheet prints its notes in Italian only, the joint recommendation among them («… 2 mm di fuga per pose monoformato e 3 mm per combinare formati misti»): the record does not state it.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bedroom wall, I Filati Dorian Gray Fiordaliso 120x280 cm Matte (767051); the head's bedroom, the page's cover, Lady Hamilton Amaranto 120x280 cm Matte (767043). The floors in both are other collections' and are not named. No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "The colour list prints Bestegui's four colours under the heading «Goldfinger»; each is one option of the record, named as printed.",
+    "The technical table is the sheet's one page (I FILATI - Technical Features, 6 mm, MATTE), its 12 rows as printed."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Decorated porcelain stoneware': ['6 mm', '6 mm', '6 mm']}.",
+    "Batch c, 2026-12-06: setting photographs seen on per/I-FILATI/contact.jpg and the choices at 850 px; card 2016_009.jpg (Florim's list: Dorian Gray Fiordaliso 120x280 cm Matte, 767051), hero 2016_006.jpg, the page's cover (Lady Hamilton Amaranto 120x280 cm Matte, 767043). Every setting photograph is 1.51 or narrower: no band.",
+    "Look: «decorative», from the production type «Decorated porcelain stoneware» and the page's «decorative motifs»; no record held this look before (it adds the look's page). «wallpaper» (the slabs read as wall fabrics) and «patterned» («geometric patterns») would fit too.",
+    "Cross-check 0/102, then read code by code on the code tables (PDF pages 63 to 80), whose pattern and colour names stand above and below each code row: every 120x280 and 120x240 cm code stands under its own name; the 34 «not printed» are the page's 60x120 cm codes.",
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+  ]
+}

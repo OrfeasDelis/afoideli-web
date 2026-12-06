@@ -1,0 +1,795 @@
+{
+  "id": "florim-les-origines",
+  "slug": "florim-les-origines",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Les Origines - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Cat_Les Origines.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4ad259e-99f3-4fe8-ac18-cc3948c567b6/pdf/Cat_Les%20Origines.pdf",
+      "page": "PDF pages 7, 9, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LES ORIGINES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/2274 - LES ORIGINES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cd51e8e9-6ba1-4a66-ae74-93902007c2e5/pdf/2274%20-%20LES%20ORIGINES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/58021f7d-5ad1-4182-811a-30b5d010b791/pdf/Les%20Origines%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Les Origines, certificate (PDF)",
+      "file": "scraping/FLORIM/LES-ORIGINES/raw/documents/Les Origines (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87eb75b3-5998-40a3-99c0-5f53f5c264f2/pdf/Les%20Origines%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/les-origines",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Les Origines.",
+    "Production type: the page data prints «Glazed porcelain stoneware» for every tile, and the technical sheet heads its 6 and 9 mm pages «Glazed Porcelain Stoneware» (group BIa GL); the catalogue's code tables (Cat_Les Origines.pdf, PDF pages 35 to 40) are headed «Coloured body porcelain stoneware». The record states the page's and the sheet's; the difference is a question for Florim.",
+    "The special pieces' titles print «Origines Ombre Doree» where the colour list prints «Origines Ombre Dorée»: those finishes are named as their titles print them, as Artifact's «Aged White» pieces are.",
+    "The page data gives Mosaic 3x3's four rows no photograph: the product shows a card without a picture, as Kronos's Piasentina Stone Mosaico Mix and WOW's Glow Edge do.",
+    "A photograph names a product only where Florim's list for that photograph names it, and its file name the same colour and size: the card's room, Origines Blanc 80x180 cm Matte (770435); the head's living room, the page's cover, Origines Argent 120x120 cm Matte (769955). No setting photograph is at least 1.75 times as wide as tall, so the record has no band; «Les-Origines-De-Rex - ambientata 02», whose Florim list names an article of another collection (FILATI VAGUE VANIGLIA), is not used.",
+    "Uses: floor, wall and table top (shown as worktop, as Glam Luxe's and SensiTerre's are) as the catalogue's captions print them.",
+    "The technical table is the sheet's (LES ORIGINES - Technical Features): page 1, 6 mm, and page 2, 9 mm, each in MATTE and GLOSSY. The 9 mm page prints the flatness row's label in Italian and the 6 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (the release of hazardous substances and the BCRA friction on the 9 mm page). The surface abrasion is printed as a class per colour and shown as printed («Ombre Dorèe»); «-» is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Les Origines collection page (en): the summary from the fifth paragraph («… four refined varieties of white marble», without «refined»), the sixth («… shades of antique gold, ivory, pearly gray, and graphite …») and «porcelain stoneware», which the page data's production types and both documents print; the intro is the fourth paragraph as printed) and awaits the owner's review."
+  ],
+  "name": "Les Origines",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Τέσσερις ποικιλίες λευκού μαρμάρου σε γρες πορσελανάτο, σε αποχρώσεις αντικέ χρυσού, ελεφαντόδοντου, περλέ γκρι και γραφίτη.",
+    "en": "Four varieties of white marble in porcelain stoneware, in shades of antique gold, ivory, pearly gray, and graphite."
+  },
+  "intro": {
+    "el": "Ο φωτεινός και διαχρονικός σχεδιασμός της συλλογής εκφράζεται σε πολλές υφολογικές ερμηνείες, από το κλασικό ως το μινιμαλιστικό, φτάνοντας στους ζεστούς και φυσικούς τόνους του σκανδιναβικού σχεδιασμού.",
+    "en": "The luminous and timeless design of the collection can be expressed in multiple stylistic interpretations, from classic to minimal, reaching the warm and natural tones of Nordic design."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 80x180 cm · 30x60 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "origines-or",
+      "name": "Origines Or",
+      "swatch": "/media/florim/les-origines/769962-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "origines-argent",
+      "name": "Origines Argent",
+      "swatch": "/media/florim/les-origines/769959-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "origines-blanc",
+      "name": "Origines Blanc",
+      "swatch": "/media/florim/les-origines/769961-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "origines-ombre-dor-e",
+      "name": "Origines Ombre Dorée",
+      "swatch": "/media/florim/les-origines/769960-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769974",
+          "origines-argent": "769971",
+          "origines-blanc": "769973",
+          "origines-ombre-dor-e": "769972"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769966",
+          "origines-argent": "769963",
+          "origines-blanc": "769965",
+          "origines-ombre-dor-e": "769964"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769958",
+          "origines-argent": "769955",
+          "origines-blanc": "769957",
+          "origines-ombre-dor-e": "769956"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769982",
+          "origines-argent": "769979",
+          "origines-blanc": "769981",
+          "origines-ombre-dor-e": "769980"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "769854",
+          "origines-argent": "769855",
+          "origines-blanc": "769856",
+          "origines-ombre-dor-e": "769857"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "770433",
+          "origines-argent": "770434",
+          "origines-blanc": "770435",
+          "origines-ombre-dor-e": "770436"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "769846",
+          "origines-argent": "769847",
+          "origines-blanc": "769848",
+          "origines-ombre-dor-e": "769849"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "769838",
+          "origines-argent": "769839",
+          "origines-blanc": "769840",
+          "origines-ombre-dor-e": "769841"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769978",
+          "origines-argent": "769975",
+          "origines-blanc": "769977",
+          "origines-ombre-dor-e": "769976"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769970",
+          "origines-argent": "769967",
+          "origines-blanc": "769969",
+          "origines-ombre-dor-e": "769968"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769962",
+          "origines-argent": "769959",
+          "origines-blanc": "769961",
+          "origines-ombre-dor-e": "769960"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "origines-or": "769986",
+          "origines-argent": "769983",
+          "origines-blanc": "769985",
+          "origines-ombre-dor-e": "769984"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "769858",
+          "origines-argent": "769859",
+          "origines-blanc": "769860",
+          "origines-ombre-dor-e": "769861"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "770437",
+          "origines-argent": "770438",
+          "origines-blanc": "770439",
+          "origines-ombre-dor-e": "770440"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "769850",
+          "origines-argent": "769851",
+          "origines-blanc": "769852",
+          "origines-ombre-dor-e": "769853"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "origines-or": "769842",
+          "origines-argent": "769843",
+          "origines-blanc": "769844",
+          "origines-ombre-dor-e": "769845"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "origines-or": {
+      "glossy": {
+        "src": "/media/florim/les-origines/769962-01.webp",
+        "swatch": "/media/florim/les-origines/769962-01.webp"
+      }
+    },
+    "origines-argent": {
+      "glossy": {
+        "src": "/media/florim/les-origines/769959-01.webp",
+        "swatch": "/media/florim/les-origines/769959-01.webp"
+      }
+    },
+    "origines-blanc": {
+      "glossy": {
+        "src": "/media/florim/les-origines/769961-01.webp",
+        "swatch": "/media/florim/les-origines/769961-01.webp"
+      }
+    },
+    "origines-ombre-dor-e": {
+      "glossy": {
+        "src": "/media/florim/les-origines/769960-01.webp",
+        "swatch": "/media/florim/les-origines/769960-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "worktop"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/les-origines/amb-1a-blanc-80x180.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Χώρος με λευκό τοίχο από τούβλο, ανάκλιντρο σε χρώμα κάμελ, ξύλινο ντουλάπι και τραπεζαρία, με δάπεδο Les Origines Origines Blanc 80x180 cm Ματ",
+        "en": "A room with a whitewashed brick wall, a camel lounge chair, a wooden cupboard and a dining table, the floor in Les Origines Origines Blanc 80x180 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/les-origines/amb-5a-argent-120x120.webp",
+      "width": 1600,
+      "height": 1149,
+      "alt": {
+        "el": "Καθιστικό με τζαμαρίες προς το δάσος, σκούρο καναπέ, στρογγυλό χαμηλό τραπέζι και ξύλινη πολυθρόνα, με δάπεδο Les Origines Origines Argent 120x120 cm Ματ",
+        "en": "A living room glazed towards the woods, with a dark sofa, a round low table and a wooden armchair, the floor in Les Origines Origines Argent 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm GLOSSY",
+      "9 mm MATTE",
+      "9 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, LES ORIGINES - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)· σελίδα 2, 9 mm (MATTE, GLOSSY)",
+      "en": "Florim, LES ORIGINES - Technical Features: page 1, 6 mm (MATTE, GLOSSY); page 2, 9 mm (MATTE, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          {
+            "el": "Blanc κλάση 5 | Or κλάση 5 | Argent κλάση 4 | Ombre Dorèe κλάση 4",
+            "en": "Blanc Class 5 | Or Class 5 | Argent Class 4 | Ombre Dorèe Class 4"
+          },
+          {
+            "el": "Blanc κλάση 5 | Or κλάση 5 | Argent κλάση 4 | Ombre Dorèe κλάση 4",
+            "en": "Blanc Class 5 | Or Class 5 | Argent Class 4 | Ombre Dorèe Class 4"
+          },
+          {
+            "el": "Blanc κλάση 5 | Or κλάση 5 | Argent κλάση 4 | Ombre Dorèe κλάση 4",
+            "en": "Blanc Class 5 | Or Class 5 | Argent Class 4 | Ombre Dorèe Class 4"
+          },
+          {
+            "el": "Blanc κλάση 5 | Or κλάση 5 | Argent κλάση 4 | Ombre Dorèe κλάση 4",
+            "en": "Blanc Class 5 | Or Class 5 | Argent Class 4 | Ombre Dorèe Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Les Origines",
+        "en": "Les Origines catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Les Origines (αγγλικά)",
+        "en": "Les Origines technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

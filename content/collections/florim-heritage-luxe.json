@@ -1,0 +1,918 @@
+{
+  "id": "florim-heritage-luxe",
+  "slug": "florim-heritage-luxe",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Heritage Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Cat_Heritage Luxe .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9f45364-40db-4dc5-badf-3061735c0d23/pdf/Cat_Heritage%20Luxe%20.pdf",
+      "page": "PDF pages 8, 52",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, HERITAGE LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/2338 - HERITAGE LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aeceed7a-db66-4352-8c43-da8bf625d742/pdf/2338%20-%20HERITAGE%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Heritage Luxe, certificate (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Heritage Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9283d193-b7a2-4056-8693-62c2ea63f17e/pdf/Heritage%20Luxe.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/heritage-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Heritage Luxe.",
+    "The catalogue prints no 160x320 cm tile: Heritage Azure's and Heritage Aqua's (777616 to 777619) have no second source; the page prints them.",
+    "A photograph names a product only where Florim's list for that photograph names it, and its file name the same colours, wall and floor: the card's bedroom, Heritage Emerald (774700) and Heritage Cloud (774696) 120x280 cm Glossy on the walls and Heritage Brown 120x240 cm Glossy (774827) on the floor; the head's living room, the page's cover, Heritage Emerald 120x280 cm Glossy (774700) on the walls and Heritage Cloud 120x120 cm Matte Silk (784970) on the floor. No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: wall and floor as the catalogue's captions print them; its «washbasin» (PDF pages 52, 53 and 56) and «ceiling» (PDF pages 43 and 48) captions name no use of the site, as SensiTerre's do not.",
+    "The technical table is the sheet's (HERITAGE LUXE - Technical Features): page 1, 6 mm (MATTE SILK, GLOSSY, MATTE); page 2, 9 mm (MATTE PTV, MATTE SILK, GLOSSY). A cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page; the shod and barefoot ramps and the pendulum test on the 6 mm page); «-» is shown as printed, and so is the 6 mm MATTE friction «> 0,42», printed without «wet».",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Heritage Luxe collection page (en): the summary from the third paragraph («… colored marble, … thanks to its vivid veining and varied color palette») and the articles' production type («Fine porcelain stoneware»); the intro is the sixth paragraph's first sentence up to «colors» and the fourth paragraph's first sentence up to «decorative character», as printed) and awaits the owner's review."
+  ],
+  "name": "Heritage Luxe",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με τις ζωντανές φλεβώσεις και την ποικίλη χρωματική παλέτα του έγχρωμου μαρμάρου.",
+    "en": "Fine porcelain stoneware with the vivid veining and varied color palette of colored marble."
+  },
+  "intro": {
+    "el": "Η συλλογή περιλαμβάνει επιφάνειες μαρμάρου σε τολμηρά, εκλεπτυσμένα χρώματα. Σε συντονισμό με την εποχή μας, οι επιφάνειες της συλλογής έχουν έντονο διακοσμητικό χαρακτήρα.",
+    "en": "The collection features marble surfaces in bold, refined colors. In keeping with modern times, the surfaces of the collection have a strong decorative character."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "heritage-azure",
+      "name": "Heritage Azure",
+      "swatch": "/media/florim/heritage-luxe/774837-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "heritage-cloud",
+      "name": "Heritage Cloud",
+      "swatch": "/media/florim/heritage-luxe/774838-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "heritage-brown",
+      "name": "Heritage Brown",
+      "swatch": "/media/florim/heritage-luxe/774839-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "heritage-emerald",
+      "name": "Heritage Emerald",
+      "swatch": "/media/florim/heritage-luxe/774840-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "heritage-aqua",
+      "name": "Heritage Aqua",
+      "swatch": "/media/florim/heritage-luxe/774841-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "heritage-flame",
+      "name": "Heritage Flame",
+      "swatch": "/media/florim/heritage-luxe/774842-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "777619",
+          "heritage-aqua": "777618"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "774694",
+          "heritage-cloud": "774696",
+          "heritage-brown": "774698",
+          "heritage-emerald": "774700",
+          "heritage-aqua": "774702",
+          "heritage-flame": "774704"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "774825",
+          "heritage-cloud": "774826",
+          "heritage-brown": "774827",
+          "heritage-emerald": "774828",
+          "heritage-aqua": "774829",
+          "heritage-flame": "774830"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "774837",
+          "heritage-cloud": "774838",
+          "heritage-brown": "774839",
+          "heritage-emerald": "774840",
+          "heritage-aqua": "774841",
+          "heritage-flame": "774842"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "774849",
+          "heritage-cloud": "774850",
+          "heritage-brown": "774851",
+          "heritage-emerald": "774852",
+          "heritage-aqua": "774856",
+          "heritage-flame": "774858"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "heritage-azure": "775048",
+          "heritage-cloud": "775049",
+          "heritage-brown": "775050",
+          "heritage-emerald": "775051",
+          "heritage-aqua": "775053",
+          "heritage-flame": "775054"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "777617",
+          "heritage-aqua": "777616"
+        }
+      }
+    ],
+    "matte-silk": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "heritage-azure": "784880",
+          "heritage-cloud": "784882",
+          "heritage-brown": "784883",
+          "heritage-emerald": "784884",
+          "heritage-aqua": "784885",
+          "heritage-flame": "784886"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "heritage-azure": "784969",
+          "heritage-cloud": "784970",
+          "heritage-brown": "784971",
+          "heritage-emerald": "784972",
+          "heritage-aqua": "784973",
+          "heritage-flame": "784974"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "heritage-azure": "784975",
+          "heritage-cloud": "784976",
+          "heritage-brown": "784977",
+          "heritage-emerald": "784978",
+          "heritage-aqua": "784979",
+          "heritage-flame": "784980"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "heritage-azure": "775042",
+          "heritage-cloud": "775043",
+          "heritage-brown": "775044",
+          "heritage-emerald": "775045",
+          "heritage-aqua": "775046",
+          "heritage-flame": "775047"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "heritage-azure": {
+      "glossy": {
+        "src": "/media/florim/heritage-luxe/774837-01.webp",
+        "swatch": "/media/florim/heritage-luxe/774837-01.webp"
+      }
+    },
+    "heritage-cloud": {
+      "glossy": {
+        "src": "/media/florim/heritage-luxe/774838-01.webp",
+        "swatch": "/media/florim/heritage-luxe/774838-01.webp"
+      }
+    },
+    "heritage-brown": {
+      "glossy": {
+        "src": "/media/florim/heritage-luxe/774839-01.webp",
+        "swatch": "/media/florim/heritage-luxe/774839-01.webp"
+      }
+    },
+    "heritage-emerald": {
+      "glossy": {
+        "src": "/media/florim/heritage-luxe/774840-01.webp",
+        "swatch": "/media/florim/heritage-luxe/774840-01.webp"
+      }
+    },
+    "heritage-aqua": {
+      "glossy": {
+        "src": "/media/florim/heritage-luxe/774841-01.webp",
+        "swatch": "/media/florim/heritage-luxe/774841-01.webp"
+      }
+    },
+    "heritage-flame": {
+      "glossy": {
+        "src": "/media/florim/heritage-luxe/774842-01.webp",
+        "swatch": "/media/florim/heritage-luxe/774842-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/heritage-luxe/heritage-luxe-21-wallcloud-emerald-floorbrown.webp",
+      "width": 1178,
+      "height": 1600,
+      "alt": {
+        "el": "Υπνοδωμάτιο με ταπετσαρισμένο κρεβάτι και κομοδίνο, με τοίχους Heritage Luxe Heritage Emerald και Heritage Cloud 120x280 cm Γυαλιστερή και δάπεδο Heritage Brown 120x240 cm Γυαλιστερή",
+        "en": "A bedroom with an upholstered bed and a bedside table, the walls in Heritage Luxe Heritage Emerald and Heritage Cloud 120x280 cm Glossy and the floor in Heritage Brown 120x240 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/heritage-luxe/heritage-luxe-9-wallemerald-floorcloud.webp",
+      "width": 1600,
+      "height": 1141,
+      "alt": {
+        "el": "Καθιστικό με μαύρο δερμάτινο ανάκλιντρο, γυάλινο τραπέζι με ξύλινες καρέκλες και θέα στην πόλη, με τοίχους Heritage Luxe Heritage Emerald 120x280 cm Γυαλιστερή και δάπεδο Heritage Cloud 120x120 cm Matte Silk",
+        "en": "A living room with a black leather daybed, a glass table with moulded wooden chairs and a view of the city, the walls in Heritage Luxe Heritage Emerald 120x280 cm Glossy and the floor in Heritage Cloud 120x120 cm Matte Silk"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE SILK",
+      "6 mm GLOSSY",
+      "6 mm MATTE",
+      "9 mm MATTE PTV",
+      "9 mm MATTE SILK",
+      "9 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, HERITAGE LUXE - Technical Features: σελίδα 1, 6 mm (MATTE SILK, GLOSSY, MATTE)· σελίδα 2, 9 mm (MATTE PTV, MATTE SILK, GLOSSY)",
+      "en": "Florim, HERITAGE LUXE - Technical Features: page 1, 6 mm (MATTE SILK, GLOSSY, MATTE); page 2, 9 mm (MATTE PTV, MATTE SILK, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LB",
+          "LA",
+          "LA",
+          "LB",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB",
+          "HB",
+          "HA",
+          "HA",
+          "HB",
+          "HB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "-",
+          "-",
+          "> 0,42",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "",
+          "",
+          "",
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "",
+          "",
+          "",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "",
+          "PTV > 36 (slider 96)",
+          "-",
+          "-"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Heritage Luxe",
+        "en": "Heritage Luxe catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Heritage Luxe (αγγλικά)",
+        "en": "Heritage Luxe technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

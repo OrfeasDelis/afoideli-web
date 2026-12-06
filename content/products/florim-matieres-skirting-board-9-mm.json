@@ -1,0 +1,189 @@
+{
+  "id": "florim-matieres-skirting-board-9-mm",
+  "slug": "florim-matieres-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Matières - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATIERES/raw/documents/Cat_Matières.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fab1a55-e35f-4813-b773-941dd2936c60/pdf/Cat_Mati%C3%A8res.pdf",
+      "page": "PDF pages 8, 31, 47",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MATIÈRES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATIERES/raw/documents/MATIÈRES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9e4ef5ee-6a44-4215-815f-9c7c623fad49/pdf/MATI%C3%88RES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Matières, certificate (PDF)",
+      "file": "scraping/FLORIM/MATIERES/raw/documents/Matieres.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c890a1d6-75a7-4560-8d93-c1af551a8f18/pdf/Matieres.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Matières Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATIERES/raw/documents/Matieres (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/34bdf661-76f1-4103-a4b7-98983ca8c963/pdf/Matieres%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Matières Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATIERES/raw/documents/Matieres Outdoor (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2b5fe86d-ed59-4e41-86f7-97b70fada264/pdf/Matieres%20Outdoor%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/matieres",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-matieres",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "barrique": "755953",
+        "brun": "755952",
+        "gris": "755950",
+        "mou": "755949",
+        "nuage": "755951",
+        "sable": "755948"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "barrique",
+      "name": "Barrique",
+      "swatch": "/media/florim/matieres/755710-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "755953",
+        "en": "755953"
+      }
+    },
+    {
+      "id": "brun",
+      "name": "Brun",
+      "swatch": "/media/florim/matieres/755709-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "755952",
+        "en": "755952"
+      }
+    },
+    {
+      "id": "gris",
+      "name": "Gris",
+      "swatch": "/media/florim/matieres/755707-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "755950",
+        "en": "755950"
+      }
+    },
+    {
+      "id": "mou",
+      "name": "Mou",
+      "swatch": "/media/florim/matieres/755706-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "755949",
+        "en": "755949"
+      }
+    },
+    {
+      "id": "nuage",
+      "name": "Nuage",
+      "swatch": "/media/florim/matieres/755708-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "755951",
+        "en": "755951"
+      }
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "swatch": "/media/florim/matieres/755705-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "755948",
+        "en": "755948"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/matieres/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/matieres/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

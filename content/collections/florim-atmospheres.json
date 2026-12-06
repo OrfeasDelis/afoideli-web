@@ -1,0 +1,856 @@
+{
+  "id": "florim-atmospheres",
+  "slug": "florim-atmospheres",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Atmosphères - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Cat_Atmosphères.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20687f80-48d5-401a-bf84-f079ac85ce48/pdf/Cat_Atmosph%C3%A8res.pdf",
+      "page": "PDF pages 7, 11, 17, 21, 87",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ATMOSPHÈRES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/2323 - ATMOSPHÈRES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dd626789-df45-4f51-945a-fbaae98a7dbb/pdf/2323%20-%20ATMOSPH%C3%88RES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c198580-ee61-4b10-95ca-60db01170e7f/pdf/Atmospheres%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères, certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af477c31-bab7-4c19-a0b2-bdc3cd77638d/pdf/Atmospheres.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/atmospheres",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Atmosphères.",
+    "The colour cards of Aurore, Harmonie, Charme, Désir and Mystère show photographs titled «… 80X80 Sablé» (773377 to 773381), articles the page's size table does not list and the catalogue prints (PDF pages 79 to 83, with 30x60 cm tiles and the 80x80 cm «Tapis» decors, 773952 to 773956, likewise not on the page): the record shows the page's range, each colour pictured by its colour card.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's dining room, Atmosphères Ombre 120x120 cm Matte Soft (773415). The head's photograph, the page's cover, is one for which Florim lists no product: its alt text names the collection only. No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: floor, wall and kitchen top (shown as worktop) as the catalogue's captions print them; outdoor from the catalogue's «ATMOSPHÈRES OUTDOOR» page (PDF page 87), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet. Its «staircase» captions name no use of the site, as SensiTerre's do not.",
+    "The technical table is the sheet's (ATMOSPHÈRES - Technical Features): page 1, 6 mm (MATTE SOFT); page 2, 9 mm (MATTE SOFT, MATTE, GRIP); page 3, 20 mm (GRIP). A cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages; high concentrations of acids and alkali, the barefoot ramp and the pendulum test on the 6 mm page); «-» is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Atmosphères collection page (en): the summary from the third paragraph («… a contemporary reinterpretation of … Pierre Bleue, a sedimentary stone from Belgium …») and the articles' production type («Fine porcelain stoneware»); the intro is the fourth paragraph as printed, without «to a very distant past» and «wonderful») and awaits the owner's review."
+  ],
+  "name": "Atmosphères",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο: μια σύγχρονη ερμηνεία της Pierre Bleue, ιζηματογενούς πέτρας από το Βέλγιο.",
+    "en": "Fine porcelain stoneware: a contemporary reinterpretation of Pierre Bleue, a sedimentary stone from Belgium."
+  },
+  "intro": {
+    "el": "Η χαρακτηριστική, απαλά ποικιλόχρωμη επιφάνειά της και οι διακριτικά διαβαθμισμένες αποχρώσεις της αφηγούνται μια ιστορία χιλιετιών, από τότε που η περιοχή του σημερινού Βελγίου βρισκόταν κάτω από μια θάλασσα πλούσια σε κοραλλιογενείς σχηματισμούς. Μικροοργανισμοί και απολιθωμένα θαλάσσια κατάλοιπα, όπως όστρακα ή θαλάσσιοι κρίνοι, ενσωματώνονται φυσικά σε αυτά τα πετρώματα, δίνοντας μια ποικίλη αισθητική με αντίκ χαρακτήρα.",
+    "en": "Its distinctive, delicately variegated surface and subtly graduated shades tell a story reaching back over the millennia, when the area that is now Belgium lay under a sea rich in coralline formations. Small creatures and fossilised marine residues, such as shells or sea daffodils, are naturally incorporated in these rocks, creating a varied aesthetic with an antique flavour."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "lumi-re",
+      "name": "Lumière",
+      "swatch": "/media/florim/atmospheres/773425-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aurore",
+      "name": "Aurore",
+      "swatch": "/media/florim/atmospheres/773378-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "harmonie",
+      "name": "Harmonie",
+      "swatch": "/media/florim/atmospheres/773377-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ombre",
+      "name": "Ombre",
+      "swatch": "/media/florim/atmospheres/773415-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "charme",
+      "name": "Charme",
+      "swatch": "/media/florim/atmospheres/773379-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "d-sir",
+      "name": "Désir",
+      "swatch": "/media/florim/atmospheres/773380-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "myst-re",
+      "name": "Mystère",
+      "swatch": "/media/florim/atmospheres/773381-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "cannete",
+      "name": "Canneté",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-soft-r9": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "lumi-re": "773417",
+          "ombre": "773409"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "lumi-re": "773422",
+          "ombre": "773414"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "lumi-re": "773425",
+          "ombre": "773415"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "lumi-re": "773427",
+          "ombre": "773416"
+        }
+      }
+    ],
+    "cannete": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "lumi-re": "773392",
+          "ombre": "773393"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "aurore": "773388",
+          "harmonie": "773387",
+          "charme": "773389",
+          "d-sir": "773390",
+          "myst-re": "773391"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "lumi-re": "773394",
+          "ombre": "773395"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "aurore": "773342",
+          "harmonie": "773341",
+          "charme": "773343",
+          "d-sir": "773344",
+          "myst-re": "773345"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "aurore": "773357",
+          "harmonie": "773356",
+          "charme": "773358",
+          "d-sir": "773359",
+          "myst-re": "773360"
+        }
+      }
+    ],
+    "matte-soft": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "aurore": "773337",
+          "harmonie": "773336",
+          "charme": "773338",
+          "d-sir": "773339",
+          "myst-re": "773340"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "aurore": "773347",
+          "harmonie": "773346",
+          "charme": "773348",
+          "d-sir": "773349",
+          "myst-re": "773350"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "lumi-re": {
+      "matte-soft-r9": {
+        "src": "/media/florim/atmospheres/773425-01.webp",
+        "swatch": "/media/florim/atmospheres/773425-01.webp"
+      }
+    },
+    "ombre": {
+      "matte-soft-r9": {
+        "src": "/media/florim/atmospheres/773415-01.webp",
+        "swatch": "/media/florim/atmospheres/773415-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "worktop",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/atmospheres/2323-19.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Τραπεζαρία με μαρμάρινο τραπέζι, γαλαζοπράσινες καρέκλες και γλυπτό πολυέλαιο, με δάπεδο Atmosphères Ombre 120x120 cm Matte Soft",
+        "en": "A dining room with a marble-topped table, teal chairs and a sculptural chandelier, the floor in Atmosphères Ombre 120x120 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/atmospheres/2323-05.webp",
+      "width": 1600,
+      "height": 1069,
+      "alt": {
+        "el": "Λοφτ με τοίχους και καμάρες από τούβλο, γκρίζα κουρτίνα, φωτιστικό με τόξο και ξύλινη πολυθρόνα, πάνω σε δάπεδο Atmosphères",
+        "en": "A loft with brick walls and arches, a grey curtain, an arc lamp and a wooden armchair, on an Atmosphères floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE SOFT",
+      "9 mm MATTE SOFT",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ATMOSPHÈRES - Technical Features: σελίδα 1, 6 mm (MATTE SOFT)· σελίδα 2, 9 mm (MATTE SOFT, MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, ATMOSPHÈRES - Technical Features: page 1, 6 mm (MATTE SOFT); page 2, 9 mm (MATTE SOFT, MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "HB",
+          "HA",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "",
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Atmosphères",
+        "en": "Atmosphères catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Atmosphères (αγγλικά)",
+        "en": "Atmosphères technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

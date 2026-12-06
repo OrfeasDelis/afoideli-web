@@ -1,0 +1,122 @@
+{
+  "id": "florim-i-marmi-mosaico-mix-3d-3x3",
+  "slug": "florim-i-marmi-mosaico-mix-3d-3x3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Marmi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/I Marmi-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42e1959d-591d-4f8d-adcc-c4bacd2aea50/pdf/I%20Marmi-cat-09-2026.pdf",
+      "page": "PDF pages 12, 18, 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I MARMI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc260400-ed9b-4c7b-bf73-eb97822d84b5/pdf/2615%20-%20EN%20-%20I%20MARMI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile, certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/544ab713-79fa-424b-b3a7-98e8a4085ca6/pdf/Etoile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99bde337-6aa8-4875-ad7d-2c64a75c257d/pdf/Etoile%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-marmi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico mix 3d 3x3",
+  "brand": "florim",
+  "collection": "florim-i-marmi",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "charming-amber": "756318",
+        "toile-cr-me": "761841"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "charming-amber",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756318",
+        "en": "756318"
+      }
+    },
+    {
+      "id": "toile-cr-me",
+      "name": "Étoile Crème",
+      "swatch": "/media/florim/i-marmi/761751-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761841",
+        "en": "761841"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Mix"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Mosaico mix 3d 3x3, ψηφιδωτό",
+        "en": "Mosaico mix 3d 3x3, mosaic"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

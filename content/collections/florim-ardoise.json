@@ -1,0 +1,744 @@
+{
+  "id": "florim-ardoise",
+  "slug": "florim-ardoise",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Ardoise - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/cat_ardoise.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cf7da8f-20f0-4f28-9ca8-ad98d8555fe4/pdf/cat_ardoise.pdf",
+      "page": "PDF pages 8, 11, 22, 47",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ARDOISE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/1713 - ARDOISE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/907ee0ea-a461-4035-aaed-ee9a61e72768/pdf/1713%20-%20ARDOISE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Ardoise, certificate (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/Ardoise.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a91be7f8-c32e-430c-b6d8-736a6c94dd84/pdf/Ardoise.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Ardoise Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ARDOISE/raw/documents/Ardoise (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/32d4f0ad-6f48-45c9-9672-a1ecf5c1b492/pdf/Ardoise%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/ardoise",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Ardoise.",
+    "Thickness: the page data and the technical sheet (ARDOISE - Technical Features, PDF page 2) print 9 mm for the 80x80, 60x120 and 40x80 cm tiles and their decors and special pieces; the catalogue's code table (cat_ardoise.pdf, PDF page 60) prints the same codes under «10 mm 3/8”». The record shows the page's 9 mm, as the owner decided for Kronos's 9 and 10 mm (round 22, «Trust the website, 9 mm»); the difference is a question for Florim.",
+    "The catalogue's code table (PDF page 60) also prints 20x80 and 30,4x60,8 cm matte tiles and a 20x80 cm grip tile that the page does not list; the record shows the page's range.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's dining corner, Noir 80x80 cm Grip (738655).",
+    "The head's photograph, «FLORIM - Ardoise - 02» (the page's cover), is filed as ardoise.ecru.60x120.jpg while Florim's list for it names Ecrù 40x80 cm (738719); the band's, «FLORIM - Ardoise - 01», is filed as ardoise.80x80.40x80.20x80.jpg, its floor laid in squares and strips, while Florim's list names Gris 80x80 cm (738647) alone: both alt texts name the collection only, no colour or size.",
+    "Uses: wall as the catalogue's captions print it (PDF pages 11, 13, 15, 22, 25 and 47) and floor from its «Floor:» captions (PDF pages 8, 22 and 47, read on the rendered pages, where they stand on the lines of the wall captions). No document of the collection names an outdoor use.",
+    "The technical table is the sheet's (ARDOISE - Technical Features): page 1, 6 mm (MATTE), and page 2, 9 mm (MATTE, GRIP); a cell is empty where its page prints no such row (high concentrations of acids and alkali and the release of hazardous substances on the 9 mm page, barefoot ramp slipperiness on the 6 mm page). The 9 mm page prints «-» in its MATTE column for barefoot ramp slipperiness, shown as printed.",
+    "Mosaico 5x5 739359: the page data prints it as «Mosaic Gris - Grip», the catalogue's code table (cat_ardoise.pdf, PDF page 60, «mosaico grip tessere 5x5») in its plombe row; the page's own photograph 739359.jpg shows the darker grey. Withheld until Florim says which colour it is.",
+    "Mosaico 5x5 739360: the page data prints it as «Mosaic Plomb - Grip», the catalogue's code table (cat_ardoise.pdf, PDF page 60, «mosaico grip tessere 5x5») in its gris row; the page's own photograph 739360.jpg shows the lighter grey. Withheld until Florim says which colour it is.",
+    "Modulo muretto 3D 739371: the page data prints it as «Brick Module 3D Gris - Matte», the catalogue's code table (cat_ardoise.pdf, PDF page 61, «modulo muretto 3D», the rows of page 60's colours) in its plombe row; the page's own photograph 739371.jpg shows the darker grey. Withheld until Florim says which colour it is.",
+    "Modulo muretto 3D 739372: the page data prints it as «Brick Module 3D Plomb - Matte», the catalogue's code table (cat_ardoise.pdf, PDF page 61, «modulo muretto 3D», the rows of page 60's colours) in its gris row; the page's own photograph 739372.jpg shows the lighter grey. Withheld until Florim says which colour it is.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Ardoise collection page (en): the summary from the third paragraph («… reminiscent of hewn slate …»), the fourth («… neutral and modern shades …») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph's second sentence as printed and the fourth paragraph's first sentence as printed up to «the vivid texture») and awaits the owner's review."
+  ],
+  "name": "Ardoise",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο που θυμίζει λαξευμένο σχιστόλιθο, σε ουδέτερες και σύγχρονες αποχρώσεις.",
+    "en": "Fine porcelain stoneware reminiscent of hewn slate, in neutral and modern shades."
+  },
+  "intro": {
+    "el": "Η συλλογή θυμίζει λαξευμένο σχιστόλιθο, πέτρα τυπική της Βόρειας Ευρώπης αλλά αρκετά συνηθισμένη και στην Κεντρική Ευρώπη, ιδίως στη Γαλλία και στο Βέλγιο. Μια προσεκτική χρωματική επιλογή κατέληξε σε ουδέτερες και σύγχρονες αποχρώσεις που υπηρετούν τη ζωντανή υφή.",
+    "en": "The collection is reminiscent of hewn slate, a typical stone of Northern Europe but also rather common in Central Europe, particularly in France and Belgium. A precise chromatic choice selected neutral and modern shades that cater to the vivid texture."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · 40x80 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "swatch": "/media/florim/ardoise/745924-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ivoire",
+      "name": "Ivoire",
+      "swatch": "/media/florim/ardoise/738712-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ecr",
+      "name": "Ecrù",
+      "swatch": "/media/florim/ardoise/745925-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gris",
+      "name": "Gris",
+      "swatch": "/media/florim/ardoise/745926-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plomb",
+      "name": "Plomb",
+      "swatch": "/media/florim/ardoise/738715-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "swatch": "/media/florim/ardoise/745927-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "blanc": "745920",
+          "ecr": "745921",
+          "gris": "745922",
+          "noir": "745923"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "blanc": "745924",
+          "ecr": "745925",
+          "gris": "745926",
+          "noir": "745927"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "blanc": "757828",
+          "ecr": "757829",
+          "gris": "757830",
+          "noir": "757831"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "blanc": "738711",
+          "ivoire": "738712",
+          "ecr": "738713",
+          "gris": "738714",
+          "plomb": "738715",
+          "noir": "738716"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "blanc": "738717",
+          "ivoire": "738718",
+          "ecr": "738719",
+          "gris": "738720",
+          "plomb": "738721",
+          "noir": "738722"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "blanc": "738644",
+          "ivoire": "738645",
+          "ecr": "738646",
+          "gris": "738647",
+          "plomb": "738648",
+          "noir": "738649"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "blanc": "738723",
+          "ivoire": "738725",
+          "ecr": "738726",
+          "gris": "738727",
+          "plomb": "738728",
+          "noir": "738729"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "blanc": "738650",
+          "ivoire": "738651",
+          "ecr": "738652",
+          "gris": "738653",
+          "plomb": "738654",
+          "noir": "738655"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "blanc": {
+      "matte-r9": {
+        "src": "/media/florim/ardoise/745924-01.webp",
+        "swatch": "/media/florim/ardoise/745924-01.webp"
+      }
+    },
+    "ivoire": {
+      "matte-r10": {
+        "src": "/media/florim/ardoise/738712-01.webp",
+        "swatch": "/media/florim/ardoise/738712-01.webp"
+      }
+    },
+    "ecr": {
+      "matte-r9": {
+        "src": "/media/florim/ardoise/745925-01.webp",
+        "swatch": "/media/florim/ardoise/745925-01.webp"
+      }
+    },
+    "gris": {
+      "matte-r9": {
+        "src": "/media/florim/ardoise/745926-01.webp",
+        "swatch": "/media/florim/ardoise/745926-01.webp"
+      }
+    },
+    "plomb": {
+      "matte-r10": {
+        "src": "/media/florim/ardoise/738715-01.webp",
+        "swatch": "/media/florim/ardoise/738715-01.webp"
+      }
+    },
+    "noir": {
+      "matte-r9": {
+        "src": "/media/florim/ardoise/745927-01.webp",
+        "swatch": "/media/florim/ardoise/745927-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/ardoise/001-amb.webp",
+      "width": 1063,
+      "height": 1600,
+      "alt": {
+        "el": "Γωνιά φαγητού με σκούρο τραπέζι, μαύρες και διάφανες καρέκλες και μπουκάλια κρασιού κάτω από ράφι με φωτογραφίες σε κορνίζες, με δάπεδο Ardoise Noir 80x80 cm Grip",
+        "en": "A dining corner with a dark table, black and clear chairs and wine bottles under a shelf of framed photographs, the floor in Ardoise Noir 80x80 cm Grip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/ardoise/ardoise-ecru-60x120.webp",
+      "width": 1600,
+      "height": 897,
+      "alt": {
+        "el": "Ενιαίος χώρος με λευκοβαμμένους τοίχους από τούβλο, ξύλινο τραπέζι με λευκές καρέκλες, δερμάτινες πολυθρόνες και καναπέ κάτω από κρυστάλλινο πολυέλαιο, πάνω σε δάπεδο Ardoise",
+        "en": "An open room with white-painted brick walls, a wooden table with white chairs, leather armchairs and a sofa under a crystal chandelier, on an Ardoise floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/ardoise/ardoise-80x80-40x80-20x80.webp",
+      "width": 1600,
+      "height": 894,
+      "alt": {
+        "el": "Χώρος εργασίας από ψηλά: γυάλινο γραφείο με δύο καρέκλες, σκούρος ξύλινος μπουφές με βιβλία και φωτιστικό με τόξο, πάνω σε δάπεδο Ardoise",
+        "en": "A study seen from above: a glass desk with two chairs, a dark wooden sideboard with books and an arc lamp, on an Ardoise floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "9 mm MATTE",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ARDOISE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)",
+      "en": "Florim, ARDOISE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0.35%",
+          "0.35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "",
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Ardoise",
+        "en": "Ardoise catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Ardoise (αγγλικά)",
+        "en": "Ardoise technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

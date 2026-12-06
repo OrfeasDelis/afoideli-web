@@ -1,0 +1,849 @@
+{
+  "id": "florim-i-filati",
+  "slug": "florim-i-filati",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Filati - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-FILATI/raw/documents/Cat_I filati.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/704e4b73-ed50-4836-9630-d600b56d03d6/pdf/Cat_I%20filati.pdf",
+      "page": "PDF pages 14, 41, 83",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I FILATI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-FILATI/raw/documents/2016 - EN - I FILATI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/92be11f5-11d5-477c-85a0-9b6d97ecedf2/pdf/2016%20-%20EN%20-%20I%20FILATI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED I Filati, certificate (PDF)",
+      "file": "scraping/FLORIM/I-FILATI/raw/documents/I Filati.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/132c12ea-9d1f-4283-a1b5-091a26ec41d0/pdf/I%20Filati.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-filati",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for I Filati; the page names Rubelli as Florim's partner for the collection, which the copy states as printed.",
+    "The page prints one 60x120 cm code per colour (9000202 to 9000235), which no catalogue page prints; the catalogue's code tables (Cat_I filati.pdf, PDF pages 63 to 80) print four 60x120 cm codes per colour, «60x120 A» to «D» (Lady Hamilton Vaniglia: 767110, 769124, 769125, 769126), none of which the page prints. The record shows the page's range.",
+    "Uses: wall, as the catalogue's captions print it and as its «Decorated panels designed exclusively for tiling interior walls.» (PDF pages 83 and 84) states, which the record shows as a fact; the technical sheet prints the same in Italian. The catalogue's «floor:» captions (PDF pages 41, 43, 49, 51 and 57) name the floors of another collection (Les Bijoux), not I Filati, and give it no use.",
+    "The technical sheet prints its notes in Italian only, the joint recommendation among them («… 2 mm di fuga per pose monoformato e 3 mm per combinare formati misti»): the record does not state it.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bedroom wall, I Filati Dorian Gray Fiordaliso 120x280 cm Matte (767051); the head's bedroom, the page's cover, Lady Hamilton Amaranto 120x280 cm Matte (767043). The floors in both are other collections' and are not named. No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "The colour list prints Bestegui's four colours under the heading «Goldfinger»; each is one option of the record, named as printed.",
+    "The technical table is the sheet's one page (I FILATI - Technical Features, 6 mm, MATTE), its 12 rows as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, I Filati collection page (en): the summary from the third paragraph («I Filati, the collection created by Florim in collaboration with Rubelli, evokes the sense of craftsmanship of the centuries-old art of silk with large ceramic slabs …») and the articles' production type («Decorated porcelain stoneware»); the intro is the fourth paragraph as printed) and awaits the owner's review."
+  ],
+  "name": "I Filati",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "decorative",
+  "summary": {
+    "el": "Μεγάλες διακοσμημένες πλάκες γρες πορσελανάτο, που δημιούργησε η Florim σε συνεργασία με τη Rubelli και θυμίζουν την αιωνόβια τέχνη του μεταξιού.",
+    "en": "Large decorated porcelain stoneware slabs, created by Florim in collaboration with Rubelli, that evoke the centuries-old art of silk."
+  },
+  "intro": {
+    "el": "Η χρήση διαφορετικών υφασμάτων ως προς την ποιότητα, το πάχος και το χρώμα δίνει ένα μεγάλο εύρος προτάσεων, που διαφέρουν στη διακόσμηση, την υφή, τις αποχρώσεις και το φινίρισμα.",
+    "en": "The use of different fabrics in terms of quality, thickness and color, facilitates a wide range of proposals differing in the variety of decoration, texture, shades and finish."
+  },
+  "facts": [
+    {
+      "el": "34 χρώματα",
+      "en": "34 colours"
+    },
+    {
+      "el": "Διακοσμημένες πλάκες σχεδιασμένες μόνο για επένδυση εσωτερικών τοίχων.",
+      "en": "Decorated panels designed exclusively for tiling interior walls."
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Διακοσμημένο γρες πορσελανάτο",
+        "en": "Decorated porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "lady-hamilton-vaniglia",
+      "name": "Lady Hamilton Vaniglia",
+      "swatch": "/media/florim/i-filati/767075.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lady-hamilton-cipria",
+      "name": "Lady Hamilton Cipria",
+      "swatch": "/media/florim/i-filati/767076.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lady-hamilton-turchese",
+      "name": "Lady Hamilton Turchese",
+      "swatch": "/media/florim/i-filati/767077.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lady-hamilton-amaranto",
+      "name": "Lady Hamilton Amaranto",
+      "swatch": "/media/florim/i-filati/767078.webp",
+      "status": "documented"
+    },
+    {
+      "id": "funny-girl-vaniglia",
+      "name": "Funny Girl Vaniglia",
+      "swatch": "/media/florim/i-filati/767079.webp",
+      "status": "documented"
+    },
+    {
+      "id": "funny-girl-cipria",
+      "name": "Funny Girl Cipria",
+      "swatch": "/media/florim/i-filati/767080.webp",
+      "status": "documented"
+    },
+    {
+      "id": "funny-girl-turchese",
+      "name": "Funny Girl Turchese",
+      "swatch": "/media/florim/i-filati/767081.webp",
+      "status": "documented"
+    },
+    {
+      "id": "funny-girl-granata",
+      "name": "Funny Girl Granata",
+      "swatch": "/media/florim/i-filati/767083.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dorian-gray-rugiada",
+      "name": "Dorian Gray Rugiada",
+      "swatch": "/media/florim/i-filati/767084.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dorian-gray-glicine",
+      "name": "Dorian Gray Glicine",
+      "swatch": "/media/florim/i-filati/767085.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dorian-gray-fiordaliso",
+      "name": "Dorian Gray Fiordaliso",
+      "swatch": "/media/florim/i-filati/767086.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bestegui-avorio-antico",
+      "name": "Bestegui Avorio Antico",
+      "swatch": "/media/florim/i-filati/767087.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bestegui-ambra",
+      "name": "Bestegui Ambra",
+      "swatch": "/media/florim/i-filati/767088.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bestegui-granata",
+      "name": "Bestegui Granata",
+      "swatch": "/media/florim/i-filati/767089.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bestegui-blu-di-prussia",
+      "name": "Bestegui Blu di Prussia",
+      "swatch": "/media/florim/i-filati/767090.webp",
+      "status": "documented"
+    },
+    {
+      "id": "goldfinger-rugiada",
+      "name": "Goldfinger Rugiada",
+      "swatch": "/media/florim/i-filati/767099.webp",
+      "status": "documented"
+    },
+    {
+      "id": "goldfinger-glicine",
+      "name": "Goldfinger Glicine",
+      "swatch": "/media/florim/i-filati/767100.webp",
+      "status": "documented"
+    },
+    {
+      "id": "goldfinger-acquamarina",
+      "name": "Goldfinger Acquamarina",
+      "swatch": "/media/florim/i-filati/767101.webp",
+      "status": "documented"
+    },
+    {
+      "id": "goldfinger-granata",
+      "name": "Goldfinger Granata",
+      "swatch": "/media/florim/i-filati/767102.webp",
+      "status": "documented"
+    },
+    {
+      "id": "san-marco-avorio-antico",
+      "name": "San Marco Avorio Antico",
+      "swatch": "/media/florim/i-filati/767095.webp",
+      "status": "documented"
+    },
+    {
+      "id": "san-marco-ambra",
+      "name": "San Marco Ambra",
+      "swatch": "/media/florim/i-filati/767096.webp",
+      "status": "documented"
+    },
+    {
+      "id": "san-marco-granata",
+      "name": "San Marco Granata",
+      "swatch": "/media/florim/i-filati/767097.webp",
+      "status": "documented"
+    },
+    {
+      "id": "san-marco-blu-di-prussia",
+      "name": "San Marco Blu di Prussia",
+      "swatch": "/media/florim/i-filati/767098.webp",
+      "status": "documented"
+    },
+    {
+      "id": "vague-vaniglia",
+      "name": "Vague Vaniglia",
+      "swatch": "/media/florim/i-filati/767106.webp",
+      "status": "documented"
+    },
+    {
+      "id": "vague-cipria",
+      "name": "Vague Cipria",
+      "swatch": "/media/florim/i-filati/767107.webp",
+      "status": "documented"
+    },
+    {
+      "id": "vague-giada",
+      "name": "Vague Giada",
+      "swatch": "/media/florim/i-filati/767108.webp",
+      "status": "documented"
+    },
+    {
+      "id": "vague-scarlatto",
+      "name": "Vague Scarlatto",
+      "swatch": "/media/florim/i-filati/767109.webp",
+      "status": "documented"
+    },
+    {
+      "id": "happy-hour-vaniglia",
+      "name": "Happy Hour Vaniglia",
+      "swatch": "/media/florim/i-filati/767217.webp",
+      "status": "documented"
+    },
+    {
+      "id": "happy-hour-cipria",
+      "name": "Happy Hour Cipria",
+      "swatch": "/media/florim/i-filati/767218.webp",
+      "status": "documented"
+    },
+    {
+      "id": "happy-hour-giada",
+      "name": "Happy Hour Giada",
+      "swatch": "/media/florim/i-filati/767219.webp",
+      "status": "documented"
+    },
+    {
+      "id": "happy-hour-scarlatto",
+      "name": "Happy Hour Scarlatto",
+      "swatch": "/media/florim/i-filati/767220.webp",
+      "status": "documented"
+    },
+    {
+      "id": "op-art-vaniglia",
+      "name": "Op Art Vaniglia",
+      "swatch": "/media/florim/i-filati/767103.webp",
+      "status": "documented"
+    },
+    {
+      "id": "op-art-cipria",
+      "name": "Op Art Cipria",
+      "swatch": "/media/florim/i-filati/767104.webp",
+      "status": "documented"
+    },
+    {
+      "id": "op-art-t-verde",
+      "name": "Op Art Tè Verde",
+      "swatch": "/media/florim/i-filati/767105.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "lady-hamilton-vaniglia": "767040",
+          "lady-hamilton-cipria": "767041",
+          "lady-hamilton-turchese": "767042",
+          "lady-hamilton-amaranto": "767043",
+          "funny-girl-vaniglia": "767044",
+          "funny-girl-cipria": "767045",
+          "funny-girl-turchese": "767046",
+          "funny-girl-granata": "767048",
+          "dorian-gray-rugiada": "767049",
+          "dorian-gray-glicine": "767050",
+          "dorian-gray-fiordaliso": "767051",
+          "bestegui-avorio-antico": "767052",
+          "bestegui-ambra": "767053",
+          "bestegui-granata": "767054",
+          "bestegui-blu-di-prussia": "767055",
+          "san-marco-avorio-antico": "767060",
+          "san-marco-ambra": "767061",
+          "san-marco-granata": "767062",
+          "san-marco-blu-di-prussia": "767063",
+          "goldfinger-rugiada": "767064",
+          "goldfinger-glicine": "767065",
+          "goldfinger-acquamarina": "767066",
+          "goldfinger-granata": "767067",
+          "op-art-vaniglia": "767068",
+          "op-art-cipria": "767069",
+          "op-art-t-verde": "767070",
+          "vague-vaniglia": "767071",
+          "vague-cipria": "767072",
+          "vague-giada": "767073",
+          "vague-scarlatto": "767074",
+          "happy-hour-vaniglia": "767213",
+          "happy-hour-cipria": "767214",
+          "happy-hour-giada": "767215",
+          "happy-hour-scarlatto": "767216"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "lady-hamilton-vaniglia": "767075",
+          "lady-hamilton-cipria": "767076",
+          "lady-hamilton-turchese": "767077",
+          "lady-hamilton-amaranto": "767078",
+          "funny-girl-vaniglia": "767079",
+          "funny-girl-cipria": "767080",
+          "funny-girl-turchese": "767081",
+          "funny-girl-granata": "767083",
+          "dorian-gray-rugiada": "767084",
+          "dorian-gray-glicine": "767085",
+          "dorian-gray-fiordaliso": "767086",
+          "bestegui-avorio-antico": "767087",
+          "bestegui-ambra": "767088",
+          "bestegui-granata": "767089",
+          "bestegui-blu-di-prussia": "767090",
+          "san-marco-avorio-antico": "767095",
+          "san-marco-ambra": "767096",
+          "san-marco-granata": "767097",
+          "san-marco-blu-di-prussia": "767098",
+          "goldfinger-rugiada": "767099",
+          "goldfinger-glicine": "767100",
+          "goldfinger-acquamarina": "767101",
+          "goldfinger-granata": "767102",
+          "op-art-vaniglia": "767103",
+          "op-art-cipria": "767104",
+          "op-art-t-verde": "767105",
+          "vague-vaniglia": "767106",
+          "vague-cipria": "767107",
+          "vague-giada": "767108",
+          "vague-scarlatto": "767109",
+          "happy-hour-vaniglia": "767217",
+          "happy-hour-cipria": "767218",
+          "happy-hour-giada": "767219",
+          "happy-hour-scarlatto": "767220"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "lady-hamilton-vaniglia": "9000202",
+          "lady-hamilton-cipria": "9000204",
+          "lady-hamilton-turchese": "9000203",
+          "lady-hamilton-amaranto": "9000205",
+          "funny-girl-vaniglia": "9000206",
+          "funny-girl-cipria": "9000208",
+          "funny-girl-turchese": "9000207",
+          "funny-girl-granata": "9000209",
+          "dorian-gray-rugiada": "9000210",
+          "dorian-gray-glicine": "9000212",
+          "dorian-gray-fiordaliso": "9000211",
+          "bestegui-avorio-antico": "9000217",
+          "bestegui-ambra": "9000218",
+          "bestegui-granata": "9000219",
+          "bestegui-blu-di-prussia": "9000220",
+          "san-marco-avorio-antico": "9000221",
+          "san-marco-ambra": "9000223",
+          "san-marco-granata": "9000224",
+          "san-marco-blu-di-prussia": "9000222",
+          "goldfinger-rugiada": "9000213",
+          "goldfinger-glicine": "9000215",
+          "goldfinger-acquamarina": "9000214",
+          "goldfinger-granata": "9000216",
+          "op-art-vaniglia": "9000225",
+          "op-art-cipria": "9000226",
+          "op-art-t-verde": "9000227",
+          "vague-vaniglia": "9000228",
+          "vague-cipria": "9000230",
+          "vague-giada": "9000229",
+          "vague-scarlatto": "9000231",
+          "happy-hour-vaniglia": "9000232",
+          "happy-hour-cipria": "9000234",
+          "happy-hour-giada": "9000233",
+          "happy-hour-scarlatto": "9000235"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "lady-hamilton-vaniglia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767075.webp",
+        "swatch": "/media/florim/i-filati/767075.webp"
+      }
+    },
+    "lady-hamilton-cipria": {
+      "matte": {
+        "src": "/media/florim/i-filati/767076.webp",
+        "swatch": "/media/florim/i-filati/767076.webp"
+      }
+    },
+    "lady-hamilton-turchese": {
+      "matte": {
+        "src": "/media/florim/i-filati/767077.webp",
+        "swatch": "/media/florim/i-filati/767077.webp"
+      }
+    },
+    "lady-hamilton-amaranto": {
+      "matte": {
+        "src": "/media/florim/i-filati/767078.webp",
+        "swatch": "/media/florim/i-filati/767078.webp"
+      }
+    },
+    "funny-girl-vaniglia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767079.webp",
+        "swatch": "/media/florim/i-filati/767079.webp"
+      }
+    },
+    "funny-girl-cipria": {
+      "matte": {
+        "src": "/media/florim/i-filati/767080.webp",
+        "swatch": "/media/florim/i-filati/767080.webp"
+      }
+    },
+    "funny-girl-turchese": {
+      "matte": {
+        "src": "/media/florim/i-filati/767081.webp",
+        "swatch": "/media/florim/i-filati/767081.webp"
+      }
+    },
+    "funny-girl-granata": {
+      "matte": {
+        "src": "/media/florim/i-filati/767083.webp",
+        "swatch": "/media/florim/i-filati/767083.webp"
+      }
+    },
+    "dorian-gray-rugiada": {
+      "matte": {
+        "src": "/media/florim/i-filati/767084.webp",
+        "swatch": "/media/florim/i-filati/767084.webp"
+      }
+    },
+    "dorian-gray-glicine": {
+      "matte": {
+        "src": "/media/florim/i-filati/767085.webp",
+        "swatch": "/media/florim/i-filati/767085.webp"
+      }
+    },
+    "dorian-gray-fiordaliso": {
+      "matte": {
+        "src": "/media/florim/i-filati/767086.webp",
+        "swatch": "/media/florim/i-filati/767086.webp"
+      }
+    },
+    "bestegui-avorio-antico": {
+      "matte": {
+        "src": "/media/florim/i-filati/767087.webp",
+        "swatch": "/media/florim/i-filati/767087.webp"
+      }
+    },
+    "bestegui-ambra": {
+      "matte": {
+        "src": "/media/florim/i-filati/767088.webp",
+        "swatch": "/media/florim/i-filati/767088.webp"
+      }
+    },
+    "bestegui-granata": {
+      "matte": {
+        "src": "/media/florim/i-filati/767089.webp",
+        "swatch": "/media/florim/i-filati/767089.webp"
+      }
+    },
+    "bestegui-blu-di-prussia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767090.webp",
+        "swatch": "/media/florim/i-filati/767090.webp"
+      }
+    },
+    "goldfinger-rugiada": {
+      "matte": {
+        "src": "/media/florim/i-filati/767099.webp",
+        "swatch": "/media/florim/i-filati/767099.webp"
+      }
+    },
+    "goldfinger-glicine": {
+      "matte": {
+        "src": "/media/florim/i-filati/767100.webp",
+        "swatch": "/media/florim/i-filati/767100.webp"
+      }
+    },
+    "goldfinger-acquamarina": {
+      "matte": {
+        "src": "/media/florim/i-filati/767101.webp",
+        "swatch": "/media/florim/i-filati/767101.webp"
+      }
+    },
+    "goldfinger-granata": {
+      "matte": {
+        "src": "/media/florim/i-filati/767102.webp",
+        "swatch": "/media/florim/i-filati/767102.webp"
+      }
+    },
+    "san-marco-avorio-antico": {
+      "matte": {
+        "src": "/media/florim/i-filati/767095.webp",
+        "swatch": "/media/florim/i-filati/767095.webp"
+      }
+    },
+    "san-marco-ambra": {
+      "matte": {
+        "src": "/media/florim/i-filati/767096.webp",
+        "swatch": "/media/florim/i-filati/767096.webp"
+      }
+    },
+    "san-marco-granata": {
+      "matte": {
+        "src": "/media/florim/i-filati/767097.webp",
+        "swatch": "/media/florim/i-filati/767097.webp"
+      }
+    },
+    "san-marco-blu-di-prussia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767098.webp",
+        "swatch": "/media/florim/i-filati/767098.webp"
+      }
+    },
+    "vague-vaniglia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767106.webp",
+        "swatch": "/media/florim/i-filati/767106.webp"
+      }
+    },
+    "vague-cipria": {
+      "matte": {
+        "src": "/media/florim/i-filati/767107.webp",
+        "swatch": "/media/florim/i-filati/767107.webp"
+      }
+    },
+    "vague-giada": {
+      "matte": {
+        "src": "/media/florim/i-filati/767108.webp",
+        "swatch": "/media/florim/i-filati/767108.webp"
+      }
+    },
+    "vague-scarlatto": {
+      "matte": {
+        "src": "/media/florim/i-filati/767109.webp",
+        "swatch": "/media/florim/i-filati/767109.webp"
+      }
+    },
+    "happy-hour-vaniglia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767217.webp",
+        "swatch": "/media/florim/i-filati/767217.webp"
+      }
+    },
+    "happy-hour-cipria": {
+      "matte": {
+        "src": "/media/florim/i-filati/767218.webp",
+        "swatch": "/media/florim/i-filati/767218.webp"
+      }
+    },
+    "happy-hour-giada": {
+      "matte": {
+        "src": "/media/florim/i-filati/767219.webp",
+        "swatch": "/media/florim/i-filati/767219.webp"
+      }
+    },
+    "happy-hour-scarlatto": {
+      "matte": {
+        "src": "/media/florim/i-filati/767220.webp",
+        "swatch": "/media/florim/i-filati/767220.webp"
+      }
+    },
+    "op-art-vaniglia": {
+      "matte": {
+        "src": "/media/florim/i-filati/767103.webp",
+        "swatch": "/media/florim/i-filati/767103.webp"
+      }
+    },
+    "op-art-cipria": {
+      "matte": {
+        "src": "/media/florim/i-filati/767104.webp",
+        "swatch": "/media/florim/i-filati/767104.webp"
+      }
+    },
+    "op-art-t-verde": {
+      "matte": {
+        "src": "/media/florim/i-filati/767105.webp",
+        "swatch": "/media/florim/i-filati/767105.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/i-filati/2016-009.webp",
+      "width": 1040,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος υπνοδωματίου σε I Filati Dorian Gray Fiordaliso 120x280 cm Ματ πίσω από κρεβάτι με πράσινο βελούδινο κεφαλάρι και σφαιρικό κρεμαστό φωτιστικό",
+        "en": "A bedroom wall in I Filati Dorian Gray Fiordaliso 120x280 cm Matte behind a bed with a green velvet headboard and a globe pendant lamp"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/i-filati/2016-006.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Υπνοδωμάτιο πίσω από μεταλλικά τζάμια, με τοίχο σε I Filati Lady Hamilton Amaranto 120x280 cm Ματ πίσω από γκρι κρεβάτι",
+        "en": "A bedroom behind glazed steel partitions, its wall in I Filati Lady Hamilton Amaranto 120x280 cm Matte behind a grey bed"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm"
+    ],
+    "source": {
+      "el": "Florim, I FILATI - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, I FILATI - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "B"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "Reaction-to-fire performance"
+        },
+        "norm": "UNI EN 13501-1",
+        "values": [
+          "Class B"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος I Filati",
+        "en": "I Filati catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά I Filati (αγγλικά)",
+        "en": "I Filati technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

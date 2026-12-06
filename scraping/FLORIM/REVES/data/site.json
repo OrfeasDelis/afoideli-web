@@ -1,0 +1,403 @@
+{
+  "slug": "florim-reves",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο εμπνευσμένο από την αρχαία και εκλεπτυσμένη ομορφιά του αλάβαστρου, με απαλές φλεβώσεις και διακριτικές χρωματικές αντιθέσεις.",
+      "en": "Porcelain stoneware inspired by the ancient and refined beauty of alabaster, with soft veining and subtle color contrasts."
+    },
+    "intro": {
+      "el": "Η συλλογή προσφέρεται για διάφορες υφολογικές ερμηνείες: τα ζεστά χρώματα σε ματ φινίρισμα δημιουργούν φυσικές και χαλαρωτικές ατμόσφαιρες, ενώ οι τόνοι του περλέ και του μπλε εκπέμπουν φως.",
+      "en": "The collection lends itself to various stylistic interpretations: warm colors in a matte finish define natural and relaxing atmospheres, while pearl and blue tones radiate light."
+    },
+    "source": "Florim, Rêves collection page (en): the summary from the third paragraph («Inspired by the ancient and refined beauty of alabaster …»), the fifth («Soft veining and subtle color contrasts …») and «porcelain stoneware», which the page data's production types and both documents print; the intro is the sixth paragraph as printed up to «radiate light»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο · λεπτόκοκκο γρες πορσελανάτο (160x320 cm, έξι χρώματα)",
+        "en": "Glazed porcelain stoneware · Fine porcelain stoneware (160x320 cm, six colours)"
+      }
+    }
+  ],
+  "glossary": {
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ",
+    "Mix": "Mix",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Perle Class 4 | Bleu Class 4 | Noisette Class 4 | Dorè Class 4 | Jade Class 3 | Rose Class 3 | Choco Class 3 | Eucalypto Class 3": "Perle κλάση 4 | Bleu κλάση 4 | Noisette κλάση 4 | Dorè κλάση 4 | Jade κλάση 3 | Rose κλάση 3 | Choco κλάση 3 | Eucalypto κλάση 3",
+    "Perle Class 4 | Bleu Class 4 | Noisette Class 4 | Dorè Class 4 | Jade Class 3 | Rose Class 3 | Eucalypto Class 3 | Choco Class 2": "Perle κλάση 4 | Bleu κλάση 4 | Noisette κλάση 4 | Dorè κλάση 4 | Jade κλάση 3 | Rose κλάση 3 | Eucalypto κλάση 3 | Choco κλάση 2"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Rêve Perle",
+      "image": "raw/images/products/Rêve Perle/769910_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rêve Perle» shows this photograph, titled «Rêves Rêve Perle 120X120 Glossy - 769910»; it is the photograph of article 769910 («Rêve Perle 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Rêve Perle. Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Doré",
+      "image": "raw/images/colours/REVE_DORE_B_mgp_1400X3100_T6_M0_CMYKH_ENS24.jpg",
+      "surfaces": [],
+      "proof": "Collection page data: the colour card «Rêve Doré» shows this photograph, titled «Rêve Doré». Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Bleu",
+      "image": "raw/images/products/Rêve Bleu/769907_08.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rêve Bleu» shows this photograph, titled «Rêves Rêve Bleu 120X120 Glossy - 769907 faccia 8»; it is the photograph of article 769907 («Rêve Bleu 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Rêve Bleu. Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Noisette",
+      "image": "raw/images/products/Rêve Noisette/769909_04.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rêve Noisette» shows this photograph, titled «Rêves Rêve Noisette 120X120 Glossy - 769909 faccia 4»; it is the photograph of article 769909 («Rêve Noisette 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Rêve Noisette. Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Choco",
+      "image": "raw/images/products/Rêve Choco/769908_02.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rêve Choco» shows this photograph, titled «Rêves Rêve Choco 120X120 Glossy - 769908 faccia 2»; it is the photograph of article 769908 («Rêve Choco 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Rêve Choco. Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Rose",
+      "image": "raw/images/products/Rêve Rose/774497_06.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rêve Rose» shows this photograph, titled «Rêves Rêve Rose 120X120 Glossy - 774497 faccia 6»; it is the photograph of article 774497 («Rêve Rose 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Rêve Rose. Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Jade",
+      "image": "raw/images/products/Rêve Jade/774495_03.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rêve Jade» shows this photograph, titled «Rêves Rêve Jade 120X120 Glossy - 774495 faccia 3»; it is the photograph of article 774495 («Rêve Jade 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Rêve Jade. Checked by build_florim.py."
+    },
+    {
+      "option": "Rêve Eucalypto",
+      "image": "raw/images/colours/REVE_EUCALYPTUS_H_mgp_1400X3120_T7_M0_CMYK_ENS24.jpg",
+      "surfaces": [],
+      "proof": "Collection page data: the colour card «Rêve Eucalypto» shows this photograph, titled «Rêve Eucalypto». Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 13, 18, 19, 20, 21, 22, 23, 31, 32, 34, 35, 37, 39, 40, 41, 42, 43 and 45)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 11, 18, 20, 21, 22, 25, 30, 32, 34, 37, 39, 40, 41, 42, 43 and 45)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "table top (catalogue captions, PDF pages 25 and 27)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Amb 6B perle 120x120 120x280 .jpg",
+      "alt": {
+        "el": "Κουζίνα με νησίδα και ντουλάπια από σκούρο ξύλο και ράφι με κεραμικά, σε Rêves Rêve Perle 120x120 cm Ματ και Rêve Perle 120x280 cm Γυαλιστερή",
+        "en": "A kitchen with a dark wooden island and cabinets and a shelf of ceramics, in Rêves Rêve Perle 120x120 cm Matte and Rêve Perle 120x280 cm Glossy"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Amb 2C noisette 120x240.jpg",
+      "alt": {
+        "el": "Χώρος με λευκή αιωρούμενη σκάλα, τραπέζι με λευκές καρέκλες και μεγάλο τζάμι προς τον κήπο και την πισίνα, με δάπεδο Rêves Rêve Noisette 120x240 cm Ματ",
+        "en": "A room with a white floating staircase, a dining table with white chairs and a large window onto the garden and pool, the floor in Rêves Rêve Noisette 120x240 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Reves.pdf",
+      "label": {
+        "el": "Κατάλογος Rêves",
+        "en": "Rêves catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2273 - EN - RÊVES - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rêves (αγγλικά)",
+        "en": "Rêves technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, RÊVES - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)· σελίδα 2, 9 mm (MATTE, GLOSSY)",
+      "en": "Florim, RÊVES - Technical Features: page 1, 6 mm (MATTE, GLOSSY); page 2, 9 mm (MATTE, GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2273 - EN - RÊVES - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "2273 - EN - RÊVES - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "9 mm MATTE",
+        "note": "2273 - EN - RÊVES - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "9 mm GLOSSY",
+        "note": "2273 - EN - RÊVES - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "field": "label",
+        "printed": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "use": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "note": "The 9 mm page (PDF page 2) prints the flatness row's label in Italian, the 6 mm page (PDF page 1) in English, each between the orthogonality and the surface-quality rows under ISO 10545-2: one row, shown under the English label."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico mix 3d 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaic 3x15": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Rêves Rêve Bleu Modulo Muretto Sfalsato_7,5X15-30X30 Glossy 770278»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Rêves.",
+    "Production type: the page data prints «Fine porcelain stoneware» for the 160x320 cm tiles of Rêve Perle, Bleu, Noisette, Choco, Rose and Jade and «Glazed porcelain stoneware» for every other tile, Rêve Doré's and Rêve Eucalypto's 160x320 cm among them, so the record shows two 160x320 cm rows, each named by its production type; the technical sheet heads its 6 and 9 mm pages «Glazed Porcelain Stoneware» (group BIa GL), and the catalogue's code tables (Cat_Reves.pdf, PDF pages 47 to 54) «Coloured body porcelain stoneware» for every size of the six colours they print. Which is right is a question for Florim.",
+    "The catalogue prints neither Rêve Doré nor Rêve Eucalypto: their 36 tiles and 8 skirting boards have no second source, and 32 of their tiles print no photograph of their own; each colour is pictured by its colour card's photograph, as the page shows it.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's kitchen, Rêve Perle 120x120 cm Matte (769906) and 120x280 cm Glossy (769926); the head's room, the page's cover, Rêve Noisette 120x240 cm Matte (769913). No setting photograph is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: floor, wall and table top (shown as worktop, as Glam Luxe's and SensiTerre's are) as the catalogue's captions print them; its «washbasin» (PDF page 23) and «staircase» (PDF page 30) captions, whose text layer runs into the page's running title, name no use of the site, as SensiTerre's do not.",
+    "The technical table is the sheet's (RÊVES - Technical Features): page 1, 6 mm, and page 2, 9 mm, each in MATTE and GLOSSY. The 9 mm page prints the flatness row's label in Italian and the 6 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (the release of hazardous substances and the BCRA friction on the 9 mm page). The GLOSSY columns print «-» for the dynamic coefficient of friction, shown as printed, and the surface abrasion is printed as a class per colour, shown as printed («Dorè» where the colour list prints «Doré»)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm'], 'Glazed porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch c, 2026-12-06: setting photographs seen on per/REVES/contact.jpg and each choice at 1000 px; card Amb 6B perle 120x120 120x280 .jpg (kitchen: Florim's list names Rêve Perle 120x120 cm Matte and 120x280 cm Glossy, as the file name does); hero Amb 2C noisette 120x240.jpg, the page's cover (Florim's list and file name: Rêve Noisette 120x240 cm Matte). Every setting photograph is 1.51 or narrower: no band.",
+    "Look: «stone», from the page's «Inspired by the ancient and refined beauty of alabaster»; neither the page nor the catalogue prints «marble» or «onyx».",
+    "Cross-check 160/204: the 44 «not printed» are Rêve Doré's and Rêve Eucalypto's 36 tiles and 8 skirting boards (794154 to 794161), colours the catalogue does not print; every decor photograph was looked at on a contact sheet against its row's colour (Glossy and Matte rows of a decor print the same picture, which the digest writes once).",
+    "The tool's caption warnings («lfluooxru:» and the like) are captions whose text layer is interleaved with the page's running title «LUXURY DESIGN / RÊVES / n»: floor (PDF pages 9, 13, 15, 17, 19, 27, 31 and 35), washbasin (23) and staircase (30); floor is read on other pages, the other two name no use of the site.",
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: no article's inch size departs from its cm size."
+  ]
+}

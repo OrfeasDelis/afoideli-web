@@ -1,0 +1,1525 @@
+{
+  "id": "florim-authentic-luxe",
+  "slug": "florim-authentic-luxe",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Authentic Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/AUTHENTIC-LUXE/raw/documents/Cat_Authentic Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7dcf026a-fe70-489d-8cd0-e129ea4f5770/pdf/Cat_Authentic%20Luxe.pdf",
+      "page": "PDF pages 11, 23, 75",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, AUTHENTIC LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/AUTHENTIC-LUXE/raw/documents/2440 - AUTHENTIC LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3a031bd5-f4ab-4fc7-81c2-81eb09245dbe/pdf/2440%20-%20AUTHENTIC%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Authentic Luxe 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/AUTHENTIC-LUXE/raw/documents/Authentic Luxe Magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f7b444d2-d2f4-4787-b77f-752df0c08bfa/pdf/Authentic%20Luxe%20Magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Authentic Luxe 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/AUTHENTIC-LUXE/raw/documents/Authentic Luxe (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/39548d54-b059-45fc-8f70-bdd7a20067ec/pdf/Authentic%20Luxe%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Authentic Luxe 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/AUTHENTIC-LUXE/raw/documents/Authentic Luxe (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/acdba803-e6ec-4a6f-bbc1-8746c31f2b59/pdf/Authentic%20Luxe%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/authentic-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Authentic Luxe.",
+    "The catalogue prints no Nut Travertine: its 19 tiles, its slats (793614), skirting boards (793474, 793475) and steps (793476, 793477) have no second source; the page prints them.",
+    "The page prints the 20 mm tiles' surface «Smart In&Out - R11 + PTV»; the catalogue's 20 mm table (PDF page 76) and the technical sheet's 20 mm page print «GRIP», with R11 and PTV > 36: the record shows the page's name.",
+    "The page data gives the Rustic edge 60x60, Honeycomb and Slats rows no photograph, and Rustic edge 80x80 one, Stone Montpellier's: those products show a card without a picture, or the one picture, as Kronos's Piasentina Stone Mosaico Mix and WOW's Glow Edge do.",
+    "Florim's list for each setting photograph names one or two 60x120 cm articles where the file names name other sizes (the head's «Jura 120x120», with «Rose gold decoro 120x280», a piece of another collection; the card's «120x240 pearl travertine 60x120 cannettè»): both alt texts name the collection only, no colour or size. No setting photograph is at least 1.75 times as wide as tall, so the record has no band; three photographs whose Florim list names an article of another collection (STONE DORDOGNE 3MM 120X300, «FLORIM - Authentic Luxe - 20» to «22») are not used.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «AUTHENTIC LUXE OUTDOOR» page (PDF page 75), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet. Its «washbasin» caption (PDF page 23) names no use of the site, as SensiTerre's does not.",
+    "The technical table is the sheet's (AUTHENTIC LUXE - Technical Features): page 1, 6 mm (MATTE LEATHER, MATTE, MATTE SILK, GLOSSY); page 2, 9 mm (GLOSSY, MATTE SILK, MATTE LEATHER, MATTE, CANNETÉ, GRIP), whose narrow heading cells wrap «MATTE LEATHE/R» and «CANNE/TÉ»; page 3, 20 mm (GRIP). A cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages, the pendulum test on the 6 mm page); «-» is shown as printed, and so is the 20 mm page's «Compliant» for the breaking strength. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "Rustic edge 60x60 cm 781621: the page data prints it «Stone Jura - Matte Leather» (surface Matte Leather - R10), the catalogue's decor table (Cat_Authentic Luxe.pdf, PDF page 73) «STONE JURA RUSTIC EDGE MATTE SILK»; every other Stone Jura tile and piece is printed Matte or Matte Silk. Withheld until Florim says which surface it is.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Authentic Luxe collection page (en): the summary from the fifth paragraph («… a more neutral color palette enhanced with color accents …», without «more») and the articles' production type («Fine porcelain stoneware»); the intro is the fourth paragraph as printed, its second sentence without «enhancing its refined character») and awaits the owner's review."
+  ],
+  "name": "Authentic Luxe",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο σε μια ουδέτερη χρωματική παλέτα, εμπλουτισμένη με χρωματικές πινελιές.",
+    "en": "Fine porcelain stoneware in a neutral color palette enhanced with color accents."
+  },
+  "intro": {
+    "el": "Ο τραβερτίνης, ο ασβεστόλιθος και το μάρμαρο ενσαρκώνουν την αρτιότητα των παραδοσιακών πρώτων υλών, ανταποκρινόμενοι στις αισθητικές απαιτήσεις του σήμερα. Ο αρχιτεκτονικός χώρος εμπλουτίζεται με στοιχεία που τον γεμίζουν χωρίς να τον κυριαρχούν.",
+    "en": "Travertine, limestone, and marble embody the excellence of traditional raw materials, meeting the aesthetic requirements of the present. The architectural space is enriched with elements that fill the space without dominating it."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 80x80 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "stone-montpellier",
+      "name": "Stone Montpellier",
+      "swatch": "/media/florim/authentic-luxe/781146.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-dordogne",
+      "name": "Stone Dordogne",
+      "swatch": "/media/florim/authentic-luxe/781144.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-chablis",
+      "name": "Stone Chablis",
+      "swatch": "/media/florim/authentic-luxe/781145.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-jura",
+      "name": "Stone Jura",
+      "swatch": "/media/florim/authentic-luxe/781148.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pearl-travertine",
+      "name": "Pearl Travertine",
+      "swatch": "/media/florim/authentic-luxe/781150.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gold-travertine",
+      "name": "Gold Travertine",
+      "swatch": "/media/florim/authentic-luxe/781152.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nut-travertine",
+      "name": "Nut Travertine",
+      "swatch": "/media/florim/authentic-luxe/791733-nut-travertine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-nuage",
+      "name": "Marble Nuage",
+      "swatch": "/media/florim/authentic-luxe/781156.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-aubisque",
+      "name": "Marble Aubisque",
+      "swatch": "/media/florim/authentic-luxe/780900.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-silk-r9",
+      "name": "Matte Silk - R9",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-leather-r10",
+      "name": "Matte Leather - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "cannete-r10",
+      "name": "Canneté - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-silk-r9": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-montpellier": "785804",
+          "stone-dordogne": "785806",
+          "stone-chablis": "785805",
+          "stone-jura": "781174",
+          "pearl-travertine": "781176",
+          "gold-travertine": "781178",
+          "nut-travertine": "793065",
+          "marble-nuage": "781182",
+          "marble-aubisque": "781180"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781161",
+          "pearl-travertine": "781163",
+          "gold-travertine": "781165",
+          "nut-travertine": "793067",
+          "marble-nuage": "781169",
+          "marble-aubisque": "781167"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781148",
+          "pearl-travertine": "781150",
+          "gold-travertine": "781152",
+          "nut-travertine": "793070",
+          "marble-nuage": "781156",
+          "marble-aubisque": "781154"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781135",
+          "pearl-travertine": "781137",
+          "gold-travertine": "781139",
+          "nut-travertine": "793072",
+          "marble-nuage": "781143",
+          "marble-aubisque": "781141"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "784918",
+          "stone-dordogne": "784919",
+          "stone-chablis": "784920",
+          "stone-jura": "781089",
+          "pearl-travertine": "784917",
+          "gold-travertine": "781088",
+          "nut-travertine": "793069",
+          "marble-nuage": "781091",
+          "marble-aubisque": "781090"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "784923",
+          "stone-dordogne": "784924",
+          "stone-chablis": "784925",
+          "stone-jura": "780899",
+          "pearl-travertine": "784921",
+          "gold-travertine": "784922",
+          "nut-travertine": "793088",
+          "marble-nuage": "780934",
+          "marble-aubisque": "780900"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-jura": "780991",
+          "marble-nuage": "780993",
+          "marble-aubisque": "780992"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-jura": "780996",
+          "marble-nuage": "780998",
+          "marble-aubisque": "780997"
+        }
+      }
+    ],
+    "matte-leather-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-montpellier": "781172",
+          "stone-dordogne": "781170",
+          "stone-chablis": "781171"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-montpellier": "781159",
+          "stone-dordogne": "781157",
+          "stone-chablis": "781158"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-montpellier": "781146",
+          "stone-dordogne": "781144",
+          "stone-chablis": "781145"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-montpellier": "781133",
+          "stone-dordogne": "781131",
+          "stone-chablis": "781132"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "781083",
+          "stone-dordogne": "781084",
+          "stone-chablis": "781085"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "780970",
+          "stone-dordogne": "780971",
+          "stone-chablis": "780972"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "780976",
+          "stone-dordogne": "780977",
+          "stone-chablis": "780978"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "780982",
+          "stone-dordogne": "780983",
+          "stone-chablis": "780984"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781173",
+          "pearl-travertine": "781175",
+          "gold-travertine": "781177",
+          "nut-travertine": "793066"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781160",
+          "pearl-travertine": "781162",
+          "gold-travertine": "781164",
+          "nut-travertine": "793068"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781147",
+          "pearl-travertine": "781149",
+          "gold-travertine": "781151",
+          "nut-travertine": "793071"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-jura": "781134",
+          "pearl-travertine": "781136",
+          "gold-travertine": "781138",
+          "nut-travertine": "793073"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-jura": "781086",
+          "pearl-travertine": "781081",
+          "gold-travertine": "781082",
+          "nut-travertine": "793086"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-jura": "780973",
+          "pearl-travertine": "780968",
+          "gold-travertine": "780969",
+          "nut-travertine": "793087"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-jura": "780979",
+          "pearl-travertine": "780974",
+          "gold-travertine": "780975",
+          "nut-travertine": "793091"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-jura": "780985",
+          "pearl-travertine": "780980",
+          "gold-travertine": "780981",
+          "nut-travertine": "793089"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-nuage": "781181",
+          "marble-aubisque": "781179"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-nuage": "781168",
+          "marble-aubisque": "781166"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-nuage": "781155",
+          "marble-aubisque": "781153"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-nuage": "781142",
+          "marble-aubisque": "781140"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "marble-nuage": "781093",
+          "marble-aubisque": "781092"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "marble-nuage": "781008",
+          "marble-aubisque": "781007"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "marble-nuage": "781010",
+          "marble-aubisque": "781009"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "marble-nuage": "781012",
+          "marble-aubisque": "781011"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "781020",
+          "stone-dordogne": "781021",
+          "stone-chablis": "781022",
+          "stone-jura": "781023",
+          "pearl-travertine": "781018",
+          "gold-travertine": "781019",
+          "nut-travertine": "793096",
+          "marble-nuage": "781006",
+          "marble-aubisque": "781005"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "781302",
+          "stone-dordogne": "781303",
+          "stone-chablis": "781304",
+          "stone-jura": "781305",
+          "pearl-travertine": "781300",
+          "gold-travertine": "781301",
+          "nut-travertine": "793090",
+          "marble-nuage": "781307",
+          "marble-aubisque": "781306"
+        }
+      }
+    ],
+    "cannete-r10": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-montpellier": "781294",
+          "stone-dordogne": "781295",
+          "stone-chablis": "781296",
+          "stone-jura": "781297",
+          "pearl-travertine": "781292",
+          "gold-travertine": "781293",
+          "nut-travertine": "793095"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "120x120 cm",
+        "thickness": 20,
+        "codes": {
+          "stone-montpellier": "781102",
+          "stone-dordogne": "781103",
+          "stone-chablis": "781105",
+          "stone-jura": "781106",
+          "pearl-travertine": "781100",
+          "gold-travertine": "781101",
+          "nut-travertine": "793092"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "stone-montpellier": "781001",
+          "stone-dordogne": "781002",
+          "stone-chablis": "781003",
+          "stone-jura": "781004",
+          "pearl-travertine": "780999",
+          "gold-travertine": "781000",
+          "nut-travertine": "793093"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "stone-montpellier": {
+      "matte-leather-r10": {
+        "src": "/media/florim/authentic-luxe/781146.webp",
+        "swatch": "/media/florim/authentic-luxe/781146.webp"
+      }
+    },
+    "stone-dordogne": {
+      "matte-leather-r10": {
+        "src": "/media/florim/authentic-luxe/781144.webp",
+        "swatch": "/media/florim/authentic-luxe/781144.webp"
+      }
+    },
+    "stone-chablis": {
+      "matte-leather-r10": {
+        "src": "/media/florim/authentic-luxe/781145.webp",
+        "swatch": "/media/florim/authentic-luxe/781145.webp"
+      }
+    },
+    "stone-jura": {
+      "matte-silk-r9": {
+        "src": "/media/florim/authentic-luxe/781148.webp",
+        "swatch": "/media/florim/authentic-luxe/781148.webp"
+      }
+    },
+    "pearl-travertine": {
+      "matte-silk-r9": {
+        "src": "/media/florim/authentic-luxe/781150.webp",
+        "swatch": "/media/florim/authentic-luxe/781150.webp"
+      }
+    },
+    "gold-travertine": {
+      "matte-silk-r9": {
+        "src": "/media/florim/authentic-luxe/781152.webp",
+        "swatch": "/media/florim/authentic-luxe/781152.webp"
+      }
+    },
+    "marble-nuage": {
+      "matte-silk-r9": {
+        "src": "/media/florim/authentic-luxe/781156.webp",
+        "swatch": "/media/florim/authentic-luxe/781156.webp"
+      }
+    },
+    "marble-aubisque": {
+      "matte-silk-r9": {
+        "src": "/media/florim/authentic-luxe/780900.webp",
+        "swatch": "/media/florim/authentic-luxe/780900.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/authentic-luxe/authentic-luxe-12-amb-bagno-doccia-120x240-pearl-travertine-60x120-cannett-alta.webp",
+      "width": 1132,
+      "height": 1600,
+      "alt": {
+        "el": "Διπλή ντουζιέρα με ραβδωτούς και λείους τοίχους και μαύρη δερμάτινη πολυθρόνα δίπλα της, σε Authentic Luxe",
+        "en": "A double walk-in shower with fluted and smooth walls and a black leather armchair beside it, in Authentic Luxe"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/authentic-luxe/authentic-luxe-19-b4-jura-120x120-rose-gold-decoro-120x280.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": {
+        "el": "Υπνοδωμάτιο με ξύλινο κρεβάτι, δύο πολυθρόνες και στρογγυλό χάλκινο τραπεζάκι, πάνω σε δάπεδο Authentic Luxe",
+        "en": "A bedroom with a wooden bed, two armchairs and a round copper side table, on an Authentic Luxe floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE LEATHER",
+      "6 mm MATTE",
+      "6 mm MATTE SILK",
+      "6 mm GLOSSY",
+      "9 mm GLOSSY",
+      "9 mm MATTE SILK",
+      "9 mm MATTE LEATHER",
+      "9 mm MATTE",
+      "9 mm CANNETÉ",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, AUTHENTIC LUXE - Technical Features: σελίδα 1, 6 mm (MATTE LEATHER, MATTE, MATTE SILK, GLOSSY)· σελίδα 2, 9 mm (GLOSSY, MATTE SILK, MATTE LEATHE R, MATTE, CANNE TÉ, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, AUTHENTIC LUXE - Technical Features: page 1, 6 mm (MATTE LEATHER, MATTE, MATTE SILK, GLOSSY); page 2, 9 mm (GLOSSY, MATTE SILK, MATTE LEATHE R, MATTE, CANNE TÉ, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LB",
+          "LB",
+          "LB",
+          "LB",
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HB",
+          "HB",
+          "HB",
+          "HB",
+          "HA",
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "-",
+          "-",
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          "-",
+          "-",
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Authentic Luxe",
+        "en": "Authentic Luxe catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Authentic Luxe (αγγλικά)",
+        "en": "Authentic Luxe technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

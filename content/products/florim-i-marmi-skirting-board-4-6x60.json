@@ -1,0 +1,243 @@
+{
+  "id": "florim-i-marmi-skirting-board-4-6x60",
+  "slug": "florim-i-marmi-skirting-board-4-6x60",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Marmi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/I Marmi-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42e1959d-591d-4f8d-adcc-c4bacd2aea50/pdf/I%20Marmi-cat-09-2026.pdf",
+      "page": "PDF pages 12, 18, 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I MARMI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc260400-ed9b-4c7b-bf73-eb97822d84b5/pdf/2615%20-%20EN%20-%20I%20MARMI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile, certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/544ab713-79fa-424b-b3a7-98e8a4085ca6/pdf/Etoile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99bde337-6aa8-4875-ad7d-2c64a75c257d/pdf/Etoile%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-marmi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 4,6x60 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Breche Capraia», «I Marmi Creme»). The rows of «Skirting Board 4,6x60» print the colour list's names but for two titles: «Breche Capraia» (collection page data, «Skirting Breche Capraia - Glossy», code 767582) where the colour list prints «Brèche Capraia», and «I Marmi Creme» («Skirting I Marmi Creme - Glossy», code 761857) for the colour list's «Étoile Crème»; those finishes are named as their titles print them.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 4,6x60",
+  "brand": "florim",
+  "collection": "florim-i-marmi",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "breche-capraia-glossy": "767582",
+        "calacatta-gold-glossy": "750722",
+        "calacatta-gold-matte-naturale": "753300",
+        "charming-amber-glossy": "756330",
+        "charming-amber-matte-naturale": "756324",
+        "i-marmi-creme-glossy": "761857",
+        "i-marmi-creme-matte-naturale": "761853",
+        "statuario-glossy": "748343",
+        "statuario-matte-soft": "748342"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "breche-capraia-glossy",
+      "name": "Breche Capraia",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "767582",
+        "en": "767582"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calacatta-gold-glossy",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "750722",
+        "en": "750722"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calacatta-gold-matte-naturale",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753300",
+        "en": "753300"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "charming-amber-glossy",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756330",
+        "en": "756330"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "charming-amber-matte-naturale",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756324",
+        "en": "756324"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "i-marmi-creme-glossy",
+      "name": "I Marmi Creme",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "761857",
+        "en": "761857"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "i-marmi-creme-matte-naturale",
+      "name": "I Marmi Creme",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "761853",
+        "en": "761853"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "statuario-glossy",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "748343",
+        "en": "748343"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "statuario-matte-soft",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "748342",
+        "en": "748342"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/i-marmi/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 4,6x60, σοβατεπί",
+        "en": "Skirting Board 4,6x60, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/i-marmi/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 4,6x60, σοβατεπί",
+        "en": "Skirting Board 4,6x60, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

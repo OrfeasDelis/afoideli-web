@@ -1,0 +1,311 @@
+{
+  "id": "florim-reves-mosaico-magnum-7-5x7-5",
+  "slug": "florim-reves-mosaico-magnum-7-5x7-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rêves - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Cat_Reves.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2be2b5cb-0ef1-4c42-bc49-f8ed03774bd3/pdf/Cat_Reves.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RÊVES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/2273 - EN - RÊVES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da3a6b01-d061-4ed4-850b-54497e0b3b7b/pdf/2273%20-%20EN%20-%20R%C3%8AVES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves, certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/74aa5444-2666-4bb9-9017-f49299e613de/pdf/Reves%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e14563ac-8150-42ed-b639-496d85bb01b2/pdf/Reves%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/reves",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico magnum 7,5x7,5",
+  "brand": "florim",
+  "collection": "florim-reves",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "r-ve-bleu-glossy": "770286",
+        "r-ve-bleu-matte": "770282",
+        "r-ve-choco-glossy": "770287",
+        "r-ve-choco-matte": "770283",
+        "r-ve-noisette-glossy": "770288",
+        "r-ve-noisette-matte": "770284",
+        "r-ve-perle-glossy": "770289",
+        "r-ve-perle-matte": "770285"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "r-ve-bleu-glossy",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770286",
+        "en": "770286"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "r-ve-bleu-matte",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770282",
+        "en": "770282"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "r-ve-choco-glossy",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770287",
+        "en": "770287"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "r-ve-choco-matte",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770283",
+        "en": "770283"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "r-ve-noisette-glossy",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770288",
+        "en": "770288"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "r-ve-noisette-matte",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770284",
+        "en": "770284"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "r-ve-perle-glossy",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770289",
+        "en": "770289"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "r-ve-perle-matte",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770285",
+        "en": "770285"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770282.webp",
+      "width": 1518,
+      "height": 1514,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Bleu Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Bleu Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770282.webp",
+      "width": 1518,
+      "height": 1514,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Bleu Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Bleu Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770283.webp",
+      "width": 1514,
+      "height": 1509,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Choco Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Choco Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770283.webp",
+      "width": 1514,
+      "height": 1509,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Choco Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Choco Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770284.webp",
+      "width": 1514,
+      "height": 1511,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Noisette Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Noisette Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770284.webp",
+      "width": 1514,
+      "height": 1511,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Noisette Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Noisette Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770285.webp",
+      "width": 1514,
+      "height": 1512,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Perle Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Perle Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770285.webp",
+      "width": 1514,
+      "height": 1512,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Perle Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Perle Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-reves-mosaico-magnum-7-5x7-5/770282.webp",
+      "width": 1518,
+      "height": 1514,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Rêve Bleu Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Rêve Bleu Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
