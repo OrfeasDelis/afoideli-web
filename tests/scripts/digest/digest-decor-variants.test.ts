@@ -71,7 +71,15 @@ describe("decor rows that name their family's variants, not the collection's col
   it("say in the product's unknown how the finishes are named, with the proof", () => {
     const [motivo] = tile(COLLECTED, SIDECAR).products;
 
-    expect(motivo?.unknown).toContain(`Its rows name no colour of the collection: each finish is named by the variant its row prints («Motivo 01», «Motivo 02»). ${PROOF}`);
+    expect(motivo?.unknown).toContain(`Where a row names no colour of the collection, its finish is named by the variant it prints («Motivo 01», «Motivo 02»). ${PROOF}`);
+  });
+
+  it("say the same where other rows of the family name a colour of the collection, which keep its name", () => {
+    const [motivo] = tile(withRows(rowsNamed(["Tessera Motivo Alba 60x120", "Tessera Motivo 01 60x120"])), naming(["01"])).products;
+
+    expect(motivo?.finishes.map((finish) => finish.name)).toEqual(["Alba", "01"]);
+    expect(motivo?.unknown).toContain(`Where a row names no colour of the collection, its finish is named by the variant it prints («01»). ${PROOF}`);
+    expect(motivo?.unknown.join(" ")).not.toMatch(/Its rows name no colour/);
   });
 
   it("leave a family the sidecar gives no variants as it was: a row that names no colour is refused", () => {

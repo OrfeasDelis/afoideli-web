@@ -39,10 +39,13 @@ export function checkVariants(ctx: Context, by: string, decors: readonly Collect
   }
 }
 
-/** The product's unknown sentence: how its finishes are named, and where the source names its variants. */
+/**
+ * The product's unknown sentence: how a row that names no colour of the collection is named, and where the source names
+ * its variants. It speaks of such rows only, since a family may also hold rows that name a colour (which keep it).
+ */
 export function variantsNote(ctx: Context, family: string): readonly string[] {
   const entry = ownEntry(ctx.site.decorProducts?.variants ?? {}, family);
   if (entry === undefined) return [];
   const names = entry.names.map((name) => `«${name}»`).join(", ");
-  return [`Its rows name no colour of the collection: each finish is named by the variant its row prints (${names}). ${entry.proof}`];
+  return [`Where a row names no colour of the collection, its finish is named by the variant it prints (${names}). ${entry.proof}`];
 }
