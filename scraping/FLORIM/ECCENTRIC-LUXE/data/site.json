@@ -1,7 +1,7 @@
 {
   "slug": "florim-eccentric-luxe",
   "category": "tiles",
-  "sub": "marble",
+  "sub": "stone",
   "options": "colours",
   "copy": {
     "summary": {
@@ -371,7 +371,7 @@
     "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm']}.",
     "Batch f, 2026-12-06: setting photographs seen at 400 px; head = the page's cover, card LUX-eccentric-luxe-21-5_A (landscape) rather than the skeleton's detail 24-5_D of the same bathroom.",
-    "Sub «marble»: the page calls onyx a «decorative stone», and Florim's Glam Luxe (round 17) files its decorative stones under marble. Copy: the page's prestige lines («Exclusive dreams», «regal prestige», «luxurious, exclusive surroundings») are not used.",
+    "Sub «stone»: the page calls onyx «this rare and breathtaking stone» and «a captivating and precious decorative stone», as Onyx&More's page calls its onyx and porphyry «two very different stone materials» (filed under stone): one material, one look. First filed under marble by analogy with Glam Luxe (round 17), whose page names marble; changed by the integrator, 2026-12-06. Copy: the page's prestige lines («Exclusive dreams», «regal prestige», «luxurious, exclusive surroundings») are not used.",
     "Uses from per/ECCENTRIC-LUXE/readings.json (Cat_Eccentric Luxe.pdf PDF page 27), verified against the page's text by build_florim.py; «sink top» mapped to the site's worktop. The thickness caveat is the catalogue's (PDF page 61), in its English."
   ]
 }
