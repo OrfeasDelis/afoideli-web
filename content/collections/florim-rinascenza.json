@@ -1,0 +1,978 @@
+{
+  "id": "florim-rinascenza",
+  "slug": "florim-rinascenza",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rinascenza - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Cat_RINASCENZA.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b52ff88b-8bcd-4cb2-ab83-555c9bea8027/pdf/Cat_RINASCENZA.pdf",
+      "page": "PDF pages 13, 45, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RINASCENZA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/2582 - RINASCENZA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e8fafb88-7da7-401b-a8d3-352ee6155fdf/pdf/2582%20-%20RINASCENZA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rinascenza (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Rinascenza (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0d08cff2-cc87-4e7b-9199-b9d937613571/pdf/Rinascenza%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rinascenza (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Rinascenza (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7e8c2473-1d15-4f6c-a3da-19412db7d7f7/pdf/Rinascenza%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rinascenza (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Rinascenza (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62bc3fab-fc90-4bef-a2b1-e54fbbcf30f2/pdf/Rinascenza%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rinascenza",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "Look: stone, from the page's sandstone, Tuscan stone and «monumental stones» (the Arena colours and Basamento Terra); the page also names metal weaves, cork, mosaic and golden textures, which the Modulo and Tesserae colours show; the record takes one look.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's house front Arena Conchiglia 120x280 cm Matte (785571); the card's shower Arena Conchiglia and Tesserae Platino 120x280 cm Matte (785571, 785602). No setting photograph is wide enough for the tile page's band (the widest is 1.51 times as wide as tall), so the record has no band photograph. Three setting photographs are tagged with «STONE ARENA CONCHI STU LEA 160X320SU12M», no article of the page: none of them is used. Several file names name pieces Florim's list does not tag (the cover's «mattoncini 5,7x23,2 sabbia», bricks of another collection): the alt texts name only what the list names.",
+    "The page names the 9 and 20 mm slip-resistant surface «Smart In&Out - R11 + PTV»; the catalogue's code tables and the technical sheet print the same codes and columns as «GRIP» (R11, PTV > 36). The size rows keep the page's name, the technical columns the sheet's.",
+    "Uses: wall and floor as the catalogue's captions print them; outdoor from the catalogue's «RINASCENZA OUTDOOR» page (PDF page 63: the 20 mm 60x120 tile laid directly over gravel or grass, on a screed or on raised feet); worktop from the caption «sink top: arena pietra matte» (PDF page 45). The captions «bench» and «shelf backing» (PDF pages 11, 30 and 39) name no use of the site's list.",
+    "The four 120x120 cm 20 mm tiles (785504 to 785507) print no photograph: their finishes show none.",
+    "The technical table is the sheet's (RINASCENZA - Technical Features), in five columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages, the pendulum test on the 6 mm page). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Rinascenza collection page (en): the summary from the fifth paragraph («… reinterpreted through five different aesthetic approaches evoking monumental stones, the ancient tradition of mosaic, golden textures, and rationalist geometry.») and the articles' production type (fine porcelain stoneware); the intro is the second and the fourth paragraphs, as printed) and awaits the owner's review."
+  ],
+  "name": "Rinascenza",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο που θυμίζει μνημειακές πέτρες, την αρχαία παράδοση του ψηφιδωτού, χρυσές υφές και ορθολογική γεωμετρία.",
+    "en": "Fine porcelain stoneware evoking monumental stones, the ancient tradition of mosaic, golden textures and rationalist geometry."
+  },
+  "intro": {
+    "el": "Ένας φόρος τιμής στην αρχιτεκτονική και καλλιτεχνική κληρονομιά της Ιταλίας. Η αρχική πρόθεση είναι να εξερευνηθεί η επιφάνεια ως πολιτισμική γλώσσα, με μια ματιά στις ρίζες της ιταλικής αρχιτεκτονικής και μια σύγχρονη, λιτή ερμηνεία των χαρακτηριστικών της στοιχείων: από τον ψαμμίτη ως τα μεταλλικά πλέγματα, από την τοσκανική πέτρα ως τη μοναδικότητα του φελλού.",
+    "en": "A tribute to the architectural and artistic heritage of Italy. The original intention is to explore the surface as a cultural language, delving into the roots of Italian architecture and reinterpreting its iconic elements with a contemporary and essential gaze: from sandstone to metal weaves, from Tuscan stone to the uniqueness of cork."
+  },
+  "facts": [
+    {
+      "el": "10 χρώματα",
+      "en": "10 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Nicola Gallizia"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 30x60 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "arena-bianco-antico",
+      "name": "Arena Bianco Antico",
+      "swatch": "/media/florim/rinascenza/785570.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arena-conchiglia",
+      "name": "Arena Conchiglia",
+      "swatch": "/media/florim/rinascenza/785571.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arena-pietra",
+      "name": "Arena Pietra",
+      "swatch": "/media/florim/rinascenza/785572.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arena-platino",
+      "name": "Arena Platino",
+      "swatch": "/media/florim/rinascenza/785573.webp",
+      "status": "documented"
+    },
+    {
+      "id": "modulo-conchiglia",
+      "name": "Modulo Conchiglia",
+      "swatch": "/media/florim/rinascenza/785600.webp",
+      "status": "documented"
+    },
+    {
+      "id": "modulo-lichene",
+      "name": "Modulo Lichene",
+      "swatch": "/media/florim/rinascenza/785599.webp",
+      "status": "documented"
+    },
+    {
+      "id": "modulo-pietra",
+      "name": "Modulo Pietra",
+      "swatch": "/media/florim/rinascenza/785598.webp",
+      "status": "documented"
+    },
+    {
+      "id": "modulo-platino",
+      "name": "Modulo Platino",
+      "swatch": "/media/florim/rinascenza/785601.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tesserae-platino",
+      "name": "Tesserae Platino",
+      "swatch": "/media/florim/rinascenza/785602.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basamento-terra",
+      "name": "Basamento Terra",
+      "swatch": "/media/florim/rinascenza/785604.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "arena-bianco-antico": "785570",
+          "arena-conchiglia": "785571",
+          "arena-pietra": "785572",
+          "arena-platino": "785573",
+          "modulo-conchiglia": "785588",
+          "modulo-lichene": "785587",
+          "modulo-pietra": "785586",
+          "modulo-platino": "785589"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "arena-bianco-antico": "785582",
+          "arena-conchiglia": "785583",
+          "arena-pietra": "785584",
+          "arena-platino": "785585",
+          "modulo-conchiglia": "785600",
+          "modulo-lichene": "785599",
+          "modulo-pietra": "785598",
+          "modulo-platino": "785601"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "arena-bianco-antico": "785578",
+          "arena-conchiglia": "785579",
+          "arena-pietra": "785580",
+          "arena-platino": "785581",
+          "modulo-conchiglia": "785596",
+          "modulo-lichene": "785595",
+          "modulo-pietra": "785594",
+          "modulo-platino": "785597"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "arena-bianco-antico": "785574",
+          "arena-conchiglia": "785575",
+          "arena-pietra": "785576",
+          "arena-platino": "785577",
+          "modulo-conchiglia": "785592",
+          "modulo-lichene": "785591",
+          "modulo-pietra": "785590",
+          "modulo-platino": "785593"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "basamento-terra": "785604"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "arena-bianco-antico": "785480",
+          "arena-conchiglia": "785481",
+          "arena-pietra": "785482",
+          "arena-platino": "785483",
+          "basamento-terra": "785603"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "arena-bianco-antico": "785488",
+          "arena-conchiglia": "785489",
+          "arena-pietra": "785490",
+          "arena-platino": "785491"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "arena-bianco-antico": "785484",
+          "arena-conchiglia": "785485",
+          "arena-pietra": "785486",
+          "arena-platino": "785487"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "tesserae-platino": "785602"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "arena-bianco-antico": "785492",
+          "arena-conchiglia": "785493",
+          "arena-pietra": "785494",
+          "arena-platino": "785495"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "arena-bianco-antico": "785496",
+          "arena-conchiglia": "785497",
+          "arena-pietra": "785498",
+          "arena-platino": "785499"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "arena-bianco-antico": "785500",
+          "arena-conchiglia": "785501",
+          "arena-pietra": "785502",
+          "arena-platino": "785503"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 20,
+        "codes": {
+          "arena-bianco-antico": "785504",
+          "arena-conchiglia": "785505",
+          "arena-pietra": "785506",
+          "arena-platino": "785507"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "arena-bianco-antico": "785508",
+          "arena-conchiglia": "785509",
+          "arena-pietra": "785510",
+          "arena-platino": "785511"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "arena-bianco-antico": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785570.webp",
+        "swatch": "/media/florim/rinascenza/785570.webp"
+      }
+    },
+    "arena-conchiglia": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785571.webp",
+        "swatch": "/media/florim/rinascenza/785571.webp"
+      }
+    },
+    "arena-pietra": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785572.webp",
+        "swatch": "/media/florim/rinascenza/785572.webp"
+      }
+    },
+    "arena-platino": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785573.webp",
+        "swatch": "/media/florim/rinascenza/785573.webp"
+      }
+    },
+    "modulo-conchiglia": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785600.webp",
+        "swatch": "/media/florim/rinascenza/785600.webp"
+      }
+    },
+    "modulo-lichene": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785599.webp",
+        "swatch": "/media/florim/rinascenza/785599.webp"
+      }
+    },
+    "modulo-pietra": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785598.webp",
+        "swatch": "/media/florim/rinascenza/785598.webp"
+      }
+    },
+    "modulo-platino": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785601.webp",
+        "swatch": "/media/florim/rinascenza/785601.webp"
+      }
+    },
+    "tesserae-platino": {
+      "matte-r9": {
+        "src": "/media/florim/rinascenza/785602.webp",
+        "swatch": "/media/florim/rinascenza/785602.webp"
+      }
+    },
+    "basamento-terra": {
+      "matte-r10": {
+        "src": "/media/florim/rinascenza/785604.webp",
+        "swatch": "/media/florim/rinascenza/785604.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor",
+    "worktop"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/rinascenza/amb-20-arena-conchiglia-120x280-tesserae-platino-120x280.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Ντους με χάλκινη κεφαλή βροχής και εμφανείς χάλκινους σωλήνες, με τοίχους Rinascenza Arena Conchiglia και Tesserae Platino 120x280 cm Matte",
+        "en": "A shower with a copper rain head and exposed copper pipes, the walls in Rinascenza Arena Conchiglia and Tesserae Platino 120x280 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/rinascenza/amb-4-mattoncini-5-7x23-2-sabbia-arena-conchiglia-120x280-60x120.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Πρόσοψη σπιτιού με βαθύ στέγαστρο, ξύλινη πόρτα και μακρύ πάγκο στη σκιά πέργκολας, με Rinascenza Arena Conchiglia 120x280 cm Matte",
+        "en": "A house front with a deep overhang, a timber door and a long bench in the shade of a pergola, in Rinascenza Arena Conchiglia 120x280 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm MATTE (tesserae)",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, RINASCENZA - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE (tesserae))· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, RINASCENZA - Technical Features: page 1, 6 mm (MATTE, MATTE (tesserae)); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Rinascenza",
+        "en": "Rinascenza catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rinascenza (αγγλικά)",
+        "en": "Rinascenza technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

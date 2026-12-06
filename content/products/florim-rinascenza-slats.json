@@ -1,0 +1,203 @@
+{
+  "id": "florim-rinascenza-slats",
+  "slug": "florim-rinascenza-slats",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rinascenza - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Cat_RINASCENZA.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b52ff88b-8bcd-4cb2-ab83-555c9bea8027/pdf/Cat_RINASCENZA.pdf",
+      "page": "PDF pages 13, 45, 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RINASCENZA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/2582 - RINASCENZA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e8fafb88-7da7-401b-a8d3-352ee6155fdf/pdf/2582%20-%20RINASCENZA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rinascenza (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Rinascenza (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0d08cff2-cc87-4e7b-9199-b9d937613571/pdf/Rinascenza%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rinascenza (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Rinascenza (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7e8c2473-1d15-4f6c-a3da-19412db7d7f7/pdf/Rinascenza%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rinascenza (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/RINASCENZA/raw/documents/Rinascenza (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62bc3fab-fc90-4bef-a2b1-e54fbbcf30f2/pdf/Rinascenza%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rinascenza",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Slats",
+  "brand": "florim",
+  "collection": "florim-rinascenza",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x280",
+      "thickness": 6,
+      "codes": {
+        "modulo-conchiglia": "785675",
+        "modulo-lichene": "785676",
+        "modulo-pietra": "785677",
+        "modulo-platino": "785678"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "modulo-conchiglia",
+      "name": "Modulo Conchiglia",
+      "swatch": "/media/florim/rinascenza/785600.webp",
+      "status": "documented",
+      "note": {
+        "el": "785675",
+        "en": "785675"
+      },
+      "image": 0
+    },
+    {
+      "id": "modulo-lichene",
+      "name": "Modulo Lichene",
+      "swatch": "/media/florim/rinascenza/785599.webp",
+      "status": "documented",
+      "note": {
+        "el": "785676",
+        "en": "785676"
+      },
+      "image": 1
+    },
+    {
+      "id": "modulo-pietra",
+      "name": "Modulo Pietra",
+      "swatch": "/media/florim/rinascenza/785598.webp",
+      "status": "documented",
+      "note": {
+        "el": "785677",
+        "en": "785677"
+      },
+      "image": 2
+    },
+    {
+      "id": "modulo-platino",
+      "name": "Modulo Platino",
+      "swatch": "/media/florim/rinascenza/785601.webp",
+      "status": "documented",
+      "note": {
+        "el": "785678",
+        "en": "785678"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x280"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-rinascenza-slats/785675-conchighia.webp",
+      "width": 183,
+      "height": 1600,
+      "alt": {
+        "el": "Slats Modulo Conchiglia, διακοσμητικό",
+        "en": "Slats Modulo Conchiglia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rinascenza-slats/785676-lichene.webp",
+      "width": 183,
+      "height": 1600,
+      "alt": {
+        "el": "Slats Modulo Lichene, διακοσμητικό",
+        "en": "Slats Modulo Lichene, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rinascenza-slats/785677-pietra.webp",
+      "width": 183,
+      "height": 1600,
+      "alt": {
+        "el": "Slats Modulo Pietra, διακοσμητικό",
+        "en": "Slats Modulo Pietra, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-rinascenza-slats/785678-platino.webp",
+      "width": 183,
+      "height": 1600,
+      "alt": {
+        "el": "Slats Modulo Platino, διακοσμητικό",
+        "en": "Slats Modulo Platino, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-rinascenza-slats/785675-conchighia.webp",
+      "width": 183,
+      "height": 1600,
+      "alt": {
+        "el": "Slats Modulo Conchiglia, διακοσμητικό",
+        "en": "Slats Modulo Conchiglia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

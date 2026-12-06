@@ -1,0 +1,440 @@
+{
+  "slug": "florim-rinascenza",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο που θυμίζει μνημειακές πέτρες, την αρχαία παράδοση του ψηφιδωτού, χρυσές υφές και ορθολογική γεωμετρία.",
+      "en": "Fine porcelain stoneware evoking monumental stones, the ancient tradition of mosaic, golden textures and rationalist geometry."
+    },
+    "intro": {
+      "el": "Ένας φόρος τιμής στην αρχιτεκτονική και καλλιτεχνική κληρονομιά της Ιταλίας. Η αρχική πρόθεση είναι να εξερευνηθεί η επιφάνεια ως πολιτισμική γλώσσα, με μια ματιά στις ρίζες της ιταλικής αρχιτεκτονικής και μια σύγχρονη, λιτή ερμηνεία των χαρακτηριστικών της στοιχείων: από τον ψαμμίτη ως τα μεταλλικά πλέγματα, από την τοσκανική πέτρα ως τη μοναδικότητα του φελλού.",
+      "en": "A tribute to the architectural and artistic heritage of Italy. The original intention is to explore the surface as a cultural language, delving into the roots of Italian architecture and reinterpreting its iconic elements with a contemporary and essential gaze: from sandstone to metal weaves, from Tuscan stone to the uniqueness of cork."
+    },
+    "source": "Florim, Rinascenza collection page (en): the summary from the fifth paragraph («… reinterpreted through five different aesthetic approaches evoking monumental stones, the ancient tradition of mosaic, golden textures, and rationalist geometry.») and the articles' production type (fine porcelain stoneware); the intro is the second and the fourth paragraphs, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "10 χρώματα",
+      "en": "10 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte - R10": "Ματ - R10",
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Class A (12° ≤ α < 18°)": "Κλάση A (12° ≤ α < 18°)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class 4": "Κλάση 4",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Arena Bianco Antico",
+      "image": "raw/images/products/Arena Bianco Antico/785570.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Arena Bianco Antico» shows this photograph, titled «Rinascenza Arena Bianco Antico 120x280 Matte 6mm»; it is the photograph of article 785570 («Arena Bianco Antico 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 code of Arena Bianco Antico. Checked by build_florim.py."
+    },
+    {
+      "option": "Arena Conchiglia",
+      "image": "raw/images/products/Arena Conchiglia/785571.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Arena Conchiglia» shows this photograph, titled «Rinascenza Arena Conchiglia 120x280 Matte 6mm»; it is the photograph of article 785571 («Arena Conchiglia 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 code of Arena Conchiglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Arena Pietra",
+      "image": "raw/images/products/Arena Pietra/785572.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Arena Pietra» shows this photograph, titled «Rinascenza Arena Pietra 120x280 Matte 6mm»; it is the photograph of article 785572 («Arena Pietra 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 code of Arena Pietra. Checked by build_florim.py."
+    },
+    {
+      "option": "Arena Platino",
+      "image": "raw/images/products/Arena Platino/785573.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Arena Platino» shows this photograph, titled «Rinascenza Arena Platino 120x280 Matte 6mm»; it is the photograph of article 785573 («Arena Platino 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 code of Arena Platino. Checked by build_florim.py."
+    },
+    {
+      "option": "Modulo Conchiglia",
+      "image": "raw/images/products/Modulo Conchiglia/785600.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Modulo Conchiglia» shows this photograph, titled «Rinascenza Modulo Conchiglia 120x240 Matte 6mm»; it is the photograph of article 785600 («Modulo Conchiglia 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R10 code of Modulo Conchiglia. Checked by build_florim.py."
+    },
+    {
+      "option": "Modulo Lichene",
+      "image": "raw/images/products/Modulo Lichene/785599.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Modulo Lichene» shows this photograph, titled «Rinascenza Modulo Lichene 120x240 Matte 6mm»; it is the photograph of article 785599 («Modulo Lichene 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R10 code of Modulo Lichene. Checked by build_florim.py."
+    },
+    {
+      "option": "Modulo Pietra",
+      "image": "raw/images/products/Modulo Pietra/785598.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Modulo Pietra» shows this photograph, titled «Rinascenza Modulo Pietra 120x240 Matte 6mm»; it is the photograph of article 785598 («Modulo Pietra 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R10 code of Modulo Pietra. Checked by build_florim.py."
+    },
+    {
+      "option": "Modulo Platino",
+      "image": "raw/images/products/Modulo Platino/785601.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Modulo Platino» shows this photograph, titled «Rinascenza Modulo Platino 120x240 Matte 6mm»; it is the photograph of article 785601 («Modulo Platino 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R10 code of Modulo Platino. Checked by build_florim.py."
+    },
+    {
+      "option": "Tesserae Platino",
+      "image": "raw/images/products/Tesserae Platino/785602.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Tesserae Platino» shows this photograph, titled «Rinascenza Tesserae Platino 120x280 Matte 6mm»; it is the photograph of article 785602 («Tesserae Platino 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R9 code of Tesserae Platino. Checked by build_florim.py."
+    },
+    {
+      "option": "Basamento Terra",
+      "image": "raw/images/products/Basamento Terra/785604.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Basamento Terra» shows this photograph, titled «Rinascenza Basamento Terra 120x120 Matte 9mm»; it is the photograph of article 785604 («Basamento Terra 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Basamento Terra. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 13, 15, 23, 39 and 42)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 13, 29, 33, 39 and 42)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Direct installation over gravel (Cat_RINASCENZA.pdf, PDF page 63)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "sink top: arena pietra matte (Cat_RINASCENZA.pdf, PDF page 45)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Amb 20_Arena Conchiglia 120x280_Tesserae platino 120x280.jpg",
+      "alt": {
+        "el": "Ντους με χάλκινη κεφαλή βροχής και εμφανείς χάλκινους σωλήνες, με τοίχους Rinascenza Arena Conchiglia και Tesserae Platino 120x280 cm Matte",
+        "en": "A shower with a copper rain head and exposed copper pipes, the walls in Rinascenza Arena Conchiglia and Tesserae Platino 120x280 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Amb 4_mattoncini 5,7x23,2 sabbia_Arena conchiglia 120x280 60x120.jpg",
+      "alt": {
+        "el": "Πρόσοψη σπιτιού με βαθύ στέγαστρο, ξύλινη πόρτα και μακρύ πάγκο στη σκιά πέργκολας, με Rinascenza Arena Conchiglia 120x280 cm Matte",
+        "en": "A house front with a deep overhang, a timber door and a long bench in the shade of a pergola, in Rinascenza Arena Conchiglia 120x280 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_RINASCENZA.pdf",
+      "label": {
+        "el": "Κατάλογος Rinascenza",
+        "en": "Rinascenza catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2582 - RINASCENZA - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rinascenza (αγγλικά)",
+        "en": "Rinascenza technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, RINASCENZA - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE (tesserae))· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, RINASCENZA - Technical Features: page 1, 6 mm (MATTE, MATTE (tesserae)); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE (tesserae)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (tesserae)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "20 mm GRIP",
+        "note": "2582 - RINASCENZA - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2582 - RINASCENZA - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2582 - RINASCENZA - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2582 - RINASCENZA - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE",
+        "note": "2582 - RINASCENZA - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE (tesserae)",
+        "note": "2582 - RINASCENZA - Technical Features.pdf, PDF page 1 (6 mm MATTE (tesserae)), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Decoro": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Slats": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Rinascenza Arena Bianco Antico 120x280 Matte 6mm»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "Look: stone, from the page's sandstone, Tuscan stone and «monumental stones» (the Arena colours and Basamento Terra); the page also names metal weaves, cork, mosaic and golden textures, which the Modulo and Tesserae colours show; the record takes one look.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's house front Arena Conchiglia 120x280 cm Matte (785571); the card's shower Arena Conchiglia and Tesserae Platino 120x280 cm Matte (785571, 785602). No setting photograph is wide enough for the tile page's band (the widest is 1.51 times as wide as tall), so the record has no band photograph. Three setting photographs are tagged with «STONE ARENA CONCHI STU LEA 160X320SU12M», no article of the page: none of them is used. Several file names name pieces Florim's list does not tag (the cover's «mattoncini 5,7x23,2 sabbia», bricks of another collection): the alt texts name only what the list names.",
+    "The page names the 9 and 20 mm slip-resistant surface «Smart In&Out - R11 + PTV»; the catalogue's code tables and the technical sheet print the same codes and columns as «GRIP» (R11, PTV > 36). The size rows keep the page's name, the technical columns the sheet's.",
+    "Uses: wall and floor as the catalogue's captions print them; outdoor from the catalogue's «RINASCENZA OUTDOOR» page (PDF page 63: the 20 mm 60x120 tile laid directly over gravel or grass, on a screed or on raised feet); worktop from the caption «sink top: arena pietra matte» (PDF page 45). The captions «bench» and «shelf backing» (PDF pages 11, 30 and 39) name no use of the site's list.",
+    "The four 120x120 cm 20 mm tiles (785504 to 785507) print no photograph: their finishes show none.",
+    "The technical table is the sheet's (RINASCENZA - Technical Features), in five columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages, the pendulum test on the 6 mm page). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm', '20 mm']}.",
+    "Batch b, 2026-12-06: setting photographs seen on per/RINASCENZA/contact.jpg and each choice at 600 to 1000 px; hero «Amb 4_mattoncini 5,7x23,2 sabbia_Arena conchiglia 120x280 60x120.jpg» (the page's cover; Florim's list names Arena Conchiglia 120x280 cm, 785571), card «Amb 20_Arena Conchiglia 120x280_Tesserae platino 120x280.jpg» (the list names the two tiles the file name names), in place of the skeleton's «Amb 1_mattoncini …», a second view of the cover's house.",
+    "Uses: per/RINASCENZA/readings.json, the outdoor page and the «sink top» caption, verified against the catalogue's text by build_florim.py; «sink top» mapped to worktop, as Sensi's «Bar counter».",
+    "Cross-check: 20 of 85 codes agree; the 65 «differ» print their colour over two lines («ARENA / BIANCO ANTICO», PDF pages 51 to 61), their sizes agreeing; the catalogue's «GRIP» is the page's Smart In&Out (unknown). Inch sizes: batch b's inchcheck.py finds none wrong."
+  ]
+}
