@@ -1,0 +1,667 @@
+{
+  "slug": "florim-sensi",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο σε ουδέτερους τόνους, εμπνευσμένο από το μη χρώμα και την κοκκώδη υφή της γης.",
+      "en": "Fine porcelain stoneware in neutral tones, inspired by non-color and the graininess of the earth."
+    },
+    "intro": {
+      "el": "Η Sensi διερευνά τη σχέση ανάμεσα στο υλικό, το χρώμα και το φως, με επιφάνειες που διαφέρουν στην αφή και στην όψη. Η συλλογή συμπληρώνεται από ένα διακοσμητικό ψηφιδωτό από ανακυκλωμένο γυαλί, που προέρχεται από παλιές οθόνες τηλεοράσεων και υπολογιστών.",
+      "en": "Sensi explores the relationship between material, colour and light through surfaces characterised by different tactile and visual perceptions. The Sensi collection is also enriched with a decorative mosaic made using recycled glass sourced from discarded TV and computer monitors."
+    },
+    "source": "Florim, Sensi collection page (en): the summary from the third paragraph («Sensi surprises the touch and the sight with pleasant neutral tones … a decorative concept inspired by non-color and the graininess of the earth.») and the articles' production type (fine porcelain stoneware); the intro is the last paragraph and the first sentence of the fifth, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "20 χρώματα",
+      "en": "20 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Grip": "Grip",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte PTV - R10 + PTV",
+      "id": "matte-ptv-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "White Dust",
+      "image": "raw/images/products/White Dust/768551_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «White Dust» shows this photograph, titled «Sensi White Dust 120X120 Matte - 768551»; it is the photograph of article 768551 («White Dust 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of White Dust. Checked by build_florim.py."
+    },
+    {
+      "option": "White Lithos",
+      "image": "raw/images/products/White Lithos/768571_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «White Lithos» shows this photograph, titled «Sensi White Lithos 120X120 Bocciardato-Matte - 768571»; it is the photograph of article 768571 («White Lithos 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of White Lithos. Checked by build_florim.py."
+    },
+    {
+      "option": "White Sand",
+      "image": "raw/images/products/White Sand/768566_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «White Sand» shows this photograph, titled «Sensi White Sand 120X120 Matte - 768566»; it is the photograph of article 768566 («White Sand 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of White Sand. Checked by build_florim.py."
+    },
+    {
+      "option": "White Fossil",
+      "image": "raw/images/products/White Fossil/768552_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «White Fossil» shows this photograph, titled «Sensi White Fossil 120X120 Matte - 768552»; it is the photograph of article 768552 («White Fossil 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of White Fossil. Checked by build_florim.py."
+    },
+    {
+      "option": "Ivory Dust",
+      "image": "raw/images/products/Ivory Dust/768553_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Ivory Dust» shows this photograph, titled «Sensi Ivory Dust 120X120 Matte - 768553»; it is the photograph of article 768553 («Ivory Dust 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Ivory Dust. Checked by build_florim.py."
+    },
+    {
+      "option": "Ivory Lithos",
+      "image": "raw/images/products/Ivory Lithos/768572_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Ivory Lithos» shows this photograph, titled «Sensi Ivory Lithos 120X120 Bocciardato-Matte - 768572»; it is the photograph of article 768572 («Ivory Lithos 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Ivory Lithos. Checked by build_florim.py."
+    },
+    {
+      "option": "Ivory Sand",
+      "image": "raw/images/products/Ivory Sand/768567_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Ivory Sand» shows this photograph, titled «Sensi Ivory Sand 120X120 Matte - 768567»; it is the photograph of article 768567 («Ivory Sand 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Ivory Sand. Checked by build_florim.py."
+    },
+    {
+      "option": "Ivory Fossil",
+      "image": "raw/images/products/Ivory Fossil/768554_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Ivory Fossil» shows this photograph, titled «Sensi Ivory Fossil 120X120 Matte - 768554»; it is the photograph of article 768554 («Ivory Fossil 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Ivory Fossil. Checked by build_florim.py."
+    },
+    {
+      "option": "Taupe Dust",
+      "image": "raw/images/products/Taupe Dust/768557_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Taupe Dust» shows this photograph, titled «Sensi Taupe Dust 120X120 Matte - 768557»; it is the photograph of article 768557 («Taupe Dust 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Taupe Dust. Checked by build_florim.py."
+    },
+    {
+      "option": "Taupe Lithos",
+      "image": "raw/images/products/Taupe Lithos/768574_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Taupe Lithos» shows this photograph, titled «Sensi Taupe Lithos 120X120 Bocciardato-Matte - 768574»; it is the photograph of article 768574 («Taupe Lithos 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Taupe Lithos. Checked by build_florim.py."
+    },
+    {
+      "option": "Taupe Sand",
+      "image": "raw/images/products/Taupe Sand/768569_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Taupe Sand» shows this photograph, titled «Sensi Taupe Sand 120X120 Matte - 768569»; it is the photograph of article 768569 («Taupe Sand 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Taupe Sand. Checked by build_florim.py."
+    },
+    {
+      "option": "Taupe Fossil",
+      "image": "raw/images/products/Taupe Fossil/768558_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Taupe Fossil» shows this photograph, titled «Sensi Taupe Fossil 120X120 Matte - 768558»; it is the photograph of article 768558 («Taupe Fossil 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Taupe Fossil. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Dust",
+      "image": "raw/images/products/Grey Dust/768555_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Grey Dust» shows this photograph, titled «Sensi Grey Dust 120X120 Matte - 768555»; it is the photograph of article 768555 («Grey Dust 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Grey Dust. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Lithos",
+      "image": "raw/images/products/Grey Lithos/768573_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Grey Lithos» shows this photograph, titled «Sensi Grey Lithos 120X120 Bocciardato-Matte - 768573»; it is the photograph of article 768573 («Grey Lithos 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Grey Lithos. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Sand",
+      "image": "raw/images/products/Grey Sand/768568_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Grey Sand» shows this photograph, titled «Sensi Grey Sand 120X120 Matte - 768568»; it is the photograph of article 768568 («Grey Sand 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Grey Sand. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Fossil",
+      "image": "raw/images/products/Grey Fossil/768556_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Grey Fossil» shows this photograph, titled «Sensi Grey Fossil 120X120 Matte - 768556»; it is the photograph of article 768556 («Grey Fossil 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Grey Fossil. Checked by build_florim.py."
+    },
+    {
+      "option": "Brown Dust",
+      "image": "raw/images/products/Brown Dust/768559_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Brown Dust» shows this photograph, titled «Sensi Brown Dust 120X120 Matte - 768559»; it is the photograph of article 768559 («Brown Dust 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Brown Dust. Checked by build_florim.py."
+    },
+    {
+      "option": "Brown Lithos",
+      "image": "raw/images/products/Brown Lithos/768575_01.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Brown Lithos» shows this photograph, titled «Sensi Brown Lithos 120X120 Bocciardato-Matte - 768575»; it is the photograph of article 768575 («Brown Lithos 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R10 code of Brown Lithos. Checked by build_florim.py."
+    },
+    {
+      "option": "Brown Sand",
+      "image": "raw/images/products/Brown Sand/768570_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Brown Sand» shows this photograph, titled «Sensi Brown Sand 120X120 Matte - 768570»; it is the photograph of article 768570 («Brown Sand 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Brown Sand. Checked by build_florim.py."
+    },
+    {
+      "option": "Brown Fossil",
+      "image": "raw/images/products/Brown Fossil/768560_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Brown Fossil» shows this photograph, titled «Sensi Brown Fossil 120X120 Matte - 768560»; it is the photograph of article 768560 («Brown Fossil 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Brown Fossil. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Floor LITHOS WHITE 60x120 (Cat_Sensi.pdf, PDF page 11)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Wall DUST TAUPE 120x240 (Cat_Sensi.pdf, PDF page 18)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Outdoor Floor SAND WHITE R11 60x120 (Cat_Sensi.pdf, PDF page 58)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Pool DUST WHITE 120x280 (Cat_Sensi.pdf, PDF page 58)",
+      "as": [
+        "pool"
+      ]
+    },
+    {
+      "from": "Facade DUST WHITE 120x280 (Cat_Sensi.pdf, PDF page 48)",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "Bar counter FOSSIL WHITE 120x280 (Cat_Sensi.pdf, PDF page 36)",
+      "as": [
+        "worktop"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/SERVIZIO 4 Amb 6 sand taupe 120x120.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο με διπλό κρεβάτι με γκρι ριχτάρι, ξύλινο γραφείο και καρέκλα και παράθυρο προς δασωμένο λόφο, με δάπεδο Sensi Taupe Sand 120x120 cm Matte",
+        "en": "A bedroom with a double bed under a grey throw, a wooden desk and chair and a window onto a wooded hill, the floor in Sensi Taupe Sand 120x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Amb 4 sand taupe 60x120.jpg",
+      "alt": {
+        "el": "Βεράντα με υπερυψωμένο σκαλί δίπλα σε πισίνα υπερχείλισης, ελαιόδεντρα και ξερολιθιά, στρωμένη με Sensi Taupe Sand 60x120 cm Grip",
+        "en": "A terrace with a raised step beside an infinity pool, olive trees and a dry-stone wall, paved in Sensi Taupe Sand 60x120 cm Grip"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Sensi.pdf",
+      "label": {
+        "el": "Κατάλογος Sensi",
+        "en": "Sensi catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2247 - SENSI - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Sensi (αγγλικά)",
+        "en": "Sensi technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, SENSI - Technical Features: σελίδα 1, 6 mm (MATTE (R9), MATTE (R10), MATTE PTV)· σελίδα 2, 9 mm (MATTE (R9), MATTE (R10), MATTE PTV, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, SENSI - Technical Features: page 1, 6 mm (MATTE (R9), MATTE (R10), MATTE PTV); page 2, 9 mm (MATTE (R9), MATTE (R10), MATTE PTV, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE (R9)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (R9)"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE (R10)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (R10)"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE (R9)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE (R9)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE (R10)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE (R10)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "20 mm GRIP",
+        "note": "2247 - SENSI - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE (R9)",
+        "note": "2247 - SENSI - Technical Features.pdf, PDF page 2 (9 mm MATTE (R9)), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE (R10)",
+        "note": "2247 - SENSI - Technical Features.pdf, PDF page 2 (9 mm MATTE (R10)), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE PTV",
+        "note": "2247 - SENSI - Technical Features.pdf, PDF page 2 (9 mm MATTE PTV), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2247 - SENSI - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2247 - SENSI - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaico": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Decoro": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "L-Shaped Element": {
+        "el": "Γωνιακό τεμάχιο",
+        "en": "L-shaped element"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Sensi Brown Mosaico 30x30»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "L-Shaped Element": "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Mosaico": {
+        "names": [
+          "Brown",
+          "Grey",
+          "Ivory",
+          "Taupe",
+          "White"
+        ],
+        "proof": "The rows of «Mosaico» print no colour of the collection as the colour list writes it: each title names its row by «Brown», «Grey», «Ivory», «Taupe», «White» (collection page data, e.g. «Mosaic Brown - Matte», code 777894)."
+      },
+      "Decoro": {
+        "names": [
+          "6mm",
+          "9mm"
+        ],
+        "proof": "The rows of «Decoro» print no colour of the collection as the colour list writes it: each title names its row by «6mm», «9mm» (collection page data, e.g. «Decor Idrogetto CDCST 6mm - Matte», code 771227)."
+      }
+    }
+  },
+  "withheld": [
+    {
+      "code": "770974",
+      "note": "770974 is not shown: the page data prints «Skirting Brown Sand - Grip» (SENSI BROWN SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 108) prints the code in its «sand brown» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770966",
+      "note": "770966 is not shown: the page data prints «Skirting Grey Sand - Grip» (SENSI GREY SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand grey» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770962",
+      "note": "770962 is not shown: the page data prints «Skirting Ivory Sand - Grip» (SENSI IVORY SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand ivory» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770970",
+      "note": "770970 is not shown: the page data prints «Skirting Taupe Sand - Grip» (SENSI TAUPE SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand taupe» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770958",
+      "note": "770958 is not shown: the page data prints «Skirting White Sand - Grip» (SENSI WHITE SAND GRIP BS 4,6X60, 4,6x60, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand white» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "771014",
+      "note": "771014 is not shown: the page data prints «L Element Brown Sand - Grip» (SENSI BROWN SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 108) prints the code in its «sand brown» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "771006",
+      "note": "771006 is not shown: the page data prints «L Element Grey Sand - Grip» (SENSI GREY SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand grey» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "771002",
+      "note": "771002 is not shown: the page data prints «L Element Ivory Sand - Grip» (SENSI IVORY SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand ivory» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "771010",
+      "note": "771010 is not shown: the page data prints «L Element Taupe Sand - Grip» (SENSI TAUPE SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand taupe» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770998",
+      "note": "770998 is not shown: the page data prints «L Element White Sand - Grip» (SENSI WHITE SAND GRIP ELLE 20X40X6, 20x40x6, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand white» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770994",
+      "note": "770994 is not shown: the page data prints «Step Brown Sand - Grip» (SENSI BROWN SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 108) prints the code in its «sand brown» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770986",
+      "note": "770986 is not shown: the page data prints «Step Grey Sand - Grip» (SENSI GREY SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand grey» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770982",
+      "note": "770982 is not shown: the page data prints «Step Ivory Sand - Grip» (SENSI IVORY SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand ivory» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770990",
+      "note": "770990 is not shown: the page data prints «Step Taupe Sand - Grip» (SENSI TAUPE SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 107) prints the code in its «sand taupe» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    },
+    {
+      "code": "770978",
+      "note": "770978 is not shown: the page data prints «Step White Sand - Grip» (SENSI WHITE SAND GRIP GR 33X120, 33x120x3, 9 mm) in Grip, while the catalogue's special-pieces table (Cat_Sensi.pdf, PDF page 106) prints the code in its «sand white» column of a row it labels «matte», as it labels every 9 mm special piece; its tile pages print «matte / grip (sand)». It waits for Florim's word on the surface."
+    }
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No look of the site's list is named: the page and the catalogue speak of earth, natural soils, mineral essences and sands, and name no stone, concrete or other look.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's terrace Taupe Sand 60x120 cm Grip (768396, 20 mm), the card's bedroom Taupe Sand 120x120 cm Matte (768569). No setting photograph is wide enough for the tile page's band (the widest is 1.52 times as wide as tall), so the record has no band photograph. Several setting photographs are filed under names that differ from Florim's list for them (as «… dust brown fossil white 120x240», which the list names White Fossil 80x80 cm and Brown Dust 60x120 cm); none of those is used.",
+    "Uses read on the catalogue, whose captions print no colon (per/SENSI/readings.json, checked against its text): floor (PDF page 11), wall (PDF page 18), outdoor floor and pool (PDF page 58), facade (PDF page 48, as wall and outdoor) and bar counter (PDF page 36, as worktop).",
+    "The catalogue writes the colours the other way round («dust white» for White Dust); the record keeps the colour list's names. Its special-pieces tables label every 9 mm piece «matte», where the page prints the Sand pieces in Grip: those fifteen are withheld (their notes say so).",
+    "The mosaic (Mosaico, 30x30 cm sheets, 3 mm) is made of recycled glass, as the page's text says; the page data prints no production type for it, so the key fact names the porcelain stoneware only.",
+    "The page data prints the two Idrogetto decors (771227, 771231) as 69,8x44,9 cm with the inch size «274 ¹³⁄₁₆″x176¾″», the same figures read without their decimal comma (698x449 cm); the catalogue's drawing of the decor (Cat_Sensi.pdf, PDF page 111) prints 69,8 cm and 44,9 cm and no inch size. The record shows the cm size and no inch size, by the owner's word of 6 December on Florim's inch sizes («Go on, i dont care about inches at all to be honest in the website»). The same page prints that the decor's colours and surfaces can be chosen in any combination; its two photographs show one combination each.",
+    "The five 60x60 cm 20 mm Grip tiles (785010 to 785014) print no photograph: their finishes show none.",
+    "The technical table is the sheet's (SENSI - Technical Features), in eight columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances, printed on the 6 mm page only), and a cell printed «-» is shown so. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm', '20 mm']}.",
+    "Batch b, 2026-12-06: setting photographs seen on per/SENSI/contact.jpg and each choice at 650 to 1100 px; hero «Amb 4 sand taupe 60x120.jpg» (the page's cover; Florim's list names Taupe Sand 60x120 cm 20 mm, 768396, as its file name does), card «SERVIZIO 4 Amb 6 sand taupe 120x120.jpg» (the list names Taupe Sand 120x120 cm, 768569, as the file name does), in place of the skeleton's «SERVIZIO 7 Amb 9 dust brown fossil white 120x240.jpg», whose file name and list disagree on the sizes.",
+    "Uses: per/SENSI/readings.json, six captions read on the rendered catalogue and verified against its text by build_florim.py; «Facade» mapped to wall and outdoor, «Bar counter» to worktop.",
+    "Withheld: the fifteen 9 mm Sand special pieces (Skirting Board 9 mm, Step, L-Shaped Element), Grip on the page and «matte» in the catalogue's special-pieces tables (PDF pages 106 to 108, read rendered); the 6 mm Sand skirting, «Matte - Naturale» on the page, agrees with the catalogue and is shown.",
+    "Inch sizes: batch b's inchcheck.py finds only the two Idrogetto decors; shown at the cm size without a flag, by the owner's word of 6 December, the note in unknown."
+  ]
+}

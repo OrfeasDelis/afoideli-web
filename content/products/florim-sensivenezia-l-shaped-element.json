@@ -1,0 +1,275 @@
+{
+  "id": "florim-sensivenezia-l-shaped-element",
+  "slug": "florim-sensivenezia-l-shaped-element",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiVenezia - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSIVENEZIA/raw/documents/11_2026_catalogo-venezia.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/26323286-0dd6-4422-a69e-e5eb6a0d4741/pdf/11_2026_catalogo-venezia.pdf",
+      "page": "PDF page 48",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSIVENEZIA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSIVENEZIA/raw/documents/2602 - EN - SENSIVENEZIA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b31db5f5-95cc-4d55-ad80-46485382893a/pdf/2602%20-%20EN%20-%20SENSIVENEZIA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensivenezia",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "L-Shaped Element",
+  "brand": "florim",
+  "collection": "florim-sensivenezia",
+  "category": "tiles",
+  "type": {
+    "el": "Γωνιακό τεμάχιο",
+    "en": "L-shaped element"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "20x40x6",
+      "thickness": 9,
+      "codes": {
+        "arsenale-matte-soft": "793460",
+        "cadoro-matte-soft": "793459",
+        "fenice-matte": "793464",
+        "giardini-matte-soft": "793461",
+        "giudecca-matte-soft": "793462",
+        "lido-matte-soft": "793458",
+        "mercato-matte": "793466",
+        "rialto-matte": "793467",
+        "san-polo-matte": "793465",
+        "zaccaria-matte": "793469",
+        "zattere-matte": "793468",
+        "zitelle-matte-soft": "793463"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "arsenale-matte-soft",
+      "name": "Arsenale",
+      "swatch": "/media/florim/sensivenezia/012-arsenale-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793460",
+        "en": "793460"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "cadoro-matte-soft",
+      "name": "Cadoro",
+      "swatch": "/media/florim/sensivenezia/002-cadoro-120x120-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793459",
+        "en": "793459"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "fenice-matte",
+      "name": "Fenice",
+      "swatch": "/media/florim/sensivenezia/001-fenice-120x120-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793464",
+        "en": "793464"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "giardini-matte-soft",
+      "name": "Giardini",
+      "swatch": "/media/florim/sensivenezia/011-giardini-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793461",
+        "en": "793461"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "giudecca-matte-soft",
+      "name": "Giudecca",
+      "swatch": "/media/florim/sensivenezia/009-giudecca-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793462",
+        "en": "793462"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "lido-matte-soft",
+      "name": "Lido",
+      "swatch": "/media/florim/sensivenezia/010-lido-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793458",
+        "en": "793458"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "mercato-matte",
+      "name": "Mercato",
+      "swatch": "/media/florim/sensivenezia/004-mercato-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793466",
+        "en": "793466"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "rialto-matte",
+      "name": "Rialto",
+      "swatch": "/media/florim/sensivenezia/006-rialto-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793467",
+        "en": "793467"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "san-polo-matte",
+      "name": "San Polo",
+      "swatch": "/media/florim/sensivenezia/005-sanpolo-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793465",
+        "en": "793465"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "zaccaria-matte",
+      "name": "Zaccaria",
+      "swatch": "/media/florim/sensivenezia/003-zaccaria-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793469",
+        "en": "793469"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "zattere-matte",
+      "name": "Zattere",
+      "swatch": "/media/florim/sensivenezia/008-zattere-120x120-m0-f1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793468",
+        "en": "793468"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "zitelle-matte-soft",
+      "name": "Zitelle",
+      "swatch": "/media/florim/sensivenezia/007-zitelle-120x120-m0-f2.webp",
+      "status": "documented",
+      "note": {
+        "el": "793463",
+        "en": "793463"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "20x40x6"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-sensivenezia-l-shaped-element/elemento-elle.webp",
+      "width": 569,
+      "height": 212,
+      "alt": {
+        "el": "L-Shaped Element, γωνιακό τεμάχιο",
+        "en": "L-Shaped Element, l-shaped element"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-sensivenezia-l-shaped-element/elemento-elle.webp",
+      "width": 569,
+      "height": 212,
+      "alt": {
+        "el": "L-Shaped Element, γωνιακό τεμάχιο",
+        "en": "L-Shaped Element, l-shaped element"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

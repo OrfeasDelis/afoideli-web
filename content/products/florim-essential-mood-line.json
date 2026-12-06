@@ -1,0 +1,313 @@
+{
+  "id": "florim-essential-mood-line",
+  "slug": "florim-essential-mood-line",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Essential Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Cat_Essential Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2f9728e-4133-4cc4-a6f9-da1439a3db4f/pdf/Cat_Essential%20Mood.pdf",
+      "page": "PDF pages 7, 37, 43, 60",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ESSENTIAL MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/2406 - ESSENTIAL MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de079b2b-0c51-409c-a6cf-f50a3acc91c6/pdf/2406%20-%20ESSENTIAL%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood Magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36fad626-4f34-4aad-8e07-846d52fdca0a/pdf/Essential%20Mood%20Magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeba9693-fe1a-4312-b565-4b2c804df8e5/pdf/Essential%20Mood%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/essential-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Color 01», «Color 02», «Color 03», «Cool 01», «Cool 02», «Cool 03», «Warm 01», «Warm 02», «Warm 03»). The rows of «Line» print no colour of the collection as the colour list writes it: each title names its row by «Color 01», «Color 02», «Color 03», «Cool 01», «Cool 02», «Cool 03», «Warm 01», «Warm 02», «Warm 03» (collection page data, e.g. «Line Color 01 - Matte», code 779328).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Line",
+  "brand": "florim",
+  "collection": "florim-essential-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x280",
+      "thickness": 6,
+      "codes": {
+        "color-01": "779328",
+        "color-02": "779329",
+        "color-03": "779330",
+        "cool-01": "779331",
+        "cool-02": "779332",
+        "cool-03": "779333",
+        "warm-01": "779334",
+        "warm-02": "779335",
+        "warm-03": "779336"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "color-01",
+      "name": "Color 01",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779328",
+        "en": "779328"
+      },
+      "image": 0
+    },
+    {
+      "id": "color-02",
+      "name": "Color 02",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779329",
+        "en": "779329"
+      },
+      "image": 1
+    },
+    {
+      "id": "color-03",
+      "name": "Color 03",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779330",
+        "en": "779330"
+      },
+      "image": 2
+    },
+    {
+      "id": "cool-01",
+      "name": "Cool 01",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779331",
+        "en": "779331"
+      },
+      "image": 3
+    },
+    {
+      "id": "cool-02",
+      "name": "Cool 02",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779332",
+        "en": "779332"
+      },
+      "image": 4
+    },
+    {
+      "id": "cool-03",
+      "name": "Cool 03",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779333",
+        "en": "779333"
+      },
+      "image": 5
+    },
+    {
+      "id": "warm-01",
+      "name": "Warm 01",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779334",
+        "en": "779334"
+      },
+      "image": 6
+    },
+    {
+      "id": "warm-02",
+      "name": "Warm 02",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779335",
+        "en": "779335"
+      },
+      "image": 7
+    },
+    {
+      "id": "warm-03",
+      "name": "Warm 03",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779336",
+        "en": "779336"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x280"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-essential-mood-line/779328.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Color 01, διακοσμητικό",
+        "en": "Line Color 01, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779329.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Color 02, διακοσμητικό",
+        "en": "Line Color 02, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779330.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Color 03, διακοσμητικό",
+        "en": "Line Color 03, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779331.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Cool 01, διακοσμητικό",
+        "en": "Line Cool 01, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779332.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Cool 02, διακοσμητικό",
+        "en": "Line Cool 02, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779333.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Cool 03, διακοσμητικό",
+        "en": "Line Cool 03, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779334.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Warm 01, διακοσμητικό",
+        "en": "Line Warm 01, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779335.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Warm 02, διακοσμητικό",
+        "en": "Line Warm 02, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-essential-mood-line/779336.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Warm 03, διακοσμητικό",
+        "en": "Line Warm 03, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-essential-mood-line/779328.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Line Color 01, διακοσμητικό",
+        "en": "Line Color 01, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

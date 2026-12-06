@@ -1,0 +1,349 @@
+{
+  "slug": "florim-sensicolore",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Εφυαλωμένο γρες πορσελανάτο με γυαλιστερή επιφάνεια, στα χρώματα του ιταλικού τοπίου.",
+      "en": "Glazed porcelain stoneware with a glossy surface, in the colours of the Italian landscape."
+    },
+    "intro": {
+      "el": "Μια γεωγραφία των αισθήσεων, άρρηκτα δεμένη με τη φύση γύρω της. Κάθε σταθμός αφηγείται την ψυχή της Ιταλίας: τους απαλούς, περιβάλλοντες τόνους των πετρωμάτων της Λουκανίας, την αντανάκλαση των παραλιών της Σαρδηνίας και της Σικελίας, τις ζεστές αποχρώσεις των λόφων της Τοσκάνης στο ηλιοβασίλεμα, τα βελούδινα πράσινα των αλπικών κοιλάδων και, τέλος, τα μπλε της ακτής της Λιγουρίας και των λιμνών της Λομβαρδίας και του Πιεμόντε.",
+      "en": "A sensory geography inextricably linked to the surrounding nature. Each stop tells the story of the soul of the Bel Paese: the soft, enveloping tones of Lucanian stones, the reflection of Sardinian and Sicilian beaches, the warm shades of the Tuscan hills at sunset, the velvety greens of the Alpine valleys, and finally the blues of the Ligurian coast and the lakes of Lombardy and Piedmont."
+    },
+    "source": "Florim, SensiColore collection page (en): the summary from the storytelling title («A tribute to the colors of the Italian landscape»), the articles' production type (glazed porcelain stoneware) and their surface (Glossy); the intro is the second paragraph and the first sentence of the fourth, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "15 χρώματα",
+      "en": "15 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική ακμή (πρεσαριστά)",
+      "en": "Every size with a natural (pressed) edge"
+    },
+    {
+      "el": "Τα διακοσμητικά Onda είναι μόνο για τοίχους.",
+      "en": "The Onda decors are for walls only."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For the best result, Florim suggests a joint of 2 mm when one size is laid and 3 mm when sizes are combined."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Glossy": "Γυαλιστερή",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Compliant": "Συμμορφώνεται",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Bianco",
+      "image": "raw/images/products/Bianco/785989.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bianco» shows this photograph, titled «SensiColore Bianco 11,6x11,6 Glossy 8,5mm - 785989»; it is the photograph of article 785989 («Bianco 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Bianco. Checked by build_florim.py."
+    },
+    {
+      "option": "Grigio",
+      "image": "raw/images/products/Grigio/785988.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Grigio» shows this photograph, titled «SensiColore Grigio 11,6x11,6 Glossy 8,5mm - 785988»; it is the photograph of article 785988 («Grigio 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Grigio. Checked by build_florim.py."
+    },
+    {
+      "option": "Tortora",
+      "image": "raw/images/products/Tortora/785987.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Tortora» shows this photograph, titled «SensiColore Tortora 11,6x11,6 Glossy 8,5mm - 785987»; it is the photograph of article 785987 («Tortora 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Tortora. Checked by build_florim.py."
+    },
+    {
+      "option": "Avorio",
+      "image": "raw/images/products/Avorio/785990.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Avorio» shows this photograph, titled «SensiColore Avorio 11,6x11,6 Glossy 8,5mm - 785990»; it is the photograph of article 785990 («Avorio 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Avorio. Checked by build_florim.py."
+    },
+    {
+      "option": "Rosa",
+      "image": "raw/images/products/Rosa/785991.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rosa» shows this photograph, titled «SensiColore Rosa 11,6x11,6 Glossy 8,5mm - 785991»; it is the photograph of article 785991 («Rosa 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Rosa. Checked by build_florim.py."
+    },
+    {
+      "option": "Vino",
+      "image": "raw/images/products/Vino/785992.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Vino» shows this photograph, titled «SensiColore Vino 11,6x11,6 Glossy 8,5mm - 785992»; it is the photograph of article 785992 («Vino 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Vino. Checked by build_florim.py."
+    },
+    {
+      "option": "Miele",
+      "image": "raw/images/products/Miele/785995.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Miele» shows this photograph, titled «SensiColore Miele 11,6x11,6 Glossy 8,5mm - 785995»; it is the photograph of article 785995 («Miele 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Miele. Checked by build_florim.py."
+    },
+    {
+      "option": "Cammello",
+      "image": "raw/images/products/Cammello/785994.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Cammello» shows this photograph, titled «SensiColore Cammello 11,6x11,6 Glossy 8,5mm - 785994»; it is the photograph of article 785994 («Cammello 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Cammello. Checked by build_florim.py."
+    },
+    {
+      "option": "Marrone",
+      "image": "raw/images/products/Marrone/785993.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Marrone» shows this photograph, titled «SensiColore Marrone 11,6x11,6 Glossy 8,5mm - 785993»; it is the photograph of article 785993 («Marrone 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Marrone. Checked by build_florim.py."
+    },
+    {
+      "option": "Salvia",
+      "image": "raw/images/products/Salvia/785996.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Salvia» shows this photograph, titled «SensiColore Salvia 11,6x11,6 Glossy 8,5mm - 785996»; it is the photograph of article 785996 («Salvia 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Salvia. Checked by build_florim.py."
+    },
+    {
+      "option": "Muschio",
+      "image": "raw/images/products/Muschio/785997.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Muschio» shows this photograph, titled «SensiColore Muschio 11,6x11,6 Glossy 8,5mm - 785997»; it is the photograph of article 785997 («Muschio 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Muschio. Checked by build_florim.py."
+    },
+    {
+      "option": "Bosco",
+      "image": "raw/images/products/Bosco/785998.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Bosco» shows this photograph, titled «SensiColore Bosco 11,6x11,6 Glossy 8,5mm - 785998»; it is the photograph of article 785998 («Bosco 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Bosco. Checked by build_florim.py."
+    },
+    {
+      "option": "Ceruleo",
+      "image": "raw/images/products/Ceruleo/786000.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Ceruleo» shows this photograph, titled «SensiColore Ceruleo 11,6x11,6 Glossy 8,5mm - 786000»; it is the photograph of article 786000 («Ceruleo 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Ceruleo. Checked by build_florim.py."
+    },
+    {
+      "option": "Laguna",
+      "image": "raw/images/products/Laguna/785999.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Laguna» shows this photograph, titled «SensiColore Laguna 11,6x11,6 Glossy 8,5mm - 785999»; it is the photograph of article 785999 («Laguna 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Laguna. Checked by build_florim.py."
+    },
+    {
+      "option": "Blunotte",
+      "image": "raw/images/products/Blunotte/786001.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Blunotte» shows this photograph, titled «SensiColore Blunotte 11,6x11,6 Glossy 8,5mm - 786001»; it is the photograph of article 786001 («Blunotte 116x116 cm - Glossy»), the size table's 11,6x11,6 cm 8.5 mm Glossy code of Blunotte. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "GLOSSY Wall/Floor (CRE-SensiColore-Catalogo-0925.pdf, PDF page 39)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Bagno_Miele 11,6x11,6 copia.jpg",
+      "alt": {
+        "el": "Τοίχος νιπτήρα σε SensiColore Miele 11,6x11,6 cm Glossy, με στρογγυλό καθρέφτη και κρεμαστό έπιπλο",
+        "en": "A washbasin wall in SensiColore Miele 11,6x11,6 cm Glossy, with a round mirror and a floating vanity"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/SensiColore Ambiente 06.jpg",
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα, ξύλινη πολυθρόνα και παράθυρο προς τα βουνά, με τον τοίχο πίσω από τον νιπτήρα σε SensiColore Laguna 5,7x23,2 cm Glossy",
+        "en": "A bathroom with a freestanding bath, a wooden armchair and a window onto mountains, the wall behind the washbasin in SensiColore Laguna 5,7x23,2 cm Glossy"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CRE-SensiColore-Catalogo-0925.pdf",
+      "label": {
+        "el": "Κατάλογος SensiColore",
+        "en": "SensiColore catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2591 - SENSICOLORE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiColore (αγγλικά)",
+        "en": "SensiColore technical features (English)"
+      }
+    },
+    {
+      "document": "raw/documents/Fugabella Color_SensiColore_2026_en.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiColore (αγγλικά)",
+        "en": "SensiColore technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, SENSICOLORE - Technical Features: σελίδα 1, 8,5 mm (GLOSSY)",
+      "en": "Florim, SENSICOLORE - Technical Features: page 1, 8,5 mm (GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "8,5 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Onda 2": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Onda 5": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Onda 7": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «SensiColore Avorio Glossy 787137 Pannello»), collected as the row's image; checked for every decor row by build_florim.py."
+  },
+  "flags": [
+    "The page data prints the fifteen 5,7x23,2 cm tiles with a size field of «5,7x23,2» but titles and an inch size that print the same figures without the comma: 786002 «Tortora 57x232 cm - Glossy», 786003 «Grigio 57x232 cm - Glossy», 786004 «Bianco 57x232 cm - Glossy», 786005 «Avorio 57x232 cm - Glossy», 786006 «Rosa 57x232 cm - Glossy», 786007 «Vino 57x232 cm - Glossy», 786008 «Marrone 57x232 cm - Glossy», 786009 «Cammello 57x232 cm - Glossy», 786010 «Miele 57x232 cm - Glossy», 786011 «Salvia 57x232 cm - Glossy», 786012 «Muschio 57x232 cm - Glossy», 786013 «Bosco 57x232 cm - Glossy», 786014 «Laguna 57x232 cm - Glossy», 786015 «Ceruleo 57x232 cm - Glossy», 786016 «Blunotte 57x232 cm - Glossy», each with the inch size «22 ⁷⁄₁₆″x91 ⁵⁄₁₆″» (57x232 cm). The catalogue's code tables (CRE-SensiColore-Catalogo-0925.pdf, PDF pages 39 to 43) print 5,7x23,2 cm with 2¼″×9⅐″, as Florim's lists for the setting photographs do. The record shows the size field's 5,7x23,2 cm, by the owner's ruling of 6 December on these codes («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with its three Onda products, which cannot be published while their collection is not, until Florim corrects the titles or the owner rules otherwise.",
+    "The page data prints the fifteen 11,6x11,6 cm tiles with a size field of «11,6x11,6» but titles and an inch size that print the same figures without the comma: 785987 «Tortora 116x116 cm - Glossy», 785988 «Grigio 116x116 cm - Glossy», 785989 «Bianco 116x116 cm - Glossy», 785990 «Avorio 116x116 cm - Glossy», 785991 «Rosa 116x116 cm - Glossy», 785992 «Vino 116x116 cm - Glossy», 785993 «Marrone 116x116 cm - Glossy», 785994 «Cammello 116x116 cm - Glossy», 785995 «Miele 116x116 cm - Glossy», 785996 «Salvia 116x116 cm - Glossy», 785997 «Muschio 116x116 cm - Glossy», 785998 «Bosco 116x116 cm - Glossy», 785999 «Laguna 116x116 cm - Glossy», 786000 «Ceruleo 116x116 cm - Glossy», 786001 «Blunotte 116x116 cm - Glossy», each with the inch size «45 ¹¹⁄₁₆″x45 ¹¹⁄₁₆″» (116x116 cm). The catalogue's code tables (CRE-SensiColore-Catalogo-0925.pdf, PDF pages 39 to 43) print 11,6x11,6 cm with 4⁴⁄₇″×4⁴⁄₇″, as Florim's lists for the setting photographs do. The record shows the size field's 11,6x11,6 cm, by the owner's ruling of 6 December on these codes («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with its three Onda products, which cannot be published while their collection is not, until Florim corrects the titles or the owner rules otherwise."
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "No look of the site's list is named: the page speaks of the colours of the Italian landscape and of surfaces that evoke natural materials.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bathroom Laguna 5,7x23,2 cm Glossy (786014), the card's washbasin wall Miele 11,6x11,6 cm Glossy (785995). No setting photograph is wide enough for the tile page's band (the widest is 1.63 times as wide as tall), so the record has no band photograph. Three photographs filed «Rinascenza_06», «_07» and «_08», which Florim's lists tag with SensiColore Miele and Laguna, are not used: their file names name another collection.",
+    "The thirty tiles' titles and inch sizes print their sizes without the comma (57x232 cm, 116x116 cm), where the size field, the catalogue and Florim's photograph lists print 5,7x23,2 and 11,6x11,6: shown at the size field's value and flagged, by the owner's ruling of 6 December (the record's flags).",
+    "The page data prints the 45 Onda decors (787119 to 787172) as 5,7x23,2 cm with the inch size «22 ⁷⁄₁₆″x91 ⁵⁄₁₆″», the same figures read without their decimal comma (57x232 cm); their titles print no size, and the catalogue's code tables print 5,7x23,2 cm with 2¼″×9⅐″ (PDF pages 39 to 43). The record shows the cm size and no inch size, by the owner's word of 6 December on Florim's inch sizes («Go on, i dont care about inches at all to be honest in the website»).",
+    "Uses: floor and wall from the catalogue's code tables, which print the tiles «GLOSSY Wall/Floor» and the Onda decors «Wall» (PDF pages 39 to 43); the facts line says the second.",
+    "The technical table is the sheet's (SENSICOLORE - Technical Features), one column at 8,5 mm (GLOSSY); it prints the dimensional rows as «Compliant» and the surface abrasion class per colour in one cell, shown as printed. Its note, in Italian only, says the PEI class does not apply to the «ONDA» structure and gives the joint, which the facts line gives in our words. The page also lists Kerakoll's grout sheet for the collection, offered as a download and not read for the table.",
+    "The edge every size row prints is «Natural (pressed)»; the thickness is printed 8.5 on the page and 8,5 mm on the sheet and in the catalogue."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Natural (pressed)']; production types by thickness: {'Glazed porcelain stoneware': ['8.5 mm', '8.5 mm']}.",
+    "Batch b, 2026-12-06, under the owner's ruling of 6 December («Show 26,5x180, flagged»): the skeleton's thirty withheld codes are shown at the size field's value, with two flags (one per size row) that name every code, its title and its inch size; the surfaces stay. --check-sidecar compares no withheld list, so it is unchanged by this.",
+    "Cross-check: the catalogue's code tables (PDF pages 39 to 43) carry a doubled text layer that the build's reader could not pair; parsed by batch b per colour block (11,6x11,6, 5,7x23,2, Onda 2, Onda 5, Onda 7 in order), all 75 codes stand where the page data puts them, 15 colours of 15; page 39 was read rendered at 110 dpi.",
+    "Setting photographs' shapes and lists read and the candidates seen at 430 px; hero «SensiColore Ambiente 06.jpg» (the page's cover), card «Bagno_Miele 11,6x11,6 copia.jpg» (the list names Miele 11,6x11,6, as the file name does), in place of the skeleton's «showroom_ott_2025-6991-HDR.jpg», a dark showroom whose tile is hard to see.",
+    "Uses: per/SENSICOLORE/readings.json («GLOSSY Wall/Floor», PDF page 39), verified against the catalogue's text by build_florim.py."
+  ]
+}

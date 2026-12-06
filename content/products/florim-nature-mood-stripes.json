@@ -1,0 +1,146 @@
+{
+  "id": "florim-nature-mood-stripes",
+  "slug": "florim-nature-mood-stripes",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Nature Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Cat_Nature_Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83c145c8-f05c-4745-b0f4-7252f40198ef/pdf/Cat_Nature_Mood.pdf",
+      "page": "PDF pages 7, 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURE MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/2339 - NATURE MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1f5399c-d8bf-42f0-bae7-099f297d2c8a/pdf/2339%20-%20NATURE%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Nature Mood, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Nature Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52407667-21f8-470c-b24f-6f9d7f8b8027/pdf/Nature%20Mood.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/nature-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («1», «2»). The rows of «Stripes» print no colour of the collection as the colour list writes it: each title names its row by «1», «2» (collection page data, e.g. «Stripes 1 - Matte PTV», code 775394).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Stripes",
+  "brand": "florim",
+  "collection": "florim-nature-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "40x40",
+      "thickness": 6,
+      "codes": {
+        "1": "775394",
+        "2": "775395"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "1",
+      "name": "1",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775394",
+        "en": "775394"
+      },
+      "image": 0
+    },
+    {
+      "id": "2",
+      "name": "2",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775395",
+        "en": "775395"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "40x40"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-nature-mood-stripes/775394.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Stripes 1, διακοσμητικό",
+        "en": "Stripes 1, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-nature-mood-stripes/775395.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Stripes 2, διακοσμητικό",
+        "en": "Stripes 2, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-nature-mood-stripes/775394.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Stripes 1, διακοσμητικό",
+        "en": "Stripes 1, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

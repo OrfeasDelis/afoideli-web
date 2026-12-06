@@ -1,0 +1,892 @@
+{
+  "id": "florim-sensivenezia",
+  "slug": "florim-sensivenezia",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiVenezia - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSIVENEZIA/raw/documents/11_2026_catalogo-venezia.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/26323286-0dd6-4422-a69e-e5eb6a0d4741/pdf/11_2026_catalogo-venezia.pdf",
+      "page": "PDF page 48",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSIVENEZIA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSIVENEZIA/raw/documents/2602 - EN - SENSIVENEZIA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b31db5f5-95cc-4d55-ad80-46485382893a/pdf/2602%20-%20EN%20-%20SENSIVENEZIA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensivenezia",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Giardini 120x120 cm Matte Soft (792294); the card's study Cadoro 120x120 cm Matte Soft and Zattere 120x120 cm Matte (792292, 792301). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has no band photograph. «SensiVenezia D_A1_Fenice 60x120.jpg», which Florim's list names Fenice 120x120 cm, and three photographs with no list (SensiVenezia_giudecca_soft.jpg, Servizio-C_A1_Sanpolo-120x120.jpg, SensiVenezia_san_polo_matte.jpg) are not used.",
+    "Uses: floor and wall from the catalogue's surfaces page (PDF page 48: «Both types are available for floors and walls»), which prints Smart In&Out as «R11 — Floor»; no outdoor use is printed. The same page says both surfaces come at 9 or 20 mm; its code tables (PDF pages 56 to 67) print 20 mm only in Smart In&Out, as the page data does, and the record shows the page's rows.",
+    "The page names the slip-resistant surface «Smart In&Out - R11 + PTV»; the technical sheet prints its columns as «GRIP». The catalogue writes the colour Cadoro «CA' D'ORO»; the record keeps the colour list's name.",
+    "The Checkerboard Module (793607) is one code for the four configurations the catalogue draws (Modulo A to D, PDF page 68); the page data prints one row.",
+    "The technical table is the sheet's (SENSIVENEZIA - Technical Features), in four columns by thickness and surface. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, SensiVenezia collection page (en): the summary from the fourth paragraph («… the world of Venetian terrazzo …»), the fifth («… twelve original graphics … Three different aggregate sizes – fine, medium and large – …») and the articles' production type (fine porcelain stoneware); the intro is the fourth paragraph, as printed) and awaits the owner's review."
+  ],
+  "name": "SensiVenezia",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "terrazzo",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο εμπνευσμένο από το βενετσιάνικο terrazzo, σε δώδεκα γραφισμούς με λεπτά, μεσαία και μεγάλα αδρανή.",
+    "en": "Fine porcelain stoneware inspired by Venetian terrazzo, in twelve graphics with fine, medium and large aggregates."
+  },
+  "intro": {
+    "el": "Το έργο ερμηνεύει ξανά την ιστορική και βιοτεχνική κληρονομιά της Βενετίας με μια σύγχρονη γλώσσα. Αντλεί έμπνευση από τον κόσμο του βενετσιάνικου terrazzo και τη συνθετική ευαισθησία του Carlo Scarpa, μέσα από την κεραμική τεχνολογία της Florim και την εκφραστική δύναμη των μεγάλων διαστάσεων.",
+    "en": "The project reinterprets the historical and artisanal heritage of Venice through a contemporary language. Its inspiration draws on the world of Venetian terrazzo and the compositional sensitivity of Carlo Scarpa, reinterpreted through Florim ceramic technology and the expressive power of large formats."
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Matteo Thun & Partners"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (9 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "lido",
+      "name": "Lido",
+      "swatch": "/media/florim/sensivenezia/010-lido-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fenice",
+      "name": "Fenice",
+      "swatch": "/media/florim/sensivenezia/001-fenice-120x120-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "san-polo",
+      "name": "San Polo",
+      "swatch": "/media/florim/sensivenezia/005-sanpolo-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cadoro",
+      "name": "Cadoro",
+      "swatch": "/media/florim/sensivenezia/002-cadoro-120x120-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arsenale",
+      "name": "Arsenale",
+      "swatch": "/media/florim/sensivenezia/012-arsenale-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "giardini",
+      "name": "Giardini",
+      "swatch": "/media/florim/sensivenezia/011-giardini-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mercato",
+      "name": "Mercato",
+      "swatch": "/media/florim/sensivenezia/004-mercato-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rialto",
+      "name": "Rialto",
+      "swatch": "/media/florim/sensivenezia/006-rialto-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "giudecca",
+      "name": "Giudecca",
+      "swatch": "/media/florim/sensivenezia/009-giudecca-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "zitelle",
+      "name": "Zitelle",
+      "swatch": "/media/florim/sensivenezia/007-zitelle-120x120-m0-f2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "zattere",
+      "name": "Zattere",
+      "swatch": "/media/florim/sensivenezia/008-zattere-120x120-m0-f1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "zaccaria",
+      "name": "Zaccaria",
+      "swatch": "/media/florim/sensivenezia/003-zaccaria-120x120-m0-f1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-soft": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "lido": "792291",
+          "cadoro": "792292",
+          "arsenale": "792293",
+          "giardini": "792294",
+          "giudecca": "792295",
+          "zitelle": "792296"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "lido": "792321",
+          "cadoro": "792322",
+          "arsenale": "792323",
+          "giardini": "792324",
+          "giudecca": "792325",
+          "zitelle": "792326"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "lido": "792351",
+          "cadoro": "792352",
+          "arsenale": "792353",
+          "giardini": "792354",
+          "giudecca": "792355",
+          "zitelle": "792356"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "lido": "792363",
+          "cadoro": "792364",
+          "arsenale": "792365",
+          "giardini": "792366",
+          "giudecca": "792367",
+          "zitelle": "792368"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "fenice": "792297",
+          "san-polo": "792298",
+          "mercato": "792299",
+          "rialto": "792300",
+          "zattere": "792301",
+          "zaccaria": "792302"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "fenice": "792327",
+          "san-polo": "792328",
+          "mercato": "792329",
+          "rialto": "792330",
+          "zattere": "792331",
+          "zaccaria": "792332"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "fenice": "792357",
+          "san-polo": "792358",
+          "mercato": "792359",
+          "rialto": "792360",
+          "zattere": "792361",
+          "zaccaria": "792362"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "fenice": "792369",
+          "san-polo": "792370",
+          "mercato": "792371",
+          "rialto": "792372",
+          "zattere": "792373",
+          "zaccaria": "792374"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "lido": "792415",
+          "fenice": "792416",
+          "san-polo": "792418",
+          "cadoro": "792417",
+          "arsenale": "792419",
+          "giardini": "792420",
+          "mercato": "792421",
+          "rialto": "792422",
+          "giudecca": "792423",
+          "zitelle": "792424",
+          "zattere": "792425",
+          "zaccaria": "792426"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "lido": "792403",
+          "fenice": "792404",
+          "san-polo": "792406",
+          "cadoro": "792405",
+          "arsenale": "792407",
+          "giardini": "792408",
+          "mercato": "792409",
+          "rialto": "792410",
+          "giudecca": "792411",
+          "zitelle": "792412",
+          "zattere": "792413",
+          "zaccaria": "792414"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "fenice": "792427",
+          "san-polo": "792428",
+          "mercato": "792429",
+          "rialto": "792430"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "lido": {
+      "matte-soft": {
+        "src": "/media/florim/sensivenezia/010-lido-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/010-lido-120x120-m0-f1.webp"
+      }
+    },
+    "fenice": {
+      "matte-r9": {
+        "src": "/media/florim/sensivenezia/001-fenice-120x120-f1.webp",
+        "swatch": "/media/florim/sensivenezia/001-fenice-120x120-f1.webp"
+      }
+    },
+    "san-polo": {
+      "matte-r9": {
+        "src": "/media/florim/sensivenezia/005-sanpolo-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/005-sanpolo-120x120-m0-f1.webp"
+      }
+    },
+    "cadoro": {
+      "matte-soft": {
+        "src": "/media/florim/sensivenezia/002-cadoro-120x120-f1.webp",
+        "swatch": "/media/florim/sensivenezia/002-cadoro-120x120-f1.webp"
+      }
+    },
+    "arsenale": {
+      "matte-soft": {
+        "src": "/media/florim/sensivenezia/012-arsenale-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/012-arsenale-120x120-m0-f1.webp"
+      }
+    },
+    "giardini": {
+      "matte-soft": {
+        "src": "/media/florim/sensivenezia/011-giardini-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/011-giardini-120x120-m0-f1.webp"
+      }
+    },
+    "mercato": {
+      "matte-r9": {
+        "src": "/media/florim/sensivenezia/004-mercato-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/004-mercato-120x120-m0-f1.webp"
+      }
+    },
+    "rialto": {
+      "matte-r9": {
+        "src": "/media/florim/sensivenezia/006-rialto-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/006-rialto-120x120-m0-f1.webp"
+      }
+    },
+    "giudecca": {
+      "matte-soft": {
+        "src": "/media/florim/sensivenezia/009-giudecca-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/009-giudecca-120x120-m0-f1.webp"
+      }
+    },
+    "zitelle": {
+      "matte-soft": {
+        "src": "/media/florim/sensivenezia/007-zitelle-120x120-m0-f2.webp",
+        "swatch": "/media/florim/sensivenezia/007-zitelle-120x120-m0-f2.webp"
+      }
+    },
+    "zattere": {
+      "matte-r9": {
+        "src": "/media/florim/sensivenezia/008-zattere-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/008-zattere-120x120-m0-f1.webp"
+      }
+    },
+    "zaccaria": {
+      "matte-r9": {
+        "src": "/media/florim/sensivenezia/003-zaccaria-120x120-m0-f1.webp",
+        "swatch": "/media/florim/sensivenezia/003-zaccaria-120x120-m0-f1.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/sensivenezia/sensivenezia-b-a3-cadoro-120x120-zattere-120x120.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Γραφείο με λευκό τραπέζι εργασίας, ξύλινη πολυθρόνα και χαμηλές βιβλιοθήκες, με πόρτα προς τα επόμενα δωμάτια, σε SensiVenezia Cadoro 120x120 cm Matte Soft και Zattere 120x120 cm Matte",
+        "en": "A study with a white desk, a wooden armchair and low bookshelves, a doorway opening onto further rooms, in SensiVenezia Cadoro 120x120 cm Matte Soft and Zattere 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/sensivenezia/sensivenezia-h-a1-giardini-120x120.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Μακρύ σαλόνι κάτω από ξύλινη οροφή με δοκάρια, με δερμάτινο αρθρωτό καναπέ και ψηλά παράθυρα προς κήπο, με δάπεδο SensiVenezia Giardini 120x120 cm Matte Soft",
+        "en": "A long living room under a timber-beamed ceiling, with a leather modular sofa and tall windows onto a garden, the floor in SensiVenezia Giardini 120x120 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm MATTE SOFT",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, SENSIVENEZIA - Technical Features: σελίδα 1, 9 mm (MATTE, MATTE SOFT, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, SENSIVENEZIA - Technical Features: page 1, 9 mm (MATTE, MATTE SOFT, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HB",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "-",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος SensiVenezia",
+        "en": "SensiVenezia catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiVenezia (αγγλικά)",
+        "en": "SensiVenezia technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

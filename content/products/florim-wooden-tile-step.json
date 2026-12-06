@@ -1,0 +1,155 @@
+{
+  "id": "florim-wooden-tile-step",
+  "slug": "florim-wooden-tile-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Wooden Tile - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/cat_wooden_tile_of_cdc.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37a37967-4f4c-4acd-8b1a-07812671fea0/pdf/cat_wooden_tile_of_cdc.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODEN TILE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/1753 - EN - WOODEN TILE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fcd3204-bf97-42c0-acb1-47846bab7342/pdf/1753%20-%20EN%20-%20WOODEN%20TILE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Wooden Tile, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/Wooden Tile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87554872-8811-4c66-b8c5-9a9bb127cd2c/pdf/Wooden%20Tile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/wooden-tile",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-wooden-tile",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "wooden-almond": "741910",
+        "wooden-brown": "741912",
+        "wooden-gray": "741909",
+        "wooden-walnut": "741911"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "wooden-almond",
+      "name": "Wooden Almond",
+      "swatch": "/media/florim/wooden-tile/741875-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741910",
+        "en": "741910"
+      }
+    },
+    {
+      "id": "wooden-brown",
+      "name": "Wooden Brown",
+      "swatch": "/media/florim/wooden-tile/741877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741912",
+        "en": "741912"
+      }
+    },
+    {
+      "id": "wooden-gray",
+      "name": "Wooden Gray",
+      "swatch": "/media/florim/wooden-tile/741874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741909",
+        "en": "741909"
+      }
+    },
+    {
+      "id": "wooden-walnut",
+      "name": "Wooden Walnut",
+      "swatch": "/media/florim/wooden-tile/741876-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741911",
+        "en": "741911"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-wooden-tile-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-wooden-tile-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

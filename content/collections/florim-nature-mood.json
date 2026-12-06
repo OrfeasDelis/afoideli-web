@@ -1,0 +1,1190 @@
+{
+  "id": "florim-nature-mood",
+  "slug": "florim-nature-mood",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Nature Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Cat_Nature_Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83c145c8-f05c-4745-b0f4-7252f40198ef/pdf/Cat_Nature_Mood.pdf",
+      "page": "PDF pages 7, 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURE MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/2339 - NATURE MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1f5399c-d8bf-42f0-bae7-099f297d2c8a/pdf/2339%20-%20NATURE%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Nature Mood, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Nature Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52407667-21f8-470c-b24f-6f9d7f8b8027/pdf/Nature%20Mood.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/nature-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Nature Mood.",
+    "Look: marble, the first of the two the page names («Marble and wood blend …»); its colour list groups five colours under «Marble» and the six planks under «Wood». The record takes one look.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bedroom Plank 02 26,5x180 cm (774680), Mountain Peak 120x280 cm (774719) and Stripes Mix 2 (775395); the card's washbasin wall Glacier 120x240 cm (774871), Plank 06 120x280 cm (774716) and French Herringbone Mix 1 (775396). No setting photograph is wide enough for the tile page's band (the widest is 1.59 times as wide as tall), so the record has no band photograph.",
+    "The six planks' titles and inch sizes print 265x180 cm where the size field and Florim's photograph lists print 26,5x180: shown at the size field's value and flagged, by the owner's ruling of 6 December (the record's flags).",
+    "The six 160x320 cm 6 mm tiles (777620, 777621, 777622, 777623, 777624, 777625: Tundra, Mountain Peak and Riverbed in Glossy and Matte) are printed by the page alone; the catalogue prints no 160x320 cm size. Shown, with no second source.",
+    "The page data prints the French herringbone decors (775396, 775397) as 32,5x45,6 cm with the inch size «127 ¹⁵⁄₁₆″x179½″», the same figures read without their decimal comma (325x456 cm); the catalogue prints them as 32,5x45,6 with 12⅘″x18″ (PDF page 116). The record shows the cm size and no inch size, by the owner's word of 6 December on Florim's inch sizes («Go on, i dont care about inches at all to be honest in the website»).",
+    "Uses: wall and floor as the catalogue's captions print them; its captions «staircase», «shower», «boiserie», «fireplace», «shelf», «table», «ceiling» and «floating furniture» name no use of the site's list.",
+    "The technical table is the sheet's (NATURE MOOD - Technical Features), in eight columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page, high concentrations of acids and alkali on the 6 mm page).",
+    "775374 is not shown: the page data prints «Chevron Dx 01 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 01» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775375 is not shown: the page data prints «Chevron Dx 02 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 02» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775376 is not shown: the page data prints «Chevron Dx 03 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 03» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775377 is not shown: the page data prints «Chevron Dx 04 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 04» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775378 is not shown: the page data prints «Chevron Dx 05 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 05» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775379 is not shown: the page data prints «Chevron Dx 06 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 06» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775380 is not shown: the page data prints «Chevron Sx 01 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 01» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775381 is not shown: the page data prints «Chevron Sx 02 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 02» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775382 is not shown: the page data prints «Chevron Sx 03 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 03» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775383 is not shown: the page data prints «Chevron Sx 04 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 04» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775384 is not shown: the page data prints «Chevron Sx 05 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 05» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "775386 is not shown: the page data prints «Chevron Sx 06 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 06» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Nature Mood collection page (en): the summary from the second paragraph («Marble and wood blend …»), the fifth («… warm hues … with clean, minimalist veining …») and the articles' production type (fine porcelain stoneware); the intro is the second and the fifth paragraphs, as printed) and awaits the owner's review."
+  ],
+  "flags": [
+    "The page data prints the six 26,5x180 cm planks at 9 mm with a size field of «26,5x180» but titles and an inch size that print the same figures without the comma: 774679 «Plank 01 265x180 cm - Matte PTV», 774680 «Plank 02 265x180 cm - Matte PTV», 774681 «Plank 03 265x180 cm - Matte PTV», 774682 «Plank 04 265x180 cm - Matte PTV», 774683 «Plank 05 265x180 cm - Matte PTV», 774684 «Plank 06 265x180 cm - Matte PTV», each with the inch size «104 ⁵⁄₁₆″x70⁷⁄₈″» (265x180 cm). Florim's lists for the setting photographs name them «… 26,5X180RET». The record shows the size field's 26,5x180 cm, by the owner's ruling of 6 December on these codes («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with its products, which cannot be published while their collection is not, until Florim corrects the titles or the owner rules otherwise."
+  ],
+  "name": "Nature Mood",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο όπου το μάρμαρο και το ξύλο συναντιούνται, σε ζεστές αποχρώσεις με καθαρές, μινιμαλιστικές νευρώσεις.",
+    "en": "Fine porcelain stoneware in which marble and wood blend, in warm hues with clean, minimalist veining."
+  },
+  "intro": {
+    "el": "Μάρμαρο και ξύλο συνδυάζονται σε ένα εκλεπτυσμένο δημιουργικό mood board. Σε αυτή τη συλλογή η φύση γίνεται ενεργό στοιχείο του σχεδιασμού, με μια παλέτα επιφανειών σε ζεστές αποχρώσεις εμπνευσμένες από τον κόσμο των μαρμάρων και το υλικό του ξύλου, με καθαρές, μινιμαλιστικές νευρώσεις και πλήθος χρωμάτων.",
+    "en": "Marble and wood blend in a refined creative mood board. In this collection, Nature becomes an active component of design, mixing a palette of surfaces with warm hues that take their inspiration from the world of marbles and the material of wood, with clean, minimalist veining and an array of colors."
+  },
+  "facts": [
+    {
+      "el": "11 χρώματα",
+      "en": "11 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 20x180 cm · 26,5x180 cm · 30x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "glacier",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tundra",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rainforest",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mountain-peak",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented"
+    },
+    {
+      "id": "riverbed",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plank-01",
+      "name": "Plank 01",
+      "swatch": "/media/florim/nature-mood/774880-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plank-02",
+      "name": "Plank 02",
+      "swatch": "/media/florim/nature-mood/774881-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plank-03",
+      "name": "Plank 03",
+      "swatch": "/media/florim/nature-mood/774882-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plank-04",
+      "name": "Plank 04",
+      "swatch": "/media/florim/nature-mood/774883-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plank-05",
+      "name": "Plank 05",
+      "swatch": "/media/florim/nature-mood/774884-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plank-06",
+      "name": "Plank 06",
+      "swatch": "/media/florim/nature-mood/774885-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "tundra": "777625",
+          "mountain-peak": "777623",
+          "riverbed": "777624"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "glacier": "774718",
+          "tundra": "774720",
+          "rainforest": "774717",
+          "mountain-peak": "774719",
+          "riverbed": "774721"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "glacier": "774871",
+          "tundra": "774873",
+          "rainforest": "774870",
+          "mountain-peak": "774872",
+          "riverbed": "774874"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "glacier": "774887",
+          "tundra": "774889",
+          "rainforest": "774886",
+          "mountain-peak": "774888",
+          "riverbed": "774890"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "glacier": "774903",
+          "tundra": "774905",
+          "rainforest": "774902",
+          "mountain-peak": "774904",
+          "riverbed": "774906"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "glacier": "775102",
+          "tundra": "775104",
+          "rainforest": "775101",
+          "mountain-peak": "775103",
+          "riverbed": "775105"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "tundra": "777622",
+          "mountain-peak": "777620",
+          "riverbed": "777621"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "plank-01": "774711",
+          "plank-02": "774712",
+          "plank-03": "774713",
+          "plank-04": "774714",
+          "plank-05": "774715",
+          "plank-06": "774716"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "plank-01": "774864",
+          "plank-02": "774865",
+          "plank-03": "774866",
+          "plank-04": "774867",
+          "plank-05": "774868",
+          "plank-06": "774869"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "plank-01": "774880",
+          "plank-02": "774881",
+          "plank-03": "774882",
+          "plank-04": "774883",
+          "plank-05": "774884",
+          "plank-06": "774885"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "plank-01": "774896",
+          "plank-02": "774897",
+          "plank-03": "774898",
+          "plank-04": "774899",
+          "plank-05": "774900",
+          "plank-06": "774901"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "glacier": "775097",
+          "tundra": "775099",
+          "rainforest": "775096",
+          "mountain-peak": "775098",
+          "riverbed": "775100"
+        }
+      },
+      {
+        "format": "20x180 cm",
+        "thickness": 9,
+        "codes": {
+          "plank-01": "774685",
+          "plank-02": "774687",
+          "plank-03": "774688",
+          "plank-04": "774689",
+          "plank-05": "774690",
+          "plank-06": "774691"
+        }
+      },
+      {
+        "format": "26,5x180 cm",
+        "thickness": 9,
+        "codes": {
+          "plank-01": "774679",
+          "plank-02": "774680",
+          "plank-03": "774681",
+          "plank-04": "774682",
+          "plank-05": "774683",
+          "plank-06": "774684"
+        }
+      }
+    ],
+    "matte-silk": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "glacier": "784888",
+          "tundra": "784889",
+          "rainforest": "784887",
+          "mountain-peak": "784891",
+          "riverbed": "784890"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "glacier": "784867",
+          "tundra": "784869",
+          "rainforest": "784866",
+          "mountain-peak": "784868",
+          "riverbed": "784870"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "glacier": "784872",
+          "tundra": "784874",
+          "rainforest": "784871",
+          "mountain-peak": "784873",
+          "riverbed": "784875"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "30x120 cm",
+        "thickness": 9,
+        "codes": {
+          "plank-01": "775139",
+          "plank-02": "775140",
+          "plank-04": "775141",
+          "plank-05": "775142"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "glacier": {
+      "matte-silk": {
+        "src": "/media/florim/nature-mood/784867.webp",
+        "swatch": "/media/florim/nature-mood/784867.webp"
+      }
+    },
+    "tundra": {
+      "matte-silk": {
+        "src": "/media/florim/nature-mood/784869.webp",
+        "swatch": "/media/florim/nature-mood/784869.webp"
+      }
+    },
+    "rainforest": {
+      "matte-silk": {
+        "src": "/media/florim/nature-mood/784866.webp",
+        "swatch": "/media/florim/nature-mood/784866.webp"
+      }
+    },
+    "mountain-peak": {
+      "matte-silk": {
+        "src": "/media/florim/nature-mood/784868.webp",
+        "swatch": "/media/florim/nature-mood/784868.webp"
+      }
+    },
+    "riverbed": {
+      "matte-silk": {
+        "src": "/media/florim/nature-mood/784870.webp",
+        "swatch": "/media/florim/nature-mood/784870.webp"
+      }
+    },
+    "plank-01": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/nature-mood/774880-01.webp",
+        "swatch": "/media/florim/nature-mood/774880-01.webp"
+      }
+    },
+    "plank-02": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/nature-mood/774881-01.webp",
+        "swatch": "/media/florim/nature-mood/774881-01.webp"
+      }
+    },
+    "plank-03": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/nature-mood/774882-01.webp",
+        "swatch": "/media/florim/nature-mood/774882-01.webp"
+      }
+    },
+    "plank-04": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/nature-mood/774883-01.webp",
+        "swatch": "/media/florim/nature-mood/774883-01.webp"
+      }
+    },
+    "plank-05": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/nature-mood/774884-01.webp",
+        "swatch": "/media/florim/nature-mood/774884-01.webp"
+      }
+    },
+    "plank-06": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/nature-mood/774885-01.webp",
+        "swatch": "/media/florim/nature-mood/774885-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/nature-mood/nature-mood-30.webp",
+      "width": 1600,
+      "height": 1225,
+      "alt": {
+        "el": "Νιπτήρας σε σκούρο κρεμαστό ράφι μπροστά σε τοίχο Nature Mood Glacier 120x240 cm Glossy, με το διακοσμητικό French Herringbone Mix 1 πίσω από τον καθρέφτη και Plank 06 120x280 cm Matte PTV",
+        "en": "A washbasin on a dark floating shelf before a wall in Nature Mood Glacier 120x240 cm Glossy, the French Herringbone Mix 1 decor behind the mirror, with Plank 06 120x280 cm Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/nature-mood/nature-mood-18.webp",
+      "width": 1600,
+      "height": 1014,
+      "alt": {
+        "el": "Υπνοδωμάτιο με τοίχο κεφαλαριού στο διακοσμητικό Stripes Mix 2, τοίχο σε Nature Mood Mountain Peak 120x280 cm Glossy με στρογγυλό καθρέφτη και δάπεδο σε Plank 02 26,5x180 cm Matte PTV",
+        "en": "A bedroom with a headboard wall in the Stripes Mix 2 decor, a wall in Nature Mood Mountain Peak 120x280 cm Glossy with a round mirror and a floor in Plank 02 26,5x180 cm Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm GLOSSY",
+      "6 mm MATTE SILK",
+      "6 mm MATTE",
+      "6 mm MATTE PTV",
+      "9 mm GLOSSY",
+      "9 mm MATTE SILK",
+      "9 mm MATTE PTV",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, NATURE MOOD - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE SILK, MATTE, MATTE PTV)· σελίδα 2, 9 mm (GLOSSY, MATTE SILK, MATTE PTV, GRIP)",
+      "en": "Florim, NATURE MOOD - Technical Features: page 1, 6 mm (GLOSSY, MATTE SILK, MATTE, MATTE PTV); page 2, 9 mm (GLOSSY, MATTE SILK, MATTE PTV, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LA",
+          "LA",
+          "LB",
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "-",
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "-",
+          "-",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          "-",
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "HB",
+          "HB",
+          "HA",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Nature Mood",
+        "en": "Nature Mood catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Nature Mood (αγγλικά)",
+        "en": "Nature Mood technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

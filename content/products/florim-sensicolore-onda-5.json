@@ -1,0 +1,444 @@
+{
+  "id": "florim-sensicolore-onda-5",
+  "slug": "florim-sensicolore-onda-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiColore - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSICOLORE/raw/documents/CRE-SensiColore-Catalogo-0925.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d5a2a5e-3044-4ea6-b666-6b931d582a92/pdf/CRE-SensiColore-Catalogo-0925.pdf",
+      "page": "PDF page 39",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSICOLORE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSICOLORE/raw/documents/2591 - SENSICOLORE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4cadf00c-6fcb-460c-ab8d-7b926835b397/pdf/2591%20-%20SENSICOLORE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Kerakoll x Florim - Technical Features grouts, technical (PDF)",
+      "file": "scraping/FLORIM/SENSICOLORE/raw/documents/Fugabella Color_SensiColore_2026_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7487f010-579b-4ed6-9c65-2422c7c7e4be/pdf/Fugabella%20Color_SensiColore_2026_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensicolore",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Onda 5",
+  "brand": "florim",
+  "collection": "florim-sensicolore",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5,7x23,2",
+      "thickness": 8.5,
+      "codes": {
+        "avorio": "787161",
+        "bianco": "787160",
+        "blunotte": "787172",
+        "bosco": "787169",
+        "cammello": "787165",
+        "ceruleo": "787171",
+        "grigio": "787159",
+        "laguna": "787170",
+        "marrone": "787164",
+        "miele": "787166",
+        "muschio": "787168",
+        "rosa": "787162",
+        "salvia": "787167",
+        "tortora": "787158",
+        "vino": "787163"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "avorio",
+      "name": "Avorio",
+      "swatch": "/media/florim/sensicolore/785990.webp",
+      "status": "documented",
+      "note": {
+        "el": "787161",
+        "en": "787161"
+      },
+      "image": 0
+    },
+    {
+      "id": "bianco",
+      "name": "Bianco",
+      "swatch": "/media/florim/sensicolore/785989.webp",
+      "status": "documented",
+      "note": {
+        "el": "787160",
+        "en": "787160"
+      },
+      "image": 1
+    },
+    {
+      "id": "blunotte",
+      "name": "Blunotte",
+      "swatch": "/media/florim/sensicolore/786001.webp",
+      "status": "documented",
+      "note": {
+        "el": "787172",
+        "en": "787172"
+      },
+      "image": 2
+    },
+    {
+      "id": "bosco",
+      "name": "Bosco",
+      "swatch": "/media/florim/sensicolore/785998.webp",
+      "status": "documented",
+      "note": {
+        "el": "787169",
+        "en": "787169"
+      },
+      "image": 3
+    },
+    {
+      "id": "cammello",
+      "name": "Cammello",
+      "swatch": "/media/florim/sensicolore/785994.webp",
+      "status": "documented",
+      "note": {
+        "el": "787165",
+        "en": "787165"
+      },
+      "image": 4
+    },
+    {
+      "id": "ceruleo",
+      "name": "Ceruleo",
+      "swatch": "/media/florim/sensicolore/786000.webp",
+      "status": "documented",
+      "note": {
+        "el": "787171",
+        "en": "787171"
+      },
+      "image": 5
+    },
+    {
+      "id": "grigio",
+      "name": "Grigio",
+      "swatch": "/media/florim/sensicolore/785988.webp",
+      "status": "documented",
+      "note": {
+        "el": "787159",
+        "en": "787159"
+      },
+      "image": 6
+    },
+    {
+      "id": "laguna",
+      "name": "Laguna",
+      "swatch": "/media/florim/sensicolore/785999.webp",
+      "status": "documented",
+      "note": {
+        "el": "787170",
+        "en": "787170"
+      },
+      "image": 7
+    },
+    {
+      "id": "marrone",
+      "name": "Marrone",
+      "swatch": "/media/florim/sensicolore/785993.webp",
+      "status": "documented",
+      "note": {
+        "el": "787164",
+        "en": "787164"
+      },
+      "image": 8
+    },
+    {
+      "id": "miele",
+      "name": "Miele",
+      "swatch": "/media/florim/sensicolore/785995.webp",
+      "status": "documented",
+      "note": {
+        "el": "787166",
+        "en": "787166"
+      },
+      "image": 9
+    },
+    {
+      "id": "muschio",
+      "name": "Muschio",
+      "swatch": "/media/florim/sensicolore/785997.webp",
+      "status": "documented",
+      "note": {
+        "el": "787168",
+        "en": "787168"
+      },
+      "image": 10
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "swatch": "/media/florim/sensicolore/785991.webp",
+      "status": "documented",
+      "note": {
+        "el": "787162",
+        "en": "787162"
+      },
+      "image": 11
+    },
+    {
+      "id": "salvia",
+      "name": "Salvia",
+      "swatch": "/media/florim/sensicolore/785996.webp",
+      "status": "documented",
+      "note": {
+        "el": "787167",
+        "en": "787167"
+      },
+      "image": 12
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/florim/sensicolore/785987.webp",
+      "status": "documented",
+      "note": {
+        "el": "787158",
+        "en": "787158"
+      },
+      "image": 13
+    },
+    {
+      "id": "vino",
+      "name": "Vino",
+      "swatch": "/media/florim/sensicolore/785992.webp",
+      "status": "documented",
+      "note": {
+        "el": "787163",
+        "en": "787163"
+      },
+      "image": 14
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5,7x23,2"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787161.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Avorio, διακοσμητικό",
+        "en": "Onda 5 Avorio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787160-bianco-glossy.webp",
+      "width": 984,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Bianco, διακοσμητικό",
+        "en": "Onda 5 Bianco, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787172-blunotte-glossy.webp",
+      "width": 977,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Blunotte, διακοσμητικό",
+        "en": "Onda 5 Blunotte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787169.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Bosco, διακοσμητικό",
+        "en": "Onda 5 Bosco, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787165-cammello-glossy.webp",
+      "width": 977,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Cammello, διακοσμητικό",
+        "en": "Onda 5 Cammello, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787171.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Ceruleo, διακοσμητικό",
+        "en": "Onda 5 Ceruleo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787159-grigio-glossy.webp",
+      "width": 979,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Grigio, διακοσμητικό",
+        "en": "Onda 5 Grigio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787170.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Laguna, διακοσμητικό",
+        "en": "Onda 5 Laguna, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787164-marrone-glossy.webp",
+      "width": 995,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Marrone, διακοσμητικό",
+        "en": "Onda 5 Marrone, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787166-miele-glossy.webp",
+      "width": 982,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Miele, διακοσμητικό",
+        "en": "Onda 5 Miele, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787168-muschio-glossy.webp",
+      "width": 981,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Muschio, διακοσμητικό",
+        "en": "Onda 5 Muschio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787162.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Rosa, διακοσμητικό",
+        "en": "Onda 5 Rosa, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787167.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Salvia, διακοσμητικό",
+        "en": "Onda 5 Salvia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787158-tortora-glossy.webp",
+      "width": 979,
+      "height": 1600,
+      "alt": {
+        "el": "Onda 5 Tortora, διακοσμητικό",
+        "en": "Onda 5 Tortora, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-sensicolore-onda-5/787163.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Vino, διακοσμητικό",
+        "en": "Onda 5 Vino, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-sensicolore-onda-5/787161.webp",
+      "width": 1600,
+      "height": 355,
+      "alt": {
+        "el": "Onda 5 Avorio, διακοσμητικό",
+        "en": "Onda 5 Avorio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

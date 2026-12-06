@@ -1,0 +1,1090 @@
+{
+  "id": "florim-onyxmore",
+  "slug": "florim-onyxmore",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Onyx&More - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Cat_Onyx&More.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d7b055c-34c4-4d9b-849f-bb6ce8025c06/pdf/Cat_Onyx%26More.pdf",
+      "page": "PDF pages 7, 24, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ONYX&MORE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/1894 - ONYX&MORE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/500eb2e5-b1f8-4aa9-9b03-6001e54f4815/pdf/1894%20-%20ONYX%26MORE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Onyx&More Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Onyx & More (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2a06fee-16f6-4bd5-ad27-adbaf253e065/pdf/Onyx%20%26%20More%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Onyx&More Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Onyx & More (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2232df3a-a640-4fac-b870-0efab883ef84/pdf/Onyx%20%26%20More%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Onyx&More, certificate (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Onyx & More (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f66d4ef-2afc-4689-8f7d-21de510f3c66/pdf/Onyx%20%26%20More%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/onyxmore",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Onyx&More.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room White Blend 120x240 cm Satin (765886); the card's bathroom Golden Onyx 120x240 cm Satin (765888) and Golden Porphyry 120x120 cm (765933). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has no band photograph.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «ONYX&MORE OUTDOOR» page (PDF page 43: the 20 mm tile laid directly over gravel or grass, on a screed or on raised feet). The caption «fireplace» (PDF pages 10, 11 and 15) names no use of the site's list.",
+    "The technical table is the sheet's (ONYX&MORE - Technical Features), in seven columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 and 20 mm pages, the pendulum test on the 6 mm page, high concentrations of acids and alkali on the 6 and 9 mm pages). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Onyx&More collection page (en): the summary from the third paragraph («… the original and unusual combination of two very different stone materials …»), the fourth («… onyx, refined, luminous, and poetic, … porphyry, a stone material with a discreet and informal character.») and the articles' production type (fine porcelain stoneware); the intro is the second and the fourth paragraphs, as printed) and awaits the owner's review."
+  ],
+  "name": "Onyx&More",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο που συνδυάζει δύο πολύ διαφορετικά πετρώματα: τον φωτεινό όνυχα και τον πορφυρίτη, με τον διακριτικό και ανεπίσημο χαρακτήρα του.",
+    "en": "Fine porcelain stoneware that combines two very different stone materials: luminous onyx and porphyry, of a discreet and informal character."
+  },
+  "intro": {
+    "el": "Ένα μείγμα χρωμάτων και αρμονικών αντιθέσεων που μόνο η φύση μπορεί να δημιουργήσει. Η Onyx&More ερμηνεύει την απρόσμενη κομψότητα του όνυχα, εκλεπτυσμένου, φωτεινού και ποιητικού, που εμπλουτίζεται φυσικά με ένθετα πορφυρίτη, ένα πέτρωμα με διακριτικό και ανεπίσημο χαρακτήρα.",
+    "en": "Blend of colors and harmonious contrasts that only nature can create. Onyx&More interprets the surprising elegance of onyx, refined, luminous, and poetic, naturally enriched by inserts of porphyry, a stone material with a discreet and informal character."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "golden-onyx",
+      "name": "Golden Onyx",
+      "swatch": "/media/florim/onyxmore/765926-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "golden-blend",
+      "name": "Golden Blend",
+      "swatch": "/media/florim/onyxmore/765921-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "golden-porphyry",
+      "name": "Golden Porphyry",
+      "swatch": "/media/florim/onyxmore/765933-06.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver-onyx",
+      "name": "Silver Onyx",
+      "swatch": "/media/florim/onyxmore/765929-05.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver-blend",
+      "name": "Silver Blend",
+      "swatch": "/media/florim/onyxmore/765923-04.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver-porphyry",
+      "name": "Silver Porphyry",
+      "swatch": "/media/florim/onyxmore/765936-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-onyx",
+      "name": "White Onyx",
+      "swatch": "/media/florim/onyxmore/765924-03.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-blend",
+      "name": "White Blend",
+      "swatch": "/media/florim/onyxmore/765915-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-porphyry",
+      "name": "White Porphyry",
+      "swatch": "/media/florim/onyxmore/765931-06.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "satin",
+      "name": "Satin",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "766028",
+          "golden-onyx": "766030",
+          "silver-onyx": "766033"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "765894",
+          "golden-onyx": "765900",
+          "silver-onyx": "765902"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "765924",
+          "golden-onyx": "765926",
+          "silver-onyx": "765929"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "765960",
+          "golden-onyx": "765962",
+          "silver-onyx": "765964"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-onyx": "765464",
+          "white-blend": "765466",
+          "golden-onyx": "765467",
+          "golden-blend": "765468",
+          "silver-onyx": "765469",
+          "silver-blend": "765470"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-onyx": "765480",
+          "white-blend": "765483",
+          "golden-onyx": "765484",
+          "golden-blend": "765485",
+          "silver-onyx": "765486",
+          "silver-blend": "765487"
+        }
+      }
+    ],
+    "satin": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "766020",
+          "golden-onyx": "766023",
+          "silver-onyx": "766026"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "765880",
+          "white-blend": "765886",
+          "golden-onyx": "765888",
+          "golden-blend": "765890",
+          "silver-onyx": "765892",
+          "silver-blend": "765893"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "765913",
+          "white-blend": "765915",
+          "golden-onyx": "765920",
+          "golden-blend": "765921",
+          "silver-onyx": "765922",
+          "silver-blend": "765923"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-onyx": "765953",
+          "white-blend": "765955",
+          "golden-onyx": "765956",
+          "golden-blend": "765957",
+          "silver-onyx": "765958",
+          "silver-blend": "765959"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-onyx": "765454",
+          "white-blend": "765457",
+          "golden-onyx": "765458",
+          "golden-blend": "765459",
+          "silver-onyx": "765460",
+          "silver-blend": "765462"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-onyx": "765474",
+          "white-blend": "765475",
+          "golden-onyx": "765476",
+          "golden-blend": "765477",
+          "silver-onyx": "765478",
+          "silver-blend": "765479"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-porphyry": "765904",
+          "golden-porphyry": "765907",
+          "silver-porphyry": "765908"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-porphyry": "765931",
+          "golden-porphyry": "765933",
+          "silver-porphyry": "765936"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-porphyry": "765966",
+          "golden-porphyry": "765967",
+          "silver-porphyry": "765968"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-porphyry": "765471",
+          "golden-porphyry": "765472",
+          "silver-porphyry": "765473"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-porphyry": "765489",
+          "golden-porphyry": "765491",
+          "silver-porphyry": "765492"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "white-porphyry": "768509",
+          "golden-porphyry": "768511",
+          "silver-porphyry": "768512"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "golden-onyx": {
+      "glossy": {
+        "src": "/media/florim/onyxmore/765926-01.webp",
+        "swatch": "/media/florim/onyxmore/765926-01.webp"
+      }
+    },
+    "golden-blend": {
+      "satin": {
+        "src": "/media/florim/onyxmore/765921-01.webp",
+        "swatch": "/media/florim/onyxmore/765921-01.webp"
+      }
+    },
+    "golden-porphyry": {
+      "matte-r10": {
+        "src": "/media/florim/onyxmore/765933-06.webp",
+        "swatch": "/media/florim/onyxmore/765933-06.webp"
+      }
+    },
+    "silver-onyx": {
+      "glossy": {
+        "src": "/media/florim/onyxmore/765929-05.webp",
+        "swatch": "/media/florim/onyxmore/765929-05.webp"
+      }
+    },
+    "silver-blend": {
+      "satin": {
+        "src": "/media/florim/onyxmore/765923-04.webp",
+        "swatch": "/media/florim/onyxmore/765923-04.webp"
+      }
+    },
+    "silver-porphyry": {
+      "matte-r10": {
+        "src": "/media/florim/onyxmore/765936-01.webp",
+        "swatch": "/media/florim/onyxmore/765936-01.webp"
+      }
+    },
+    "white-onyx": {
+      "glossy": {
+        "src": "/media/florim/onyxmore/765924-03.webp",
+        "swatch": "/media/florim/onyxmore/765924-03.webp"
+      }
+    },
+    "white-blend": {
+      "satin": {
+        "src": "/media/florim/onyxmore/765915-02.webp",
+        "swatch": "/media/florim/onyxmore/765915-02.webp"
+      }
+    },
+    "white-porphyry": {
+      "matte-r10": {
+        "src": "/media/florim/onyxmore/765931-06.webp",
+        "swatch": "/media/florim/onyxmore/765931-06.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/onyxmore/11-1894-011-sld.webp",
+      "width": 1074,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα και ξύλινο έπιπλο νιπτήρα, με τοίχους Onyx&More Golden Onyx 120x240 cm Satin και δάπεδο Golden Porphyry 120x120 cm Matte",
+        "en": "A bathroom with a freestanding bath and a wooden washstand, the walls in Onyx&More Golden Onyx 120x240 cm Satin and the floor in Golden Porphyry 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/onyxmore/02-1894-002-sld.webp",
+      "width": 1600,
+      "height": 1122,
+      "alt": {
+        "el": "Ανοιχτό σαλόνι με λευκό καναπέ, δύο πλεκτές πολυθρόνες και τραπεζάκι από κορμό δέντρου, με δάπεδο Onyx&More White Blend 120x240 cm Satin",
+        "en": "An open living room with a white sofa, two woven lounge chairs and a coffee table cut from a tree trunk, the floor in Onyx&More White Blend 120x240 cm Satin"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm SATIN",
+      "6 mm MATTE",
+      "6 mm GLOSSY",
+      "9 mm SATIN",
+      "9 mm MATTE PTV",
+      "9 mm GLOSSY",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ONYX&MORE - Technical Features: σελίδα 1, 6 mm (SATIN, MATTE, GLOSSY)· σελίδα 2, 9 mm (SATIN, MATTE PTV, GLOSSY)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, ONYX&MORE - Technical Features: page 1, 6 mm (SATIN, MATTE, GLOSSY); page 2, 9 mm (SATIN, MATTE PTV, GLOSSY); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LB",
+          "LB",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "",
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Onyx&More",
+        "en": "Onyx&More catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Onyx&More (αγγλικά)",
+        "en": "Onyx&More technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

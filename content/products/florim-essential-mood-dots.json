@@ -1,0 +1,129 @@
+{
+  "id": "florim-essential-mood-dots",
+  "slug": "florim-essential-mood-dots",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Essential Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Cat_Essential Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2f9728e-4133-4cc4-a6f9-da1439a3db4f/pdf/Cat_Essential%20Mood.pdf",
+      "page": "PDF pages 7, 37, 43, 60",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ESSENTIAL MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/2406 - ESSENTIAL MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de079b2b-0c51-409c-a6cf-f50a3acc91c6/pdf/2406%20-%20ESSENTIAL%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood Magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36fad626-4f34-4aad-8e07-846d52fdca0a/pdf/Essential%20Mood%20Magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeba9693-fe1a-4312-b565-4b2c804df8e5/pdf/Essential%20Mood%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/essential-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Dots»). The rows of «Dots» print no colour of the collection as the colour list writes it: each title names its row by «Dots» (collection page data, e.g. «Dots - Matte», code 779337).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Dots",
+  "brand": "florim",
+  "collection": "florim-essential-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x280",
+      "thickness": 6,
+      "codes": {
+        "dots": "779337"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "dots",
+      "name": "Dots",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779337",
+        "en": "779337"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x280"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-essential-mood-dots/779337.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Dots Dots, διακοσμητικό",
+        "en": "Dots Dots, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-essential-mood-dots/779337.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Dots Dots, διακοσμητικό",
+        "en": "Dots Dots, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

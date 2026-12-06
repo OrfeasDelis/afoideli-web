@@ -1,0 +1,166 @@
+{
+  "id": "florim-wooden-tile-l-shaped-element",
+  "slug": "florim-wooden-tile-l-shaped-element",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Wooden Tile - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/cat_wooden_tile_of_cdc.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37a37967-4f4c-4acd-8b1a-07812671fea0/pdf/cat_wooden_tile_of_cdc.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODEN TILE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/1753 - EN - WOODEN TILE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fcd3204-bf97-42c0-acb1-47846bab7342/pdf/1753%20-%20EN%20-%20WOODEN%20TILE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Wooden Tile, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/Wooden Tile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87554872-8811-4c66-b8c5-9a9bb127cd2c/pdf/Wooden%20Tile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/wooden-tile",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "L-Shaped Element",
+  "brand": "florim",
+  "collection": "florim-wooden-tile",
+  "category": "tiles",
+  "type": {
+    "el": "Γωνιακό τεμάχιο",
+    "en": "L-shaped element"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x30x6",
+      "thickness": 9,
+      "codes": {
+        "wooden-almond": "741905",
+        "wooden-brown": "741907",
+        "wooden-gray": "741904",
+        "wooden-walnut": "741906",
+        "wooden-white": "741903"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "wooden-almond",
+      "name": "Wooden Almond",
+      "swatch": "/media/florim/wooden-tile/741875-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741905",
+        "en": "741905"
+      }
+    },
+    {
+      "id": "wooden-brown",
+      "name": "Wooden Brown",
+      "swatch": "/media/florim/wooden-tile/741877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741907",
+        "en": "741907"
+      }
+    },
+    {
+      "id": "wooden-gray",
+      "name": "Wooden Gray",
+      "swatch": "/media/florim/wooden-tile/741874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741904",
+        "en": "741904"
+      }
+    },
+    {
+      "id": "wooden-walnut",
+      "name": "Wooden Walnut",
+      "swatch": "/media/florim/wooden-tile/741876-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741906",
+        "en": "741906"
+      }
+    },
+    {
+      "id": "wooden-white",
+      "name": "Wooden White",
+      "swatch": "/media/florim/wooden-tile/741873-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "741903",
+        "en": "741903"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x30x6"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-wooden-tile-l-shaped-element/elemento-elle.webp",
+      "width": 569,
+      "height": 212,
+      "alt": {
+        "el": "L-Shaped Element, γωνιακό τεμάχιο",
+        "en": "L-Shaped Element, l-shaped element"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-wooden-tile-l-shaped-element/elemento-elle.webp",
+      "width": 569,
+      "height": 212,
+      "alt": {
+        "el": "L-Shaped Element, γωνιακό τεμάχιο",
+        "en": "L-Shaped Element, l-shaped element"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

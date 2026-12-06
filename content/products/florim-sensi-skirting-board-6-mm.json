@@ -1,0 +1,349 @@
+{
+  "id": "florim-sensi-skirting-board-6-mm",
+  "slug": "florim-sensi-skirting-board-6-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Sensi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Cat_Sensi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7240371-fa4f-4a82-a4ba-f62661593109/pdf/Cat_Sensi.pdf",
+      "page": "PDF pages 11, 18, 36, 48, 58",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Sensi - Laying instructions - mosaics, document (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/posa mosaico sensi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa0c0a12-e9b2-48be-b04e-2210110ebf97/pdf/posa%20mosaico%20sensi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/2247 - SENSI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/312d9b0d-92be-46e5-989e-dd9b44aa7a9c/pdf/2247%20-%20SENSI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Sensi, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Sensi (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3ad69d5a-f3eb-4851-9f67-5d5212a7a519/pdf/Sensi%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Sensi Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Sensi (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/65f366c5-1a5f-412e-a485-388b6d699c2e/pdf/Sensi%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Sensi Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SENSI/raw/documents/Leed Letter Sensi 20 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a581a10-d080-427f-a9c2-6a87810e0106/pdf/Leed%20Letter%20Sensi%2020%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 6 mm",
+  "brand": "florim",
+  "collection": "florim-sensi",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "brown-dust": "771032",
+        "brown-fossil": "771035",
+        "brown-lithos": "771033",
+        "brown-sand": "771034",
+        "grey-dust": "771024",
+        "grey-fossil": "771027",
+        "grey-lithos": "771025",
+        "grey-sand": "771026",
+        "ivory-dust": "771020",
+        "ivory-fossil": "771023",
+        "ivory-lithos": "771021",
+        "ivory-sand": "771022",
+        "taupe-dust": "771028",
+        "taupe-fossil": "771031",
+        "taupe-lithos": "771029",
+        "taupe-sand": "771030",
+        "white-dust": "771016",
+        "white-fossil": "771019",
+        "white-lithos": "771017",
+        "white-sand": "771018"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "brown-dust",
+      "name": "Brown Dust",
+      "swatch": "/media/florim/sensi/768559-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771032",
+        "en": "771032"
+      }
+    },
+    {
+      "id": "brown-fossil",
+      "name": "Brown Fossil",
+      "swatch": "/media/florim/sensi/768560-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771035",
+        "en": "771035"
+      }
+    },
+    {
+      "id": "brown-lithos",
+      "name": "Brown Lithos",
+      "swatch": "/media/florim/sensi/768575-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771033",
+        "en": "771033"
+      }
+    },
+    {
+      "id": "brown-sand",
+      "name": "Brown Sand",
+      "swatch": "/media/florim/sensi/768570-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771034",
+        "en": "771034"
+      }
+    },
+    {
+      "id": "grey-dust",
+      "name": "Grey Dust",
+      "swatch": "/media/florim/sensi/768555-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771024",
+        "en": "771024"
+      }
+    },
+    {
+      "id": "grey-fossil",
+      "name": "Grey Fossil",
+      "swatch": "/media/florim/sensi/768556-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771027",
+        "en": "771027"
+      }
+    },
+    {
+      "id": "grey-lithos",
+      "name": "Grey Lithos",
+      "swatch": "/media/florim/sensi/768573-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771025",
+        "en": "771025"
+      }
+    },
+    {
+      "id": "grey-sand",
+      "name": "Grey Sand",
+      "swatch": "/media/florim/sensi/768568-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771026",
+        "en": "771026"
+      }
+    },
+    {
+      "id": "ivory-dust",
+      "name": "Ivory Dust",
+      "swatch": "/media/florim/sensi/768553-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771020",
+        "en": "771020"
+      }
+    },
+    {
+      "id": "ivory-fossil",
+      "name": "Ivory Fossil",
+      "swatch": "/media/florim/sensi/768554-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771023",
+        "en": "771023"
+      }
+    },
+    {
+      "id": "ivory-lithos",
+      "name": "Ivory Lithos",
+      "swatch": "/media/florim/sensi/768572-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771021",
+        "en": "771021"
+      }
+    },
+    {
+      "id": "ivory-sand",
+      "name": "Ivory Sand",
+      "swatch": "/media/florim/sensi/768567-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771022",
+        "en": "771022"
+      }
+    },
+    {
+      "id": "taupe-dust",
+      "name": "Taupe Dust",
+      "swatch": "/media/florim/sensi/768557-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771028",
+        "en": "771028"
+      }
+    },
+    {
+      "id": "taupe-fossil",
+      "name": "Taupe Fossil",
+      "swatch": "/media/florim/sensi/768558-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771031",
+        "en": "771031"
+      }
+    },
+    {
+      "id": "taupe-lithos",
+      "name": "Taupe Lithos",
+      "swatch": "/media/florim/sensi/768574-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771029",
+        "en": "771029"
+      }
+    },
+    {
+      "id": "taupe-sand",
+      "name": "Taupe Sand",
+      "swatch": "/media/florim/sensi/768569-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771030",
+        "en": "771030"
+      }
+    },
+    {
+      "id": "white-dust",
+      "name": "White Dust",
+      "swatch": "/media/florim/sensi/768551-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771016",
+        "en": "771016"
+      }
+    },
+    {
+      "id": "white-fossil",
+      "name": "White Fossil",
+      "swatch": "/media/florim/sensi/768552-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771019",
+        "en": "771019"
+      }
+    },
+    {
+      "id": "white-lithos",
+      "name": "White Lithos",
+      "swatch": "/media/florim/sensi/768571-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771017",
+        "en": "771017"
+      }
+    },
+    {
+      "id": "white-sand",
+      "name": "White Sand",
+      "swatch": "/media/florim/sensi/768566-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "771018",
+        "en": "771018"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/sensi/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/sensi/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

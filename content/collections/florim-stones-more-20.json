@@ -1,0 +1,1049 @@
+{
+  "id": "florim-stones-more-20",
+  "slug": "florim-stones-more-20",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stones&More 2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Cat_Stones&More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf0fb2de-580b-411b-82d1-1ef512eb59cb/pdf/Cat_Stones%26More%202.0.pdf",
+      "page": "PDF page 7",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONES & MORE 2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/1764 - STONES & MORE 2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/860971a1-2e61-45d9-9519-073d5839e6cc/pdf/1764%20-%20STONES%20%26%20MORE%202.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1713ce92-703c-4f4a-9142-a87edb220652/pdf/Stone%20%26%20More%202.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0 Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0 (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4605359-981d-424f-a587-253aff5d7b1b/pdf/Stone%20%26%20More%202.0%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stones-more-20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Stones & More 2.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bathroom Stone Calacatta 80x180 cm Matte Soft (741845), the card's room Stone Calacatta Black 80x180 cm Glossy (756204). No setting photograph is wide enough for the tile page's band (the widest is 1.59 times as wide as tall), so the record has no band photograph. Several setting photographs are filed under names that differ from Florim's list for them (as «part 5 60x120 amani bronze», which the list names Stone Calacatta Black 80x180 cm); none of those is used.",
+    "Staggered Brick Module Magnum Amani Bronze - Matte (756818) is printed by the page alone: the catalogue's 6 mm table of the Magnum modules (PDF page 51, read rendered) prints them in Stone Marfil, Stone Calacatta and Stone Sahara Noir only. Shown, with no second source.",
+    "Four of the five Staggered Strip Module 3D rows (756704, 756705, 756707, 742292) print no photograph: their finishes show none.",
+    "Uses: wall and floor as the catalogue's captions print them. The catalogue also advises against laying tiles of different thicknesses side by side (PDF page 51); it is not in the facts.",
+    "The technical table is the sheet's (STONES & MORE 2.0 - Technical Features), in seven columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances, the barefoot ramp and the pendulum test on the 9 mm page), and a cell printed «-» is shown so.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Stones & More 2.0 collection page (en): the summary from the second paragraph («A refined selection of marbles …»), the last («… smooth and reflective surfaces …») and the articles' production type (fine porcelain stoneware); the intro is the second paragraph and the third paragraph's second sentence up to «graphic design», as printed, without its closing clause («yet united by the same philosophy of elegance»)) and awaits the owner's review."
+  ],
+  "name": "Stones & More 2.0",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο σε μια επιλογή μαρμάρων, με λείες επιφάνειες που αντανακλούν το φως.",
+    "en": "Fine porcelain stoneware in a selection of marbles, with smooth and reflective surfaces."
+  },
+  "intro": {
+    "el": "Μια προσεγμένη επιλογή μαρμάρων δίνει ζωή σε μια νέα εμπειρία του χώρου. Η Stones&More 2.0 αφηγείται μια ιστορία ανανεωμένης χάρης μέσα από επιφάνειες γρες πορσελανάτο με βαθιά διαφορετικό γραφισμό.",
+    "en": "A refined selection of marbles gives life to a new living experience. Stones&More 2.0 tells a story of renewed grace through porcelain stoneware surfaces that are profoundly different in graphic design."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 30x60 cm · 60x60 cm · 80x80 cm · 80x180 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "stone-calacatta",
+      "name": "Stone Calacatta",
+      "swatch": "/media/florim/stones-more-20/751781-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-marfil",
+      "name": "Stone Marfil",
+      "swatch": "/media/florim/stones-more-20/756498-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "amani-bronze",
+      "name": "Amani Bronze",
+      "swatch": "/media/florim/stones-more-20/756211-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-calacatta-black",
+      "name": "Stone Calacatta Black",
+      "swatch": "/media/florim/stones-more-20/756232-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-sahara-noir",
+      "name": "Stone Sahara Noir",
+      "swatch": "/media/florim/stones-more-20/752805-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "757760",
+          "stone-marfil": "757758"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "751779",
+          "stone-marfil": "756499",
+          "stone-sahara-noir": "752806"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "751781",
+          "stone-marfil": "756498",
+          "stone-sahara-noir": "752805"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "751782",
+          "stone-marfil": "756502",
+          "stone-sahara-noir": "752804"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "742086",
+          "stone-marfil": "742087",
+          "amani-bronze": "756233",
+          "stone-calacatta-black": "756232",
+          "stone-sahara-noir": "752799"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "741847",
+          "stone-marfil": "741848",
+          "amani-bronze": "756205",
+          "stone-calacatta-black": "756204",
+          "stone-sahara-noir": "752797"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "776334",
+          "stone-marfil": "776853"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "776330",
+          "stone-marfil": "776329",
+          "stone-sahara-noir": "776331"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "776337",
+          "stone-marfil": "776336",
+          "stone-sahara-noir": "776338"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "776342",
+          "stone-marfil": "776341",
+          "stone-sahara-noir": "776343"
+        }
+      }
+    ],
+    "matte-soft": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "757761",
+          "stone-marfil": "757759"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "744310",
+          "stone-marfil": "745934"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "744309",
+          "stone-marfil": "745935"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-calacatta": "744306",
+          "stone-marfil": "756496"
+        }
+      }
+    ],
+    "matte-soft-r9": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "742080",
+          "stone-marfil": "742081",
+          "stone-calacatta-black": "756229"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "756246",
+          "stone-marfil": "756245",
+          "stone-calacatta-black": "756249"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "742835",
+          "stone-marfil": "742836",
+          "stone-calacatta-black": "756236"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "742067",
+          "stone-marfil": "742068",
+          "stone-calacatta-black": "756210"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "stone-calacatta": "741845",
+          "stone-marfil": "741846",
+          "stone-calacatta-black": "756199"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "amani-bronze": "756230",
+          "stone-sahara-noir": "756226"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "amani-bronze": "756211",
+          "stone-sahara-noir": "756208"
+        }
+      },
+      {
+        "format": "80x180 cm",
+        "thickness": 9,
+        "codes": {
+          "amani-bronze": "756200",
+          "stone-sahara-noir": "756197"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "amani-bronze": "756250",
+          "stone-sahara-noir": "756247"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "amani-bronze": "756237",
+          "stone-sahara-noir": "756234"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "stone-calacatta": {
+      "glossy": {
+        "src": "/media/florim/stones-more-20/751781-01.webp",
+        "swatch": "/media/florim/stones-more-20/751781-01.webp"
+      }
+    },
+    "stone-marfil": {
+      "glossy": {
+        "src": "/media/florim/stones-more-20/756498-01.webp",
+        "swatch": "/media/florim/stones-more-20/756498-01.webp"
+      }
+    },
+    "amani-bronze": {
+      "matte-r9": {
+        "src": "/media/florim/stones-more-20/756211-01.webp",
+        "swatch": "/media/florim/stones-more-20/756211-01.webp"
+      }
+    },
+    "stone-calacatta-black": {
+      "glossy": {
+        "src": "/media/florim/stones-more-20/756232-01.webp",
+        "swatch": "/media/florim/stones-more-20/756232-01.webp"
+      }
+    },
+    "stone-sahara-noir": {
+      "glossy": {
+        "src": "/media/florim/stones-more-20/752805-01.webp",
+        "swatch": "/media/florim/stones-more-20/752805-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/stones-more-20/amb-3-calacatta-black-80x180.webp",
+      "width": 1600,
+      "height": 1500,
+      "alt": {
+        "el": "Λευκό σαλόνι με δερμάτινη πολυθρόνα και σκαμπό, ψηλή ντουλάπα με ξύλινο πλαίσιο και ανάκλιντρο, με δάπεδο Stones & More 2.0 Stone Calacatta Black 80x180 cm Glossy",
+        "en": "A white room with a leather lounge chair and ottoman, a tall wood-framed wardrobe and a daybed, the floor in Stones & More 2.0 Stone Calacatta Black 80x180 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/stones-more-20/1764-048.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Μπάνιο με κρεμαστό λευκό νιπτήρα, καθρέφτη με μαύρο πλαίσιο και δύο κάδρα σε ράφι, με τοίχους Stones & More 2.0 Stone Calacatta 80x180 cm Matte Soft",
+        "en": "A bathroom with a floating white washbasin, a black-framed mirror and two framed prints on a ledge, the walls in Stones & More 2.0 Stone Calacatta 80x180 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE SOFT",
+      "6 mm MATTE PTV",
+      "6 mm GLOSSY",
+      "6 mm MATTE",
+      "9 mm MATTE",
+      "9 mm MATTE SOFT",
+      "9 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, STONES & MORE 2.0 - Technical Features: σελίδα 1, 6 mm (MATTE SOFT, MATTE PTV, GLOSSY, MATTE)· σελίδα 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)",
+      "en": "Florim, STONES & MORE 2.0 - Technical Features: page 1, 6 mm (MATTE SOFT, MATTE PTV, GLOSSY, MATTE); page 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LB",
+          "LA",
+          "LA",
+          "LB",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "-",
+          "R9 (6° < α ≤ 10°)",
+          "R9 (6° < α ≤ 10°)",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          "-",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "-",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Stones & More 2.0",
+        "en": "Stones & More 2.0 catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Stones & More 2.0 (αγγλικά)",
+        "en": "Stones & More 2.0 technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

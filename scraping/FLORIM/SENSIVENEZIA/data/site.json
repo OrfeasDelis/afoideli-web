@@ -1,0 +1,401 @@
+{
+  "slug": "florim-sensivenezia",
+  "category": "tiles",
+  "sub": "terrazzo",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο εμπνευσμένο από το βενετσιάνικο terrazzo, σε δώδεκα γραφισμούς με λεπτά, μεσαία και μεγάλα αδρανή.",
+      "en": "Fine porcelain stoneware inspired by Venetian terrazzo, in twelve graphics with fine, medium and large aggregates."
+    },
+    "intro": {
+      "el": "Το έργο ερμηνεύει ξανά την ιστορική και βιοτεχνική κληρονομιά της Βενετίας με μια σύγχρονη γλώσσα. Αντλεί έμπνευση από τον κόσμο του βενετσιάνικου terrazzo και τη συνθετική ευαισθησία του Carlo Scarpa, μέσα από την κεραμική τεχνολογία της Florim και την εκφραστική δύναμη των μεγάλων διαστάσεων.",
+      "en": "The project reinterprets the historical and artisanal heritage of Venice through a contemporary language. Its inspiration draws on the world of Venetian terrazzo and the compositional sensitivity of Carlo Scarpa, reinterpreted through Florim ceramic technology and the expressive power of large formats."
+    },
+    "source": "Florim, SensiVenezia collection page (en): the summary from the fourth paragraph («… the world of Venetian terrazzo …»), the fifth («… twelve original graphics … Three different aggregate sizes – fine, medium and large – …») and the articles' production type (fine porcelain stoneware); the intro is the fourth paragraph, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (9 mm, 20 mm)",
+        "en": "Fine porcelain stoneware (9 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte Soft": "Matte Soft",
+    "Matte": "Ματ",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2"
+  },
+  "surfaces": [
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Lido",
+      "image": "raw/images/products/Lido/010_LIDO_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Lido» shows this photograph, titled «SensiVenezia Lido 120X120 Matte Soft 9 mm - 792291 Fläche 1»; it is the photograph of article 792291 («Lido 120x120 cm - Matte Soft»), the size table's 120x120 cm 9 mm Matte Soft code of Lido. Checked by build_florim.py."
+    },
+    {
+      "option": "Fenice",
+      "image": "raw/images/products/Fenice/001_FENICE_120x120_F1.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Fenice» shows this photograph, titled «SensiVenezia Fenice 120X120 Matte 9 mm - 792297 лицо 1»; it is the photograph of article 792297 («Fenice 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Fenice. Checked by build_florim.py."
+    },
+    {
+      "option": "San Polo",
+      "image": "raw/images/products/San Polo/005_SANPOLO_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «San Polo» shows this photograph, titled «SensiVenezia San Polo 120X120 Matte 9 mm - 792298 Fläche 1»; it is the photograph of article 792298 («San Polo 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of San Polo. Checked by build_florim.py."
+    },
+    {
+      "option": "Cadoro",
+      "image": "raw/images/products/Cadoro/002_CADORO_120x120_F1.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Cadoro» shows this photograph, titled «SensiVenezia Cadoro 120X120 Matte Soft 9 mm - 792292 Fläche 1»; it is the photograph of article 792292 («Cadoro 120x120 cm - Matte Soft»), the size table's 120x120 cm 9 mm Matte Soft code of Cadoro. Checked by build_florim.py."
+    },
+    {
+      "option": "Arsenale",
+      "image": "raw/images/products/Arsenale/012_ARSENALE_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Arsenale» shows this photograph, titled «SensiVenezia Arsenale 120X120 Matte Soft 9 mm - 792293 Fläche 1»; it is the photograph of article 792293 («Arsenale 120x120 cm - Matte Soft»), the size table's 120x120 cm 9 mm Matte Soft code of Arsenale. Checked by build_florim.py."
+    },
+    {
+      "option": "Giardini",
+      "image": "raw/images/products/Giardini/011_GIARDINI_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Giardini» shows this photograph, titled «SensiVenezia Giardini 120X120 Matte Soft 9 mm - 792294 cara 1»; it is the photograph of article 792294 («Giardini 120x120 cm - Matte Soft»), the size table's 120x120 cm 9 mm Matte Soft code of Giardini. Checked by build_florim.py."
+    },
+    {
+      "option": "Mercato",
+      "image": "raw/images/products/Mercato/004_MERCATO_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Mercato» shows this photograph, titled «SensiVenezia Mercato 120X120 Matte 9 mm - 792299 cara 1»; it is the photograph of article 792299 («Mercato 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Mercato. Checked by build_florim.py."
+    },
+    {
+      "option": "Rialto",
+      "image": "raw/images/products/Rialto/006_RIALTO_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Rialto» shows this photograph, titled «SensiVenezia Rialto 120X120 Matte 9 mm - 792300 Fläche 1»; it is the photograph of article 792300 («Rialto 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Rialto. Checked by build_florim.py."
+    },
+    {
+      "option": "Giudecca",
+      "image": "raw/images/products/Giudecca/009_GIUDECCA_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Giudecca» shows this photograph, titled «SensiVenezia Giudecca 120X120 Matte Soft 9 mm - 792295 Fläche 1»; it is the photograph of article 792295 («Giudecca 120x120 cm - Matte Soft»), the size table's 120x120 cm 9 mm Matte Soft code of Giudecca. Checked by build_florim.py."
+    },
+    {
+      "option": "Zitelle",
+      "image": "raw/images/products/Zitelle/007_ZITELLE_120x120_M0_F2.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Zitelle» shows this photograph, titled «SensiVenezia Zitelle 120X120 Matte Soft 9 mm - 792296 лицо 2»; it is the photograph of article 792296 («Zitelle 120x120 cm - Matte Soft»), the size table's 120x120 cm 9 mm Matte Soft code of Zitelle. Checked by build_florim.py."
+    },
+    {
+      "option": "Zattere",
+      "image": "raw/images/products/Zattere/008_ZATTERE_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Zattere» shows this photograph, titled «SensiVenezia Zattere 120X120 Matte 9 mm - 792301 cara 1»; it is the photograph of article 792301 («Zattere 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Zattere. Checked by build_florim.py."
+    },
+    {
+      "option": "Zaccaria",
+      "image": "raw/images/products/Zaccaria/003_ZACCARIA_120x120_M0_F1.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Zaccaria» shows this photograph, titled «SensiVenezia Zaccaria 120X120 Matte 9 mm - 792302 Fläche 1»; it is the photograph of article 792302 («Zaccaria 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Zaccaria. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Both types are available for floors and walls (11_2026_catalogo-venezia.pdf, PDF page 48)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/SensiVenezia B_A3_Cadoro 120x120_Zattere 120x120.jpg",
+      "alt": {
+        "el": "Γραφείο με λευκό τραπέζι εργασίας, ξύλινη πολυθρόνα και χαμηλές βιβλιοθήκες, με πόρτα προς τα επόμενα δωμάτια, σε SensiVenezia Cadoro 120x120 cm Matte Soft και Zattere 120x120 cm Matte",
+        "en": "A study with a white desk, a wooden armchair and low bookshelves, a doorway opening onto further rooms, in SensiVenezia Cadoro 120x120 cm Matte Soft and Zattere 120x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/SensiVenezia H_A1_Giardini 120x120.jpg",
+      "alt": {
+        "el": "Μακρύ σαλόνι κάτω από ξύλινη οροφή με δοκάρια, με δερμάτινο αρθρωτό καναπέ και ψηλά παράθυρα προς κήπο, με δάπεδο SensiVenezia Giardini 120x120 cm Matte Soft",
+        "en": "A long living room under a timber-beamed ceiling, with a leather modular sofa and tall windows onto a garden, the floor in SensiVenezia Giardini 120x120 cm Matte Soft"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/11_2026_catalogo-venezia.pdf",
+      "label": {
+        "el": "Κατάλογος SensiVenezia",
+        "en": "SensiVenezia catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2602 - EN - SENSIVENEZIA - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiVenezia (αγγλικά)",
+        "en": "SensiVenezia technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, SENSIVENEZIA - Technical Features: σελίδα 1, 9 mm (MATTE, MATTE SOFT, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, SENSIVENEZIA - Technical Features: page 1, 9 mm (MATTE, MATTE SOFT, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "20 mm GRIP",
+        "note": "2602 - EN - SENSIVENEZIA - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Checkerboard module": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "L-Shaped Element": {
+        "el": "Γωνιακό τεμάχιο",
+        "en": "L-shaped element"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «SensiVenezia Modulo a scacchiera»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "L-Shaped Element": "Every L-Shaped Element row prints the same drawing (elemento elle.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Checkerboard module": {
+        "names": [
+          "Checkerboard Module"
+        ],
+        "proof": "The rows of «Checkerboard module» print no colour of the collection as the colour list writes it: each title names its row by «Checkerboard Module» (collection page data, e.g. «Checkerboard Module - Matte Soft», code 793607)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Giardini 120x120 cm Matte Soft (792294); the card's study Cadoro 120x120 cm Matte Soft and Zattere 120x120 cm Matte (792292, 792301). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has no band photograph. «SensiVenezia D_A1_Fenice 60x120.jpg», which Florim's list names Fenice 120x120 cm, and three photographs with no list (SensiVenezia_giudecca_soft.jpg, Servizio-C_A1_Sanpolo-120x120.jpg, SensiVenezia_san_polo_matte.jpg) are not used.",
+    "Uses: floor and wall from the catalogue's surfaces page (PDF page 48: «Both types are available for floors and walls»), which prints Smart In&Out as «R11 — Floor»; no outdoor use is printed. The same page says both surfaces come at 9 or 20 mm; its code tables (PDF pages 56 to 67) print 20 mm only in Smart In&Out, as the page data does, and the record shows the page's rows.",
+    "The page names the slip-resistant surface «Smart In&Out - R11 + PTV»; the technical sheet prints its columns as «GRIP». The catalogue writes the colour Cadoro «CA' D'ORO»; the record keeps the colour list's name.",
+    "The Checkerboard Module (793607) is one code for the four configurations the catalogue draws (Modulo A to D, PDF page 68); the page data prints one row.",
+    "The technical table is the sheet's (SENSIVENEZIA - Technical Features), in four columns by thickness and surface. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch b, 2026-12-06: setting photographs' shapes and lists read (none at least 1.75 times as wide as tall) and the candidates seen at 520 px; hero «SensiVenezia H_A1_Giardini 120x120.jpg» (the page's cover), card «SensiVenezia B_A3_Cadoro 120x120_Zattere 120x120.jpg» (the list names the two tiles the file name names), in place of the skeleton's «G_A1_Arsenale 120x120 60x120», whose file name adds a 60x120 the list does not tag.",
+    "Look: terrazzo, from the page's «the world of Venetian terrazzo» and «different interpretations of terrazzo». Uses: per/SENSIVENEZIA/readings.json, verified against the catalogue's text by build_florim.py.",
+    "Cross-check: 103 of 113 codes agree; the 10 «differ» are Cadoro, printed «CA' D'ORO» (PDF pages 63 and 72), and the Checkerboard Module, whose colour is «Mix» (PDF page 68): read on the pages, all agree. Inch sizes: batch b's inchcheck.py finds none wrong."
+  ]
+}

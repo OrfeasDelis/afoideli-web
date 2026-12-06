@@ -1,0 +1,216 @@
+{
+  "id": "florim-essential-mood-skirting-board",
+  "slug": "florim-essential-mood-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Essential Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Cat_Essential Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2f9728e-4133-4cc4-a6f9-da1439a3db4f/pdf/Cat_Essential%20Mood.pdf",
+      "page": "PDF pages 7, 37, 43, 60",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ESSENTIAL MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/2406 - ESSENTIAL MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de079b2b-0c51-409c-a6cf-f50a3acc91c6/pdf/2406%20-%20ESSENTIAL%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood Magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36fad626-4f34-4aad-8e07-846d52fdca0a/pdf/Essential%20Mood%20Magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Essential Mood 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ESSENTIAL-MOOD/raw/documents/Essential Mood 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeba9693-fe1a-4312-b565-4b2c804df8e5/pdf/Essential%20Mood%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/essential-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-essential-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "color-powder-01": "779635",
+        "color-powder-02": "779636",
+        "color-powder-03": "779637",
+        "cool-powder-01": "779629",
+        "cool-powder-02": "779630",
+        "cool-powder-03": "779631",
+        "warm-powder-01": "779632",
+        "warm-powder-02": "779633",
+        "warm-powder-03": "779634"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "color-powder-01",
+      "name": "Color Powder 01",
+      "swatch": "/media/florim/essential-mood/778892.webp",
+      "status": "documented",
+      "note": {
+        "el": "779635",
+        "en": "779635"
+      }
+    },
+    {
+      "id": "color-powder-02",
+      "name": "Color Powder 02",
+      "swatch": "/media/florim/essential-mood/778893.webp",
+      "status": "documented",
+      "note": {
+        "el": "779636",
+        "en": "779636"
+      }
+    },
+    {
+      "id": "color-powder-03",
+      "name": "Color Powder 03",
+      "swatch": "/media/florim/essential-mood/778894.webp",
+      "status": "documented",
+      "note": {
+        "el": "779637",
+        "en": "779637"
+      }
+    },
+    {
+      "id": "cool-powder-01",
+      "name": "Cool Powder 01",
+      "swatch": "/media/florim/essential-mood/778886.webp",
+      "status": "documented",
+      "note": {
+        "el": "779629",
+        "en": "779629"
+      }
+    },
+    {
+      "id": "cool-powder-02",
+      "name": "Cool Powder 02",
+      "swatch": "/media/florim/essential-mood/778887.webp",
+      "status": "documented",
+      "note": {
+        "el": "779630",
+        "en": "779630"
+      }
+    },
+    {
+      "id": "cool-powder-03",
+      "name": "Cool Powder 03",
+      "swatch": "/media/florim/essential-mood/778888.webp",
+      "status": "documented",
+      "note": {
+        "el": "779631",
+        "en": "779631"
+      }
+    },
+    {
+      "id": "warm-powder-01",
+      "name": "Warm Powder 01",
+      "swatch": "/media/florim/essential-mood/778889.webp",
+      "status": "documented",
+      "note": {
+        "el": "779632",
+        "en": "779632"
+      }
+    },
+    {
+      "id": "warm-powder-02",
+      "name": "Warm Powder 02",
+      "swatch": "/media/florim/essential-mood/778890.webp",
+      "status": "documented",
+      "note": {
+        "el": "779633",
+        "en": "779633"
+      }
+    },
+    {
+      "id": "warm-powder-03",
+      "name": "Warm Powder 03",
+      "swatch": "/media/florim/essential-mood/778891.webp",
+      "status": "documented",
+      "note": {
+        "el": "779634",
+        "en": "779634"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-essential-mood-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-essential-mood-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

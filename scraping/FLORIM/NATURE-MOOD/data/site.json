@@ -1,0 +1,595 @@
+{
+  "slug": "florim-nature-mood",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο όπου το μάρμαρο και το ξύλο συναντιούνται, σε ζεστές αποχρώσεις με καθαρές, μινιμαλιστικές νευρώσεις.",
+      "en": "Fine porcelain stoneware in which marble and wood blend, in warm hues with clean, minimalist veining."
+    },
+    "intro": {
+      "el": "Μάρμαρο και ξύλο συνδυάζονται σε ένα εκλεπτυσμένο δημιουργικό mood board. Σε αυτή τη συλλογή η φύση γίνεται ενεργό στοιχείο του σχεδιασμού, με μια παλέτα επιφανειών σε ζεστές αποχρώσεις εμπνευσμένες από τον κόσμο των μαρμάρων και το υλικό του ξύλου, με καθαρές, μινιμαλιστικές νευρώσεις και πλήθος χρωμάτων.",
+      "en": "Marble and wood blend in a refined creative mood board. In this collection, Nature becomes an active component of design, mixing a palette of surfaces with warm hues that take their inspiration from the world of marbles and the material of wood, with clean, minimalist veining and an array of colors."
+    },
+    "source": "Florim, Nature Mood collection page (en): the summary from the second paragraph («Marble and wood blend …»), the fifth («… warm hues … with clean, minimalist veining …») and the articles' production type (fine porcelain stoneware); the intro is the second and the fifth paragraphs, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "11 χρώματα",
+      "en": "11 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte PTV": "Ματ PTV",
+    "Glossy": "Γυαλιστερή",
+    "Matte Silk": "Matte Silk",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte PTV - R10 + PTV",
+      "id": "matte-ptv-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Silk",
+      "id": "matte-silk",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Glacier",
+      "image": "raw/images/products/Glacier/784867.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Glacier» shows this photograph, titled «Nature Mood Glacier 120x120 Matte Silk 9mm - 784867»; it is the photograph of article 784867 («Glacier 120x120 cm - Matte Silk»), the size table's 120x120 cm 9 mm Matte Silk code of Glacier. Checked by build_florim.py."
+    },
+    {
+      "option": "Tundra",
+      "image": "raw/images/products/Tundra/784869.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Tundra» shows this photograph, titled «Nature Mood Tundra 120x120 Matte Silk 9mm - 784869»; it is the photograph of article 784869 («Tundra 120x120 cm - Matte Silk»), the size table's 120x120 cm 9 mm Matte Silk code of Tundra. Checked by build_florim.py."
+    },
+    {
+      "option": "Rainforest",
+      "image": "raw/images/products/Rainforest/784866.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Rainforest» shows this photograph, titled «Nature Mood Rainforest 120x120 Matte Silk 9mm - 784866»; it is the photograph of article 784866 («Rainforest 120x120 cm - Matte Silk»), the size table's 120x120 cm 9 mm Matte Silk code of Rainforest. Checked by build_florim.py."
+    },
+    {
+      "option": "Mountain Peak",
+      "image": "raw/images/products/Mountain Peak/784868.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Mountain Peak» shows this photograph, titled «Nature Mood Mountain Peak 120x120 Matte Silk 9mm - 784868»; it is the photograph of article 784868 («Mountain Peak 120x120 cm - Matte Silk»), the size table's 120x120 cm 9 mm Matte Silk code of Mountain Peak. Checked by build_florim.py."
+    },
+    {
+      "option": "Riverbed",
+      "image": "raw/images/products/Riverbed/784870.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Riverbed» shows this photograph, titled «Nature Mood Riverbed 120x120 Matte Silk 9mm - 784870»; it is the photograph of article 784870 («Riverbed 120x120 cm - Matte Silk»), the size table's 120x120 cm 9 mm Matte Silk code of Riverbed. Checked by build_florim.py."
+    },
+    {
+      "option": "Plank 01",
+      "image": "raw/images/products/Plank 01/774880_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Plank 01» shows this photograph, titled «Nature Mood Plank 01 120X120 Comfort 774880»; it is the photograph of article 774880 («Plank 01 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Plank 01. Checked by build_florim.py."
+    },
+    {
+      "option": "Plank 02",
+      "image": "raw/images/products/Plank 02/774881_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Plank 02» shows this photograph, titled «Nature Mood Plank 02 120X120 Comfort 774881»; it is the photograph of article 774881 («Plank 02 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Plank 02. Checked by build_florim.py."
+    },
+    {
+      "option": "Plank 03",
+      "image": "raw/images/products/Plank 03/774882_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Plank 03» shows this photograph, titled «Nature Mood Plank 03 120X120 Comfort 774882»; it is the photograph of article 774882 («Plank 03 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Plank 03. Checked by build_florim.py."
+    },
+    {
+      "option": "Plank 04",
+      "image": "raw/images/products/Plank 04/774883_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Plank 04» shows this photograph, titled «Nature Mood Plank 04 120X120 Comfort 774883»; it is the photograph of article 774883 («Plank 04 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Plank 04. Checked by build_florim.py."
+    },
+    {
+      "option": "Plank 05",
+      "image": "raw/images/products/Plank 05/774884_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Plank 05» shows this photograph, titled «Nature Mood Plank 05 120X120 Comfort 774884»; it is the photograph of article 774884 («Plank 05 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Plank 05. Checked by build_florim.py."
+    },
+    {
+      "option": "Plank 06",
+      "image": "raw/images/products/Plank 06/774885_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Plank 06» shows this photograph, titled «Nature Mood Plank 06 120X120 Comfort 774885»; it is the photograph of article 774885 («Plank 06 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Plank 06. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 11, 13, 22, 23, 27, 29, 31, 33, 36, 37, 39, 41, 44, 45, 47, 53, 55, 57, 63, 69, 71, 73, 76, 78, 81, 84, 85, 87, 89, 91, 94, 95, 97, 99 and 102)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "staircase (catalogue captions, PDF page 7)",
+      "as": []
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 9, 11, 15, 19, 22, 33, 36, 39, 41, 44, 45, 47, 49, 52, 53, 55, 57, 59, 61, 67, 69, 73, 78, 79, 81, 84, 85, 87, 89, 91, 94, 95, 97, 99 and 102)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "shower (catalogue captions, PDF pages 57, 59, 61, 66 and 67)",
+      "as": []
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/NATURE MOOD_30.jpg",
+      "alt": {
+        "el": "Νιπτήρας σε σκούρο κρεμαστό ράφι μπροστά σε τοίχο Nature Mood Glacier 120x240 cm Glossy, με το διακοσμητικό French Herringbone Mix 1 πίσω από τον καθρέφτη και Plank 06 120x280 cm Matte PTV",
+        "en": "A washbasin on a dark floating shelf before a wall in Nature Mood Glacier 120x240 cm Glossy, the French Herringbone Mix 1 decor behind the mirror, with Plank 06 120x280 cm Matte PTV"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/NATURE MOOD_18.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο με τοίχο κεφαλαριού στο διακοσμητικό Stripes Mix 2, τοίχο σε Nature Mood Mountain Peak 120x280 cm Glossy με στρογγυλό καθρέφτη και δάπεδο σε Plank 02 26,5x180 cm Matte PTV",
+        "en": "A bedroom with a headboard wall in the Stripes Mix 2 decor, a wall in Nature Mood Mountain Peak 120x280 cm Glossy with a round mirror and a floor in Plank 02 26,5x180 cm Matte PTV"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Nature_Mood.pdf",
+      "label": {
+        "el": "Κατάλογος Nature Mood",
+        "en": "Nature Mood catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2339 - NATURE MOOD - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Nature Mood (αγγλικά)",
+        "en": "Nature Mood technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, NATURE MOOD - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE SILK, MATTE, MATTE PTV)· σελίδα 2, 9 mm (GLOSSY, MATTE SILK, MATTE PTV, GRIP)",
+      "en": "Florim, NATURE MOOD - Technical Features: page 1, 6 mm (GLOSSY, MATTE SILK, MATTE, MATTE PTV); page 2, 9 mm (GLOSSY, MATTE SILK, MATTE PTV, GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE SILK",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SILK"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SILK",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SILK"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SILK",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 2 (9 mm MATTE SILK), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE PTV",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 2 (9 mm MATTE PTV), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm GLOSSY",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 1 (6 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE SILK",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE SILK), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE PTV",
+        "note": "2339 - NATURE MOOD - Technical Features.pdf, PDF page 1 (6 mm MATTE PTV), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Chevron": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Hexagon": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "French herringbone": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Stripes": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Strip": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Nature mood - Chevron_plank_01_dx»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Hexagon": {
+        "names": [
+          "1",
+          "2"
+        ],
+        "proof": "The rows of «Hexagon» print no colour of the collection as the colour list writes it: each title names its row by «1», «2» (collection page data, e.g. «Hexagon 1 - Matte PTV», code 775398)."
+      },
+      "French herringbone": {
+        "names": [
+          "1",
+          "2"
+        ],
+        "proof": "The rows of «French herringbone» print no colour of the collection as the colour list writes it: each title names its row by «1», «2» (collection page data, e.g. «French Herringbone 1 - Matte PTV», code 775396)."
+      },
+      "Stripes": {
+        "names": [
+          "1",
+          "2"
+        ],
+        "proof": "The rows of «Stripes» print no colour of the collection as the colour list writes it: each title names its row by «1», «2» (collection page data, e.g. «Stripes 1 - Matte PTV», code 775394)."
+      },
+      "Strip": {
+        "names": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06"
+        ],
+        "proof": "The rows of «Strip» print no colour of the collection as the colour list writes it: each title names its row by «01», «02», «03», «04», «05», «06» (collection page data, e.g. «Strip 01 - Matte PTV», code 775387)."
+      }
+    }
+  },
+  "withheld": [
+    {
+      "code": "775374",
+      "note": "775374 is not shown: the page data prints «Chevron Dx 01 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 01» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775375",
+      "note": "775375 is not shown: the page data prints «Chevron Dx 02 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 02» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775376",
+      "note": "775376 is not shown: the page data prints «Chevron Dx 03 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 03» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775377",
+      "note": "775377 is not shown: the page data prints «Chevron Dx 04 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 04» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775378",
+      "note": "775378 is not shown: the page data prints «Chevron Dx 05 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 05» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775379",
+      "note": "775379 is not shown: the page data prints «Chevron Dx 06 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 06» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775380",
+      "note": "775380 is not shown: the page data prints «Chevron Sx 01 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 01» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775381",
+      "note": "775381 is not shown: the page data prints «Chevron Sx 02 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 02» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775382",
+      "note": "775382 is not shown: the page data prints «Chevron Sx 03 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 03» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775383",
+      "note": "775383 is not shown: the page data prints «Chevron Sx 04 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 04» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775384",
+      "note": "775384 is not shown: the page data prints «Chevron Sx 05 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 05» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    },
+    {
+      "code": "775386",
+      "note": "775386 is not shown: the page data prints «Chevron Sx 06 - Matte PTV» as 11,2x53,2 cm (its inch size «44⅛″x209 ⁷⁄₁₆″» reads 112x532 cm), while its own article name prints «Plank 06» and the catalogue's code table (Cat_Nature_Mood.pdf, PDF page 115) prints the Chevron DX and SX at «10x53 - 4″x20⁶⁄₇″». It waits for Florim's word on the size."
+    }
+  ],
+  "flags": [
+    "The page data prints the six 26,5x180 cm planks at 9 mm with a size field of «26,5x180» but titles and an inch size that print the same figures without the comma: 774679 «Plank 01 265x180 cm - Matte PTV», 774680 «Plank 02 265x180 cm - Matte PTV», 774681 «Plank 03 265x180 cm - Matte PTV», 774682 «Plank 04 265x180 cm - Matte PTV», 774683 «Plank 05 265x180 cm - Matte PTV», 774684 «Plank 06 265x180 cm - Matte PTV», each with the inch size «104 ⁵⁄₁₆″x70⁷⁄₈″» (265x180 cm). Florim's lists for the setting photographs name them «… 26,5X180RET». The record shows the size field's 26,5x180 cm, by the owner's ruling of 6 December on these codes («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with its products, which cannot be published while their collection is not, until Florim corrects the titles or the owner rules otherwise."
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Nature Mood.",
+    "Look: marble, the first of the two the page names («Marble and wood blend …»); its colour list groups five colours under «Marble» and the six planks under «Wood». The record takes one look.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bedroom Plank 02 26,5x180 cm (774680), Mountain Peak 120x280 cm (774719) and Stripes Mix 2 (775395); the card's washbasin wall Glacier 120x240 cm (774871), Plank 06 120x280 cm (774716) and French Herringbone Mix 1 (775396). No setting photograph is wide enough for the tile page's band (the widest is 1.59 times as wide as tall), so the record has no band photograph.",
+    "The six planks' titles and inch sizes print 265x180 cm where the size field and Florim's photograph lists print 26,5x180: shown at the size field's value and flagged, by the owner's ruling of 6 December (the record's flags).",
+    "The six 160x320 cm 6 mm tiles (777620, 777621, 777622, 777623, 777624, 777625: Tundra, Mountain Peak and Riverbed in Glossy and Matte) are printed by the page alone; the catalogue prints no 160x320 cm size. Shown, with no second source.",
+    "The page data prints the French herringbone decors (775396, 775397) as 32,5x45,6 cm with the inch size «127 ¹⁵⁄₁₆″x179½″», the same figures read without their decimal comma (325x456 cm); the catalogue prints them as 32,5x45,6 with 12⅘″x18″ (PDF page 116). The record shows the cm size and no inch size, by the owner's word of 6 December on Florim's inch sizes («Go on, i dont care about inches at all to be honest in the website»).",
+    "Uses: wall and floor as the catalogue's captions print them; its captions «staircase», «shower», «boiserie», «fireplace», «shelf», «table», «ceiling» and «floating furniture» name no use of the site's list.",
+    "The technical table is the sheet's (NATURE MOOD - Technical Features), in eight columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page, high concentrations of acids and alkali on the 6 mm page)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch b, 2026-12-06, under the owner's ruling of 6 December («Show 26,5x180, flagged»): the skeleton's six withheld plank codes are shown at the size field's value, with one flag that names every code, its title and its inch size.",
+    "Withheld, by the orchestrator's rule of 6 December (a catalogue printing another article size than the page): the twelve Chevron codes, 11,2x53,2 on the page and 10x53 in the catalogue (PDF page 115, read rendered at 110 dpi) and in the page data's own article names (e.g. «Chevron Dx 01 10X53»). With every Chevron row withheld, the digest refuses the family's variant entry, so decorProducts.variants has no «Chevron» and --check-sidecar names that key.",
+    "Setting photographs' shapes and lists read and the candidates seen at 450 px; hero «NATURE MOOD_18.jpg» (the page's cover), card «NATURE MOOD_30.jpg» (the skeleton's).",
+    "Cross-check: 135 of 162 codes agree; the 6 Mountain Peak «differ» print the colour over two lines (PDF page 106), sizes agreeing; the 12 Chevron are withheld; the 6 160x320 cm codes are not printed (unknown)."
+  ]
+}

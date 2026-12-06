@@ -1,0 +1,422 @@
+{
+  "id": "florim-nature-mood-skirting-board-9-mm",
+  "slug": "florim-nature-mood-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Nature Mood - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Cat_Nature_Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83c145c8-f05c-4745-b0f4-7252f40198ef/pdf/Cat_Nature_Mood.pdf",
+      "page": "PDF pages 7, 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURE MOOD - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/2339 - NATURE MOOD - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a1f5399c-d8bf-42f0-bae7-099f297d2c8a/pdf/2339%20-%20NATURE%20MOOD%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Nature Mood, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURE-MOOD/raw/documents/Nature Mood.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/52407667-21f8-470c-b24f-6f9d7f8b8027/pdf/Nature%20Mood.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/nature-mood",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-nature-mood",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "glacier-glossy": "775513",
+        "glacier-matte-ptv": "775518",
+        "mountain-peak-glossy": "775516",
+        "mountain-peak-matte-ptv": "775521",
+        "plank-01-matte-ptv": "775523",
+        "plank-02-matte-ptv": "775524",
+        "plank-03-matte-ptv": "775525",
+        "plank-04-matte-ptv": "775526",
+        "plank-05-matte-ptv": "775527",
+        "plank-06-matte-ptv": "775528",
+        "rainforest-glossy": "775515",
+        "rainforest-matte-ptv": "775520",
+        "riverbed-glossy": "775517",
+        "riverbed-matte-ptv": "775522",
+        "tundra-glossy": "775514",
+        "tundra-matte-ptv": "775519"
+      }
+    },
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "glacier-matte-silk": "786017",
+        "mountain-peak-matte-silk": "786020",
+        "rainforest-matte-silk": "786019",
+        "riverbed-matte-silk": "786021",
+        "tundra-matte-silk": "786018"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "glacier-glossy",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented",
+      "note": {
+        "el": "775513",
+        "en": "775513"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "glacier-matte-ptv",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented",
+      "note": {
+        "el": "775518",
+        "en": "775518"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "glacier-matte-silk",
+      "name": "Glacier",
+      "swatch": "/media/florim/nature-mood/784867.webp",
+      "status": "documented",
+      "note": {
+        "el": "786017",
+        "en": "786017"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "mountain-peak-glossy",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented",
+      "note": {
+        "el": "775516",
+        "en": "775516"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "mountain-peak-matte-ptv",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented",
+      "note": {
+        "el": "775521",
+        "en": "775521"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "mountain-peak-matte-silk",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/nature-mood/784868.webp",
+      "status": "documented",
+      "note": {
+        "el": "786020",
+        "en": "786020"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "plank-01-matte-ptv",
+      "name": "Plank 01",
+      "swatch": "/media/florim/nature-mood/774880-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775523",
+        "en": "775523"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "plank-02-matte-ptv",
+      "name": "Plank 02",
+      "swatch": "/media/florim/nature-mood/774881-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775524",
+        "en": "775524"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "plank-03-matte-ptv",
+      "name": "Plank 03",
+      "swatch": "/media/florim/nature-mood/774882-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775525",
+        "en": "775525"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "plank-04-matte-ptv",
+      "name": "Plank 04",
+      "swatch": "/media/florim/nature-mood/774883-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775526",
+        "en": "775526"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "plank-05-matte-ptv",
+      "name": "Plank 05",
+      "swatch": "/media/florim/nature-mood/774884-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775527",
+        "en": "775527"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "plank-06-matte-ptv",
+      "name": "Plank 06",
+      "swatch": "/media/florim/nature-mood/774885-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "775528",
+        "en": "775528"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "rainforest-glossy",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented",
+      "note": {
+        "el": "775515",
+        "en": "775515"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "rainforest-matte-ptv",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented",
+      "note": {
+        "el": "775520",
+        "en": "775520"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "rainforest-matte-silk",
+      "name": "Rainforest",
+      "swatch": "/media/florim/nature-mood/784866.webp",
+      "status": "documented",
+      "note": {
+        "el": "786019",
+        "en": "786019"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "riverbed-glossy",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented",
+      "note": {
+        "el": "775517",
+        "en": "775517"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "riverbed-matte-ptv",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented",
+      "note": {
+        "el": "775522",
+        "en": "775522"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "riverbed-matte-silk",
+      "name": "Riverbed",
+      "swatch": "/media/florim/nature-mood/784870.webp",
+      "status": "documented",
+      "note": {
+        "el": "786021",
+        "en": "786021"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "tundra-glossy",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented",
+      "note": {
+        "el": "775514",
+        "en": "775514"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "tundra-matte-ptv",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented",
+      "note": {
+        "el": "775519",
+        "en": "775519"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "tundra-matte-silk",
+      "name": "Tundra",
+      "swatch": "/media/florim/nature-mood/784869.webp",
+      "status": "documented",
+      "note": {
+        "el": "786018",
+        "en": "786018"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "4,6x60 · 4,6x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/nature-mood/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/nature-mood/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
