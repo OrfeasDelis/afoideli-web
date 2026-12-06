@@ -1,0 +1,813 @@
+{
+  "id": "florim-compatta",
+  "slug": "florim-compatta",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Compatta - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/cat-compatta.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9bebc12-749b-4460-aec5-9a93d0a93cbf/pdf/cat-compatta.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Compatta - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390_esempi di composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b56cf424-477d-45f8-abad-b0cfe2e39df2/pdf/2390_esempi%20di%20composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, COMPATTA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390 - COMPATTA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ce797c74-7cb2-4eea-b0df-5511013c217a/pdf/2390%20-%20COMPATTA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 9 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED - Compatta 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b29ab6dd-2d06-42ee-bf3f-d0bcb2a65e33/pdf/LEED%20-%20Compatta%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED -Compatta 6 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b518ea28-20a2-4672-86c0-909916a03ff9/pdf/LEED%20-Compatta%206%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/compatta",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Federico Peri as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "26 of the page's 32 codes are printed in the catalogue (Compatta's author's book) on its size tables, PDF page 59, with the colour, size and finish the page gives them; read on the rendered page, since the tables print the sizes as column heads. The book writes «Pisé Mélange» where the colour list writes «Pisé Melange». It does not print the Sabbia 60x120 cm at 9 mm in Grip - R11 + PTV (779547) or at 20 mm in Smart In&Out - R11 + PTV (776408), nor the four skirting boards (778398 to 778401): those six codes have the page as their only source.",
+    "Uses: wall and floor from the catalogue's size tables (PDF page 59), whose legend prints «Wall application» and «Floor application»: they mark the slabs for wall and floor and the Pisé Inserti and Inserti for the wall only.",
+    "The technical table is the sheet's (COMPATTA - Technical Features): its 6 mm page in one MATTE column, its 9 mm page in MATTE and GRIP (the Grip - R11 + PTV tile), its 20 mm page in GRIP, the 20 mm tile the page names Smart In&Out - R11 + PTV. A cell is empty where its page prints no such row.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's open space Pisé Limo 120x280 cm (777971), Ghiaia 120x120 cm (777977) and Pisé Inserti A, B and C (778012, 778013, 778014); the head's hotel reception Pisé Melange 60x120 cm (777956), Ghiaia and Limo 120x120 cm (777977, 777975) and Inserti Limo-Ghiaia (778017).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Compatta collection page (en): the summary from its second heading («A passion for earth as a natural material and for rammed earth, an ancient construction technique.»), the fourth paragraph («The effects of compacted raw earth and of the ancient rammed earth construction technique …») and the articles' production type («Fine porcelain stoneware»); the intro is the fourth paragraph's second sentence and the fifth paragraph, as printed) and awaits the owner's review."
+  ],
+  "name": "Compatta",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με την όψη της συμπιεσμένης ωμής γης και της αρχαίας τεχνικής κατασκευής από πατημένο χώμα.",
+    "en": "Fine porcelain stoneware with the effects of compacted raw earth and of rammed earth, an ancient construction technique."
+  },
+  "intro": {
+    "el": "Τα Sabbia και Argilla θυμίζουν την πυκνή, κονιώδη ανάμειξη σκόνης και κοκκωδών λασπών σε ζεστές αποχρώσεις, που γίνονται ψυχρές και γκρίζες στα χρώματα Limo και Ghiaia. Οι μεγάλες πλάκες, από την άλλη, αποκαλύπτουν την ελικοειδή στρωμάτωση ομοιόχρωμων στρωμάτων γης, χαρακτηριστική της κατασκευής με πατημένο χώμα, και διατίθενται στις ζεστές αποχρώσεις Pisé Sabbia και Pisé Melange και στις ψυχρές Pisé Limo και Pisé Ghiaia.",
+    "en": "Sabbia and Argilla evoke the dense, powdery intermingling of dust and grainy muds in warm shades, which turn cool and grey in the Limo and Ghiaia colors. The large slabs, on the other hand, reveal the sinuous stratification of layers of earth of uniform color typical of the rammed earth building method and are available in the warm Pisé Sabbia and Pisé Melange and cool Pisé Limo and Pisé Ghiaia shades."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 60x120 cm · 120x120 cm · 120x240 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Federico Peri"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sabbia",
+      "name": "Sabbia",
+      "swatch": "/media/florim/compatta/777974-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "limo",
+      "name": "Limo",
+      "swatch": "/media/florim/compatta/777975-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "argilla",
+      "name": "Argilla",
+      "swatch": "/media/florim/compatta/777976-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ghiaia",
+      "name": "Ghiaia",
+      "swatch": "/media/florim/compatta/777977-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pis-sabbia",
+      "name": "Pisé Sabbia",
+      "swatch": "/media/florim/compatta/777970.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pis-limo",
+      "name": "Pisé Limo",
+      "swatch": "/media/florim/compatta/777971.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pis-melange",
+      "name": "Pisé Melange",
+      "swatch": "/media/florim/compatta/777972.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pis-ghiaia",
+      "name": "Pisé Ghiaia",
+      "swatch": "/media/florim/compatta/777973.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10-ptv",
+      "name": "Matte - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10-ptv": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "pis-sabbia": "777970",
+          "pis-limo": "777971",
+          "pis-melange": "777972",
+          "pis-ghiaia": "777973"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "sabbia": "777974",
+          "limo": "777975",
+          "argilla": "777976",
+          "ghiaia": "777977"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 9,
+        "codes": {
+          "sabbia": "778092",
+          "limo": "778093",
+          "argilla": "778094",
+          "ghiaia": "778095"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "sabbia": "777978",
+          "pis-sabbia": "777953",
+          "limo": "777979",
+          "pis-limo": "777955",
+          "argilla": "777980",
+          "pis-melange": "777956",
+          "ghiaia": "777981",
+          "pis-ghiaia": "777957"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "sabbia": "779547"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "sabbia": "776408"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "sabbia": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777974-01.webp",
+        "swatch": "/media/florim/compatta/777974-01.webp"
+      }
+    },
+    "limo": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777975-01.webp",
+        "swatch": "/media/florim/compatta/777975-01.webp"
+      }
+    },
+    "argilla": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777976-01.webp",
+        "swatch": "/media/florim/compatta/777976-01.webp"
+      }
+    },
+    "ghiaia": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777977-01.webp",
+        "swatch": "/media/florim/compatta/777977-01.webp"
+      }
+    },
+    "pis-sabbia": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777970.webp",
+        "swatch": "/media/florim/compatta/777970.webp"
+      }
+    },
+    "pis-limo": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777971.webp",
+        "swatch": "/media/florim/compatta/777971.webp"
+      }
+    },
+    "pis-melange": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777972.webp",
+        "swatch": "/media/florim/compatta/777972.webp"
+      }
+    },
+    "pis-ghiaia": {
+      "matte-r10-ptv": {
+        "src": "/media/florim/compatta/777973.webp",
+        "swatch": "/media/florim/compatta/777973.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/compatta/01-openspace-giorno-03.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Ενιαίος χώρος με τραπεζαρία και ξύλινες καρέκλες, ο τοίχος σε Compatta Pisé Limo 120x280 cm Matte με Pisé Inserti A, B και C, το δάπεδο σε Ghiaia 120x120 cm Matte",
+        "en": "An open space with a dining table and wooden chairs, the wall in Compatta Pisé Limo 120x280 cm Matte with Pisé Inserti A, B and C, the floor in Ghiaia 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/compatta/03-hall-albergo-04.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Υποδοχή ξενοδοχείου με πάγκο επενδυμένο με Compatta Inserti Limo-Ghiaia 30x30, κολόνες σε Pisé Melange 60x120 cm Matte, και Ghiaia και Limo 120x120 cm Matte",
+        "en": "A hotel reception with a counter clad in Compatta Inserti Limo-Ghiaia 30x30, pillars in Pisé Melange 60x120 cm Matte, and Ghiaia and Limo 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, COMPATTA - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, COMPATTA - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Compatta",
+        "en": "Compatta catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Compatta (αγγλικά)",
+        "en": "Compatta technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

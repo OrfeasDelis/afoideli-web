@@ -1,0 +1,145 @@
+{
+  "id": "florim-tesori-skirting-board",
+  "slug": "florim-tesori-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Tesori - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/CEDIT_libro-autore-TESORI_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e4dbc797-218a-4fde-9226-0e48180948e6/pdf/CEDIT_libro-autore-TESORI_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/tesori-composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0f7ea85-bbf7-4553-b7e1-e86b1d863f90/pdf/tesori-composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, TESORI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/2087 - TESORI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b7440ad-163a-4a9b-bf83-5581ed445c83/pdf/2087%20-%20TESORI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/avvertenze-decori_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba4679f5-e425-4c2a-881c-b9a16fdd8ef1/pdf/avvertenze-decori_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Tesori, certificate (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/leed_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24fe20d7-f405-4415-a633-8add28ebd0d0/pdf/leed_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tesori",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-tesori",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "lino-bianco": "752596",
+        "lino-grigio": "752597"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lino-bianco",
+      "name": "Lino Bianco",
+      "swatch": "/media/florim/tesori/752594-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752596",
+        "en": "752596"
+      }
+    },
+    {
+      "id": "lino-grigio",
+      "name": "Lino Grigio",
+      "swatch": "/media/florim/tesori/752595-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752597",
+        "en": "752597"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-tesori-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-tesori-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,311 @@
+{
+  "id": "florim-policroma-arco-120x120",
+  "slug": "florim-policroma-arco-120x120",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Policroma - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/862b3df0-f627-43a0-9789-1f4ab7aef43e/pdf/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Policroma - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/composizioni-elementi-gamma-policroma.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/91a22021-d993-41c8-b3bc-ac4bfcd4458c/pdf/composizioni-elementi-gamma-policroma.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, POLICROMA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/0854 - POLICROMA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd806f11-f890-4461-aaae-43040a7ad0a3/pdf/0854%20-%20POLICROMA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Policroma, certificate (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/LEED Certification Letter POLICROMA.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a75a6943-b24e-4c25-97e5-18f0f2d2aaf4/pdf/LEED%20Certification%20Letter%20POLICROMA.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/policroma",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Arco 120x120",
+  "brand": "florim",
+  "collection": "florim-policroma",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x120",
+      "thickness": 6,
+      "codes": {
+        "breccia-matte": "764115",
+        "lichene-matte": "764118",
+        "breccia-cipollino-matte": "764114",
+        "breccia-matte-r9": "764119",
+        "cipollino-matte-r9": "764117",
+        "lichene-matte-r9": "764120",
+        "cipria-matte-r9": "764121",
+        "valtoce-cipria-matte": "764116"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "breccia-matte",
+      "name": "Breccia",
+      "swatch": "/media/florim/policroma/764053-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764115",
+        "en": "764115"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 0
+    },
+    {
+      "id": "lichene-matte",
+      "name": "Lichene",
+      "swatch": "/media/florim/policroma/764058-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764118",
+        "en": "764118"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "breccia-cipollino-matte",
+      "name": "Breccia-Cipollino",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "764114",
+        "en": "764114"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 2
+    },
+    {
+      "id": "breccia-matte-r9",
+      "name": "Breccia",
+      "swatch": "/media/florim/policroma/764053-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764119",
+        "en": "764119"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 3
+    },
+    {
+      "id": "cipollino-matte-r9",
+      "name": "Cipollino",
+      "swatch": "/media/florim/policroma/764055-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764117",
+        "en": "764117"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 4
+    },
+    {
+      "id": "lichene-matte-r9",
+      "name": "Lichene",
+      "swatch": "/media/florim/policroma/764058-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764120",
+        "en": "764120"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 5
+    },
+    {
+      "id": "cipria-matte-r9",
+      "name": "Cipria",
+      "swatch": "/media/florim/policroma/764057-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764121",
+        "en": "764121"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 6
+    },
+    {
+      "id": "valtoce-cipria-matte",
+      "name": "Valtoce-Cipria",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "764116",
+        "en": "764116"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764115-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Breccia Matte, διακοσμητικό",
+        "en": "Arco 120x120 Breccia Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764118-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Lichene Matte, διακοσμητικό",
+        "en": "Arco 120x120 Lichene Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764114-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Breccia-Cipollino Matte, διακοσμητικό",
+        "en": "Arco 120x120 Breccia-Cipollino Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764119-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Breccia Matte - R9, διακοσμητικό",
+        "en": "Arco 120x120 Breccia Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764117-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Cipollino Matte - R9, διακοσμητικό",
+        "en": "Arco 120x120 Cipollino Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764120-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Lichene Matte - R9, διακοσμητικό",
+        "en": "Arco 120x120 Lichene Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764121-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Cipria Matte - R9, διακοσμητικό",
+        "en": "Arco 120x120 Cipria Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-arco-120x120/764116-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Valtoce-Cipria Matte, διακοσμητικό",
+        "en": "Arco 120x120 Valtoce-Cipria Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-policroma-arco-120x120/764115-01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Arco 120x120 Breccia Matte, διακοσμητικό",
+        "en": "Arco 120x120 Breccia Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

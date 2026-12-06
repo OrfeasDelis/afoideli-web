@@ -1,0 +1,647 @@
+{
+  "id": "florim-policroma",
+  "slug": "florim-policroma",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Policroma - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/862b3df0-f627-43a0-9789-1f4ab7aef43e/pdf/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Policroma - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/composizioni-elementi-gamma-policroma.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/91a22021-d993-41c8-b3bc-ac4bfcd4458c/pdf/composizioni-elementi-gamma-policroma.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, POLICROMA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/0854 - POLICROMA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd806f11-f890-4461-aaae-43040a7ad0a3/pdf/0854%20-%20POLICROMA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Policroma, certificate (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/LEED Certification Letter POLICROMA.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a75a6943-b24e-4c25-97e5-18f0f2d2aaf4/pdf/LEED%20Certification%20Letter%20POLICROMA.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/policroma",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Cristina Celestino as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Policroma's author's book) on its size tables, PDF pages 59 (slabs, Cornice, Listello) and 68 (Arco, Volta), with the colour, size and finish the page gives it; read on the rendered pages, since the tables print the sizes as column heads. The catalogue writes «Alpi» where the colour list writes «Alpi Verde» (the record keeps the colour list's name), and also prints Cornice Mattone 120x240 (764096), which the page does not list: not shown.",
+    "Uses: wall and floor from the catalogue's size tables (PDF pages 59 and 68), whose legend prints «Wall application» and «Floor application»: they mark the slabs for wall and floor, and the Cornice, Arco, Volta and Listello decors for the wall only.",
+    "The technical table is the sheet's (POLICROMA - Technical Features: one 6 mm page, MATTE and GLOSSY columns). The sheet prints under its table «The data in the table do not apply to decorated products»: the table speaks for the plain slabs, not for the decors. The GLOSSY column prints «-» for the dynamic coefficient of friction and the shod ramp test, shown as printed.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's dining area Lichene 120x240 cm (764046), Cornice Cipollino (764100) and Volta Breccia-Cipollino (764122, 764130); the head's shop Cipria and Cipollino 120x120 cm (764057, 764055), Arco Mattone-Cipria (764113) and Cornice Cipria (764094).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Policroma collection page (en): the summary from the page's «The repertoire of large slabs …» (third paragraph), the author's «I have chosen all Italian marbles that are becoming extinct, hence rare marbles», «marble and marmorino» and «combinations of the two decorations within the same ceramic» (fourth paragraph), and the articles' production type («Fine porcelain stoneware»); the intro is the page's first designer sentence («The collection features marble and marmorino surfaces.») and its sixth paragraph («The collection is completed by a linear strip …»), whose subject is written «It») and awaits the owner's review."
+  ],
+  "name": "Policroma",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Μεγάλες πλάκες από λεπτόκοκκο γρες πορσελανάτο που αναπαράγουν σπάνια ιταλικά μάρμαρα και μαρμαροκονίαμα, με διακοσμητικά που συνδυάζουν τα δύο.",
+    "en": "Large slabs of fine porcelain stoneware reproducing rare Italian marbles and marmorino, with decors that combine the two."
+  },
+  "intro": {
+    "el": "Η συλλογή περιλαμβάνει επιφάνειες μαρμάρου και μαρμαροκονιάματος. Τη συμπληρώνει μια γραμμική λωρίδα με μοτίβο κάθετων ορθογώνιων εγκοπών, που, σε συνδυασμό με τις πλάκες, μπορεί να εμπλουτίσει όπου χρειάζεται τις συνθέσεις συνεχών κεραμικών επιφανειών.",
+    "en": "The collection features marble and marmorino surfaces. It is completed by a linear strip featuring a pattern of vertical rectangular notches, which, when combined with the slabs, can enhance the compositions of continuous ceramic surfaces as needed."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends a 2 mm grout joint for single-format layouts and a 3 mm grout joint when combining different formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · Triangolo 120x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Cristina Celestino"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "breccia",
+      "name": "Breccia",
+      "swatch": "/media/florim/policroma/764053-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cipollino",
+      "name": "Cipollino",
+      "swatch": "/media/florim/policroma/764055-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "alpi-verde",
+      "name": "Alpi Verde",
+      "swatch": "/media/florim/policroma/764054-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "valtoce",
+      "name": "Valtoce",
+      "swatch": "/media/florim/policroma/764056-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cipria",
+      "name": "Cipria",
+      "swatch": "/media/florim/policroma/764057-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lichene",
+      "name": "Lichene",
+      "swatch": "/media/florim/policroma/764058-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "breccia": "764070",
+          "cipollino": "764073",
+          "alpi-verde": "764072",
+          "valtoce": "764074"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "breccia": "764080",
+          "cipollino": "764082",
+          "alpi-verde": "764081",
+          "valtoce": "764083"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "breccia": "764084",
+          "cipollino": "764086",
+          "alpi-verde": "764085",
+          "valtoce": "764087"
+        }
+      },
+      {
+        "format": "Triangolo 120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cipollino": "764089",
+          "alpi-verde": "764088"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "breccia": "764041",
+          "cipollino": "764043",
+          "alpi-verde": "764042",
+          "valtoce": "764044",
+          "cipria": "764045",
+          "lichene": "764046"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "breccia": "764053",
+          "cipollino": "764055",
+          "alpi-verde": "764054",
+          "valtoce": "764056",
+          "cipria": "764057",
+          "lichene": "764058"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "breccia": "764059",
+          "cipollino": "764061",
+          "alpi-verde": "764060",
+          "valtoce": "764062",
+          "cipria": "764063",
+          "lichene": "764064"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "Triangolo 120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cipollino": "764067",
+          "alpi-verde": "764066",
+          "cipria": "764068",
+          "lichene": "764069"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "breccia": {
+      "matte-r9": {
+        "src": "/media/florim/policroma/764053-01.webp",
+        "swatch": "/media/florim/policroma/764053-01.webp"
+      }
+    },
+    "cipollino": {
+      "matte-r9": {
+        "src": "/media/florim/policroma/764055-01.webp",
+        "swatch": "/media/florim/policroma/764055-01.webp"
+      }
+    },
+    "alpi-verde": {
+      "matte-r9": {
+        "src": "/media/florim/policroma/764054-01.webp",
+        "swatch": "/media/florim/policroma/764054-01.webp"
+      }
+    },
+    "valtoce": {
+      "matte-r9": {
+        "src": "/media/florim/policroma/764056-01.webp",
+        "swatch": "/media/florim/policroma/764056-01.webp"
+      }
+    },
+    "cipria": {
+      "matte-r9": {
+        "src": "/media/florim/policroma/764057-01.webp",
+        "swatch": "/media/florim/policroma/764057-01.webp"
+      }
+    },
+    "lichene": {
+      "matte-r9": {
+        "src": "/media/florim/policroma/764058-01.webp",
+        "swatch": "/media/florim/policroma/764058-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/policroma/0854-017.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Χώρος φαγητού με μακρύ μαύρο τραπέζι, μαύρες καρέκλες και κρεμαστά φωτιστικά, ο τοίχος σε Policroma Volta Breccia-Cipollino 120x240 και 120x120 cm και Cornice Cipollino 120x120 cm, το δάπεδο σε Lichene 120x240 cm Matte",
+        "en": "A dining area with a long black table, black chairs and pendant lamps, the wall in Policroma Volta Breccia-Cipollino 120x240 and 120x120 cm and Cornice Cipollino 120x120 cm, the floor in Lichene 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/policroma/0854-001.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Κατάστημα ρούχων με ρούχα σε κρεμάστρες, ροζ πουφ και κολόνα, ο τοίχος σε Policroma Arco Mattone-Cipria και Cornice Cipria 120x240 cm, το δάπεδο σε Cipria και Cipollino 120x120 cm Matte",
+        "en": "A clothes shop with garments on rails, a pink pouf and a column, the wall in Policroma Arco Mattone-Cipria and Cornice Cipria 120x240 cm, the floor in Cipria and Cipollino 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, POLICROMA - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)",
+      "en": "Florim, POLICROMA - Technical Features: page 1, 6 mm (MATTE, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "-"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Policroma",
+        "en": "Policroma catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Policroma (αγγλικά)",
+        "en": "Policroma technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

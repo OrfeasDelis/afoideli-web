@@ -1,0 +1,351 @@
+{
+  "slug": "florim-rilievi",
+  "category": "tiles",
+  "sub": "decorative",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μεγάλες πλάκες από λεπτόκοκκο γρες πορσελανάτο σε έξι χρώματα, με τρισδιάστατα ανάγλυφα πλακίδια που τοποθετούνται επάνω τους.",
+      "en": "Large slabs of fine porcelain stoneware in six colours, with three-dimensional relief tiles overlaid on them."
+    },
+    "intro": {
+      "el": "Η συλλογή Rilievi, σχεδιασμένη από το Zaven, είναι το αποτέλεσμα μιας σύνθετης σχεδιαστικής διαδικασίας που ξεκινά από έναν προσεγμένο συνδυασμό δύο βασικών στοιχείων: μιας μεγάλης κεραμικής πλάκας και ενός τρισδιάστατου «πλακιδίου» που τοποθετείται επάνω της. Οι τρόποι συνδυασμού των δύο «συστατικών» αλλάζουν ανάλογα με το πλήθος τους, τον προσανατολισμό τοποθέτησης των πλακών, τα σχήματα που προκύπτουν όταν τα πλακίδια μπαίνουν το ένα δίπλα στο άλλο και τους συνδυασμούς και τις αντιπαραθέσεις όλων των στοιχείων της συλλογής.",
+      "en": "The Rilievi collection, designed by Zaven, is the result of an elaborate design process that starts from a refined and virtuous combinatory work between two basic elements: a large ceramic slab and an overlaid three-dimensional \"tile\". The ways in which the two \"ingredients\" combine can vary depending on their numerical multiplication, the laying orientations of the slabs, the shapes obtained by placing the tiles side by side, and the combinations and juxtapositions of each of the elements in the collection."
+    },
+    "source": "Florim, Rilievi collection page (en): the summary from the third paragraph («… two basic elements: a large ceramic slab and an overlaid three-dimensional \"tile\"»), the colour list and the slabs' production type («Fine porcelain stoneware»); the intro is the third and fourth paragraphs, as printed, the collection's name written «Rilievi» where the third prints «Rilevi»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Zaven | Enrica Cavarzan & Marco Zavagno"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (οι πλάκες)",
+        "en": "Fine porcelain stoneware (the slabs)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Nebbia",
+      "image": "raw/images/products/Nebbia/760343.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Nebbia» shows this photograph, titled «Rilievi Nebbia 120X120 Naturale - 760343»; it is the photograph of article 760343 («Nebbia 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Nebbia. Checked by build_florim.py."
+    },
+    {
+      "option": "Sabbia",
+      "image": "raw/images/products/Sabbia/760344.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Sabbia» shows this photograph, titled «Rilievi Sabbia 120X120 Naturale - 760344»; it is the photograph of article 760344 («Sabbia 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Sabbia. Checked by build_florim.py."
+    },
+    {
+      "option": "Salvia",
+      "image": "raw/images/products/Salvia/760345.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Salvia» shows this photograph, titled «Rilievi Salvia 120X120 Naturale - 760345»; it is the photograph of article 760345 («Salvia 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Salvia. Checked by build_florim.py."
+    },
+    {
+      "option": "Terra",
+      "image": "raw/images/products/Terra/760347.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Terra» shows this photograph, titled «Rilievi Terra 120X120 Naturale - 760347»; it is the photograph of article 760347 («Terra 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Terra. Checked by build_florim.py."
+    },
+    {
+      "option": "Lido",
+      "image": "raw/images/products/Lido/760346.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Lido» shows this photograph, titled «Rilievi Lido 120X120 Naturale - 760346»; it is the photograph of article 760346 («Lido 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Lido. Checked by build_florim.py."
+    },
+    {
+      "option": "Cielo",
+      "image": "raw/images/products/Cielo/760348.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cielo» shows this photograph, titled «Rilievi Cielo 120X120 Naturale - 760348»; it is the photograph of article 760348 («Cielo 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Cielo. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall application (CEDIT_libro-autore-RILIEVI_2021.pdf, PDF page 58)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor application (CEDIT_libro-autore-RILIEVI_2021.pdf, PDF page 58)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/016_amb.jpg",
+      "alt": {
+        "el": "Πάγκος με φωτιστικό και βάζα μπροστά σε τοίχο από Rilievi Sabbia 120x240 cm Matte με σύνθεση από Rilievo #1 Tortora",
+        "en": "A counter with a lamp and vases before a wall in Rilievi Sabbia 120x240 cm Matte with a composition of Rilievo #1 Tortora"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/012_amb.jpg",
+      "alt": {
+        "el": "Χώρος φαγητού δίπλα σε ψηλό παράθυρο, ο τοίχος σε Rilievi Cielo 120x240 cm Matte με σύνθεση από Rilievo #3 Ombra, το δάπεδο σε Nebbia 120x240 cm Matte",
+        "en": "A dining area by a tall window, the wall in Rilievi Cielo 120x240 cm Matte with a composition of Rilievo #3 Ombra, the floor in Nebbia 120x240 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CEDIT_libro-autore-RILIEVI_2021.pdf",
+      "label": {
+        "el": "Κατάλογος Rilievi",
+        "en": "Rilievi catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1885 - RILIEVI - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rilievi (αγγλικά)",
+        "en": "Rilievi technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, RILIEVI - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, RILIEVI - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Rilievo #1": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Rilievo #3": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Rilievi Ardesia 36X35 Naturale 760358»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Rilievo #1": {
+        "names": [
+          "Ardesia",
+          "Bosco",
+          "Cadmio",
+          "Ciliegia",
+          "Oltremare",
+          "Ombra",
+          "Tortora"
+        ],
+        "proof": "The rows of «Rilievo #1» print no colour of the collection as the colour list writes it: each title names its row by «Ardesia», «Bosco», «Cadmio», «Ciliegia», «Oltremare», «Ombra», «Tortora» (collection page data, e.g. «Rilievo #1 Ardesia - Matte», code 760358)."
+      },
+      "Rilievo #3": {
+        "names": [
+          "Ardesia",
+          "Bosco",
+          "Cadmio",
+          "Ciliegia",
+          "Oltremare",
+          "Ombra",
+          "Tortora"
+        ],
+        "proof": "The rows of «Rilievo #3» print no colour of the collection as the colour list writes it: each title names its row by «Ardesia», «Bosco», «Cadmio», «Ciliegia», «Oltremare», «Ombra», «Tortora» (collection page data, e.g. «Rilievo #3 Ardesia - Matte», code 760372)."
+      }
+    }
+  },
+  "withheld": [
+    {
+      "code": "760362",
+      "note": "760362 (Rilievo #2 Ombra) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    },
+    {
+      "code": "760363",
+      "note": "760363 (Rilievo #2 Tortora) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    },
+    {
+      "code": "760364",
+      "note": "760364 (Rilievo #2 Bosco) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    },
+    {
+      "code": "760365",
+      "note": "760365 (Rilievo #2 Ardesia) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    },
+    {
+      "code": "760366",
+      "note": "760366 (Rilievo #2 Oltremare) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    },
+    {
+      "code": "760367",
+      "note": "760367 (Rilievo #2 Ciliegia) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    },
+    {
+      "code": "760368",
+      "note": "760368 (Rilievo #2 Cadmio) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right."
+    }
+  ],
+  "leftOut": {
+    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names «Zaven | Enrica Cavarzan & Marco Zavagno» as the collection's authors, stated as a key fact («Δημιουργός / Author») as printed; it names no designer.",
+    "Every code of the page is printed in the catalogue (Rilievi's author's book) on its size tables, PDF page 58, with the colour and size the page gives it; read on the rendered page, since the slabs' table prints the sizes as column heads. The book prints each relief's height (Rilievo #1 and #3 «h 5 cm», as the page's 50 mm; Rilievo #2 «h 4,5 cm», where the page prints 4.5: withheld). The page prints no production type for the reliefs and the skirting.",
+    "Uses: wall and floor from the catalogue's size tables (PDF page 58), whose legend prints «Wall application» and «Floor application»: they mark the slabs for wall and floor and the reliefs for the wall only.",
+    "Florim's «Rilievi - Warnings - decors» sheet (avvertenze-decori_rilievi.pdf, not offered as a download) says the reliefs are installed as whole pieces only, never cut or drilled, glued onto the porcelain stoneware slabs with hot glue for a quick hold and silicone glue for durability, after the slabs are laid, grouted and cleaned.",
+    "The technical table is the sheet's (RILIEVI - Technical Features: one 6 mm page, one MATTE column): it speaks for the slabs; the sheet prints no figures for the reliefs.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's Sabbia 120x240 cm (760350) and Rilievo #1 Tortora (760356); the head's Cielo and Nebbia 120x240 cm (760354, 760349) and Rilievo #3 Ombra (760369). The page's cover (002_amb.jpg) is not used: its list names Rilievo #2 Oltremare, which is withheld."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm']}.",
+    "Batch e, 2026-12-06: the 30 setting photographs seen on per/RILIEVI/contact.jpg and the two chosen at 700 px; hero 012_amb.jpg (dining area), card 016_amb.jpg (counter before a relief wall); none whose list names a Rilievo #2. No band: no setting photograph is at least 1.75 times as wide as tall (the widest are 1.50).",
+    "Batch e: the catalogue cross-check finds every code on the author's book's PDF page 58 but pairs none with its size (rotated column heads, the reliefs' sizes in their headings); all 41 were read on the rendered page and agree in colour and size; Rilievo #2's height disagrees (withheld).",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key.",
+    "Batch e: look «decorative», from the page's «the plane from which the relief decoration emerges»."
+  ]
+}

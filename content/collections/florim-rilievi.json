@@ -1,0 +1,553 @@
+{
+  "id": "florim-rilievi",
+  "slug": "florim-rilievi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Rilievi - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/CEDIT_libro-autore-RILIEVI_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/249a43af-2c57-4718-b8a6-1b0544bb9959/pdf/CEDIT_libro-autore-RILIEVI_2021.pdf",
+      "page": "PDF page 58",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Rilievi - Composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/composizioni_decori_rilievi_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ad21161f-9cdf-461a-bb96-8fa525196783/pdf/composizioni_decori_rilievi_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Rilievi - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/avvertenze-decori_rilievi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76b23755-b18c-429c-8f33-886f40ab771f/pdf/avvertenze-decori_rilievi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, RILIEVI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/1885 - RILIEVI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/11081336-d750-49fe-ae9e-96cb9d0d4776/pdf/1885%20-%20RILIEVI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Rilievi - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/composizioni_decori_rilievi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6cc7f5a2-ef32-4272-90a0-6a48bcf26b24/pdf/composizioni_decori_rilievi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Rilievi, certificate (PDF)",
+      "file": "scraping/FLORIM/RILIEVI/raw/documents/leed_rilievi.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/11111173-71a0-4ba4-aebd-24e244239100/pdf/leed_rilievi.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rilievi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names «Zaven | Enrica Cavarzan & Marco Zavagno» as the collection's authors, stated as a key fact («Δημιουργός / Author») as printed; it names no designer.",
+    "Every code of the page is printed in the catalogue (Rilievi's author's book) on its size tables, PDF page 58, with the colour and size the page gives it; read on the rendered page, since the slabs' table prints the sizes as column heads. The book prints each relief's height (Rilievo #1 and #3 «h 5 cm», as the page's 50 mm; Rilievo #2 «h 4,5 cm», where the page prints 4.5: withheld). The page prints no production type for the reliefs and the skirting.",
+    "Uses: wall and floor from the catalogue's size tables (PDF page 58), whose legend prints «Wall application» and «Floor application»: they mark the slabs for wall and floor and the reliefs for the wall only.",
+    "Florim's «Rilievi - Warnings - decors» sheet (avvertenze-decori_rilievi.pdf, not offered as a download) says the reliefs are installed as whole pieces only, never cut or drilled, glued onto the porcelain stoneware slabs with hot glue for a quick hold and silicone glue for durability, after the slabs are laid, grouted and cleaned.",
+    "The technical table is the sheet's (RILIEVI - Technical Features: one 6 mm page, one MATTE column): it speaks for the slabs; the sheet prints no figures for the reliefs.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's Sabbia 120x240 cm (760350) and Rilievo #1 Tortora (760356); the head's Cielo and Nebbia 120x240 cm (760354, 760349) and Rilievo #3 Ombra (760369). The page's cover (002_amb.jpg) is not used: its list names Rilievo #2 Oltremare, which is withheld.",
+    "760362 (Rilievo #2 Ombra) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "760363 (Rilievo #2 Tortora) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "760364 (Rilievo #2 Bosco) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "760365 (Rilievo #2 Ardesia) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "760366 (Rilievo #2 Oltremare) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "760367 (Rilievo #2 Ciliegia) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "760368 (Rilievo #2 Cadmio) is not shown: the page data prints its thickness «4.5» (in millimetres, as every Florim thickness, Rilievo #1 and #3 printing «50» for the author's book's 5 cm), while the author's book prints Rilievo #2 «36 x 31 x h 4,5 cm» (PDF page 58); it waits until Florim says which is right.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Rilievi collection page (en): the summary from the third paragraph («… two basic elements: a large ceramic slab and an overlaid three-dimensional \"tile\"»), the colour list and the slabs' production type («Fine porcelain stoneware»); the intro is the third and fourth paragraphs, as printed, the collection's name written «Rilievi» where the third prints «Rilevi») and awaits the owner's review."
+  ],
+  "name": "Rilievi",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "decorative",
+  "summary": {
+    "el": "Μεγάλες πλάκες από λεπτόκοκκο γρες πορσελανάτο σε έξι χρώματα, με τρισδιάστατα ανάγλυφα πλακίδια που τοποθετούνται επάνω τους.",
+    "en": "Large slabs of fine porcelain stoneware in six colours, with three-dimensional relief tiles overlaid on them."
+  },
+  "intro": {
+    "el": "Η συλλογή Rilievi, σχεδιασμένη από το Zaven, είναι το αποτέλεσμα μιας σύνθετης σχεδιαστικής διαδικασίας που ξεκινά από έναν προσεγμένο συνδυασμό δύο βασικών στοιχείων: μιας μεγάλης κεραμικής πλάκας και ενός τρισδιάστατου «πλακιδίου» που τοποθετείται επάνω της. Οι τρόποι συνδυασμού των δύο «συστατικών» αλλάζουν ανάλογα με το πλήθος τους, τον προσανατολισμό τοποθέτησης των πλακών, τα σχήματα που προκύπτουν όταν τα πλακίδια μπαίνουν το ένα δίπλα στο άλλο και τους συνδυασμούς και τις αντιπαραθέσεις όλων των στοιχείων της συλλογής.",
+    "en": "The Rilievi collection, designed by Zaven, is the result of an elaborate design process that starts from a refined and virtuous combinatory work between two basic elements: a large ceramic slab and an overlaid three-dimensional \"tile\". The ways in which the two \"ingredients\" combine can vary depending on their numerical multiplication, the laying orientations of the slabs, the shapes obtained by placing the tiles side by side, and the combinations and juxtapositions of each of the elements in the collection."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Zaven | Enrica Cavarzan & Marco Zavagno"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (οι πλάκες)",
+        "en": "Fine porcelain stoneware (the slabs)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "nebbia",
+      "name": "Nebbia",
+      "swatch": "/media/florim/rilievi/760343.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sabbia",
+      "name": "Sabbia",
+      "swatch": "/media/florim/rilievi/760344.webp",
+      "status": "documented"
+    },
+    {
+      "id": "salvia",
+      "name": "Salvia",
+      "swatch": "/media/florim/rilievi/760345.webp",
+      "status": "documented"
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/florim/rilievi/760347.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lido",
+      "name": "Lido",
+      "swatch": "/media/florim/rilievi/760346.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cielo",
+      "name": "Cielo",
+      "swatch": "/media/florim/rilievi/760348.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "nebbia": "760349",
+          "sabbia": "760350",
+          "salvia": "760351",
+          "terra": "760353",
+          "lido": "760352",
+          "cielo": "760354"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "nebbia": "760343",
+          "sabbia": "760344",
+          "salvia": "760345",
+          "terra": "760347",
+          "lido": "760346",
+          "cielo": "760348"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "nebbia": "761950",
+          "sabbia": "761951",
+          "salvia": "761952",
+          "terra": "761954",
+          "lido": "761953",
+          "cielo": "761955"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "nebbia": {
+      "matte": {
+        "src": "/media/florim/rilievi/760343.webp",
+        "swatch": "/media/florim/rilievi/760343.webp"
+      }
+    },
+    "sabbia": {
+      "matte": {
+        "src": "/media/florim/rilievi/760344.webp",
+        "swatch": "/media/florim/rilievi/760344.webp"
+      }
+    },
+    "salvia": {
+      "matte": {
+        "src": "/media/florim/rilievi/760345.webp",
+        "swatch": "/media/florim/rilievi/760345.webp"
+      }
+    },
+    "terra": {
+      "matte": {
+        "src": "/media/florim/rilievi/760347.webp",
+        "swatch": "/media/florim/rilievi/760347.webp"
+      }
+    },
+    "lido": {
+      "matte": {
+        "src": "/media/florim/rilievi/760346.webp",
+        "swatch": "/media/florim/rilievi/760346.webp"
+      }
+    },
+    "cielo": {
+      "matte": {
+        "src": "/media/florim/rilievi/760348.webp",
+        "swatch": "/media/florim/rilievi/760348.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/rilievi/016-amb.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Πάγκος με φωτιστικό και βάζα μπροστά σε τοίχο από Rilievi Sabbia 120x240 cm Matte με σύνθεση από Rilievo #1 Tortora",
+        "en": "A counter with a lamp and vases before a wall in Rilievi Sabbia 120x240 cm Matte with a composition of Rilievo #1 Tortora"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/rilievi/012-amb.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Χώρος φαγητού δίπλα σε ψηλό παράθυρο, ο τοίχος σε Rilievi Cielo 120x240 cm Matte με σύνθεση από Rilievo #3 Ombra, το δάπεδο σε Nebbia 120x240 cm Matte",
+        "en": "A dining area by a tall window, the wall in Rilievi Cielo 120x240 cm Matte with a composition of Rilievo #3 Ombra, the floor in Nebbia 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm"
+    ],
+    "source": {
+      "el": "Florim, RILIEVI - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, RILIEVI - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Rilievi",
+        "en": "Rilievi catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rilievi (αγγλικά)",
+        "en": "Rilievi technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

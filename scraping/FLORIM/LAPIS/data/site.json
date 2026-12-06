@@ -1,0 +1,99 @@
+{
+  "slug": "florim-lapis",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Επανέκδοση τριών κεραμικών βάζων, ίδιων στο σχήμα και διαφορετικών στο μέγεθος, που σχεδίασαν οι Achille και Pier Giacomo Castiglioni για τη CEDIT το 1968.",
+      "en": "A re-edition of three ceramic vases, identical in shape and different in size, that Achille and Pier Giacomo Castiglioni designed for CEDIT in 1968."
+    },
+    "intro": {
+      "el": "Η σχεδιαστική έρευνα, με την προσοχή στη λεπτομέρεια που χαρακτηρίζει τις εμβληματικές δημιουργίες των δύο σχεδιαστών, οδήγησε σε μια οικογένεια τριών βάζων ίδιων στο σχήμα αλλά διαφορετικών στο μέγεθος, με μια ιδιαίτερα πρωτότυπη σιλουέτα: η απολύτως κυκλική γεωμετρία του στομίου, προεκτεινόμενη κατακόρυφα, κλείνει πάνω στον εαυτό της, σαν μικρή κανάτα με αιχμηρό πάτο. Τα αρχικά χρώματα των εκδόσεων του 1968, γκρι, καφέ και κόκκινο, όλα σε σκούρους τόνους, ονομάζονταν «Fumo», «Castoro» και «Ciliegia»· οι σημερινές εκδοχές, γκρι, μπλε και κόκκινο, ονομάζονται αντίστοιχα «Fumo», «Notte» και «Ciliegia».",
+      "en": "The design research, carried out with the usual attention to detail that distinguishes the iconic creations of the two designers, led to a family of three vases identical in shape but different in size, characterized by a decidedly original silhouette: the perfectly circular geometry of the mouths of the containers, extruded vertically, is shaped to close in on itself, similar to that of a small pitcher with a sharp bottom. The original colors of the 1968 editions—gray, brown, and red, all with dark tones—were named \"Fumo,\" \"Castoro,\" and \"Ciliegia\"; the current color interpretations—gray, blue, and red—are respectively named \"Fumo,\" \"Notte,\" and \"Ciliegia.\""
+    },
+    "source": "Florim, Lapis collection page (en): the summary from the third paragraph («In 1968, Achille and Pier Giacomo Castiglioni were commissioned by CEDIT to design ceramic objects …»), the fourth («… a family of three vases identical in shape but different in size …») and the fifth («… a meticulous re-edition of Lapis in the three original formats …»); the intro is the fourth and seventh paragraphs, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "Τρία βάζα ίδια στο σχήμα και διαφορετικά στο μέγεθος, σε Fumo, Notte και Ciliegia",
+      "en": "Three vases identical in shape and different in size, in Fumo, Notte and Ciliegia"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Achille and Pier Giacomo Castiglioni",
+      "words": true
+    }
+  ],
+  "glossary": {},
+  "surfaces": [],
+  "optionImages": [],
+  "applications": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/lapis_012.jpg",
+      "alt": {
+        "el": "Τα τρία μεγέθη του βάζου Lapis σε ένα χρώμα, στη σειρά",
+        "en": "The three sizes of the Lapis vase in one colour, in a row"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/lapis_014.jpg",
+      "alt": {
+        "el": "Τρία βάζα Lapis σε διαφορετικά μεγέθη και χρώματα πάνω σε στρογγυλό μαρμάρινο τραπέζι",
+        "en": "Three Lapis vases of different sizes and colours on a round marble table"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/cat_lapis.pdf",
+      "label": {
+        "el": "Κατάλογος Lapis",
+        "en": "Lapis catalogue"
+      }
+    }
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text)."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "Lapis is a family of three ceramic vases, not a tile: the page prints no article, code, size, thickness, surface or colour list, so the record shows no product; the three formats and the colours Fumo, Notte and Ciliegia are named in its text only. The catalogue (cat_lapis.pdf) prints the 1968 commission's «25-30 cm» but no size of the re-edition. It is filed under Florim's tiles as every CEDIT collection of this import; whether the site should carry it is the owner's call.",
+    "The page's author field is empty; its first heading and its text name Achille and Pier Giacomo Castiglioni as the vases' designers, stated as a key fact («Δημιουργός / Author») as the heading prints them.",
+    "No setting photograph has a Florim list of the products it shows: the alt texts name the collection only."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Batch e, 2026-12-06: the 13 setting photographs seen on per/LAPIS/contact.jpg (all three vases, none with a Florim list) and the two chosen at 700 px; hero the page's cover (lapis_014.jpg), card lapis_012.jpg. No band: no photograph is at least 1.75 times as wide as tall (the widest are 1.50).",
+    "Batch e: built by RECIPE 3.11 (name, copy, photographs, the catalogue on request; no surfaces, options or products).",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key."
+  ]
+}

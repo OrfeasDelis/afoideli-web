@@ -1,0 +1,516 @@
+{
+  "id": "florim-araldica",
+  "slug": "florim-araldica",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Araldica - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/CEDIT_libro-autore-ARALDICA_2021 - ok.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1df521a0-7d4e-4b52-ad46-160dd79b61b5/pdf/CEDIT_libro-autore-ARALDICA_2021%20-%20ok.pdf",
+      "page": "PDF page 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Araldica - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/composizioni-elementi-gamma-araldica.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3260d6c5-066c-4ec7-81d1-412d754eba82/pdf/composizioni-elementi-gamma-araldica.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, ARALDICA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/1864 - EN - ARALDICA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a7d9d9ae-4433-4714-a715-c417c26a704d/pdf/1864%20-%20EN%20-%20ARALDICA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Araldica - Warnings decors, document (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/avvertenze-decori_araldica.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c911784-bd23-4a30-8bcb-906897406e00/pdf/avvertenze-decori_araldica.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/araldica",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Federico Pepe as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Araldica's author's book) on its size tables, PDF pages 58 (the Base colours, Blasone and Triangoli) and 63 (Cemento, the engraved Cemento - Blasone slabs and the skirting), with the colour, size and finish the page gives it; read on the rendered pages, since the tables print the sizes as column heads.",
+    "Uses: wall and floor from the catalogue's size tables (PDF pages 58 and 63), whose legend prints «Wall application» and «Floor application»: they mark Cemento and the Cemento - Blasone slabs for wall and floor, the Base colours, Blasone and Triangoli for the wall only.",
+    "The technical table is the sheet's (ARALDICA - Technical Features: one 6 mm page, one column). The sheet notes under its table, in Italian, that it applies to the colour Cemento only («La presenta scheda è applicabile solo al colore Cemento»): it prints no figures for the decorated Base colours. Its joint note is printed in Italian only and is not stated as a fact.",
+    "Florim's «Araldica - Warnings decors» sheet (avvertenze-decori_araldica.pdf, not offered as a download) says the decorated slabs may show irregularities in drawing and colour from slab to slab, which are not defects, and are to be cleaned with water or neutral soap only, never with abrasive substances.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's loft Base Azzurro 120x240 cm (763507), Cemento 120x240 cm (763523) and Blasone Azzurro (763511); the head's restaurant Base Corallo 120x240 cm (763509), Cemento 120x120 cm (763525), Blasone Corallo (763513) and Triangoli Corallo (763517).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Araldica collection page (en): the summary from the third paragraph («… the large ceramic wall covering slab … a varied chromatic mixture inspired by traditional marbled paper»), the fourth («… alluding to the imagery of heraldry …») and the colour list (Cemento); the intro is the third and fourth paragraphs, as printed) and awaits the owner's review."
+  ],
+  "name": "Araldica",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "decorative",
+  "summary": {
+    "el": "Μεγάλες πλάκες από γρες πορσελανάτο σε χρωματικό μείγμα εμπνευσμένο από το παραδοσιακό μαρμαρόχαρτο, με εραλδικά γραφικά, και το απλό Cemento.",
+    "en": "Large porcelain stoneware slabs in a chromatic mixture inspired by traditional marbled paper, with heraldic graphics, and the plain Cemento."
+  },
+  "intro": {
+    "el": "Στη μεγάλη κλίμακα της κεραμικής πλάκας επένδυσης τοίχου, οι οπτικές υφές που επεξεργάστηκε ο Pepe παίρνουν μια υπνωτική και συναρπαστική μορφή, ένα ποικίλο χρωματικό μείγμα εμπνευσμένο από το παραδοσιακό μαρμαρόχαρτο. Ορισμένες από τις λύσεις του Pepe αντιπαραθέτουν δύο διακριτά γραμμικά γραφικά με κέντρο τη γεωμετρία της πλάκας: τη μορφή ενός «θυρεού», ενός οικόσημου σαν σύνθετη ασπίδα που παραπέμπει στην εικονογραφία της εραλδικής, και το σχήμα μιας «κλεψύδρας», που προκύπτει από την αντιπαράθεση δύο ισοσκελών τριγώνων.",
+    "en": "On the macro-dimension of the large ceramic wall covering slab, the visual textures elaborated by Pepe take on a configuration that is hypnotic and fascinating, resembling a varied chromatic mixture inspired by traditional marbled paper. Some of the solutions designed by Pepe involve the juxtaposition of two distinct linear graphics centered on the geometry of the slab: the figure of a \"blazon\" - a coat of arms similar to a composite shield, alluding to the imagery of heraldry, and the shape of an \"hourglass,\" originating from the opposition of two isosceles triangles."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Ο κατάλογος προορίζει το Cemento και τις χαραγμένες πλάκες Cemento - Blasone για τοίχους και δάπεδα, τα Base με τα Blasone και Triangoli τους μόνο για τοίχους.",
+      "en": "The catalogue marks Cemento and its engraved Cemento - Blasone slabs for walls and floors, the Base colours with their Blasone and Triangoli for walls only."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Federico Pepe"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (Cemento) · διακοσμημένο γρες πορσελανάτο (Base)",
+        "en": "Fine porcelain stoneware (Cemento) · Decorated porcelain stoneware (Base)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/florim/araldica/763525-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "base-corallo",
+      "name": "Base Corallo",
+      "swatch": "/media/florim/araldica/763509-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "base-grigio",
+      "name": "Base Grigio",
+      "swatch": "/media/florim/araldica/763508-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "base-azzurro",
+      "name": "Base Azzurro",
+      "swatch": "/media/florim/araldica/763507-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "base-blu",
+      "name": "Base Blu",
+      "swatch": "/media/florim/araldica/763506-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cemento": "763523"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cemento": "763525"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cemento": "763526"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "base-corallo": "763509",
+          "base-grigio": "763508",
+          "base-azzurro": "763507",
+          "base-blu": "763506"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "cemento": {
+      "matte": {
+        "src": "/media/florim/araldica/763525-01.webp",
+        "swatch": "/media/florim/araldica/763525-01.webp"
+      }
+    },
+    "base-corallo": {
+      "glossy": {
+        "src": "/media/florim/araldica/763509-01.webp",
+        "swatch": "/media/florim/araldica/763509-01.webp"
+      }
+    },
+    "base-grigio": {
+      "glossy": {
+        "src": "/media/florim/araldica/763508-01.webp",
+        "swatch": "/media/florim/araldica/763508-01.webp"
+      }
+    },
+    "base-azzurro": {
+      "glossy": {
+        "src": "/media/florim/araldica/763507-01.webp",
+        "swatch": "/media/florim/araldica/763507-01.webp"
+      }
+    },
+    "base-blu": {
+      "glossy": {
+        "src": "/media/florim/araldica/763506-01.webp",
+        "swatch": "/media/florim/araldica/763506-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/araldica/1864-009.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Σοφίτα με πλίνθινες καμάρες, πάγκο κουζίνας, καναπέ και πολυθρόνα, ένας τοίχος σε Araldica Base Azzurro 120x240 cm Glossy με Blasone Azzurro, το δάπεδο σε Cemento 120x240 cm Matte",
+        "en": "A loft with brick arches, a kitchen counter, a sofa and an armchair, a wall in Araldica Base Azzurro 120x240 cm Glossy with Blasone Azzurro, the floor in Cemento 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/araldica/1864-001.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Εστιατόριο με κόκκινους καναπέδες και στρογγυλά τραπέζια, ο τοίχος σε Araldica Base Corallo 120x240 cm Glossy με Blasone Corallo και Triangoli Corallo, το δάπεδο σε Cemento 120x120 cm Matte",
+        "en": "A restaurant with red banquettes and round tables, the wall in Araldica Base Corallo 120x240 cm Glossy with Blasone Corallo and Triangoli Corallo, the floor in Cemento 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm"
+    ],
+    "source": {
+      "el": "Florim, ARALDICA - Technical Features: σελίδα 1, 6 mm (MATTE (Cemento))",
+      "en": "Florim, ARALDICA - Technical Features: page 1, 6 mm (MATTE (Cemento))"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Araldica",
+        "en": "Araldica catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Araldica (αγγλικά)",
+        "en": "Araldica technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

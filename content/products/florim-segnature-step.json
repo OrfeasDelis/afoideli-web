@@ -1,0 +1,155 @@
+{
+  "id": "florim-segnature-step",
+  "slug": "florim-segnature-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Segnature - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/CED-Segnature-LibroAutore-0925.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0ce455e-8dce-42a9-9643-64497628bdbf/pdf/CED-Segnature-LibroAutore-0925.pdf",
+      "page": "PDF page 28",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, SEGNATURE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/2584 - SEGNATURE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/536c1f63-7ad8-4acf-8f74-96ccdbb85cd8/pdf/2584%20-%20SEGNATURE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Segnature (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/Segnature (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4ec41b3e-a5b8-4b5d-9382-408c6343a14f/pdf/Segnature%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/segnature",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-segnature",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "foglio-corteccia": "785713",
+        "foglio-pergamena": "785711",
+        "foglio-sesamo": "785712",
+        "foglio-silice": "785714"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "foglio-corteccia",
+      "name": "Foglio Corteccia",
+      "swatch": "/media/florim/segnature/785446.webp",
+      "status": "documented",
+      "note": {
+        "el": "785713",
+        "en": "785713"
+      }
+    },
+    {
+      "id": "foglio-pergamena",
+      "name": "Foglio Pergamena",
+      "swatch": "/media/florim/segnature/785444.webp",
+      "status": "documented",
+      "note": {
+        "el": "785711",
+        "en": "785711"
+      }
+    },
+    {
+      "id": "foglio-sesamo",
+      "name": "Foglio Sesamo",
+      "swatch": "/media/florim/segnature/785445.webp",
+      "status": "documented",
+      "note": {
+        "el": "785712",
+        "en": "785712"
+      }
+    },
+    {
+      "id": "foglio-silice",
+      "name": "Foglio Silice",
+      "swatch": "/media/florim/segnature/785447.webp",
+      "status": "documented",
+      "note": {
+        "el": "785714",
+        "en": "785714"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-segnature-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-segnature-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "florim-chimera-decoro-ritmo-120x240",
+  "slug": "florim-chimera-decoro-ritmo-120x240",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Chimera - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/60d90fe9-ac51-406e-8efb-d57e082c5ca1/pdf/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "page": "PDF page 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Chimera - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/chimera_composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/154c5722-77f8-4748-b2d7-cb7f55bc6b6a/pdf/chimera_composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, CHIMERA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/2265 - CHIMERA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2f743e80-0102-4621-a145-f339e5a4703c/pdf/2265%20-%20CHIMERA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/chimera",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro ritmo 120x240",
+  "brand": "florim",
+  "collection": "florim-chimera",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "ritmo-azzurro": "769442",
+        "ritmo-beige": "769441"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ritmo-azzurro",
+      "name": "Ritmo Azzurro",
+      "swatch": "/media/florim/chimera/769467-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "769442",
+        "en": "769442"
+      },
+      "image": 0
+    },
+    {
+      "id": "ritmo-beige",
+      "name": "Ritmo Beige",
+      "swatch": "/media/florim/chimera/769466-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "769441",
+        "en": "769441"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x240"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-chimera-decoro-ritmo-120x240/769442.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro ritmo 120x240 Ritmo Azzurro, διακοσμητικό",
+        "en": "Decoro ritmo 120x240 Ritmo Azzurro, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-chimera-decoro-ritmo-120x240/769441.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro ritmo 120x240 Ritmo Beige, διακοσμητικό",
+        "en": "Decoro ritmo 120x240 Ritmo Beige, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-chimera-decoro-ritmo-120x240/769442.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro ritmo 120x240 Ritmo Azzurro, διακοσμητικό",
+        "en": "Decoro ritmo 120x240 Ritmo Azzurro, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

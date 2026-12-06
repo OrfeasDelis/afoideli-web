@@ -1,0 +1,133 @@
+{
+  "id": "florim-archeologie-skirting-board",
+  "slug": "florim-archeologie-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Archeologie - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/CEDIT_libro-autore-ARCHEOLOGIE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/75e9fad2-ca8b-493e-89a7-f680193b348c/pdf/CEDIT_libro-autore-ARCHEOLOGIE_2021.pdf",
+      "page": "PDF page 48",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, ARCHEOLOGIE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/2088 - ARCHEOLOGIE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/edc3127e-9ef8-4279-abbf-2dcdb2a446af/pdf/2088%20-%20ARCHEOLOGIE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Archeologie, certificate (PDF)",
+      "file": "scraping/FLORIM/ARCHEOLOGIE/raw/documents/Leed Letter Archeologie.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/249ce7b6-61a8-4d02-86d0-171da291896c/pdf/Leed%20Letter%20Archeologie.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/archeologie",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-archeologie",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "archeologie-bianco": "752551",
+        "archeologie-grigio": "752550"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "archeologie-bianco",
+      "name": "Archeologie Bianco",
+      "swatch": "/media/florim/archeologie/752547.webp",
+      "status": "documented",
+      "note": {
+        "el": "752551",
+        "en": "752551"
+      }
+    },
+    {
+      "id": "archeologie-grigio",
+      "name": "Archeologie Grigio",
+      "swatch": "/media/florim/archeologie/752546.webp",
+      "status": "documented",
+      "note": {
+        "el": "752550",
+        "en": "752550"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-archeologie-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-archeologie-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

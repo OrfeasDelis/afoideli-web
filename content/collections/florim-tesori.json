@@ -1,0 +1,547 @@
+{
+  "id": "florim-tesori",
+  "slug": "florim-tesori",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Tesori - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/CEDIT_libro-autore-TESORI_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e4dbc797-218a-4fde-9226-0e48180948e6/pdf/CEDIT_libro-autore-TESORI_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/tesori-composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0f7ea85-bbf7-4553-b7e1-e86b1d863f90/pdf/tesori-composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, TESORI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/2087 - TESORI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b7440ad-163a-4a9b-bf83-5581ed445c83/pdf/2087%20-%20TESORI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/avvertenze-decori_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba4679f5-e425-4c2a-881c-b9a16fdd8ef1/pdf/avvertenze-decori_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Tesori, certificate (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/leed_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24fe20d7-f405-4415-a633-8add28ebd0d0/pdf/leed_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tesori",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page names Matteo Nunziati as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Tesori's author's book) on its size tables, PDF pages 59 (slabs and skirting) and 67 (the decorated slabs, by «Metal finish selection»: semplice, oro, argento, bronzo), with the colour, size and finish the page gives it; read on the rendered pages, since the tables print the sizes as column heads.",
+    "Uses: wall and floor from the catalogue's size tables (PDF pages 59 and 67), whose legend prints «Wall application» and «Floor application»: they mark the slabs for wall and floor and the decorated slabs for the wall only.",
+    "Florim's «Tesori - Warnings - decors» sheet (avvertenze-decori_tesori.pdf, not offered as a download) says the decors' metallic applications may show irregularities, may lose their shine over time and take on the colour of antique metal, and must be cleaned with water or neutral soap only, never with abrasive substances.",
+    "The technical table is the sheet's (TESORI - Technical Features: one 6 mm page, one MATTE column). The sheet prints under its table «The data in the table do not apply to decorated products»: the table speaks for the plain slabs, not for the decors. It prints no slip resistance other than the wet dynamic coefficient of friction.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Lino Bianco 120x240 cm (752045) and Decoro Monile bianco Oro (752609); the head's reception area Lino Bianco 120x240 cm (752045) and Decoro Broccato bianco Bronzo and Semplice (752619, 752616).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Tesori collection page (en): the summary from its two headings («Signs, decors and visual patterns from different cultures.», «East and West: their synthesis through Italian eyes.»), the articles' production type («Fine porcelain stoneware») and the author's book's «Metal finish selection» (PDF page 67); the intro is the third paragraph, its two sentences as printed) and awaits the owner's review."
+  ],
+  "name": "Tesori",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "patterned",
+  "summary": {
+    "el": "Πλάκες από λεπτόκοκκο γρες πορσελανάτο με σύμβολα, διακοσμήσεις και μοτίβα από διαφορετικούς πολιτισμούς, Ανατολής και Δύσης· τα διακοσμητικά με επιλογή μεταλλικού φινιρίσματος.",
+    "en": "Fine porcelain stoneware slabs with signs, decors and visual patterns from different cultures, East and West, the decors with a choice of metal finish."
+  },
+  "intro": {
+    "el": "Με τη συλλογή Tesori, οι επιφάνειες από γρες πορσελανάτο τίθενται στην υπηρεσία του σχεδιασμού. Μέσα από τα μοτίβα των επιφανειών της Tesori, τα ιταλικά κεραμικά παραπέμπουν σε μια εξωτική, ανατολίτικη εικονογραφία, υποβάλλοντας την ιδέα ενός ταξιδιού εξερεύνησης που παίρνει τη μορφή μιας πολύτιμης και συναρπαστικής πολιτισμικής ανταλλαγής.",
+    "en": "With the Tesori collection, porcelain stoneware surfaces are placed at the service of design. Through the patterns on the surfaces of Tesori Italian ceramics evoke an exotic, Eastern imagery, suggesting the idea of an exploratory journey that takes on the contours of a precious and fascinating cultural exchange."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends a 2 mm grout joint for single-format layouts and a 3 mm grout joint when combining different formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Matteo Nunziati"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "lino-bianco",
+      "name": "Lino Bianco",
+      "swatch": "/media/florim/tesori/752594-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "anelli-bianco",
+      "name": "Anelli Bianco",
+      "swatch": "/media/florim/tesori/752047-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "monile-bianco",
+      "name": "Monile Bianco",
+      "swatch": "/media/florim/tesori/752048-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "broccato-bianco",
+      "name": "Broccato Bianco",
+      "swatch": "/media/florim/tesori/752046-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lino-grigio",
+      "name": "Lino Grigio",
+      "swatch": "/media/florim/tesori/752595-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "anelli-grigio",
+      "name": "Anelli Grigio",
+      "swatch": "/media/florim/tesori/752051-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "monile-grigio",
+      "name": "Monile Grigio",
+      "swatch": "/media/florim/tesori/752052-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "broccato-grigio",
+      "name": "Broccato Grigio",
+      "swatch": "/media/florim/tesori/752050-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "lino-bianco": "752045",
+          "anelli-bianco": "752047",
+          "monile-bianco": "752048",
+          "broccato-bianco": "752046",
+          "lino-grigio": "752049",
+          "anelli-grigio": "752051",
+          "monile-grigio": "752052",
+          "broccato-grigio": "752050"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "lino-bianco": "752594",
+          "lino-grigio": "752595"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "lino-bianco": "752598",
+          "lino-grigio": "752599"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "lino-bianco": {
+      "matte": {
+        "src": "/media/florim/tesori/752594-01.webp",
+        "swatch": "/media/florim/tesori/752594-01.webp"
+      }
+    },
+    "anelli-bianco": {
+      "matte": {
+        "src": "/media/florim/tesori/752047-01.webp",
+        "swatch": "/media/florim/tesori/752047-01.webp"
+      }
+    },
+    "monile-bianco": {
+      "matte": {
+        "src": "/media/florim/tesori/752048-01.webp",
+        "swatch": "/media/florim/tesori/752048-01.webp"
+      }
+    },
+    "broccato-bianco": {
+      "matte": {
+        "src": "/media/florim/tesori/752046-01.webp",
+        "swatch": "/media/florim/tesori/752046-01.webp"
+      }
+    },
+    "lino-grigio": {
+      "matte": {
+        "src": "/media/florim/tesori/752595-01.webp",
+        "swatch": "/media/florim/tesori/752595-01.webp"
+      }
+    },
+    "anelli-grigio": {
+      "matte": {
+        "src": "/media/florim/tesori/752051-01.webp",
+        "swatch": "/media/florim/tesori/752051-01.webp"
+      }
+    },
+    "monile-grigio": {
+      "matte": {
+        "src": "/media/florim/tesori/752052-01.webp",
+        "swatch": "/media/florim/tesori/752052-01.webp"
+      }
+    },
+    "broccato-grigio": {
+      "matte": {
+        "src": "/media/florim/tesori/752050-01.webp",
+        "swatch": "/media/florim/tesori/752050-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/tesori/2087-017.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα, δύο νιπτήρες και χρυσό πολυέλαιο, ο τοίχος πίσω από την μπανιέρα σε Tesori Decoro Monile bianco Oro 120x240 cm, το δάπεδο και οι άλλοι τοίχοι σε Lino Bianco 120x240 cm Matte",
+        "en": "A bathroom with a freestanding bath, two washbasins and a gold chandelier, the wall behind the bath in Tesori Decoro Monile bianco Oro 120x240 cm, the floor and the other walls in Lino Bianco 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/tesori/2087-021.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Χώρος υποδοχής με λευκό πάγκο, πράσινες πολυθρόνες και χαμηλό τραπέζι, ο πίσω τοίχος σε Tesori Decoro Broccato bianco Bronzo και Semplice 120x240 cm, το δάπεδο σε Lino Bianco 120x240 cm Matte",
+        "en": "A reception area with a white counter, green armchairs and a low table, the back wall in Tesori Decoro Broccato bianco Bronzo and Semplice 120x240 cm, the floor in Lino Bianco 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm"
+    ],
+    "source": {
+      "el": "Florim, TESORI - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, TESORI - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Tesori",
+        "en": "Tesori catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Tesori (αγγλικά)",
+        "en": "Tesori technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

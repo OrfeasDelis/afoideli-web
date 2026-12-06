@@ -1,0 +1,945 @@
+{
+  "id": "florim-matrice",
+  "slug": "florim-matrice",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Matrice - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae79fc71-e8ca-493d-8eb6-99e58b96d910/pdf/CEDIT_libro-autore-MATRICE_2021.pdf",
+      "page": "PDF page 57",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/avvertenze-decori_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eef8ec40-59b1-4ad3-9ae5-7de983c71768/pdf/avvertenze-decori_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, MATRICE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/2081 - EN - MATRICE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b74bfa44-0a6d-4a84-b7b9-e48f4b49155c/pdf/2081%20-%20EN%20-%20MATRICE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Matrice - Potential Decorative Effects Trama, document (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/combinazioni_trama_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/597e459c-de9e-406e-bd8e-2a0ffc664a35/pdf/combinazioni_trama_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice6.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb564d42-dcad-409b-9c1e-61d9dc4b8660/pdf/leed_matrice6.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Matrice, certificate (PDF)",
+      "file": "scraping/FLORIM/MATRICE/raw/documents/leed_matrice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9a3a6bec-cb5a-4542-9280-18221cbd93c0/pdf/leed_matrice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/matrice",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names «BRH+ | Barbara Brondi & Marco Rainò» as the collection's authors, stated as a key fact («Δημιουργός / Author») as printed; it names no designer.",
+    "The thickness is in conflict between the sources (the record's flag): 9 mm on the page and on the technical sheet's 9 mm page, 10 mm in the author's book of 2021 (PDF pages 57, 62 and 65). The 6 mm slabs, Trama 1 and the 10 mm skirting are printed alike in all of them.",
+    "Every code of the page is printed in the catalogue (Matrice's author's book) on its size tables, PDF pages 57 (tiles and skirting), 59 (Trama 1), 62 (Trama 2) and 65 (Trama 3), with the colour and size the page gives it; read on the rendered pages, since the tables print the sizes as column heads. The book also prints 80x180 and 40x180 cm tiles in every colour, which the page does not list: not shown.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 57), whose legend prints «Wall application» and «Floor application» and marks every tile for both.",
+    "Florim's «Matrice - Warnings - decors» sheet (avvertenze-decori_matrice.pdf, not offered as a download) says the Trama 1 slabs are supplied with a backing mesh glued to their back, the Trama 1 and Trama 2 decors without the grout of their engravings, to be applied during installation with a 3 mm joint, and that grout residues and later dirt are to be removed with water and neutral soap, never with chemicals, powder detergents or abrasive sponges.",
+    "The technical table is the sheet's (MATRICE - Technical Features): its 6 mm page in one MATTE column, its 9 mm page in five, by colour as the sheet heads them (Rilievo/Forma, Traccia/Struttura, Essenza, Sostanza, and MATTE SOFT, Aura's surface). The sheet prints two of those heads broken over three lines inside the words («MATTE (Ril / ievo/Form / a)», «MATTE (Tr / accia/Stru / ttura)»): shown whole, as the colour names they break. A cell is empty where its page prints no such row (the slip rows on the 6 mm page, the release of hazardous substances on the 9 mm page); a cell printed «-» is shown as printed.",
+    "Trama 1's B1 (752731) prints the surface «Matte - R9», where the other Trama 1 rows print «Matte»: shown as printed.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's house Forma, Rilievo and Sostanza 80x80 cm (752707, 752706, 752703); the head's room Trama 2 F1, F2 and F3 (752743, 752744, 752745).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Matrice collection page (en): the summary from the third paragraph («… Italian modernist architecture and studying the particular harmony of the exposed concrete compositions …»), the authors' «graphic patterning inspired by the human actions of weaving and embroidering», the author's book's «Possible engraved patterning» (PDF page 59) and the articles' production type («Fine porcelain stoneware»); the intro is the page's second heading and its third paragraph, as printed) and awaits the owner's review."
+  ],
+  "flags": [
+    "Two sources print two thicknesses for the same tiles: the page data and the technical sheet («MATRICE - Technical Features», its 9 mm page, PDF page 2) print 9 mm for the 80x80, 40x80 and 20x80 cm tiles of all seven colours and for the Trama 2 and Trama 3 decors, while the author's book of 2021 (CEDIT_libro-autore-MATRICE_2021.pdf) prints 10 mm for them (PDF pages 57, 62 and 65). A size row cannot be shown without a thickness, and withholding their codes would drop the formats and five of the seven colours, so the size rows and decors show the page's 9 mm, as the sheet prints it, and this flag keeps the record unpublished, with its products, which cannot be published while their collection is not, until the maker or the owner says which is right."
+  ],
+  "name": "Matrice",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο εμπνευσμένο από το εμφανές σκυρόδεμα της ιταλικής μοντερνιστικής αρχιτεκτονικής, με χαραγμένα διακοσμητικά Trama εμπνευσμένα από την ύφανση και το κέντημα.",
+    "en": "Fine porcelain stoneware drawing on the exposed concrete of Italian modernist architecture, with engraved Trama decors inspired by weaving and embroidering."
+  },
+  "intro": {
+    "el": "Ένας άτλαντας σημείων που συνδυάζονται με πολλούς τρόπους. Ο σχεδιασμός της Matrice οδήγησε στην επανεφεύρεση μιας σειράς φινιρισμάτων για το γρες πορσελανάτο, που επιτρέπουν πρωτότυπους και πάντα διαφορετικούς συνδυασμούς, αντλώντας έμπνευση και από την ιταλική μοντερνιστική αρχιτεκτονική και μελετώντας την ιδιαίτερη αρμονία των συνθέσεων εμφανούς σκυροδέματος σε ορισμένες λύσεις εκείνης της δημιουργικής περιόδου.",
+    "en": "An atlas of signs that can be assembled in multiple combinations. The design of Matrice has led to the reinvention of a series of finishes applicable to porcelain stoneware, allowing for the creation of original and always different combinations, also drawing on elements of inspiration from Italian modernist architecture and studying the particular harmony of the exposed concrete compositions in some solutions from that creative period."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · 40x80 cm · 20x80 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "BRH+ | Barbara Brondi & Marco Rainò"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "essenza",
+      "name": "Essenza",
+      "swatch": "/media/florim/matrice/752723-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sostanza",
+      "name": "Sostanza",
+      "swatch": "/media/florim/matrice/752724-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aura",
+      "name": "Aura",
+      "swatch": "/media/florim/matrice/752704.webp",
+      "status": "documented"
+    },
+    {
+      "id": "struttura",
+      "name": "Struttura",
+      "swatch": "/media/florim/matrice/752705.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rilievo",
+      "name": "Rilievo",
+      "swatch": "/media/florim/matrice/752706.webp",
+      "status": "documented"
+    },
+    {
+      "id": "forma",
+      "name": "Forma",
+      "swatch": "/media/florim/matrice/752707.webp",
+      "status": "documented"
+    },
+    {
+      "id": "traccia",
+      "name": "Traccia",
+      "swatch": "/media/florim/matrice/752708.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "essenza": "752135",
+          "sostanza": "752136"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "essenza": "752723",
+          "sostanza": "752724"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "essenza": "752725",
+          "sostanza": "752726"
+        }
+      },
+      {
+        "format": "20x80 cm",
+        "thickness": 9,
+        "codes": {
+          "sostanza": "752717"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "sostanza": "752710"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "sostanza": "752703"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "essenza": "752709"
+        }
+      },
+      {
+        "format": "20x80 cm",
+        "thickness": 9,
+        "codes": {
+          "essenza": "752716"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "essenza": "752702"
+        }
+      }
+    ],
+    "matte-soft": [
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "aura": "752704"
+        }
+      },
+      {
+        "format": "20x80 cm",
+        "thickness": 9,
+        "codes": {
+          "aura": "752718"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "aura": "752711"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "struttura": "752705",
+          "rilievo": "752706",
+          "forma": "752707",
+          "traccia": "752708"
+        }
+      },
+      {
+        "format": "20x80 cm",
+        "thickness": 9,
+        "codes": {
+          "struttura": "752719",
+          "rilievo": "752720",
+          "forma": "752721",
+          "traccia": "752722"
+        }
+      },
+      {
+        "format": "40x80 cm",
+        "thickness": 9,
+        "codes": {
+          "struttura": "752712",
+          "rilievo": "752713",
+          "forma": "752714",
+          "traccia": "752715"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "essenza": {
+      "matte": {
+        "src": "/media/florim/matrice/752723-01.webp",
+        "swatch": "/media/florim/matrice/752723-01.webp"
+      }
+    },
+    "sostanza": {
+      "matte": {
+        "src": "/media/florim/matrice/752724-01.webp",
+        "swatch": "/media/florim/matrice/752724-01.webp"
+      }
+    },
+    "aura": {
+      "matte-soft": {
+        "src": "/media/florim/matrice/752704.webp",
+        "swatch": "/media/florim/matrice/752704.webp"
+      }
+    },
+    "struttura": {
+      "matte-r10": {
+        "src": "/media/florim/matrice/752705.webp",
+        "swatch": "/media/florim/matrice/752705.webp"
+      }
+    },
+    "rilievo": {
+      "matte-r10": {
+        "src": "/media/florim/matrice/752706.webp",
+        "swatch": "/media/florim/matrice/752706.webp"
+      }
+    },
+    "forma": {
+      "matte-r10": {
+        "src": "/media/florim/matrice/752707.webp",
+        "swatch": "/media/florim/matrice/752707.webp"
+      }
+    },
+    "traccia": {
+      "matte-r10": {
+        "src": "/media/florim/matrice/752708.webp",
+        "swatch": "/media/florim/matrice/752708.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/matrice/2081-009.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Σπίτι με πισίνα και δύο ξαπλώστρες κάτω από πέργκολα, σε Matrice Forma, Rilievo και Sostanza 80x80 cm",
+        "en": "A house with a swimming pool and two loungers under a pergola, in Matrice Forma, Rilievo and Sostanza 80x80 cm"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/matrice/2081-001.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Δωμάτιο με ανάκλιντρο, σκαμπό και ξύλινη καρέκλα μπροστά σε τοίχο από Matrice Trama 2 F1, F2 και F3 80x80 cm, με χαραγμένες γραμμές",
+        "en": "A room with a daybed, a stool and a wooden chair before a wall in Matrice Trama 2 F1, F2 and F3 80x80 cm, engraved with lines"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "9 mm MATTE (Rilievo/Forma)",
+      "9 mm MATTE (Traccia/Struttura)",
+      "9 mm MATTE (Essenza)",
+      "9 mm MATTE (Sostanza)",
+      "9 mm MATTE SOFT"
+    ],
+    "source": {
+      "el": "Florim, MATRICE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE (Ril ievo/Form a), MATTE (Tr accia/Stru ttura), MATTE (Essenza), MATTE (Sostanza), MATTE SOFT)",
+      "en": "Florim, MATRICE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE (Ril ievo/Form a), MATTE (Tr accia/Stru ttura), MATTE (Essenza), MATTE (Sostanza), MATTE SOFT)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA",
+          "HA",
+          "HA",
+          "HB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R9 (6° < α ≤ 10°)",
+          "-",
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          "-",
+          "-",
+          "-"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Matrice",
+        "en": "Matrice catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Matrice (αγγλικά)",
+        "en": "Matrice technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

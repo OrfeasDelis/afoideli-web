@@ -1,0 +1,198 @@
+{
+  "id": "florim-cromatica-gradiente",
+  "slug": "florim-cromatica-gradiente",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Cromatica - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/CROMATICA/raw/documents/CEDIT_libro-autore-CROMATICA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b4d426b-867e-4aa2-85f7-ddd772f1ca6e/pdf/CEDIT_libro-autore-CROMATICA_2021.pdf",
+      "page": "PDF page 60",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, CROMATICA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CROMATICA/raw/documents/CROMATICA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/519fb5aa-7675-40d1-bfc3-45f0f8d834f1/pdf/CROMATICA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Cromatica, certificate (PDF)",
+      "file": "scraping/FLORIM/CROMATICA/raw/documents/Cromatica.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a33974f-b3e4-47b1-8bd2-e2363eb1bfe1/pdf/Cromatica.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/cromatica",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («bianco-rosa», «grigio-verde»). The rows of «Gradiente» print no colour of the collection as the colour list writes it: each title names its row by «bianco-rosa», «grigio-verde» (collection page data, e.g. «Gradient bianco-rosa - Glossy», code 9000196).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Gradiente",
+  "brand": "florim",
+  "collection": "florim-cromatica",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "360x240",
+      "thickness": 6,
+      "codes": {
+        "bianco-rosa-glossy": "9000196",
+        "bianco-rosa-matte": "9000197",
+        "grigio-verde-matte": "9000199",
+        "grigio-verde-glossy": "9000198"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bianco-rosa-glossy",
+      "name": "bianco-rosa",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "9000196",
+        "en": "9000196"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "bianco-rosa-matte",
+      "name": "bianco-rosa",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "9000197",
+        "en": "9000197"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "grigio-verde-matte",
+      "name": "grigio-verde",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "9000199",
+        "en": "9000199"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 2
+    },
+    {
+      "id": "grigio-verde-glossy",
+      "name": "grigio-verde",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "9000198",
+        "en": "9000198"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "360x240"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-cromatica-gradiente/9000196.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Gradiente bianco-rosa Glossy, διακοσμητικό",
+        "en": "Gradiente bianco-rosa Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-cromatica-gradiente/9000196.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Gradiente bianco-rosa Matte, διακοσμητικό",
+        "en": "Gradiente bianco-rosa Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-cromatica-gradiente/9000198.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Gradiente grigio-verde Matte, διακοσμητικό",
+        "en": "Gradiente grigio-verde Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-cromatica-gradiente/9000198.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Gradiente grigio-verde Glossy, διακοσμητικό",
+        "en": "Gradiente grigio-verde Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-cromatica-gradiente/9000196.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Gradiente bianco-rosa Glossy, διακοσμητικό",
+        "en": "Gradiente bianco-rosa Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

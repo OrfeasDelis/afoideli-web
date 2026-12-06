@@ -1,0 +1,197 @@
+{
+  "id": "florim-chimera-decoro-empatia-60x120",
+  "slug": "florim-chimera-decoro-empatia-60x120",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Chimera - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/60d90fe9-ac51-406e-8efb-d57e082c5ca1/pdf/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "page": "PDF page 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Chimera - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/chimera_composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/154c5722-77f8-4748-b2d7-cb7f55bc6b6a/pdf/chimera_composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, CHIMERA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CHIMERA/raw/documents/2265 - CHIMERA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2f743e80-0102-4621-a145-f339e5a4703c/pdf/2265%20-%20CHIMERA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/chimera",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro empatia 60x120",
+  "brand": "florim",
+  "collection": "florim-chimera",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 6,
+      "codes": {
+        "empatia-bianco-glossy": "769480",
+        "empatia-bianco-matte": "769481",
+        "empatia-nero-glossy": "769482",
+        "empatia-nero-matte": "769483"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "empatia-bianco-glossy",
+      "name": "Empatia Bianco",
+      "swatch": "/media/florim/chimera/769460-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "769480",
+        "en": "769480"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "empatia-bianco-matte",
+      "name": "Empatia Bianco",
+      "swatch": "/media/florim/chimera/769460-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "769481",
+        "en": "769481"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "empatia-nero-glossy",
+      "name": "Empatia Nero",
+      "swatch": "/media/florim/chimera/769462-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "769482",
+        "en": "769482"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "empatia-nero-matte",
+      "name": "Empatia Nero",
+      "swatch": "/media/florim/chimera/769462-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "769483",
+        "en": "769483"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-chimera-decoro-empatia-60x120/769480-01.webp",
+      "width": 710,
+      "height": 1417,
+      "alt": {
+        "el": "Decoro empatia 60x120 Empatia Bianco Glossy, διακοσμητικό",
+        "en": "Decoro empatia 60x120 Empatia Bianco Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-chimera-decoro-empatia-60x120/769481-01.webp",
+      "width": 710,
+      "height": 1417,
+      "alt": {
+        "el": "Decoro empatia 60x120 Empatia Bianco Matte, διακοσμητικό",
+        "en": "Decoro empatia 60x120 Empatia Bianco Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-chimera-decoro-empatia-60x120/769482-01.webp",
+      "width": 710,
+      "height": 1417,
+      "alt": {
+        "el": "Decoro empatia 60x120 Empatia Nero Glossy, διακοσμητικό",
+        "en": "Decoro empatia 60x120 Empatia Nero Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-chimera-decoro-empatia-60x120/769483-01.webp",
+      "width": 710,
+      "height": 1417,
+      "alt": {
+        "el": "Decoro empatia 60x120 Empatia Nero Matte, διακοσμητικό",
+        "en": "Decoro empatia 60x120 Empatia Nero Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-chimera-decoro-empatia-60x120/769480-01.webp",
+      "width": 710,
+      "height": 1417,
+      "alt": {
+        "el": "Decoro empatia 60x120 Empatia Bianco Glossy, διακοσμητικό",
+        "en": "Decoro empatia 60x120 Empatia Bianco Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

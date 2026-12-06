@@ -1,0 +1,128 @@
+{
+  "id": "florim-araldica-skirting-board",
+  "slug": "florim-araldica-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Araldica - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/CEDIT_libro-autore-ARALDICA_2021 - ok.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1df521a0-7d4e-4b52-ad46-160dd79b61b5/pdf/CEDIT_libro-autore-ARALDICA_2021%20-%20ok.pdf",
+      "page": "PDF page 63",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Araldica - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/composizioni-elementi-gamma-araldica.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3260d6c5-066c-4ec7-81d1-412d754eba82/pdf/composizioni-elementi-gamma-araldica.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, ARALDICA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/1864 - EN - ARALDICA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a7d9d9ae-4433-4714-a715-c417c26a704d/pdf/1864%20-%20EN%20-%20ARALDICA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Araldica - Warnings decors, document (PDF)",
+      "file": "scraping/FLORIM/ARALDICA/raw/documents/avvertenze-decori_araldica.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7c911784-bd23-4a30-8bcb-906897406e00/pdf/avvertenze-decori_araldica.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/araldica",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-araldica",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "cemento": "763527"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/florim/araldica/763525-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "763527",
+        "en": "763527"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-araldica-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-araldica-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

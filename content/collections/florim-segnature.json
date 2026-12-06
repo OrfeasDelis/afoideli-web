@@ -1,0 +1,683 @@
+{
+  "id": "florim-segnature",
+  "slug": "florim-segnature",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Segnature - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/CED-Segnature-LibroAutore-0925.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0ce455e-8dce-42a9-9643-64497628bdbf/pdf/CED-Segnature-LibroAutore-0925.pdf",
+      "page": "PDF page 28",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, SEGNATURE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/2584 - SEGNATURE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/536c1f63-7ad8-4acf-8f74-96ccdbb85cd8/pdf/2584%20-%20SEGNATURE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Segnature (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/SEGNATURE/raw/documents/Segnature (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4ec41b3e-a5b8-4b5d-9382-408c6343a14f/pdf/Segnature%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/segnature",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Cristina Celestino as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "The catalogue (Segnature's author's book) prints 44 of the page's 50 codes on its size table, PDF page 28, each with the colour, size and finish the page gives it; read on the rendered page, since the table prints the sizes as column heads. It calls the Foglio tiles' «Smart In&Out - R11 + PTV» surface «Grip ptv».",
+    "The Mosaico (six codes, 787438 to 787443, 30x60) is printed on the page only: the author's book does not show it, so its codes have no second source, and the page gives none of its rows a photograph, so its card has no picture. Of the Decoro 5x10 and 5x20 rows, nine print no photograph: those finishes show none.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 28), whose legend prints «Wall application» and «Floor application»: it marks the Fibra colours (and their 5x10 and 5x20 decors) for the wall only and the Foglio colours (with their step and skirting) for the floor only.",
+    "The technical table is the sheet's (SEGNATURE - Technical Features: one 9 mm page, MATTE and GRIP columns; GRIP is the Foglio tiles' Smart In&Out - R11 + PTV surface). Its MATTE column prints the BCRA friction «> 0,40 (Foglio)» and «-» for the pendulum test, both shown as printed.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's Fibra Cardo 120x120 cm (785436) and Foglio Pergamena 120x120 cm (785444); the head's the same two and Fibra Corteccia 5x20 (786050).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Segnature collection page (en): the summary from its heading («Warm and subtle tones, inspired by the colors of nature»), the third paragraph («Inspired by the regular patterns of crepe paper and the delicate veins of the plant world, particularly their leaf structures …») and the articles' production type («Fine porcelain stoneware»); the intro is the page's designer sentence, as printed) and awaits the owner's review."
+  ],
+  "name": "Segnature",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο σε ζεστούς, διακριτικούς τόνους εμπνευσμένους από τα χρώματα της φύσης, με υφές από το κρεπ χαρτί και τα νεύρα των φύλλων.",
+    "en": "Fine porcelain stoneware in warm and subtle tones inspired by the colours of nature, its textures drawn from crepe paper and the veins of leaves."
+  },
+  "intro": {
+    "el": "Η Segnature εμπνέεται από τα λεπτά νεύρα του φυτικού κόσμου, τις διακριτικές δομές του κρεπ χαρτιού και ορισμένες λιτές γεωμετρίες υφασμάτινων μοτίβων.",
+    "en": "The inspirations for Segnature come from the delicate veins of the plant world, the subtle structures of crepe paper, and certain minimal geometries of textile patterns."
+  },
+  "facts": [
+    {
+      "el": "10 χρώματα",
+      "en": "10 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Ο κατάλογος προορίζει τα Fibra για τοίχους και τα Foglio για δάπεδα.",
+      "en": "The catalogue marks the Fibra colours for walls and the Foglio colours for floors."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Cristina Celestino"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "fibra-pergamena",
+      "name": "Fibra Pergamena",
+      "swatch": "/media/florim/segnature/785432.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fibra-sesamo",
+      "name": "Fibra Sesamo",
+      "swatch": "/media/florim/segnature/785433.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fibra-lago",
+      "name": "Fibra Lago",
+      "swatch": "/media/florim/segnature/785434.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fibra-cedro-rosa",
+      "name": "Fibra Cedro Rosa",
+      "swatch": "/media/florim/segnature/785435.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fibra-cardo",
+      "name": "Fibra Cardo",
+      "swatch": "/media/florim/segnature/785436.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fibra-corteccia",
+      "name": "Fibra Corteccia",
+      "swatch": "/media/florim/segnature/785437.webp",
+      "status": "documented"
+    },
+    {
+      "id": "foglio-pergamena",
+      "name": "Foglio Pergamena",
+      "swatch": "/media/florim/segnature/785444.webp",
+      "status": "documented"
+    },
+    {
+      "id": "foglio-sesamo",
+      "name": "Foglio Sesamo",
+      "swatch": "/media/florim/segnature/785445.webp",
+      "status": "documented"
+    },
+    {
+      "id": "foglio-corteccia",
+      "name": "Foglio Corteccia",
+      "swatch": "/media/florim/segnature/785446.webp",
+      "status": "documented"
+    },
+    {
+      "id": "foglio-silice",
+      "name": "Foglio Silice",
+      "swatch": "/media/florim/segnature/785447.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "fibra-pergamena": "785432",
+          "fibra-sesamo": "785433",
+          "fibra-lago": "785434",
+          "fibra-cedro-rosa": "785435",
+          "fibra-cardo": "785436",
+          "fibra-corteccia": "785437",
+          "foglio-pergamena": "785444",
+          "foglio-sesamo": "785445",
+          "foglio-corteccia": "785446",
+          "foglio-silice": "785447"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "fibra-pergamena": "785438",
+          "fibra-sesamo": "785439",
+          "fibra-lago": "785440",
+          "fibra-cedro-rosa": "785441",
+          "fibra-cardo": "785442",
+          "fibra-corteccia": "785443",
+          "foglio-pergamena": "785448",
+          "foglio-sesamo": "785449",
+          "foglio-corteccia": "785450",
+          "foglio-silice": "785451"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "foglio-pergamena": "785652",
+          "foglio-sesamo": "785653",
+          "foglio-corteccia": "785654",
+          "foglio-silice": "785655"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "fibra-pergamena": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785432.webp",
+        "swatch": "/media/florim/segnature/785432.webp"
+      }
+    },
+    "fibra-sesamo": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785433.webp",
+        "swatch": "/media/florim/segnature/785433.webp"
+      }
+    },
+    "fibra-lago": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785434.webp",
+        "swatch": "/media/florim/segnature/785434.webp"
+      }
+    },
+    "fibra-cedro-rosa": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785435.webp",
+        "swatch": "/media/florim/segnature/785435.webp"
+      }
+    },
+    "fibra-cardo": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785436.webp",
+        "swatch": "/media/florim/segnature/785436.webp"
+      }
+    },
+    "fibra-corteccia": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785437.webp",
+        "swatch": "/media/florim/segnature/785437.webp"
+      }
+    },
+    "foglio-pergamena": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785444.webp",
+        "swatch": "/media/florim/segnature/785444.webp"
+      }
+    },
+    "foglio-sesamo": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785445.webp",
+        "swatch": "/media/florim/segnature/785445.webp"
+      }
+    },
+    "foglio-corteccia": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785446.webp",
+        "swatch": "/media/florim/segnature/785446.webp"
+      }
+    },
+    "foglio-silice": {
+      "matte-r10": {
+        "src": "/media/florim/segnature/785447.webp",
+        "swatch": "/media/florim/segnature/785447.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/segnature/amb-16-cardo-120x120-pergamena-120x120.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Δύο πολυθρόνες, πουφ και χαμηλό τραπέζι με βιβλία, ο τοίχος σε Segnature Fibra Cardo 120x120 cm Matte, το δάπεδο σε Foglio Pergamena 120x120 cm Matte",
+        "en": "Two armchairs, a pouf and a low table with books, the wall in Segnature Fibra Cardo 120x120 cm Matte, the floor in Foglio Pergamena 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/segnature/amb-14-cardo-120x120-pergamena-120x120-corteccia-5x20.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Καθιστικό με λευκό καναπέ, δύο πολυθρόνες και χαμηλό τραπέζι, οι τοίχοι σε Segnature Fibra Cardo 120x120 cm Matte, μια κολόνα σε Fibra Corteccia 5x20, το δάπεδο σε Foglio Pergamena 120x120 cm Matte",
+        "en": "A living room with a white sofa, two armchairs and a low table, the walls in Segnature Fibra Cardo 120x120 cm Matte, a pillar in Fibra Corteccia 5x20, the floor in Foglio Pergamena 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, SEGNATURE - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP)",
+      "en": "Florim, SEGNATURE - Technical Features: page 1, 9 mm (MATTE, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40 (Foglio)",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Segnature",
+        "en": "Segnature catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Segnature (αγγλικά)",
+        "en": "Segnature technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

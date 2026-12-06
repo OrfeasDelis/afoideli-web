@@ -1,0 +1,352 @@
+{
+  "slug": "florim-chimera",
+  "category": "tiles",
+  "sub": "decorative",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μεγάλες πλάκες από λεπτόκοκκο γρες πορσελανάτο σε τέσσερα γραφικά θέματα, Empatia, Radici, Ritmo και Colore, το καθένα με τα διακοσμητικά του.",
+      "en": "Large slabs of fine porcelain stoneware in four graphic themes, Empatia, Radici, Ritmo and Colore, each with its decors."
+    },
+    "intro": {
+      "el": "Η μυθολογική μορφή της Χίμαιρας περιγράφει σχεδόν τέλεια τη διακοσμητική έμπνευση της ομώνυμης κεραμικής συλλογής που σχεδίασε η Elena Salmistraro. Με αφετηρία τέσσερα γραφικά θέματα, τα Empatia, Radici, Ritmo και Colore, αυτή η οικογένεια μεγάλων πλακών ξεχωρίζει για την έντονη οπτική της εξωστρέφεια, με θέματα που συνδυάζουν διαφορετικούς κώδικες γραμμής και χρώματος με αποκόμματα από την όψη της πέτρας, των υφασμάτων και των δερμάτων.",
+      "en": "The mythological figure of the Chimera lends itself to describing almost perfectly the decorative inspiration behind the namesake ceramic collection designed by Elena Salmistraro. Originating from four graphic themes named Empatia, Radici, Ritmo, and Colore, this family of large slabs is distinguished by a marked visual extroversion, with subjects that blend different codes of stroke and color with cutouts derived from the surface appearance of stones, fabrics, and leathers."
+    },
+    "source": "Florim, Chimera collection page (en): the summary from the third paragraph («Originating from four graphic themes named Empatia, Radici, Ritmo, and Colore, this family of large slabs …»), the decor rows and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph, its two sentences as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends a 2 mm grout joint for single-format layouts and a 3 mm grout joint when combining different formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Elena Salmistraro"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Glossy": "Γυαλιστερή",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Empatia Bianco",
+      "image": "raw/images/products/Empatia Bianco/769460_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Empatia Bianco» shows this photograph, titled «Chimera Empatia Bianco 120X120 Lucida 769460»; it is the photograph of article 769460 («Empatia Bianco 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Empatia Bianco. Checked by build_florim.py."
+    },
+    {
+      "option": "Empatia Nero",
+      "image": "raw/images/products/Empatia Nero/769462_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Empatia Nero» shows this photograph, titled «Chimera Empatia Nero 120X120 Lucida 769462»; it is the photograph of article 769462 («Empatia Nero 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Empatia Nero. Checked by build_florim.py."
+    },
+    {
+      "option": "Radici Beige",
+      "image": "raw/images/products/Radici Beige/769464_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Radici Beige» shows this photograph, titled «Chimera Radici Beige 120X120 Opaca 769464»; it is the photograph of article 769464 («Radici Beige 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Radici Beige. Checked by build_florim.py."
+    },
+    {
+      "option": "Radici Grigio",
+      "image": "raw/images/products/Radici Grigio/769465_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Radici Grigio» shows this photograph, titled «Chimera Radici Grigio 120X120 Opaca 769465»; it is the photograph of article 769465 («Radici Grigio 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Radici Grigio. Checked by build_florim.py."
+    },
+    {
+      "option": "Ritmo Beige",
+      "image": "raw/images/products/Ritmo Beige/769466_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Ritmo Beige» shows this photograph, titled «Chimera Ritmo Beige 120X120 Opaca 769466»; it is the photograph of article 769466 («Ritmo Beige 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Ritmo Beige. Checked by build_florim.py."
+    },
+    {
+      "option": "Ritmo Azzurro",
+      "image": "raw/images/products/Ritmo Azzurro/769467_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Ritmo Azzurro» shows this photograph, titled «Chimera Ritmo Azzurro 120X120 Opaca 769467»; it is the photograph of article 769467 («Ritmo Azzurro 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Ritmo Azzurro. Checked by build_florim.py."
+    },
+    {
+      "option": "Colore Bianco",
+      "image": "raw/images/products/Colore Bianco/769468_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Colore Bianco» shows this photograph, titled «Chimera Colore Bianco 120X120 Opaca 769468»; it is the photograph of article 769468 («Colore Bianco 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Colore Bianco. Checked by build_florim.py."
+    },
+    {
+      "option": "Colore Grigio",
+      "image": "raw/images/products/Colore Grigio/769469_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Colore Grigio» shows this photograph, titled «Chimera Colore Grigio 120X120 Opaca 769469»; it is the photograph of article 769469 («Colore Grigio 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of Colore Grigio. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall application (CEDIT_libro-autore-CHIMERA_2021.pdf, PDF page 63)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor application (CEDIT_libro-autore-CHIMERA_2021.pdf, PDF page 63)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/CEDIT - Barberia_001_3.jpg",
+      "alt": {
+        "el": "Κουρείο με καρέκλες κουρέα γύρω από πάγκο σε Chimera Decoro Colore Bianco 120x240 και 60x120 cm, το δάπεδο σε Colore Bianco 120x240 cm Matte",
+        "en": "A barber's shop with barber chairs around a counter in Chimera Decoro Colore Bianco 120x240 and 60x120 cm, the floor in Colore Bianco 120x240 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/01_chimera_03_mod_04_3-senzatracciati.jpg",
+      "alt": {
+        "el": "Μακριά αίθουσα καφέ με ψηλά παράθυρα, σιδερένια ελικοειδή σκάλα, γκρι καναπέδες και πολυθρόνες, το δάπεδο σε Chimera Radici Beige 120x240 cm Matte, το κάτω μέρος των τοίχων σε Decoro Radici Beige 120x240 και 60x120 cm",
+        "en": "A long café hall with tall windows, an iron spiral staircase, grey sofas and armchairs, the floor in Chimera Radici Beige 120x240 cm Matte, the lower walls in Decoro Radici Beige 120x240 and 60x120 cm"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CEDIT_libro-autore-CHIMERA_2021.pdf",
+      "label": {
+        "el": "Κατάλογος Chimera",
+        "en": "Chimera catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2265 - CHIMERA - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Chimera (αγγλικά)",
+        "en": "Chimera technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, CHIMERA - Technical Features: σελίδα 1, 6 mm (MATTE, GLOSSY)",
+      "en": "Florim, CHIMERA - Technical Features: page 1, 6 mm (MATTE, GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Decoro empatia 120x240": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro empatia 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro radici 120x240": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro radici 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro ritmo 120x240": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro ritmo 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro colore 120x240": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro colore 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Chimera Decoro Empatia Bianco 120X240 Opaca 769434»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "variants": {
+      "Decoro ritmo 60x120": {
+        "names": [
+          "Ritmo Azzurro A",
+          "Ritmo Azzurro B",
+          "Ritmo Beige A",
+          "Ritmo Beige B"
+        ],
+        "proof": "The rows of «Decoro ritmo 60x120» print no colour of the collection as the colour list writes it: each title names its row by «Ritmo Azzurro A», «Ritmo Azzurro B», «Ritmo Beige A», «Ritmo Beige B» (collection page data, e.g. «Decor Ritmo Azzurro A - Matte», code 769492)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Elena Salmistraro as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "Every code of the page is printed in the catalogue (Chimera's author's book) on its size table, PDF page 63, with the colour, size and finish the page gives it; read on the rendered page, since the table prints the sizes as column heads. The Decoro Ritmo 60x120 rows «A» and «B» are told apart there by their drawings.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 63), whose legend prints «Wall application» and «Floor application»: it marks the slabs for wall and floor and the decors for the wall only.",
+    "The technical table is the sheet's (CHIMERA - Technical Features: one 6 mm page, MATTE and GLOSSY columns, each row printed across both). The sheet prints under its table «The data in the table do not apply to decorated products»: the table speaks for the plain slabs, not for the decors. It prints no slip resistance.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's barber's shop Colore Bianco 120x240 cm (769430) and Decoro Colore Bianco (769443, 769494); the head's café hall Radici Beige 120x240 cm (769426) and Decoro Radici Beige (769439, 769484)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm']}.",
+    "Batch e, 2026-12-06: the 24 setting photographs seen on per/CHIMERA/contact.jpg and the two chosen at 700 px; card «CEDIT - Barberia_001_3.jpg» (barber's shop), hero the page's cover (café hall). No band: no setting photograph is at least 1.75 times as wide as tall (the widest, 3.jpg, is 1.63).",
+    "Batch e: the catalogue cross-check finds every code on the author's book's PDF page 63 but pairs none with its size (rotated column heads); all 52 were read on the rendered page and agree.",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key.",
+    "Batch e: look «decorative», from the page's «the decorative inspiration behind the namesake ceramic collection» and its four decor themes; the first Florim record of this look."
+  ]
+}
