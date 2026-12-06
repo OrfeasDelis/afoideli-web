@@ -57,15 +57,15 @@
     },
     {
       "option": "Green",
-      "image": "images/products/120845_animacion-4.jpg",
+      "image": "images/products/120841.jpg",
       "surfaces": [],
-      "proof": "Collection page: the card of the group «Wabi» that prints «Wabi» and «Green», 12.5x12.5 cm / 5\"x5\", MATT, code 120845, shows this photograph of its tile above those lines."
+      "proof": "Collection page: the card of the group «Nakama» that prints «Nakama» and «Green», 12.5x12.5 cm / 5\"x5\", MATT, code 120841, shows this photograph of its tile above those lines."
     },
     {
       "option": "Blue",
-      "image": "images/products/120846-animacion-1.jpg",
+      "image": "images/products/120842.jpg",
       "surfaces": [],
-      "proof": "Collection page: the card of the group «Wabi» that prints «Wabi» and «Blue», 12.5x12.5 cm / 5\"x5\", MATT, code 120846, shows this photograph of its tile above those lines."
+      "proof": "Collection page: the card of the group «Nakama» that prints «Nakama» and «Blue», 12.5x12.5 cm / 5\"x5\", MATT, code 120842, shows this photograph of its tile above those lines."
     }
   ],
   "applications": [
@@ -201,7 +201,7 @@
     "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
     "Technical table: one column headed by the catalogue's title («ENSŌ»); «Pass» takes the glossary's Greek; the modulus cells are shown as printed.",
     "Cross-check (per/ENSO/crosscheck.json): 9 of 9 codes' family, colour and size printed together on the catalogue's PDF pages 4 and 5; the catalogue prints no finish word and no code.",
-    "Option images: the colours' pictures are the skeleton's (collected.json's swatches, the largest card photograph of each colour): Ivory Nakama's 120839-1.jpg, Green and Blue Wabi's 120845_animacion-4.jpg and 120846-animacion-1.jpg, seen 2026-12-06: each shows its colour, the Wabi pair with their incised arcs; Nakama's own Green and Blue (900×891) would be plainer, but an option image must be collected.json's swatch.",
+    "Option images: each colour's picture is its plain Nakama card's photograph: Ivory's 120839-1.jpg (the skeleton's), and, since the integration of 6 Dec (the independent check's CD-M2, the coordinator's ruling), Green's 120841.jpg and Blue's 120842.jpg, chosen in the readings (colourPictures) over the Wabi decors' photographs (120845_animacion-4.jpg, 120846-animacion-1.jpg), which show the incised arcs of a decor; seen side by side: each Nakama photograph shows its colour on a plain tile.",
     "The piece «Rounded Edge Nakama»: type «Rounded Edge», batch b's Greek; its photograph (EnsoRounded.jpg) shows a pale rounded strip; its size 1.1x12.5 cm agrees with the catalogue (PDF page 4) and the drawing's 124,3 mm (PDF page 11)."
   ],
   "keyFacts": [
