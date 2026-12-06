@@ -29,7 +29,6 @@
     "The page prints no thickness: the 8,5 mm of the size row and of Gea Carved is the catalogue's (PDF page 16, Dimensional Features; PDF page 17, the drawing «GEA & GEA CARVED»).",
     "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other.",
     "The uses table prints «Anti-Slip (DCOF) >0.49 DCOF», a higher figure than the catalogue's «DCOF >0,42» (PDF page 16): the record shows the catalogue's row as printed and not the page's figure.",
-    "The catalogue prints that each colour has 49 different patterns, and Gea Carved 3 different reliefs, randomly mixed within the box (PDF page 4); the record does not state it.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
     "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 8) with the caption «Gea Carved Charcoal», and the hero's (PDF page 11) with «Wall tiles: Gea Grey / Floor tiles: Timber Crayon (Love Affairs Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W12, W16, WS3) are printed on no packing sheet and on no catalogue page.",
@@ -52,6 +51,14 @@
     {
       "el": "4 χρώματα",
       "en": "4 colours"
+    },
+    {
+      "el": "Gea: 49 διαφορετικά σχέδια σε κάθε χρώμα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Gea: 49 different patterns in each colour, randomly mixed within the box"
+    },
+    {
+      "el": "Gea Carved: 49 διαφορετικά σχέδια και τρία διαφορετικά ανάγλυφα σε κάθε χρώμα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Gea Carved: 49 different patterns and three different reliefs in each colour, randomly mixed within the box"
     }
   ],
   "keyFacts": [
