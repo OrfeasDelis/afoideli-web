@@ -8,7 +8,13 @@
 //   npm run media:upload -- --apply            uploads what the store lacks, and reads each file back
 //   npm run media:upload -- --apply --overwrite-changed   also replaces the store's files that differ from the list
 //   npm run media:upload -- --verify-all       reads back every file of the list the store holds (writes nothing)
+//   --plan=hobby | --plan=pro                  the Vercel account's plan: its pace, and whether a run may go past a
+//                                              Hobby account's month (Pro's pace, and no run past it, when not stated)
 //   --concurrency=<1-16>                       requests at a time (6 by default)
+//
+// Every run prints the operations it used and, for a dry run, those an upload would use, beside the allowances of a
+// Hobby account (2,000 advanced and 10,000 simple operations a month, 1 GB of storage), past which Vercel blocks the
+// store for 30 days; a run that would go past them is refused unless --plan=pro states that the account is on Pro.
 //
 // The token is BLOB_READ_WRITE_TOKEN, read from this process's environment and nowhere else; upload-images.bat reads it
 // from a file outside the repository and starts this with it (scripts/media-upload-with-file.ts). It is never printed,
@@ -33,6 +39,7 @@ import {
   type BlobClient,
   type Journal,
   type JournalEvent,
+  type Plan,
   type UploadOptions,
   type UploadReport,
 } from "./lib/media/upload.ts";
@@ -42,7 +49,7 @@ export const ROOT = join(import.meta.dirname, "..");
 export const REPORT_DIR = join(ROOT, ".media-upload");
 
 const USAGE =
-  "usage: npm run media:upload [-- --dry-run | --apply [--overwrite-changed]] [--verify-all] [--concurrency=<1-16>]\n" +
+  "usage: npm run media:upload [-- --dry-run | --apply [--overwrite-changed]] [--verify-all] [--plan=hobby|pro] [--concurrency=<1-16>]\n" +
   "       the token is BLOB_READ_WRITE_TOKEN in this process's environment (upload-images.bat sets it from its file)";
 
 /** What a run is asked to do. */
@@ -52,18 +59,21 @@ export function parseUploadArgs(argv: readonly string[]): UploadOptions {
   let overwriteChanged = false;
   let verifyAll = false;
   let concurrency = 6;
+  let plan: Plan | null = null;
   for (const arg of argv) {
     if (arg === "--apply") apply = true;
     else if (arg === "--dry-run") dryRun = true;
     else if (arg === "--overwrite-changed") overwriteChanged = true;
     else if (arg === "--verify-all") verifyAll = true;
+    else if (arg === "--plan=hobby" || arg === "--plan=pro") plan = arg === "--plan=pro" ? "pro" : "hobby";
+    else if (arg.startsWith("--plan=")) throw new Error("--plan is hobby or pro, the plan of the Vercel account that holds the store");
     else if (/^--concurrency=\d+$/u.test(arg)) concurrency = Number(arg.slice("--concurrency=".length));
     else throw new Error(`unknown argument ${arg}`);
   }
   if (apply && dryRun) throw new Error("--apply and --dry-run cannot go together");
   if (overwriteChanged && !apply) throw new Error("--overwrite-changed replaces files, so it goes with --apply");
   if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 16) throw new Error("--concurrency must be 1 to 16");
-  return { apply, overwriteChanged, verifyAll, concurrency };
+  return { apply, overwriteChanged, verifyAll, concurrency, plan };
 }
 
 /** A store's read-write token: vercel_blob_rw_<store id>_<secret>. */

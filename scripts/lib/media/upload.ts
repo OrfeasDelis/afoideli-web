@@ -15,9 +15,15 @@
 //     git-ignored report folder) records each upload begun, done and verified, so that a run stopped half-way is taken up
 //     again: a file begun or uploaded and never verified is read back by the next run, and one verified before is not
 //     read again unless --verify-all.
-//   - Requests run a few at a time, under the store's rate limits (Vercel's Pro plan: 4,500 advanced operations a
-//     minute, put and list; 7,200 simple ones, a read of an address the store's network has not kept), and a refused or
-//     failed request is tried again after a growing wait, or the wait the store names. A request the network fails (no
+//   - Vercel counts every request as an operation: a put or a list is an advanced one, a read of an address the store's
+//     network has not kept a simple one, and a request tried again counts again. A Hobby account includes 2,000 advanced
+//     and 10,000 simple operations a month and 1 GB of storage, and Vercel blocks a store for 30 days past any of them
+//     (Vercel's Blob pricing, read 2026-12-07); the whole list sent and read back is about 4,950 advanced and 4,945
+//     simple. So every run says what it used, a dry run what an upload would use, beside Hobby's allowances, and a run
+//     that would go past them is refused unless --plan=pro says the account is on Pro.
+//   - Requests run a few at a time, under the plan's rate limits (Pro: 75 advanced and 120 simple operations a second;
+//     Hobby: 15 and 20; --plan, Pro's by default), and a refused or failed request is tried again after a growing wait,
+//     or the wait the store names. A request the network fails (no
 //     connection, or no answer within the client's time limit) is tried once more, so that a dead connection fails a
 //     file within a minute or two, and three files failed by the network in a row stop the run: the journal keeps what
 //     was done, and the next run takes it up. A listing that says it holds more files but gives no cursor to them stops
@@ -98,12 +104,17 @@ export interface Journal {
   append(event: JournalEvent): Promise<void>;
 }
 
+/** The account's plan, as the owner states it: it sets the pace, and "pro" alone lets a run go past Hobby's allowances. */
+export type Plan = "hobby" | "pro";
+
 export interface UploadOptions {
   readonly apply: boolean;
   readonly overwriteChanged: boolean;
   readonly verifyAll: boolean;
   /** Requests at a time. */
   readonly concurrency: number;
+  /** The plan --plan states, or null when none is stated: then Pro's pace, and no run past Hobby's allowances. */
+  readonly plan: Plan | null;
 }
 
 export interface UploadDeps {
@@ -117,8 +128,27 @@ export interface UploadDeps {
   readonly log: (line: string) => void;
   /** A message as it may be shown: the caller's redaction of the token. */
   readonly redact: (text: string) => string;
+  /** The pace, when not the plan's. */
   readonly limits?: RateLimits;
   readonly retry?: RetryPolicy;
+  /** A Hobby account's allowances, when not Vercel's (the tests use small ones). */
+  readonly hobby?: Allowances;
+}
+
+/** What a month's use of a store may reach: operations, and the bytes it holds. */
+export interface Allowances {
+  readonly advanced: number;
+  readonly simple: number;
+  readonly storageBytes: number;
+}
+
+/** What a Hobby account includes in a month (Vercel's Blob pricing, read 2026-12-07); past any of them the store is blocked for 30 days. */
+export const HOBBY_MONTH: Allowances = { advanced: 2_000, simple: 10_000, storageBytes: 1_000_000_000 };
+
+/** Operations counted as Vercel counts them: put and list are advanced, a read of an address simple. */
+export interface Operations {
+  readonly advanced: number;
+  readonly simple: number;
 }
 
 export interface RateLimits {
@@ -137,8 +167,15 @@ export interface RetryPolicy {
   readonly maxMs: number;
 }
 
-/** Below the Pro plan's limits (75 advanced and 120 simple operations a second), with room for anything else using the store. */
-export const DEFAULT_LIMITS: RateLimits = { advancedPerSecond: 50, simplePerSecond: 80 };
+/**
+ * Each plan's pace, below its rate limits with room for anything else using the store: Pro allows 75 advanced and 120
+ * simple operations a second (4,500 and 7,200 a minute), Hobby 15 and 20.
+ */
+export const PLAN_LIMITS: Readonly<Record<Plan, RateLimits>> = {
+  pro: { advancedPerSecond: 50, simplePerSecond: 80 },
+  hobby: { advancedPerSecond: 10, simplePerSecond: 15 },
+};
+export const DEFAULT_LIMITS: RateLimits = PLAN_LIMITS.pro;
 export const DEFAULT_RETRY: RetryPolicy = { attempts: 6, networkAttempts: 2, baseMs: 1000, maxMs: 60_000 };
 
 /** Files the network failed in a row (each after its own tries) that stop the run: the connection is down. */
@@ -184,6 +221,16 @@ export interface Failure {
 
 export interface UploadReport {
   readonly mode: "dry-run" | "apply";
+  readonly plan: Plan | null;
+  /**
+   * Operations: those this run sent; and those it planned, or, for a dry run, those an upload of what the store lacks
+   * would send (its own listing, a put and a read of each missing file, and a read of each file left to read back).
+   */
+  readonly operations: { readonly used: Operations; readonly planned: Operations };
+  /** The store's bytes when listed, and after the files planned (or, for a dry run, an upload's) were sent. */
+  readonly storage: { readonly listed: number; readonly after: number };
+  /** Hobby's allowances the planned operations or storage go past, by name; none when the run fits a Hobby month. */
+  readonly beyondHobby: readonly string[];
   readonly list: { readonly files: number; readonly bytes: number };
   readonly store: { readonly listed: boolean; readonly blobs: number; readonly bytes: number; readonly baseUrl: string | null };
   /** Files of the list the store lacked when the run began. */
@@ -203,6 +250,8 @@ export interface UploadReport {
 }
 
 const sha256 = (bytes: Uint8Array): string => createHash("sha256").update(bytes).digest("hex");
+const count = (n: number): string => n.toLocaleString("en-US");
+const megabytes = (bytes: number): string => `${(bytes / 1_000_000).toFixed(1)} MB`;
 
 /** A gate that lets `perSecond` requests through in any second, in order of arrival. */
 export function rateLimiter(perSecond: number, now: () => number, sleep: (ms: number) => Promise<void>): () => Promise<void> {
@@ -245,11 +294,22 @@ function originOf(url: string): string | null {
   return URL.canParse(url) ? new URL(url).origin : null;
 }
 
+/** Hobby's allowances that some operations and a store's size go past, by name. */
+export function beyondAllowances(operations: Operations, storageBytes: number, allowances: Allowances): string[] {
+  return [
+    ...(operations.advanced > allowances.advanced ? ["advanced operations"] : []),
+    ...(operations.simple > allowances.simple ? ["simple operations"] : []),
+    ...(storageBytes > allowances.storageBytes ? ["storage"] : []),
+  ];
+}
+
 export async function runUpload(manifest: MediaManifest, options: UploadOptions, deps: UploadDeps): Promise<UploadReport> {
-  const limits = deps.limits ?? DEFAULT_LIMITS;
+  const limits = deps.limits ?? PLAN_LIMITS[options.plan ?? "pro"];
+  const hobby = deps.hobby ?? HOBBY_MONTH;
   const retry = deps.retry ?? DEFAULT_RETRY;
-  const advanced = rateLimiter(limits.advancedPerSecond, deps.now, deps.sleep);
-  const simple = rateLimiter(limits.simplePerSecond, deps.now, deps.sleep);
+  const gates = { advanced: rateLimiter(limits.advancedPerSecond, deps.now, deps.sleep), simple: rateLimiter(limits.simplePerSecond, deps.now, deps.sleep) };
+  /** The operations this run sent, each try counted, as Vercel counts them. */
+  const used = { advanced: 0, simple: 0 };
   let stopped: string | null = null;
   /** Files the network failed in a row; any file that succeeds sets it back to none. */
   let networkFailures = 0;
@@ -261,10 +321,11 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
     baseUrl ??= originOf(url);
   };
 
-  /** A request, through its rate gate, tried again on a refused or failed answer; a fatal answer stops the run. */
-  const request = async <R>(gate: () => Promise<void>, call: () => Promise<R>): Promise<R> => {
+  /** A request, counted and through its rate gate, tried again on a refused or failed answer; a fatal answer stops the run. */
+  const request = async <R>(kind: keyof Operations, call: () => Promise<R>): Promise<R> => {
     for (let attempt = 1; ; attempt += 1) {
-      await gate();
+      await gates[kind]();
+      used[kind] += 1;
       try {
         return await call();
       } catch (error) {
@@ -295,7 +356,7 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
   try {
     let cursor: string | undefined;
     do {
-      const page = await request(advanced, () => deps.client.list(cursor));
+      const page = await request("advanced", () => deps.client.list(cursor));
       for (const blob of page.blobs) {
         blobs.set(blob.pathname, blob);
         seeUrl(blob.url);
@@ -346,7 +407,7 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
    */
   const verify = async (entry: ManifestEntry, pathname: string, url: string, etag: string | undefined): Promise<boolean> => {
     try {
-      const read = await request(simple, () => deps.client.read(url));
+      const read = await request("simple", () => deps.client.read(url));
       seeUrl(url);
       if (read.bytes.length !== entry.bytes || sha256(read.bytes) !== entry.sha256) {
         conflicts.push({ pathname, listBytes: entry.bytes, storeBytes: read.bytes.length, reason: read.bytes.length === entry.bytes ? "content" : "size" });
@@ -387,7 +448,7 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
     let result: { readonly url: string; readonly etag: string };
     try {
       await deps.journal.append({ event: "begun", pathname, sha256: entry.sha256, at: at() });
-      result = await request(advanced, () => deps.client.put(pathname, bytes, { contentType, allowOverwrite: overwrite, cacheControlMaxAge: CACHE_SECONDS }));
+      result = await request("advanced", () => deps.client.put(pathname, bytes, { contentType, allowOverwrite: overwrite, cacheControlMaxAge: CACHE_SECONDS }));
       seeUrl(result.url);
       await deps.journal.append({ event: "uploaded", pathname, sha256: entry.sha256, etag: result.etag, at: at() });
       uploaded.push(entry);
@@ -405,8 +466,28 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
   };
 
   deps.log(`media:upload: the store holds ${blobs.size} files; the list ${manifest.files.length}, of which ${missing.length} are not in the store`);
+
+  // What the run will send, or, for a dry run, what an upload would: its listing, a put and a read of each file it sends
+  // (the store's files of another size, too, with --overwrite-changed), and a read of each file left to read back.
+  const listCalls = used.advanced;
+  const storeBytes = [...blobs.values()].reduce((sum, blob) => sum + blob.size, 0);
+  const sizeConflicts = new Set(conflicts.map((conflict) => conflict.pathname));
+  const sends = [...missing, ...(options.apply && options.overwriteChanged ? manifest.files.filter((entry) => sizeConflicts.has(storePathname(entry.path))) : [])];
+  const planned: Operations = { advanced: listCalls + sends.length, simple: sends.length + toVerify.length };
+  const replacedBytes = (entry: ManifestEntry): number => blobs.get(storePathname(entry.path))?.size ?? 0;
+  const storageAfter = storeBytes + sends.reduce((sum, entry) => sum + entry.bytes - replacedBytes(entry), 0);
+  const beyondHobby = listed ? beyondAllowances(planned, storageAfter, hobby) : [];
+  // A run that sends or reads (an upload, or --verify-all) goes past a Hobby month only on the owner's word that the
+  // account is on Pro: on Hobby, Vercel would block the store for 30 days, and the site's pictures with it.
+  const thisRun: Operations = options.apply ? planned : { advanced: listCalls, simple: toVerify.length };
+  const pastHobby = beyondAllowances(thisRun, options.apply ? storageAfter : 0, hobby);
+  if (listed && pastHobby.length > 0 && options.plan !== "pro") {
+    stopped = `this run would use ${count(thisRun.advanced)} advanced and ${count(thisRun.simple)} simple operations${options.apply ? ` and leave ${megabytes(storageAfter)} in the store` : ""}, past a Hobby account's ${pastHobby.join(" and ")} for a month (${count(hobby.advanced)} advanced, ${count(hobby.simple)} simple, ${megabytes(hobby.storageBytes)}), and Vercel blocks a store for 30 days past them: if the account is on Pro, run it again with --plan=pro; nothing was sent or read`;
+    deps.log(`  stopped: ${stopped}`);
+  }
+
   await eachLimited(toVerify, options.concurrency, ({ entry, blob }) => verify(entry, blob.pathname, blob.url, blob.etag).then(() => undefined), () => stopped !== null);
-  if (options.apply) {
+  if (options.apply && stopped === null) {
     const replaced = options.overwriteChanged ? manifest.files.filter((entry) => conflicts.some((conflict) => conflict.pathname === storePathname(entry.path))) : [];
     const overwriting = new Set(replaced.map((entry) => storePathname(entry.path)));
     if (overwriting.size > 0) conflicts.splice(0, conflicts.length, ...conflicts.filter((conflict) => !overwriting.has(conflict.pathname)));
@@ -427,8 +508,12 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
   const total = (list: readonly ManifestEntry[]) => ({ files: list.length, bytes: list.reduce((sum, entry) => sum + entry.bytes, 0) });
   return {
     mode: options.apply ? "apply" : "dry-run",
+    plan: options.plan,
+    operations: { used: { ...used }, planned },
+    storage: { listed: storeBytes, after: storageAfter },
+    beyondHobby,
     list: total(manifest.files),
-    store: { listed, blobs: blobs.size, bytes: [...blobs.values()].reduce((sum, blob) => sum + blob.size, 0), baseUrl },
+    store: { listed, blobs: blobs.size, bytes: storeBytes, baseUrl },
     missing: total(missing),
     uploaded: total(uploaded),
     verified: total(verified),
@@ -447,9 +532,6 @@ export function exitCodeOf(report: UploadReport): number {
   return report.conflicts.length > 0 ? 2 : 0;
 }
 
-const count = (n: number): string => n.toLocaleString("en-US");
-const megabytes = (bytes: number): string => `${(bytes / 1_000_000).toFixed(1)} MB`;
-
 /** The report in a few lines, for the terminal and the summary file. */
 export function summaryLines(report: UploadReport): string[] {
   const dry = report.mode === "dry-run";
@@ -458,7 +540,17 @@ export function summaryLines(report: UploadReport): string[] {
     `  the picture list: ${count(report.list.files)} files, ${megabytes(report.list.bytes)}`,
     report.store.listed ? `  the store: ${count(report.store.blobs)} files, ${megabytes(report.store.bytes)}` : "  the store: could not be listed",
     `  not in the store when the run began: ${count(report.missing.files)} files, ${megabytes(report.missing.bytes)}${dry && report.missing.files > 0 ? " (an upload would send them)" : ""}`,
+    `  Vercel Blob operations this run used: ${count(report.operations.used.advanced)} advanced (list, put), ${count(report.operations.used.simple)} simple (reads)`,
+    `  ${dry ? "an upload of what the store lacks would use" : "this run planned"}: ${count(report.operations.planned.advanced)} advanced and ${count(report.operations.planned.simple)} simple operations; the store would then hold ${megabytes(report.storage.after)}`,
+    `  a Hobby account includes ${count(HOBBY_MONTH.advanced)} advanced and ${count(HOBBY_MONTH.simple)} simple operations a month and ${megabytes(HOBBY_MONTH.storageBytes)} of storage; past any of them Vercel blocks the store for 30 days`,
   ];
+  if (report.beyondHobby.length > 0) {
+    lines.push(
+      report.plan === "pro"
+        ? `  past a Hobby month (${report.beyondHobby.join(", ")}): the account was stated to be on Pro (--plan=pro)`
+        : `  Warning: ${dry ? "an upload" : "this run"} would go past a Hobby account's ${report.beyondHobby.join(" and ")} for a month. Upload only if the account is on Pro, and say so with --plan=pro.`,
+    );
+  }
   if (!dry) lines.push(`  uploaded: ${count(report.uploaded.files)} files, ${megabytes(report.uploaded.bytes)}`);
   lines.push(`  read back and found the list's: ${count(report.verified.files)} files`);
   lines.push(`  in the store already: ${count(report.present.verifiedBefore)} read back by an earlier run, ${count(report.present.notReadBack)} not read back (npm run media:upload -- --verify-all reads them)`);

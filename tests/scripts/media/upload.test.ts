@@ -7,10 +7,13 @@ import type { ManifestEntry, MediaManifest } from "@/lib/content/sources/media-m
 import {
   CACHE_SECONDS,
   contentTypeOf,
+  beyondAllowances,
   DEFAULT_RETRY,
   eachLimited,
   exitCodeOf,
+  HOBBY_MONTH,
   NETWORK_FAILURES_TO_STOP,
+  PLAN_LIMITS,
   rateLimiter,
   runUpload,
   StoreError,
@@ -34,7 +37,7 @@ const FILES: Readonly<Record<string, Uint8Array>> = {
 const LIST: MediaManifest = { files: Object.entries(FILES).map(([path, bytes]) => manifestEntry(path, bytes)) };
 const ENTRY = (path: string): ManifestEntry => LIST.files.find((entry) => entry.path === path) as ManifestEntry;
 
-const DRY: UploadOptions = { apply: false, overwriteChanged: false, verifyAll: false, concurrency: 2 };
+const DRY: UploadOptions = { apply: false, overwriteChanged: false, verifyAll: false, concurrency: 2, plan: null };
 const APPLY: UploadOptions = { ...DRY, apply: true };
 
 function memoryJournal(events: JournalEvent[] = []): Journal & { readonly events: JournalEvent[] } {
@@ -164,6 +167,84 @@ describe("an upload", () => {
     expect(report3.failures).toEqual([
       { pathname: "media/brand-a/a.webp", stage: "verify", message: "another run put it meanwhile, and the store's address is not known yet: run this again to read it back" },
     ]);
+  });
+});
+
+describe("the operations and the storage a run uses, beside a Hobby account's month", () => {
+  /** Allowances small enough for three files to go past: 3 advanced and 2 simple operations, 1,000 bytes. */
+  const TINY = { advanced: 3, simple: 2, storageBytes: 1000 };
+  const stored = { "media/brand-a/a.webp": FILES["/media/brand-a/a.webp"] as Uint8Array };
+
+  it("are counted by a dry run as an upload would use them, with a warning where they go past Hobby's, and nothing is refused", async () => {
+    const store = fakeStore(stored);
+    const report = await runUpload(LIST, DRY, deps(store.client, { hobby: TINY }));
+    const missingBytes = ENTRY("/media/brand-a/b.webp").bytes + ENTRY("/media/brand-b/c.jpg").bytes;
+    expect(report.operations).toEqual({ used: { advanced: 1, simple: 0 }, planned: { advanced: 1 + 2, simple: 2 } });
+    expect(report.storage).toEqual({ listed: ENTRY("/media/brand-a/a.webp").bytes, after: ENTRY("/media/brand-a/a.webp").bytes + missingBytes });
+    expect(report.beyondHobby).toEqual([]);
+    expect(report.stopped).toBeNull();
+    const lines = summaryLines(report).join("\n");
+    expect(lines).toContain("  Vercel Blob operations this run used: 1 advanced (list, put), 0 simple (reads)");
+    expect(lines).toContain("  an upload of what the store lacks would use: 3 advanced and 2 simple operations; the store would then hold");
+    expect(lines).toContain(`a Hobby account includes ${HOBBY_MONTH.advanced.toLocaleString("en-US")} advanced and ${HOBBY_MONTH.simple.toLocaleString("en-US")} simple operations a month and 1000.0 MB of storage`);
+    const over = await runUpload(LIST, DRY, deps(fakeStore().client, { hobby: { ...TINY, storageBytes: 10 } }));
+    expect(over.beyondHobby).toEqual(["advanced operations", "simple operations", "storage"]);
+    expect(over.stopped).toBeNull();
+    expect(summaryLines(over).join("\n")).toContain(
+      "  Warning: an upload would go past a Hobby account's advanced operations and simple operations and storage for a month. Upload only if the account is on Pro, and say so with --plan=pro.",
+    );
+    expect(beyondAllowances({ advanced: 2000, simple: 10_000 }, 1_000_000_000, HOBBY_MONTH)).toEqual([]);
+    expect(beyondAllowances({ advanced: 2001, simple: 10_001 }, 1_000_000_001, HOBBY_MONTH)).toEqual(["advanced operations", "simple operations", "storage"]);
+  });
+
+  it("refuse an upload that would go past them unless --plan=pro states the account is on Pro: nothing is sent or read", async () => {
+    for (const plan of [null, "hobby"] as const) {
+      const store = fakeStore();
+      const report = await runUpload(LIST, { ...APPLY, plan }, deps(store.client, { hobby: TINY }));
+      expect(store.calls.put).toBe(0);
+      expect(store.calls.read).toBe(0);
+      expect(report.stopped).toBe(
+        "this run would use 4 advanced and 3 simple operations and leave 0.0 MB in the store, past a Hobby account's advanced operations and simple operations for a month (3 advanced, 2 simple, 0.0 MB), and Vercel blocks a store for 30 days past them: if the account is on Pro, run it again with --plan=pro; nothing was sent or read",
+      );
+      expect(exitCodeOf(report)).toBe(1);
+    }
+    const store = fakeStore();
+    const report = await runUpload(LIST, { ...APPLY, plan: "pro" }, deps(store.client, { hobby: TINY }));
+    expect(store.calls.put).toBe(3);
+    expect(report).toMatchObject({ stopped: null, plan: "pro", beyondHobby: ["advanced operations", "simple operations"], operations: { used: { advanced: 4, simple: 3 } } });
+    expect(summaryLines(report).join("\n")).toContain("  past a Hobby month (advanced operations, simple operations): the account was stated to be on Pro (--plan=pro)");
+    expect(exitCodeOf(report)).toBe(0);
+  });
+
+  it("refuse --verify-all past them too, in a dry run, unless --plan=pro", async () => {
+    const all = fakeStore(Object.fromEntries(Object.entries(FILES).map(([path, bytes]) => [storePathname(path), bytes])));
+    const refused = await runUpload(LIST, { ...DRY, verifyAll: true }, deps(all.client, { hobby: TINY }));
+    expect(all.calls.read).toBe(0);
+    expect(refused.stopped).toContain("this run would use 2 advanced and 3 simple operations, past a Hobby account's simple operations");
+    const allowed = await runUpload(LIST, { ...DRY, verifyAll: true, plan: "pro" }, deps(all.client, { hobby: TINY }));
+    expect(allowed.verified.files).toBe(3);
+  });
+
+  it("count a try again as another operation, and with --overwrite-changed the store's size after the replacement", async () => {
+    const store = fakeStore({ "media/brand-a/a.webp": new Uint8Array(10) });
+    store.failNext("put", new StoreError("rate-limited", "Too many requests", 5));
+    const report = await runUpload(LIST, { ...APPLY, overwriteChanged: true, plan: "pro" }, deps(store.client));
+    expect(report.operations.used).toEqual({ advanced: 1 + 3 + 1, simple: 3 });
+    expect(report.operations.planned).toEqual({ advanced: 1 + 3, simple: 3 });
+    expect(report.storage).toEqual({ listed: 10, after: LIST.files.reduce((sum, entry) => sum + entry.bytes, 0) });
+  });
+
+  it("go at the plan's pace: Hobby's 10 advanced operations a second, Pro's 50, Pro's when none is stated", async () => {
+    const many = Object.fromEntries(Array.from({ length: 5 }, (_, i) => [`media/x/${i}.webp`, png(1, 1)]));
+    const pace = async (plan: "hobby" | "pro" | null): Promise<number[]> => {
+      const waits: number[] = [];
+      await runUpload(LIST, { ...DRY, plan }, deps(fakeStore(many, 2).client, { sleep: async (ms) => void waits.push(ms) }));
+      return waits;
+    };
+    expect(PLAN_LIMITS).toEqual({ pro: { advancedPerSecond: 50, simplePerSecond: 80 }, hobby: { advancedPerSecond: 10, simplePerSecond: 15 } });
+    expect(await pace("hobby")).toEqual([100, 200]);
+    expect(await pace("pro")).toEqual([20, 40]);
+    expect(await pace(null)).toEqual([20, 40]);
   });
 });
 

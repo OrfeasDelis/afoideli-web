@@ -72,9 +72,11 @@ function project(store = fakeStore()): { readonly deps: MainDeps; readonly out: 
 
 describe("the command's arguments", () => {
   it("make a dry run by default, and an upload only with --apply", () => {
-    expect(parseUploadArgs([])).toEqual({ apply: false, overwriteChanged: false, verifyAll: false, concurrency: 6 });
+    expect(parseUploadArgs([])).toEqual({ apply: false, overwriteChanged: false, verifyAll: false, concurrency: 6, plan: null });
     expect(parseUploadArgs(["--dry-run"]).apply).toBe(false);
-    expect(parseUploadArgs(["--apply", "--overwrite-changed", "--verify-all", "--concurrency=3"])).toEqual({ apply: true, overwriteChanged: true, verifyAll: true, concurrency: 3 });
+    expect(parseUploadArgs(["--apply", "--overwrite-changed", "--verify-all", "--concurrency=3"])).toEqual({ apply: true, overwriteChanged: true, verifyAll: true, concurrency: 3, plan: null });
+    expect(parseUploadArgs(["--apply", "--plan=pro"]).plan).toBe("pro");
+    expect(parseUploadArgs(["--plan=hobby"]).plan).toBe("hobby");
   });
 
   it.each([
@@ -83,6 +85,7 @@ describe("the command's arguments", () => {
     [["--concurrency=0"], "--concurrency must be 1 to 16"],
     [["--concurrency=99"], "--concurrency must be 1 to 16"],
     [["--delete"], "unknown argument --delete"],
+    [["--plan=team"], "--plan is hobby or pro"],
   ])("refuse %j", (argv, message) => {
     expect(() => parseUploadArgs(argv)).toThrow(message);
   });
