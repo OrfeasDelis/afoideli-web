@@ -48,10 +48,21 @@ export class MediaScanError extends Error {
 
 const extensionOf = (name: string): string => (name.includes(".") ? name.slice(name.lastIndexOf(".") + 1).toLowerCase() : "");
 
-/** Whether public/ holds a media folder to read: the files are on this disk. */
+/** A file's address under /media/, from its place in the folder. */
+const addressIn = (folder: string, file: string): string => `${MEDIA_PREFIX}${relative(folder, file).split(sep).join("/")}`;
+
+/** Whether an address is the list's kind of file: not hidden (no segment begins with a dot), and a picture or a document. */
+const isListedKind = (path: string): boolean => !path.slice(1).split("/").some((segment) => segment.startsWith(".")) && LISTED_EXTENSIONS.has(extensionOf(path));
+
+/**
+ * Whether the pictures are on this disk: public/media holds at least one file of the list's kinds. A folder that is
+ * missing, or that holds none (the agent API's store makes an empty one as it starts, in a checkout that has no
+ * pictures), is no copy of the pictures: the files are not compared with the list, and no list is made from it.
+ */
 export function hasMediaFolder(publicDir: string): boolean {
   const folder = join(publicDir, "media");
-  return existsSync(folder) && statSync(folder).isDirectory();
+  if (!existsSync(folder) || !statSync(folder).isDirectory()) return false;
+  return readdirSync(folder, { recursive: true, withFileTypes: true }).some((entry) => entry.isFile() && isListedKind(addressIn(folder, join(entry.parentPath, entry.name))));
 }
 
 /** One file's size, pixel size and SHA-256, read whole. */
@@ -76,8 +87,8 @@ export function scanMediaFolder(publicDir: string): MediaScan {
   const unservable: string[] = [];
   for (const entry of entries) {
     const file = join(entry.parentPath, entry.name);
-    const path = `${MEDIA_PREFIX}${relative(folder, file).split(sep).join("/")}`;
-    if (path.slice(1).split("/").some((segment) => segment.startsWith(".")) || !LISTED_EXTENSIONS.has(extensionOf(entry.name))) leftOut.push(path);
+    const path = addressIn(folder, file);
+    if (!isListedKind(path)) leftOut.push(path);
     else if (!isMediaPath(path)) unservable.push(path);
     else listed.push({ file, path });
   }
@@ -109,6 +120,19 @@ export function recordRights(files: ContentFiles): ReadonlyMap<string, readonly 
   return new Map([...found.entries()].map(([path, pairs]) => [path, sortedRights(pairs)]));
 }
 
+/**
+ * Every address under /media/ that a record names, in any field (a picture, a swatch, a close-up, a document): the files
+ * the list must hold for integrity rule 4 to pass.
+ */
+export function recordPictures(files: ContentFiles): ReadonlySet<string> {
+  const found = new Set<string>();
+  for (const value of Object.values(files)) {
+    if (value === null || value instanceof InvalidJson) continue;
+    for (const node of walk(value)) if (typeof node.value === "string" && node.value.startsWith(MEDIA_PREFIX)) found.add(node.value);
+  }
+  return found;
+}
+
 /** The list of the scanned files with the records' rights. */
 export function buildMediaManifest(files: readonly ScannedFile[], rights: ReadonlyMap<string, readonly ManifestRights[]>): MediaManifest {
   return { files: files.map((file) => ({ ...file, rights: rights.get(file.path) ?? [] })) };
@@ -121,7 +145,7 @@ const pixelsText = (entry: ScannedFile): string => (entry.width === null ? "no p
 
 /**
  * How the list git keeps differs from the one the disk and the records give, one line per difference, in address
- * order; none when they agree. `filesOnDisk` false compares the rights alone: public/media is not on this disk, so the
+ * order; none when they agree. `filesOnDisk` false compares the rights alone: the pictures are not on this disk, so the
  * files themselves cannot be compared.
  */
 export function compareMediaManifests(kept: MediaManifest, made: MediaManifest, filesOnDisk: boolean): readonly string[] {
@@ -148,7 +172,7 @@ export function compareMediaManifests(kept: MediaManifest, made: MediaManifest, 
   return lines;
 }
 
-/** The list as the disk and the records give it, for the rights alone when public/media is not on this disk. */
+/** The list as the disk and the records give it, for the rights alone when the pictures are not on this disk. */
 export function currentMediaManifest(publicDir: string, files: ContentFiles, kept: MediaManifest): { readonly manifest: MediaManifest; readonly filesOnDisk: boolean; readonly leftOut: readonly string[] } {
   const rights = recordRights(files);
   if (!hasMediaFolder(publicDir)) {

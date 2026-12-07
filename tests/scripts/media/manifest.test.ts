@@ -1,8 +1,9 @@
 // npm run media:manifest (scripts/media-manifest.ts, scripts/lib/media/manifest.ts): the picture list made from the files
 // under public/media and the rights the records give them; written once, unchanged on a rerun; --check names every
-// difference and fails, and compares the rights alone where public/media is not on the disk. A file whose name the
-// site cannot serve stops it; hidden files and files of other kinds are left out and named.
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+// difference and fails, and compares the rights alone where no picture of public/media is on the disk. A file whose name
+// the site cannot serve stops it; hidden files and files of other kinds are left out and named; a list that would lack a
+// file the records name is not written.
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -12,8 +13,10 @@ import {
   buildMediaManifest,
   compareMediaManifests,
   currentMediaManifest,
+  hasMediaFolder,
   manifestTotals,
   MediaScanError,
+  recordPictures,
   recordRights,
   scanMediaFolder,
 } from "../../../scripts/lib/media/manifest.ts";
@@ -81,9 +84,33 @@ describe("writeManifest", () => {
     expect(lines.join("\n")).toContain("a name the site cannot serve");
   });
 
-  it("refuses to write a list without public/media on the disk", async () => {
+  it("refuses to write a list without public/media on the disk, or with a public/media that holds no picture", async () => {
     const folders = { ...project({}), publicDir: join(tmpdir(), "no-such-public-folder") };
-    expect(await writeManifest(folders)).toEqual({ code: 1, lines: [`media:manifest: no public/media folder at ${folders.publicDir}: the list is made from the pictures on this disk`] });
+    const refusal = (publicDir: string) => ({ code: 1, lines: [`media:manifest: no picture under ${join(publicDir, "media")}: the list is made from the pictures on this disk`] });
+    expect(await writeManifest(folders)).toEqual(refusal(folders.publicDir));
+    const empty = project({ "brand-a/.card.png.tmp": "x", "brand-a/Thumbs.db": "x" });
+    expect(await writeManifest(empty)).toEqual(refusal(empty.publicDir));
+    expect(existsSync(empty.manifestFile)).toBe(false);
+  });
+
+  it("writes no list that lacks a file the records name, naming each, the first twenty and how many more", async () => {
+    const folders = project({ "brand-a/other.png": png(2, 2) });
+    expect(await writeManifest(folders)).toEqual({
+      code: 1,
+      lines: [
+        "media:manifest: the records name 1 file(s) under /media/ that public/media on this disk does not hold, so the list was not written: without them, every page that shows them would fail",
+        "  /media/brand-a/card.png",
+        expect.stringContaining("Put them back in public/media") as unknown as string,
+      ],
+    });
+    expect(existsSync(folders.manifestFile)).toBe(false);
+    const many = Array.from({ length: 22 }, (_, index) => `/media/brand-z/p${String(index).padStart(2, "0")}.webp`);
+    writeFileSync(join(folders.contentDir, "brands", "brand-z.json"), JSON.stringify({ pictures: many }));
+    const result = await writeManifest(folders);
+    expect(result.lines[0]).toContain("the records name 23 file(s)");
+    expect(result.lines.slice(1, 21)).toEqual([...many.slice(0, 19), "/media/brand-a/card.png"].sort().map((path) => `  ${path}`));
+    expect(result.lines[21]).toBe("  … and 3 more");
+    expect(existsSync(folders.manifestFile)).toBe(false);
   });
 });
 
@@ -112,7 +139,7 @@ describe("checkManifest", () => {
     rmSync(join(folders.publicDir, "media"), { recursive: true });
     const result = await checkManifest(folders);
     expect(result.code).toBe(0);
-    expect(result.lines[0]).toMatch(/matches the records' rights; public\/media is not on this disk, so the files were not compared$/u);
+    expect(result.lines[0]).toMatch(/matches the records' rights; no picture of public\/media is on this disk, so the files were not compared$/u);
     writeFileSync(folders.manifestFile, formatMediaManifest({ files: [manifestEntry("/media/brand-a/card.png", png(8, 10))] }));
     expect(await checkManifest(folders)).toEqual({
       code: 1,
@@ -137,6 +164,30 @@ describe("the list's parts", () => {
     expect(rights.get("/media/a.webp")).toEqual([{ status: "cleared", source: "S" }, { status: "review", source: null }]);
     expect(rights.has("/brands/a.svg")).toBe(false);
     expect(rights.has("/media/swatch.webp")).toBe(false);
+  });
+
+  it("names every address under /media/ in any field of the records, once, and nothing else", () => {
+    const files = {
+      "brands/brand-a.json": { media: { card: { src: "/media/a.webp" } }, options: [{ swatch: "/media/s.webp" }, { swatch: "#ffffff" }], logo: "/brands/a.svg" },
+      "collections/c.json": { downloads: [{ file: "/media/c/sheet.pdf" }, { file: null }], again: "/media/a.webp", count: 3 },
+      "notes.txt": null,
+    };
+    expect([...recordPictures(files)].sort()).toEqual(["/media/a.webp", "/media/c/sheet.pdf", "/media/s.webp"]);
+  });
+
+  it("finds the pictures on the disk only where public/media holds a picture or a document", () => {
+    const folders = project();
+    expect(hasMediaFolder(folders.publicDir)).toBe(true);
+    expect(hasMediaFolder(join(tmpdir(), "no-such-public-folder"))).toBe(false);
+    const hidden = project({ ".cache/a.png": png(1, 1), "brand-a/Thumbs.db": "x" });
+    expect(hasMediaFolder(hidden.publicDir)).toBe(false);
+    const empty = project({});
+    mkdirSync(join(empty.publicDir, "media", "brand-a"), { recursive: true });
+    expect(hasMediaFolder(empty.publicDir)).toBe(false);
+    const file = project({});
+    mkdirSync(file.publicDir, { recursive: true });
+    writeFileSync(join(file.publicDir, "media"), "not a folder");
+    expect(hasMediaFolder(file.publicDir)).toBe(false);
   });
 
   it("compares two lists entry by entry, and only the rights when the files are not on the disk", () => {

@@ -93,7 +93,7 @@ describe("main", () => {
     expect(code).toBe(0);
     expect(output).toContain("no problems");
     expect(output).toContain("stage: review");
-    expect(output).toContain("the picture list (0 files) matches the records' rights; public/media is not on this disk, so its files were not compared");
+    expect(output).toContain("the picture list (0 files) matches the records' rights; no picture of public/media is on this disk, so its files were not compared");
   });
 
   it("prints every problem under its file with the field path, and fails", async () => {

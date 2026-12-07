@@ -13,7 +13,7 @@
 // holds it to public/media wherever the folder is on this disk (every file listed, none listed that is not there, each
 // with the list's bytes, pixel size and SHA-256) and to the rights the records give each file
 // (scripts/lib/media/manifest.ts): a difference fails the check, and npm run media:manifest writes the list again. Where
-// public/media is not on this disk (a fresh clone; Vercel), only the rights are compared, and the check says so.
+// no picture of public/media is on this disk (a fresh clone; Vercel), only the rights are compared, and the check says so.
 //
 // Usage: node scripts/content-check.ts [--stage=review|production] [--dir=<content folder>] [--public=<public folder>]
 //                                      [--manifest=<picture list>]
@@ -82,7 +82,7 @@ function checkList(options: Options, files: ContentFiles, manifest: MediaManifes
   const differences = compareMediaManifests(manifest, current, filesOnDisk);
   const listed = `the picture list (${manifest.files.length} files)`;
   if (differences.length === 0) {
-    console.log(`content:check: ${listed} matches ${filesOnDisk ? "public/media and the records' rights" : "the records' rights; public/media is not on this disk, so its files were not compared"}`);
+    console.log(`content:check: ${listed} matches ${filesOnDisk ? "public/media and the records' rights" : "the records' rights; no picture of public/media is on this disk, so its files were not compared"}`);
     return 0;
   }
   const more = differences.length > SHOWN_DIFFERENCES ? [`  … and ${differences.length - SHOWN_DIFFERENCES} more`] : [];

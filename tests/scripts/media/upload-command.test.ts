@@ -178,7 +178,7 @@ describe("main", () => {
     const { deps, out } = project(store);
     const away = { ...deps, publicDir: join(tempDir(), "public") };
     expect(await main(["--apply"], ENV, away)).toBe(1);
-    expect(out.at(-1)).toContain("no public/media folder");
+    expect(out.at(-1)).toContain(`no picture under ${join(away.publicDir, "media")}`);
     expect(await main([], ENV, away)).toBe(0);
   });
 

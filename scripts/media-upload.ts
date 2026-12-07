@@ -263,7 +263,7 @@ export async function main(
         return 1;
       }
     } else if (options.apply) {
-      deps.err(`media:upload: no public/media folder at ${deps.publicDir}: an upload sends the pictures on this disk`);
+      deps.err(`media:upload: no picture under ${join(deps.publicDir, "media")}: an upload sends the pictures on this disk`);
       return 1;
     }
     const client = await deps.client(token);
