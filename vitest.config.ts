@@ -57,7 +57,8 @@ export default defineConfig({
         "scripts/lib/*.ts": { statements: 85, branches: 75, functions: 94, lines: 92 },
         "scripts/lib/agent/**": { statements: 95, branches: 80, functions: 96, lines: 95 },
         "scripts/lib/digest/**": { statements: 97, branches: 87, functions: 99, lines: 100 },
-        // The picture list from disk and the upload to the picture store (npm run media:manifest, npm run media:upload).
+        // The picture list from disk, the upload to the picture store and the pull from it (npm run media:manifest,
+        // npm run media:upload, npm run media:pull).
         "scripts/lib/media/**": { statements: 99, branches: 95, functions: 98, lines: 99 },
         "scripts/lib/serve/**": { statements: 94, branches: 85, functions: 88, lines: 96 },
         "scripts/lib/verify/**": { statements: 65, branches: 58, functions: 53, lines: 69 },

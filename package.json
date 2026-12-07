@@ -27,6 +27,7 @@
     "content:check": "node scripts/content-check.ts",
     "media:manifest": "node scripts/media-manifest.ts",
     "media:upload": "node scripts/media-upload.ts",
+    "media:pull": "node scripts/media-pull.ts",
     "ds:verify": "node scripts/ds-verify.ts",
     "digest": "node scripts/digest-collected.ts",
     "demo-assets:build": "node scripts/build-demo-assets.ts",
