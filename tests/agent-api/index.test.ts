@@ -2,7 +2,9 @@
 // made at its first request from the environment and the project's folder, then kept. With no key digest set, every /api
 // request answers a bare 404; a setting that cannot work answers 500, naming nothing, while the server's log says why.
 // Each test is a fresh process: the module is loaded anew, the environment is the test's, and the project is a temporary
-// folder holding the review fixture, which the process takes for its working folder when the API is made.
+// folder holding the review fixture, which the process takes for its working folder when the API is made. Whenever the
+// site may not be indexed (the build's stage is review, or either site password is on), every /api answer carries
+// X-Robots-Tag: noindex, nofollow, as every answer of the proxy does (lib/indexing.ts).
 import { existsSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -100,5 +102,38 @@ describe("handleAgentApi", () => {
     expect(response.status).toBe(500);
     expect(await response.text()).not.toContain("content/");
     expect(logged).toHaveBeenCalledWith("agent API: the API could not start", expect.objectContaining({ message: expect.stringMatching(/must lie outside content\//u) }));
+  });
+});
+
+describe("the API's answers and search engines", () => {
+  const TAG = "noindex, nofollow";
+
+  it("carry X-Robots-Tag in the review stage, whatever they say: the bare 404, a success and the 500 of a broken setting", async () => {
+    const off = await startedApi();
+    expect((await off(status(randomSecret()))).headers.get("x-robots-tag")).toBe(TAG);
+    vi.resetModules();
+    const key = randomSecret();
+    vi.stubEnv("AGENT_API_KEY_SHA256", sha256Hex(key));
+    const on = await startedApi();
+    const answer = await on(status(key));
+    expect(answer.status).toBe(200);
+    expect(answer.headers.get("x-robots-tag")).toBe(TAG);
+    vi.resetModules();
+    vi.stubEnv("AGENT_API_KEY_SHA256", key);
+    vi.spyOn(console, "error").mockImplementation(() => undefined);
+    const broken = await (await startedApi())(status(key));
+    expect(broken.status).toBe(500);
+    expect(broken.headers.get("x-robots-tag")).toBe(TAG);
+  });
+
+  it("carry none at the production stage with no password, as before, and carry it again with either password on", async () => {
+    vi.stubEnv("SITE_STAGE", "production");
+    vi.stubEnv("SITE_URL", "https://www.example.test");
+    expect((await (await startedApi())(status(randomSecret()))).headers.get("x-robots-tag")).toBeNull();
+    vi.stubEnv("SITE_PASSWORD", "fake-password-of-this-test");
+    expect((await (await startedApi())(status(randomSecret()))).headers.get("x-robots-tag")).toBe(TAG);
+    vi.stubEnv("SITE_PASSWORD", "");
+    vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", sha256Hex("a fake password of the browser's own prompt"));
+    expect((await (await startedApi())(status(randomSecret()))).headers.get("x-robots-tag")).toBe(TAG);
   });
 });

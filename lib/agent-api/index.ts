@@ -3,7 +3,10 @@
 // request answers a bare 404. A configuration that cannot work (an invalid variable, a data folder inside content/ or
 // public/) answers 500, naming nothing; the server's log says why. In the server process the whole-site checks run in a
 // worker thread (lib/agent-api/check-runner.ts), so that a validation never holds the thread that answers visitors.
+// Whenever the site may not be indexed (lib/indexing.ts: the build's stage is review, or either site password is on),
+// every answer carries X-Robots-Tag: noindex, nofollow, as proxy.ts gives every other path's; /api is outside the proxy.
 import { getEnv } from "../env.ts";
+import { closedNow, NO_INDEX, ROBOTS_TAG } from "../indexing.ts";
 import type { ApiServices } from "./actions/context.ts";
 import { workerChecks } from "./check-runner.ts";
 import { inlineChecks } from "./checks.ts";
@@ -40,7 +43,7 @@ async function create(): Promise<ApiDeps | null> {
 
 let deps: Promise<ApiDeps | null> | null = null;
 
-export async function handleAgentApi(request: Request): Promise<Response> {
+async function answer(request: Request): Promise<Response> {
   deps ??= create();
   let ready: ApiDeps | null;
   try {
@@ -50,4 +53,10 @@ export async function handleAgentApi(request: Request): Promise<Response> {
     return failure(new AgentApiError("internal_error", "the API could not start: its configuration is invalid; the server's log says why"));
   }
   return handleRequest(request, ready);
+}
+
+export async function handleAgentApi(request: Request): Promise<Response> {
+  const response = await answer(request);
+  if (closedNow()) response.headers.set(ROBOTS_TAG, NO_INDEX);
+  return response;
 }
