@@ -11,6 +11,14 @@ import { collectionsWithTechnical, productsWithTechnical } from "./records.ts";
 const PAGES = collectionsWithTechnical();
 const SHEETS = productsWithTechnical();
 
+/**
+ * How long a test that walks every page, or every sheet, has for each one it opens: its limit is this times their
+ * number, so that it grows with the records, where a fixed limit runs out. A page opens, hydrates and is measured well
+ * within it; a wrong value still fails the test at once, and a page that never loads still fails it once the test's
+ * time is spent.
+ */
+const PAGE_BUDGET_MS = 2_000;
+
 /** The page's sideways scroll, and each technical region's box against what it holds. */
 async function measure(page: Page): Promise<{ readonly over: number; readonly regions: readonly { label: string | null; right: number; client: number; scroll: number; overflowX: string; pinned: string | null }[] }> {
   return page.evaluate(() => ({
@@ -91,7 +99,7 @@ for (const [width, room] of [
   [1024, 700],
 ] as const) {
   test(`at ${width}px the pinned column leaves at least ${room}px of the box to the values`, async ({ page }) => {
-    test.setTimeout(90_000);
+    test.setTimeout(PAGE_BUDGET_MS * PAGES.length);
     await page.setViewportSize({ width, height: 844 });
     for (const path of PAGES) {
       await openHydrated(page, path);
@@ -104,7 +112,7 @@ for (const [width, room] of [
 // 1051 to 1200px too: a table wider than the files column (one of 1,174px) would slide the page sideways there.
 for (const width of [761, 1024, 1051, 1100, 1200, 1440]) {
   test(`at ${width}px the open table never widens the page either`, async ({ page }) => {
-    test.setTimeout(90_000);
+    test.setTimeout(PAGE_BUDGET_MS * PAGES.length);
     await page.setViewportSize({ width, height: 900 });
     for (const path of PAGES) {
       await openHydrated(page, path);
@@ -146,7 +154,7 @@ for (const [width, room] of [
 ] as const) {
   for (const lang of ["el", "en"] as const) {
     test(`at ${width}px every product sheet's open technical table (${lang}) scrolls in its region and shows its first value beside the pinned column`, async ({ page }) => {
-      test.setTimeout(180_000);
+      test.setTimeout(PAGE_BUDGET_MS * SHEETS.length);
       await page.setViewportSize({ width, height: 900 });
       for (const path of SHEETS) {
         const address = lang === "el" ? path : `/en${path}`;
