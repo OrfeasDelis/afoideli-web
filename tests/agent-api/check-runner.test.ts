@@ -3,7 +3,7 @@
 // leaves every visitor unanswered for its length (about 0.7 s with the site's catalogue, 4 to 6 s at ten times its
 // size, as measured); in the worker it gives the same answer as the check run in place (lib/agent-api/checks.ts), and
 // the thread that answers visitors stays free.
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, rmdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { performance } from "node:perf_hooks";
@@ -97,16 +97,22 @@ describe("the checks run in a worker", { timeout: 120_000 }, () => {
 });
 
 describe("a check of the whole site", { timeout: 180_000 }, () => {
+  /** The store makes public/media as it opens; in a checkout without the pictures (not in git) it makes an empty one. */
+  const MEDIA = join(ROOT, "public", "media");
   let data = "";
   let checks: WorkerChecks | null = null;
+  let mediaWasThere = true;
 
   beforeAll(() => {
     data = mkdtempSync(join(tmpdir(), "agent-checks-"));
+    mediaWasThere = existsSync(MEDIA);
   });
 
   afterAll(async () => {
     await checks?.close();
     rmSync(data, { recursive: true, force: true });
+    // Left there, an empty public/media would read as the pictures' folder, emptied; it goes again, and only if empty.
+    if (!mediaWasThere && existsSync(MEDIA)) rmdirSync(MEDIA);
   });
 
   // The site's own content/ and public/, read only: a check large enough to measure.
