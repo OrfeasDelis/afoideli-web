@@ -4,9 +4,10 @@
 // Blob store, which holds public/media under the same paths: npm run media:upload), and every address of a file under
 // /media/ is that origin followed by the same path: the pages' pictures and swatches, the colour charts' links, the
 // search's thumbnails, the configurators' pictures and a showroom's structured data. The image optimizer is then allowed
-// that one host, over https, under /media/ alone (images.remotePatterns, next.config.ts), and the page policy admits
-// its origin for images (lib/security/headers.ts). The pictures of the other folders of public/ (the logos, the
-// category, showroom and landing photographs) stay the site's own files, in git, whatever the setting.
+// that one host, over https, under /media/ alone and through no redirect (images.remotePatterns, next.config.ts), and
+// the page policy admits its /media/ folder for images (lib/security/headers.ts). The pictures of the other folders of
+// public/ (the logos, the category, showroom and landing photographs) stay the site's own files, in git, whatever the
+// setting.
 //
 // The value is an origin and nothing else, written exactly as one: https, a host (and a port, if any), no user or
 // password, no path, no trailing slash, no query and no hash. Anything else is refused, as the site starts and as it is

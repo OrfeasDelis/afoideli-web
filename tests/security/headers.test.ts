@@ -131,12 +131,12 @@ describe("the page policy", () => {
     expect(getScriptNonceFromHeader(contentSecurityPolicy(mode, NONCE))).toBe(NONCE);
   });
 
-  it("admits the picture store's one origin for images only with MEDIA_BASE_URL set, and changes nothing else", () => {
+  it("admits the picture store's /media/ folder alone for images, only with MEDIA_BASE_URL set, and changes nothing else", () => {
     const store = "https://abc123.public.blob.vercel-storage.com";
     const withStore = contentSecurityPolicy("production", NONCE, store);
-    expect(withStore).toBe(PRODUCTION_POLICY.replace("img-src 'self' data:", `img-src 'self' data: ${store}`));
+    expect(withStore).toBe(PRODUCTION_POLICY.replace("img-src 'self' data:", `img-src 'self' data: ${store}/media/`));
     expect(contentSecurityPolicy("production", NONCE, null)).toBe(PRODUCTION_POLICY);
-    expect(contentSecurityPolicy("development", NONCE, store)).toBe(DEVELOPMENT_POLICY.replace("img-src 'self' data:", `img-src 'self' data: ${store}`));
+    expect(contentSecurityPolicy("development", NONCE, store)).toBe(DEVELOPMENT_POLICY.replace("img-src 'self' data:", `img-src 'self' data: ${store}/media/`));
   });
 
   it.each([

@@ -194,10 +194,10 @@ describe("proxy.ts", () => {
       else expect(response.status).toBe(expected);
     });
 
-    it("admits the store's origin for a page's images, and no other", () => {
+    it("admits the store's /media/ folder for a page's images, and no other", () => {
       const response = call("/collections/kronos-kore");
       expect(response.headers.get("content-security-policy")).toBe(contentSecurityPolicy("production", nonceOf(response) ?? "", STORE));
-      expect(response.headers.get("content-security-policy")).toContain(`img-src 'self' data: ${STORE};`);
+      expect(response.headers.get("content-security-policy")).toContain(`img-src 'self' data: ${STORE}/media/;`);
     });
   });
 

@@ -13,6 +13,7 @@
 // experimental SRI adds integrity attributes to the <script src> tags only, so under script-src 'self' the inline payload
 // is still blocked and React never hydrates (tried on Next.js 16.4.6). Hence a nonce per request.
 
+import { MEDIA_FOLDER } from "../media-base.ts";
 import { IMAGE_FOLDERS } from "./images.ts";
 import { ROUTE_FILES } from "./paths.ts";
 
@@ -104,9 +105,9 @@ function directives(mode: RuntimeMode, nonce: string, pictureStore: string | nul
     // would need 'unsafe-hashes' and a list of every value. CSS cannot run script, so this is the one relaxation.
     ["style-src-attr", [UNSAFE_INLINE]],
     // Images from this origin, and the data: images of the ticks the stylesheet draws in checked boxes (.ad-check,
-    // .ad-consent); with MEDIA_BASE_URL set, also the picture store's one origin (lib/media-base.ts), whose pictures the
-    // optimizer serves from this origin and any page may still load directly. Without it, no other host.
-    ["img-src", [SELF, "data:", ...(pictureStore === null ? [] : [pictureStore])]],
+    // .ad-consent); with MEDIA_BASE_URL set, also the picture store's /media/ folder alone (lib/media-base.ts), whose
+    // pictures the optimizer serves from this origin and any page may still load directly. Without it, no other host.
+    ["img-src", [SELF, "data:", ...(pictureStore === null ? [] : [`${pictureStore}${MEDIA_FOLDER}`])]],
     // Manrope, self-hosted through next/font/local.
     ["font-src", [SELF]],
     // Next.js's own fetches of page payloads; under next dev also its HMR socket, which 'self' covers.

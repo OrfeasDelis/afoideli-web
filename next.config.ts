@@ -44,6 +44,9 @@ const nextConfig: NextConfig = {
   // take half the free disk); the site's whole cache is under 30 MB.
   images: {
     remotePatterns: mediaRemotePatterns(mediaBase),
+    // A remote picture is fetched as its address gives it, never through a redirect, which the optimizer would follow
+    // without holding the new address to the remote pattern: the store does not redirect, so none is needed.
+    maximumRedirects: 0,
     localPatterns: imageLocalPatterns(),
     dangerouslyAllowSVG: false,
     contentDispositionType: "attachment",

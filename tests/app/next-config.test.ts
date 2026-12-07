@@ -108,4 +108,8 @@ describe("next.config.ts's image optimizer", () => {
   it("keeps its disk cache within 500 MB rather than half the disk", () => {
     expect(images.maximumDiskCacheSize).toBe(500_000_000);
   });
+
+  it("follows no redirect from a remote picture's address, which the remote pattern would not hold", () => {
+    expect(images.maximumRedirects).toBe(0);
+  });
 });
