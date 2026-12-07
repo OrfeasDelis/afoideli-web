@@ -257,27 +257,29 @@ describe("the client of Vercel Blob", () => {
           calls.push({ name: "put", args });
           return { url: `${BASE}/media/a.webp`, etag: "e2", pathname: "media/a.webp", contentType: "image/webp", contentDisposition: "", downloadUrl: "" };
         },
-        head: async (...args: unknown[]) => {
-          calls.push({ name: "head", args });
-          throw new BlobError("The requested blob does not exist");
-        },
       };
     });
-    vi.stubGlobal("fetch", async (url: string) => (url.endsWith("/missing.webp") ? new Response("", { status: 404 }) : url.endsWith("/busy.webp") ? new Response("", { status: 503 }) : new Response(new Uint8Array([7, 8]))));
+    const read: { url: string; init: unknown }[] = [];
+    vi.stubGlobal("fetch", async (url: string, init: unknown) => {
+      read.push({ url, init });
+      if (url.endsWith("/missing.webp")) return new Response("", { status: 404 });
+      if (url.endsWith("/busy.webp")) return new Response("", { status: 503 });
+      return new Response(new Uint8Array([7, 8]), { headers: { "content-type": "image/webp", "cache-control": "public, max-age=31536000" } });
+    });
     try {
       const client = await vercelBlobClient(TOKEN);
       expect(await client.list(undefined)).toEqual({ blobs: [{ pathname: "media/a.webp", size: 3, url: `${BASE}/media/a.webp`, etag: "e" }], hasMore: true, cursor: "next" });
       await client.list("next");
       expect(await client.put("media/a.webp", new Uint8Array([1]), { contentType: "image/webp", allowOverwrite: false, cacheControlMaxAge: 31_536_000 })).toEqual({ url: `${BASE}/media/a.webp`, etag: "e2" });
-      await expect(client.head("media/missing.webp")).rejects.toMatchObject({ kind: "item" });
-      expect(await client.download(`${BASE}/media/a.webp`)).toEqual(new Uint8Array([7, 8]));
-      await expect(client.download(`${BASE}/media/missing.webp`)).rejects.toMatchObject({ kind: "item", message: "the store's address answered 404" });
-      await expect(client.download(`${BASE}/media/busy.webp`)).rejects.toMatchObject({ kind: "transient" });
-      expect(calls.map((call) => call.name)).toEqual(["list", "list", "put", "head"]);
+      expect(await client.read(`${BASE}/media/a.webp`)).toEqual({ bytes: new Uint8Array([7, 8]), contentType: "image/webp", cacheControl: "public, max-age=31536000" });
+      await expect(client.read(`${BASE}/media/missing.webp`)).rejects.toMatchObject({ kind: "item", message: "the store's address answered 404" });
+      await expect(client.read(`${BASE}/media/busy.webp`)).rejects.toMatchObject({ kind: "transient" });
+      // A read back is the public address alone, as a browser reads it: no token, no head().
+      expect(JSON.stringify(read)).not.toContain(TOKEN);
+      expect(calls.map((call) => call.name)).toEqual(["list", "list", "put"]);
       expect(calls[0]?.args).toEqual([{ token: TOKEN, limit: 1000 }]);
       expect(calls[1]?.args).toEqual([{ token: TOKEN, limit: 1000, cursor: "next" }]);
       expect(calls[2]?.args.slice(2)).toEqual([{ token: TOKEN, access: "public", addRandomSuffix: false, allowOverwrite: false, contentType: "image/webp", cacheControlMaxAge: 31_536_000 }]);
-      expect(calls[3]?.args).toEqual(["media/missing.webp", { token: TOKEN }]);
     } finally {
       vi.doUnmock("@vercel/blob");
     }

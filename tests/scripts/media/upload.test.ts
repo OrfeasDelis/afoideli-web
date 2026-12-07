@@ -101,8 +101,8 @@ describe("an upload", () => {
         ["media/brand-b/c.jpg", { contentType: "image/jpeg", allowOverwrite: false, cacheControlMaxAge: CACHE_SECONDS }],
       ]),
     );
-    expect(store.calls.head).toBe(3);
-    expect(store.calls.download).toBe(3);
+    // Each file is read back once, at its public address: one simple operation each, no head().
+    expect(store.calls.read).toBe(3);
     expect(report).toMatchObject({ mode: "apply", uploaded: { files: 3 }, verified: { files: 3 }, failures: [], conflicts: [], store: { baseUrl: BASE } });
     expect(run.journal.events.map((event) => event.event).sort()).toEqual(["begun", "begun", "begun", "uploaded", "uploaded", "uploaded", "verified", "verified", "verified"]);
     expect(exitCodeOf(report)).toBe(0);
@@ -146,16 +146,22 @@ describe("an upload", () => {
     const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(store.client));
     // The store held it already when listed: nothing was missing, and it was left.
     expect(report.missing.files).toBe(0);
-    const raced = fakeStore();
-    const racing: UploadDeps["client"] = {
-      ...raced.client,
+    // Another run puts it between the listing and the upload: it is read back at the store's address for it.
+    const raced = fakeStore({ "media/other/x.webp": png(1, 1) });
+    const racing = (store: typeof raced): UploadDeps["client"] => ({
+      ...store.client,
       put: async (pathname, body, options) => {
-        await raced.client.put(pathname, body, options);
+        await store.client.put(pathname, body, options);
         throw new StoreError("exists", "This blob already exists");
       },
-    };
-    const report2 = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(racing));
+    });
+    const report2 = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(racing(raced)));
     expect(report2).toMatchObject({ uploaded: { files: 0 }, verified: { files: 1 }, failures: [] });
+    // In a store that held nothing when listed, its address is not known yet: the next run reads it back.
+    const report3 = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(racing(fakeStore())));
+    expect(report3.failures).toEqual([
+      { pathname: "media/brand-a/a.webp", stage: "verify", message: "another run put it meanwhile, and the store's address is not known yet: run this again to read it back" },
+    ]);
   });
 });
 
@@ -203,8 +209,18 @@ describe("the store's other files", () => {
       { pathname: "other/notes.txt", size: 1 },
     ]);
     expect([...store.files.keys()]).toEqual(expect.arrayContaining(["media/old/gone.webp", "other/notes.txt"]));
-    expect(Object.keys(store.client).sort()).toEqual(["download", "head", "list", "put"]);
+    expect(Object.keys(store.client).sort()).toEqual(["list", "put", "read"]);
     expect(summaryLines(report).join("\n")).toContain("in the store and not in the list (never deleted): 2");
+  });
+
+  it("stop the run when a listing says there are more but gives no cursor to them: nothing is compared or sent", async () => {
+    const store = fakeStore({ "media/x/1.webp": png(1, 1) });
+    const cursorless: UploadDeps["client"] = { ...store.client, list: async () => ({ blobs: [], hasMore: true }) };
+    const report = await runUpload(LIST, APPLY, deps(cursorless));
+    expect(store.calls.put).toBe(0);
+    expect(report.store.listed).toBe(false);
+    expect(report.stopped).toContain("gives no cursor");
+    expect(exitCodeOf(report)).toBe(1);
   });
 
   it("are listed page by page, however many there are", async () => {
@@ -217,15 +233,19 @@ describe("the store's other files", () => {
 });
 
 describe("a failure", () => {
-  it("of a read back: a file of another size or type is a failure, never deleted or sent again", async () => {
+  it("of a read back: a file served as another type is a failure, one read short a conflict; never deleted or sent again", async () => {
     const store = fakeStore();
-    const lying: UploadDeps["client"] = { ...store.client, head: async (pathname) => ({ ...(await store.client.head(pathname)), contentType: "text/html" }) };
+    const lying: UploadDeps["client"] = { ...store.client, read: async (url) => ({ ...(await store.client.read(url)), contentType: "text/html" }) };
     const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(lying));
     expect(report.failures).toEqual([{ pathname: "media/brand-a/a.webp", stage: "verify", message: "the store serves it as text/html, not image/webp" }]);
     expect(exitCodeOf(report)).toBe(1);
-    const short: UploadDeps["client"] = { ...store.client, head: async (pathname) => ({ ...(await store.client.head(pathname)), size: 1 }) };
-    const report2 = await runUpload({ files: [ENTRY("/media/brand-a/b.webp")] }, APPLY, deps(short));
-    expect(report2.failures[0]?.message).toBe(`the store holds 1 bytes, the list ${ENTRY("/media/brand-a/b.webp").bytes}`);
+    const untyped: UploadDeps["client"] = { ...store.client, read: async (url) => ({ ...(await store.client.read(url)), contentType: null, cacheControl: null }) };
+    const report2 = await runUpload({ files: [ENTRY("/media/brand-a/b.webp")] }, APPLY, deps(untyped));
+    expect(report2.failures[0]?.message).toBe("the store serves it as no type, not image/webp");
+    const short: UploadDeps["client"] = { ...store.client, read: async (url) => ({ ...(await store.client.read(url)), bytes: new Uint8Array([1]) }) };
+    const report3 = await runUpload({ files: [ENTRY("/media/brand-b/c.jpg")] }, APPLY, deps(short));
+    expect(report3.conflicts).toEqual([{ pathname: "media/brand-b/c.jpg", listBytes: ENTRY("/media/brand-b/c.jpg").bytes, storeBytes: 1, reason: "size" }]);
+    expect(store.calls.put).toBe(3);
   });
 
   it("of a file on disk that is no longer the list's: not sent", async () => {
@@ -281,7 +301,7 @@ describe("a failure", () => {
 
   it("notes a file served with another cache rule than the year asked for, without failing it", async () => {
     const store = fakeStore();
-    const short: UploadDeps["client"] = { ...store.client, head: async (pathname) => ({ ...(await store.client.head(pathname)), cacheControl: "public, max-age=2592000" }) };
+    const short: UploadDeps["client"] = { ...store.client, read: async (url) => ({ ...(await store.client.read(url)), cacheControl: "public, max-age=2592000" }) };
     const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(short));
     expect(report.failures).toEqual([]);
     expect(report.notes).toEqual(['media/brand-a/a.webp: the store serves it with "public, max-age=2592000", not max-age=31536000']);

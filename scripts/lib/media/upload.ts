@@ -10,13 +10,15 @@
 //     uploaded (with --apply); one it holds at the list's size is left; one it holds at another size, or whose bytes read
 //     back are not the list's, is a conflict: reported, never replaced unless --overwrite-changed is given.
 //   - Nothing is ever deleted: a file of the store that the list does not hold is only named in the report.
-//   - Every file uploaded is read back: head() for its size and type, then the public address itself, whose SHA-256 must
-//     be the list's. A journal (one line per event, in the git-ignored report folder) records each upload begun, done and
-//     verified, so that a run stopped half-way is taken up again: a file begun or uploaded and never verified is read back
-//     by the next run, and one verified before is not read again unless --verify-all.
+//   - Every file uploaded is read back once, at its public address, as a visitor's browser reads it: its bytes, whose
+//     SHA-256 must be the list's, and its type and cache rule from the same answer. A journal (one line per event, in the
+//     git-ignored report folder) records each upload begun, done and verified, so that a run stopped half-way is taken up
+//     again: a file begun or uploaded and never verified is read back by the next run, and one verified before is not
+//     read again unless --verify-all.
 //   - Requests run a few at a time, under the store's rate limits (Vercel's Pro plan: 4,500 advanced operations a
-//     minute, put and list; 7,200 simple ones, head and a read of an address), and a refused or failed request is tried
-//     again after a growing wait, or the wait the store names.
+//     minute, put and list; 7,200 simple ones, a read of an address the store's network has not kept), and a refused or
+//     failed request is tried again after a growing wait, or the wait the store names. A listing that says it holds more
+//     files but gives no cursor to them stops the run: an incomplete listing would make the store look emptier than it is.
 // The token never passes through here: the client holds it, and every message that reaches the report has been through
 // the caller's redaction.
 import { createHash } from "node:crypto";
@@ -36,12 +38,11 @@ export interface StorePage {
   readonly hasMore: boolean;
 }
 
-export interface StoreHead {
-  readonly size: number;
-  readonly contentType: string;
-  readonly url: string;
-  readonly etag: string;
-  readonly cacheControl: string;
+/** A file read at its public address: its bytes, and the type and cache rule the same answer gives. */
+export interface StoreRead {
+  readonly bytes: Uint8Array;
+  readonly contentType: string | null;
+  readonly cacheControl: string | null;
 }
 
 export interface PutOptions {
@@ -54,9 +55,8 @@ export interface PutOptions {
 export interface BlobClient {
   list(cursor: string | undefined): Promise<StorePage>;
   put(pathname: string, body: Uint8Array, options: PutOptions): Promise<{ readonly url: string; readonly etag: string }>;
-  head(pathname: string): Promise<StoreHead>;
-  /** The bytes at a public address, read as any visitor's browser reads them. */
-  download(url: string): Promise<Uint8Array>;
+  /** A public address read as any visitor's browser reads it: one simple operation, where head() and a read were two. */
+  read(url: string): Promise<StoreRead>;
 }
 
 /** How a request to the store failed, as the client reports it. */
@@ -116,7 +116,7 @@ export interface UploadDeps {
 export interface RateLimits {
   /** put and list, per second. */
   readonly advancedPerSecond: number;
-  /** head and a read of an address, per second. */
+  /** A read of an address, per second. */
   readonly simplePerSecond: number;
 }
 
@@ -279,6 +279,9 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
         blobs.set(blob.pathname, blob);
         seeUrl(blob.url);
       }
+      if (page.hasMore && (page.cursor ?? "") === "") {
+        throw new StoreError("fatal", "the store's listing says it holds more files but gives no cursor to them: the listing is incomplete, so nothing was compared");
+      }
       cursor = page.hasMore ? page.cursor : undefined;
     } while (cursor !== undefined);
   } catch (error) {
@@ -315,22 +318,26 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
   const verified: ManifestEntry[] = [];
   const at = (): string => new Date(deps.now()).toISOString();
 
-  /** Reads a file of the store back: its size and type, then its bytes at its public address. */
-  const verify = async (entry: ManifestEntry, pathname: string): Promise<boolean> => {
+  /**
+   * Reads a file of the store back, once, at its public address: its bytes against the list's size and SHA-256, then the
+   * type and the cache rule of the same answer. `etag` is the store's own, from its listing or from the upload, which the
+   * journal keeps so that a later listing can tell the file unchanged.
+   */
+  const verify = async (entry: ManifestEntry, pathname: string, url: string, etag: string | undefined): Promise<boolean> => {
     try {
-      const head = await request(simple, () => deps.client.head(pathname));
-      seeUrl(head.url);
-      const type = contentTypeOf(entry.path);
-      if (head.size !== entry.bytes) throw new Error(`the store holds ${head.size} bytes, the list ${entry.bytes}`);
-      if (type !== null && head.contentType.split(";")[0]?.trim().toLowerCase() !== type) throw new Error(`the store serves it as ${head.contentType}, not ${type}`);
-      const bytes = await request(simple, () => deps.client.download(head.url));
-      if (bytes.length !== entry.bytes || sha256(bytes) !== entry.sha256) {
-        conflicts.push({ pathname, listBytes: entry.bytes, storeBytes: bytes.length, reason: bytes.length === entry.bytes ? "content" : "size" });
+      const read = await request(simple, () => deps.client.read(url));
+      seeUrl(url);
+      if (read.bytes.length !== entry.bytes || sha256(read.bytes) !== entry.sha256) {
+        conflicts.push({ pathname, listBytes: entry.bytes, storeBytes: read.bytes.length, reason: read.bytes.length === entry.bytes ? "content" : "size" });
         deps.log(`  differs: ${pathname}: the store's bytes are not the list's`);
         return false;
       }
-      if (!head.cacheControl.includes(`max-age=${CACHE_SECONDS}`)) notes.push(`${pathname}: the store serves it with "${head.cacheControl}", not max-age=${CACHE_SECONDS}`);
-      await deps.journal.append({ event: "verified", pathname, sha256: entry.sha256, etag: head.etag, at: at() });
+      const type = contentTypeOf(entry.path);
+      const served = read.contentType ?? "no type";
+      if (type !== null && served.split(";")[0]?.trim().toLowerCase() !== type) throw new Error(`the store serves it as ${served}, not ${type}`);
+      const cache = read.cacheControl ?? "no cache rule";
+      if (!cache.includes(`max-age=${CACHE_SECONDS}`)) notes.push(`${pathname}: the store serves it with "${cache}", not max-age=${CACHE_SECONDS}`);
+      await deps.journal.append({ event: "verified", pathname, sha256: entry.sha256, ...(etag === undefined ? {} : { etag }), at: at() });
       verified.push(entry);
       return true;
     } catch (error) {
@@ -355,26 +362,28 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
       fail(pathname, "upload", new Error("a kind of file the store is not sent"));
       return;
     }
+    let result: { readonly url: string; readonly etag: string };
     try {
       await deps.journal.append({ event: "begun", pathname, sha256: entry.sha256, at: at() });
-      const result = await request(advanced, () => deps.client.put(pathname, bytes, { contentType, allowOverwrite: overwrite, cacheControlMaxAge: CACHE_SECONDS }));
+      result = await request(advanced, () => deps.client.put(pathname, bytes, { contentType, allowOverwrite: overwrite, cacheControlMaxAge: CACHE_SECONDS }));
       seeUrl(result.url);
       await deps.journal.append({ event: "uploaded", pathname, sha256: entry.sha256, etag: result.etag, at: at() });
       uploaded.push(entry);
     } catch (error) {
-      // Another run put it meanwhile: it is read back like any file the store holds.
+      // Another run put it meanwhile: it is read back like any file the store holds, at the store's address for it.
       if (error instanceof StoreError && error.kind === "exists") {
-        await verify(entry, pathname);
+        if (baseUrl === null) fail(pathname, "verify", new Error("another run put it meanwhile, and the store's address is not known yet: run this again to read it back"));
+        else await verify(entry, pathname, `${baseUrl}/${pathname}`, undefined);
         return;
       }
       fail(pathname, "upload", error);
       return;
     }
-    await verify(entry, pathname);
+    await verify(entry, pathname, result.url, result.etag);
   };
 
   deps.log(`media:upload: the store holds ${blobs.size} files; the list ${manifest.files.length}, of which ${missing.length} are not in the store`);
-  await eachLimited(toVerify, options.concurrency, ({ entry, blob }) => verify(entry, blob.pathname).then(() => undefined), () => stopped !== null);
+  await eachLimited(toVerify, options.concurrency, ({ entry, blob }) => verify(entry, blob.pathname, blob.url, blob.etag).then(() => undefined), () => stopped !== null);
   if (options.apply) {
     const replaced = options.overwriteChanged ? manifest.files.filter((entry) => conflicts.some((conflict) => conflict.pathname === storePathname(entry.path))) : [];
     const overwriting = new Set(replaced.map((entry) => storePathname(entry.path)));

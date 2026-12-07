@@ -168,7 +168,10 @@ export function storeErrorOf(error: unknown, classes: Readonly<Record<string, un
   return new StoreError("transient", message);
 }
 
-/** The store through @vercel/blob, every file public, under its own name, with the token given on every call. */
+/**
+ * The store through @vercel/blob, every file public, under its own name, with the token given on every call; a file is
+ * read back at its public address alone, which sends no token.
+ */
 export async function vercelBlobClient(token: string): Promise<BlobClient> {
   const blob = await import("@vercel/blob");
   const classes = blob as unknown as Readonly<Record<string, unknown>>;
@@ -197,17 +200,12 @@ export async function vercelBlobClient(token: string): Promise<BlobClient> {
         });
         return { url: result.url, etag: result.etag };
       }),
-    head: (pathname) =>
-      guarded(async () => {
-        const found = await blob.head(pathname, { token });
-        return { size: found.size, contentType: found.contentType, url: found.url, etag: found.etag, cacheControl: found.cacheControl };
-      }),
-    download: (url) =>
+    read: (url) =>
       guarded(async () => {
         const response = await fetch(url, { cache: "no-store" });
         if (response.status === 429 || response.status >= 500) throw new StoreError("transient", `the store's address answered ${response.status}`);
         if (!response.ok) throw new StoreError("item", `the store's address answered ${response.status}`);
-        return new Uint8Array(await response.arrayBuffer());
+        return { bytes: new Uint8Array(await response.arrayBuffer()), contentType: response.headers.get("content-type"), cacheControl: response.headers.get("cache-control") };
       }),
   };
 }
