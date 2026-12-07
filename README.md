@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 6,162 unit tests in 438 files, 28 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 6,199 unit tests in 440 files, 28 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -625,10 +625,12 @@ build's refuses to start, so a review build is never served as the site. Today e
 #### Security, languages, search, enquiries and production
 
 - **Security.** Each page carries a Content-Security-Policy with a nonce of its own; scripts run only with it; styles,
-  images and fonts come from the site itself; no frames, objects or workers. Every response also takes HSTS in
-  production, `nosniff`, `X-Frame-Options: DENY`, a Permissions-Policy and a strict policy for files. The site password
-  is stored as its digest and checked over HTTP Basic, with a lock-out after wrong attempts. The agent API's keys are
-  stored as digests too; without them, every `/api` address answers 404.
+  images and fonts come from the site itself, and with `MEDIA_BASE_URL` set the records' pictures from the picture
+  store's `/media/` folder; no frames, objects or workers. Every response also takes HSTS in production, `nosniff`,
+  `X-Frame-Options: DENY`, a Permissions-Policy and a strict policy for files. The site password is stored as its digest
+  and checked over HTTP Basic, with a lock-out after wrong attempts; it covers the site's own pages and files, not the
+  picture store, which is public and whose addresses the committed picture list names. The agent API's keys are stored
+  as digests too; without them, every `/api` address answers 404.
 - **Two languages.** next-intl serves Greek at the root and English under `/en`, with no language detection and no
   cookie. The interface's words are in `messages/el.json` and `messages/en.json`, 504 entries each, with the same keys
   in the same order (a test fails otherwise). A record's copy is in both languages; a string that states a fact is
@@ -924,12 +926,15 @@ The procedure, the sidecar's fields and what the digest refuses are in [`scrapin
 2. Write the brand's `brand.json` if the brand is new.
 3. Write the sidecar, `data/site.json`: slug, category, copy in both languages, the photographs with their alt text,
    each picture tied to an option with its proof, the request types, and what stays unknown.
-4. Run `npm run digest -- scraping/<BRAND>/<COLLECTION>` and fix the sidecar until the digest stops refusing.
-5. Run `npm run media:manifest`, which lists the pictures the digest wrote, and `npm run content:check`, then look at
+4. Have every picture of the list in `public/media/`: a checkout without them (a fresh clone, another computer) fetches
+   them with `npm run media:pull`, since the next steps compare the list with the disk.
+5. Run `npm run digest -- scraping/<BRAND>/<COLLECTION>` and fix the sidecar until the digest stops refusing.
+6. Run `npm run media:manifest`, which lists the pictures the digest wrote, and `npm run content:check`, then look at
    `/collections/<slug>` at 390 and 1440 pixels wide.
-6. Upload the new pictures to the picture store: double-click `upload-images.bat`, which shows what it would upload and
-   uploads only after you type UPLOAD, or run `npm run media:upload -- --apply` with `BLOB_READ_WRITE_TOKEN` set.
-7. Commit the list, `collected.json`, the sidecar, the records and the picture list (`generated/media-manifest.json`);
+7. Upload the new pictures to the picture store: double-click `upload-images.bat`, which shows what it would upload and
+   what that would use of the Vercel account's month, and uploads only after you type UPLOAD and say which plan the
+   account is on; or run `npm run media:upload -- --apply --plan=<hobby or pro>` with `BLOB_READ_WRITE_TOKEN` set.
+8. Commit the list, `collected.json`, the sidecar, the records and the picture list (`generated/media-manifest.json`);
    never `raw/`, `images/`, `documents/` or the pictures themselves (`public/media/`).
 
 On the server, the same records can arrive through the agent API instead, as a changeset the owner publishes.
@@ -1141,6 +1146,12 @@ Nothing else is needed. Without a `.env.local`:
 - there is no site password, and `/api` answers 404;
 - the component gallery is at <http://localhost:3000/ds-preview>.
 
+The records' pictures are not in git, so a fresh clone shows every one of them as a missing image. To see them, either
+set `MEDIA_BASE_URL` in `.env.local` to the picture store's address, so that the pages take them from the store, or
+fetch them into `public/media/` with `MEDIA_BASE_URL=<the store's address> npm run media:pull` (or
+`-- --base=<the store's address>`). An import needs them on disk, as does the browser test of the agent API's publish
+(`tests/e2e/agent-publish.spec.ts`), which `npm run check` runs.
+
 `.env.example` names every setting the site reads, with what it does and its default. Copy what you need to `.env.local`
 (git-ignored); `lib/env.ts` validates it. To try the production build: `npm run build`, then `npm run start`.
 
@@ -1153,11 +1164,12 @@ Nothing else is needed. Without a `.env.local`:
 | `npm run start` | Serves the build on `localhost`, port 3000, for this machine only. |
 | `npm run lint` | ESLint, with the content boundary, and Stylelint on `styles/**/*.css`. |
 | `npm run typecheck` | Next.js's route types (`next typegen`), then `tsc --noEmit`. |
-| `npm test` | The unit suite: about 6,160 Vitest tests in 438 files, about six minutes on an idle machine. |
+| `npm test` | The unit suite: about 6,200 Vitest tests in 440 files, about six minutes on an idle machine. |
 | `npm run e2e` | Playwright on Chromium against the build. Run `npm run build` first, and `npx playwright install chromium` once; it starts its own server on port 3100. |
 | `npm run content:check` | Every file in `content/` against its schema and the integrity rules, and the picture list against `public/media/` where the folder is there, in about three seconds. `-- --stage=production` adds the publish gates. |
 | `npm run media:manifest` | Writes the picture list, `generated/media-manifest.json`, from `public/media/`: every picture's path, bytes, pixel size, SHA-256 and rights, in a fixed order. It writes no list that lacks a file the records name. `-- --check` only compares. Run it after an import and commit the list with the records. |
-| `npm run media:upload` | Uploads the pictures the list names to the picture store, with `BLOB_READ_WRITE_TOKEN` set: a dry run unless given `-- --apply`. It uploads only what the store lacks, reads each picture back, never deletes, and writes its report in `.media-upload/`. `upload-images.bat` runs it on the owner's computer. |
+| `npm run media:upload` | Uploads the pictures the list names to the picture store, with `BLOB_READ_WRITE_TOKEN` set: a dry run unless given `-- --apply`. It uploads only what the store lacks, reads each picture back once, never deletes, and writes its report in `.media-upload/`. Every run prints the Vercel operations it used, and a dry run those an upload would use, beside a Hobby account's month (2,000 advanced and 10,000 simple operations, 1 GB); a run past them is refused unless `--plan=pro` says the account is on Pro. `upload-images.bat` runs it on the owner's computer. |
+| `npm run media:pull` | Fetches from the picture store, with no token, each picture of the list that `public/media/` lacks, checked against the list before it is put in place; never replaces a file that differs, never deletes. The store is `MEDIA_BASE_URL`, or `-- --base=<its address>`; `-- --dry-run` fetches nothing. |
 | `npm run verify` | After a build: every record has a page, or a redirect to one, in both languages; every internal link leads somewhere; no colour or font family is written outside the token files; every spec value has a source. Under a minute. |
 | `npm run check` | The gate before a merge: `audit` (needs the network), `lint`, `typecheck`, the unit suite with coverage, `content:check`, `ds:verify`, `build`, `e2e` and `verify`, in that order, stopping at the first failure. The slowest command: the unit suite with coverage alone takes about seven minutes. |
 
@@ -1257,17 +1269,21 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
   git-ignored. The records are held to the picture list, `generated/media-manifest.json`, which names every picture with
   its bytes, pixel size, SHA-256 and rights: a record naming a picture the list lacks fails closed, as above, even when
   the file is on disk. After an import run `npm run media:manifest` and commit the list; `npm run content:check` fails
-  while the list and `public/media/` differ. With `MEDIA_BASE_URL` set, every picture's address is written in the
-  picture store (`lib/media-base.ts`), which `npm run media:upload` fills, so a host without `public/media/` (Vercel)
-  serves the pages; unset, the site serves `public/media/` itself, as before. A checkout that had the pictures and moves
-  past the commit that took them out of git, `802226bd`, loses them from its disk, as git deletes any file a commit
-  removes: `git restore --source=802226bd~1 -- public/media` puts them back, ignored and unstaged.
+  while the list and `public/media/` differ, so an import needs every picture on the disk (`npm run media:pull` fetches
+  what a checkout lacks). With `MEDIA_BASE_URL` set, every picture's address is written in the picture store
+  (`lib/media-base.ts`), which `npm run media:upload` fills, so a host without `public/media/` (Vercel) serves the
+  pages; unset, the site serves `public/media/` itself, as before. The store is public: its pictures are outside the
+  site password, and the site needs nothing of it but `MEDIA_BASE_URL` (do not connect it to the site's Vercel project).
+  A checkout that had the pictures and moves past the commit that took them out of git loses them from its disk, as git
+  deletes any file a commit removes: copy `public/media/` aside first, then put them back from that copy and check them
+  with `npm run media:manifest -- --check`, or fetch them with `npm run media:pull`, which checks each against the list.
+  A restore from git returns only what the commit it names tracked.
 - **A hand-written SMTP client**, `lib/mail/smtp.ts`, and no mail library: the job is one plain-text message to the
   owner's own account, every path is tested against a fake server (`tests/mail/`), and no dependency is added.
 - **Agents edit content through an API, and the owner publishes.** `/api/agent/v1` (`lib/agent-api`) takes drafts as
   changesets; nothing reaches `content/` or `public/media/` until the owner reviews and publishes it from the command
   line (`npm run agent:review`, `npm run agent:publish`). It adds nothing to the picture list, so a record it publishes
-  may name only pictures the list already names. See `docs/agent-api.md`.
+  may name only pictures the list already names, and its validation refuses any other. See `docs/agent-api.md`.
 - **On the server, `npm run serve`, not `npm start`.** A server process reads `content/` once, so a publish needs a new
   process: `npm run serve` is a front proxy that starts a second `next start` when the publish marker moves, checks it
   and switches to it between two requests (`scripts/serve.ts`).

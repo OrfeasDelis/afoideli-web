@@ -342,22 +342,23 @@ collection from the upload to its page and reverts it, against the real build.
 
 The site holds its records to the picture list, `generated/media-manifest.json`, not to the files on its disk
 (`docs/architecture.md`, Pictures): a record that names a picture the list does not name fails integrity rule 4, and a
-server process whose content fails answers every page with an error. The API does not know the list. With its keys set,
-it works as it did before the list:
+server process whose content fails answers every page with an error. The API cannot add to the list, so it refuses up
+front what the site would refuse: validation, and with it submit, publish and the owner's review, holds the records a
+changeset puts to the project's list (`generated/media-manifest.json` beside `content/`, `lib/agent-api/validation.ts`),
+and a picture, swatch, close-up or download the list lacks is a problem of rule 4, "… is not a file in the picture
+list", even when the changeset uploads the file. Otherwise the API works as it did before the list:
 
 - `PUT /changesets/<id>/media/<media path>` keeps the upload in the changeset; validation, submit and publish check the
   records against the pictures on the server's disk, the folder `public/media` leads to, with the changeset's own
-  uploads laid over them (`lib/agent-api/checks.ts`, `overlay.ts`);
+  uploads laid over them (`lib/agent-api/checks.ts`, `overlay.ts`), besides the list;
 - a publish writes the photographs and documents into `public/media` and the records into `content/`, and a revert
   takes them away again; neither writes the picture list or reaches the picture store.
 
-So a publish whose records name a picture the list lacks, such as a photograph its own changeset uploaded, passes the
-API's checks and is written, but the next server process refuses it. Under `npm run serve`, the new process answers its
-pages with an error, the publish is rolled back from its backup and its changeset rejected, and the old process goes
-on. Under `npm start`, the site goes on until it restarts, then fails closed until the list names the pictures
-(`npm run media:manifest` on the server, then a restart) or the publish is reverted. A publish whose records name only
-pictures the list already names (copy, facts, a picture already published) works as before.
-`tests/e2e/agent-publish.spec.ts` therefore adds its photograph to the release's list before the agent uploads it.
+So a changeset can change copy and facts, and point records at pictures the list already names, as before; a new
+photograph cannot reach the site through the API until a later change lets it write the list (below), and is refused
+at validation rather than published and then refused by the next server process. A project with no list (the API's
+own test projects) is not held to one. `tests/e2e/agent-publish.spec.ts` adds its photograph to the release's list
+before the agent uploads it, as an import would.
 
 On Vercel the pictures are read-only, by the owner's decision: the site there has no writable disk and no
 `public/media`, so the API is to stay off there (set neither key digest). A picture reaches the site through an import:
@@ -378,15 +379,17 @@ For the API to publish pictures again, a later change would need, at least:
 
 ## The site password
 
-One setting turns it on: `SITE_ACCESS_PASSWORD_SHA256`, the SHA-256 of a password that `npm run agent:keygen --
---site-password` makes (18 random bytes) and prints with its digest. **Make it no other way**: the site holds only the
-digest and cannot tell a strong password from a weak one, and nothing limits how many passwords someone may try (see
-below), so a password chosen by hand is not protected against guessing. Unset, the site is open. Set, the site shows
-nothing without it, pages and files alike: photographs, logos, the image optimizer, scripts, `robots.txt`. The browser
-asks once (HTTP Basic: any user name, the password) and remembers it; there is no login page, cookie or session. `/api`
-is not behind it: it has its own keys. Next.js itself answers a few addresses before the password is asked: a doubled
-or trailing slash or a backslash (`//x`, `/x/`, `\x`) gets a `308` redirect to the cleaned address, which carries no
-content and leads to the password like any other.
+One setting turns it on: `SITE_ACCESS_PASSWORD_SHA256`, the SHA-256 of a password that
+`npm run agent:keygen -- --site-password` makes (18 random bytes) and prints with its digest. **Make it no other way**:
+the site holds only the digest and cannot tell a strong password from a weak one, and nothing limits how many passwords
+someone may try (see below), so a password chosen by hand is not protected against guessing. Unset, the site is open.
+Set, the site shows nothing without it, pages and files alike: photographs, logos, the image optimizer, scripts,
+`robots.txt`. With `MEDIA_BASE_URL` set, though, the records' pictures are the public picture store's, not the site's
+files, and the password does not cover them: their addresses are predictable, and the committed picture list names every
+one. The browser asks once (HTTP Basic: any user name, the password) and remembers it; there is no login page, cookie or
+session. `/api` is not behind it: it has its own keys. Next.js itself answers a few addresses before the password is
+asked: a doubled or trailing slash or a backslash (`//x`, `/x/`, `\x`) gets a `308` redirect to the cleaned address,
+which carries no content and leads to the password like any other.
 
 **A right password always passes**, from any address and whatever anyone else did. A wrong one counts against its
 address: after 10 in 15 minutes, that address's wrong passwords are answered `429` instead of `401`, for a minute that

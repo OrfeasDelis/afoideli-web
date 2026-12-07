@@ -181,6 +181,8 @@ export default function proxy(request: NextRequest): NextResponse | Promise<Next
 export const config = {
   // Every path but the agent API's (/api, which answers JSON with its own keys and policy, lib/agent-api): the site
   // password covers pages, photographs, the image optimizer and Next.js's own files alike, the health address alone
-  // excepted. Pages then go through next-intl and take the page policy; files pass untouched (isFilePath).
+  // excepted. Pages then go through next-intl and take the page policy; files pass untouched (isFilePath). With
+  // MEDIA_BASE_URL set, the records' pictures are not the site's files but the public picture store's, which the
+  // password does not cover: their addresses are predictable, and the committed picture list names every one.
   matcher: "/((?!api(?:/|$)).*)",
 };

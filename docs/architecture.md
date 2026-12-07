@@ -145,7 +145,7 @@ owner reviews it from the command line (`npm run agent:review -- <id>` shows eve
 file and every address), then publishes, rejects or later reverts it (`agent:publish`, `agent:reject`, `agent:revert`).
 A publish writes `content/` and `public/media/`, keeps a backup and an audit line in the data folder (`.agent-data/`)
 and moves the publish marker. It adds nothing to the picture list, so its records may name only pictures the list
-already names (`docs/agent-api.md`, Pictures).
+already names, and its validation refuses any other (`docs/agent-api.md`, Pictures).
 
 **Four collections are kept by hand**: Fantini Nostromo, Scavolini Poetica, Ceramica Cielo Itaca and Zucchetti Octo X,
 with Zucchetti's accessories, which belong to no collection. Their importers are deleted, and each record says so in
@@ -165,15 +165,25 @@ category, landing and showroom photographs: 34 files) stays in git and is served
 **The picture list**, `generated/media-manifest.json`, names every picture of `public/media/` (JPEG, PNG, WebP, AVIF,
 GIF and PDF) with its path, bytes, pixel size (`null` for a PDF), SHA-256 and the rights the records give it, one entry
 a line in the order of the paths, so that writing it again from the same files gives the same bytes.
-`npm run media:manifest` writes it from `public/media/` (`scripts/media-manifest.ts`, `scripts/lib/media/`), but no
-list that lacks a file the records name, and `-- --check` only compares; it is committed with the records. `lib/content/sources/media-manifest.ts` reads it, and
-refuses a list out of order, with a path twice or with an unknown key. The JSON adapter and the health check read it
-beside `content/`, once per server process, and integrity rule 4 asks it, never the disk, whether a file exists and its
-size: a record that names a picture the list lacks fails, even when the file is on the server's disk.
-`npm run content:check` reads the list in the same way and, where `public/media/` holds the pictures, compares the two
-file by file (bytes, pixel size, SHA-256) and the list's rights with the records', and fails on any difference until
-the list is written again; a missing or empty `public/media/` is no copy of the pictures, and only the rights are
-compared.
+`npm run media:manifest` writes it from `public/media/` (`scripts/media-manifest.ts`, `scripts/lib/media/`), but writes
+no list that lacks a file the records name, and `-- --check` only compares; it is committed with the records.
+`lib/content/sources/media-manifest.ts` reads it, and refuses a list out of order, with a path twice or with an unknown
+key. The JSON adapter and the health check read it beside `content/`, once per server process, and integrity rule 4 asks
+it, never the disk, whether a file exists and its size: a record that names a picture the list lacks fails, even when
+the file is on the server's disk. `npm run content:check` reads the list in the same way and, where `public/media/`
+holds the pictures, compares the two file by file (bytes, pixel size, SHA-256) and the list's rights with the records',
+and fails on any difference until the list is written again; a missing or empty `public/media/` is no copy of the
+pictures, and only the rights are compared.
+
+**A disk that lacks them**, a fresh clone or another computer, gets them from the store: `npm run media:pull`
+(`scripts/media-pull.ts`, `scripts/lib/media/pull.ts`) fetches each picture of the list that `public/media/` lacks from
+`MEDIA_BASE_URL` or `--base`, with no token, since the store is public. Each file is checked against the list, its bytes
+and SHA-256, before it is put in place: written under a hidden temporary name beside its place, then given its name with
+a hard link, which fails where a file already has it. A file on the disk with other bytes is named and never replaced,
+and nothing is deleted. Requests run six at a time, each with a 60-second limit, tried again on a passing fault, and
+three files failed by the network in a row stop the run; a rerun fetches what is still missing. An import needs every
+picture on the disk, since `npm run media:manifest` and `npm run content:check` compare the list with it: pull them
+first.
 
 **Where the pages take them from** is one setting, `MEDIA_BASE_URL` (`lib/media-base.ts`). Unset, every address is the
 records' own path, `/media/<brand>/<folder>/<file>`, served by the site from `public/media/`, and the pages are the
@@ -183,24 +193,39 @@ views' images, swatches, material pictures and downloads, and the cards' finishe
 `lib/content/resolve/common.ts`), the configurators' (`pictureAddresses()` from `@/lib/content`), and through them the
 search results' thumbnails, the structured data and the saved list. The value must be an `https` origin written exactly
 so: lower case, no path, query, user or trailing slash. `next.config.ts` refuses another and writes it into the build,
-which derives from it the image optimizer's one remote pattern (that host, `/media/**`, over HTTPS, no query), the
-proxy's check of optimizer requests and the page policy's `img-src`; `lib/env.ts` validates it again on the server,
-which fails closed on a bad value without repeating it, and the stage guard stops a server whose value is not its
-build's.
+which derives from it the image optimizer's one remote pattern (that host, `/media/**`, over HTTPS, no query, no
+redirect followed), the proxy's check of optimizer requests and the page policy's `img-src`, which names the store's
+`/media/` folder alone; `lib/env.ts` validates it again on the server, which fails closed on a bad value without
+repeating it, and the stage guard stops a server whose value is not its build's. The store is public: with the setting,
+the records' pictures are outside the site password, and their addresses are predictable, every one of them named in
+the committed list.
 
 **The picture store** is one public Vercel Blob store whose paths are the repository's: `public/media/x/y.webp` is
-`media/x/y.webp` there, at `<MEDIA_BASE_URL>/media/x/y.webp`. `npm run media:upload` (`scripts/media-upload.ts`,
-`scripts/lib/media/upload.ts`) fills it with the official `@vercel/blob` client and the store's write token,
-`BLOB_READ_WRITE_TOKEN`, from its own environment: the site never reads the token, and nothing named `NEXT_PUBLIC_`
-holds it. It lists the store page by page and compares by path and size; a dry run unless given `--apply`; it then
-uploads only what the store lacks (public, the path as given with no random suffix, the type by the file's extension,
-kept a year by caches), reads each upload back (its size and type, then its bytes over the public address, against the
-list's SHA-256), and reports a picture the store holds at another size, or with other bytes when read back, as a
-conflict, replaced only with `--overwrite-changed`. It never deletes: what the store holds and the list does not is only
-listed. Requests run six at a time by default, under the store's rate limits, with retries; a journal in
-`.media-upload/` lets an interrupted run take up where it stopped, and each run's report (JSON and a summary) is written
-there too, git-ignored. It exits 1 on a failure and 2 on a conflict. `upload-images.bat` runs it on the owner's computer
-from a token file outside the repository, a dry run first.
+`media/x/y.webp` there, at `<MEDIA_BASE_URL>/media/x/y.webp`. The site needs nothing of it but its address: it is not
+connected to the site's Vercel project, which would add write credentials to the project. `npm run media:upload`
+(`scripts/media-upload.ts`, `scripts/lib/media/upload.ts`) fills it with the official `@vercel/blob` client and the
+store's write token, `BLOB_READ_WRITE_TOKEN`, from its own environment: the site never reads the token, and nothing
+named `NEXT_PUBLIC_` holds it. It lists the store page by page and compares by path and size; a dry run unless given
+`--apply`; it then uploads only what the store lacks (public, the path as given with no random suffix, the type by the
+file's extension, kept a year by caches), reads each upload back once, at its public address (its bytes against the
+list's SHA-256, its type and cache rule from the same answer), and reports a picture the store holds at another size,
+or with other bytes when read back, as a conflict, replaced only with `--overwrite-changed`. It never deletes: what the
+store holds and the list does not is only listed.
+
+Vercel counts each request as an operation: a put or a list is an advanced one, a read of an address its network has not
+kept a simple one. A Hobby account includes 2,000 advanced and 10,000 simple operations a month and 1 GB of storage,
+and Vercel blocks a store for 30 days past any of them; the whole list, sent and read back, is about 4,950 advanced and
+4,945 simple operations. Every run therefore prints the operations it used and, for a dry run, those an upload would use
+and the store's size after it, beside Hobby's allowances, with a warning past them; a run that sends or reads and would
+go past them is refused unless `--plan=pro` states that the account is on Pro. `--plan` also sets the pace: Hobby's 10
+advanced and 15 simple operations a second, under its 15 and 20; Pro's 50 and 80 when none is stated. The client's own
+retries are turned off (`VERCEL_BLOB_RETRIES=0`) and every call has a 60-second limit, so that the command's own tries
+alone run: a refusal for the rate or a passing fault up to six times, after the wait the store names; a request the
+network fails twice; and three files failed by the network in a row stop the run. A journal in `.media-upload/` lets an
+interrupted run take up where it stopped, and each run's report (JSON and a summary) is written there too, git-ignored.
+It exits 1 on a failure and 2 on a conflict. `upload-images.bat` runs it on the owner's computer from a token file
+outside the repository: a dry run first, then the upload only after he types UPLOAD and says which plan the account is
+on, `--plan=pro` only when he types PRO.
 
 ## Pages and templates
 
@@ -342,17 +367,20 @@ holds every group to a word the records hold and every word to one group.
 ## Security
 
 - **Page policy** (`lib/security/headers.ts`): a 16-byte nonce per response; scripts only with it (`'strict-dynamic'`);
-  styles and images from the site itself, and images from the picture store's origin when `MEDIA_BASE_URL` is set; no
-  frames, objects or workers; forms post only to the site. No other host is admitted: a third-party tag needs its host
-  added here. `tests/security/headers.test.ts` holds the policy.
+  styles and images from the site itself, and images from the picture store's `/media/` folder when `MEDIA_BASE_URL` is
+  set; no frames, objects or workers; forms post only to the site. No other host is admitted: a third-party tag needs
+  its host added here. `tests/security/headers.test.ts` holds the policy.
 - **Site password** (`lib/security/site-gate.ts`): the SHA-256 of a password made with
   `npm run agent:keygen -- --site-password`, checked over HTTP Basic in constant time (`lib/security/secrets.ts`), over
-  pages and files alike; `/api` and `/healthz` are outside it. Wrong passwords and wrong API keys meet a lock-out
-  (`lib/security/rate-limit.ts`), kept in memory like every limit.
+  the site's pages and files alike; `/api` and `/healthz` are outside it. With `MEDIA_BASE_URL` set, the records'
+  pictures are not the site's files but the public picture store's, outside the password: their addresses are
+  predictable, and the committed picture list names every one (Pictures). Wrong passwords and wrong API keys meet a
+  lock-out (`lib/security/rate-limit.ts`), kept in memory like every limit.
 - **Paths** (`lib/security/paths.ts`): escapes in a file's path, dotted paths that name no file and paths next-intl
   would decode badly are answered before Next.js reads them. The image optimizer serves only the site's image folders,
   and the picture store's `/media/` when `MEDIA_BASE_URL` is set, never an SVG, at the widths the pages ask for
-  (`lib/security/images.ts`; `images.remotePatterns` in `next.config.ts` admits that one host and path, over HTTPS).
+  (`lib/security/images.ts`; `images.remotePatterns` in `next.config.ts` admits that one host and path, over HTTPS, and
+  `images.maximumRedirects` is 0, so that no redirect leads it elsewhere).
 - **The agent API's keys** (`lib/agent-api/auth.ts`): `Authorization: Bearer <key>` only. The environment holds the
   digests of the agent key and the owner key, never the keys; with neither, every `/api` address answers 404. The agent
   key cannot publish, reject or revert. `docs/agent-api.md` has the limits.
@@ -400,13 +428,16 @@ picture list, `generated/media-manifest.json`, and none of `public/media/`'s pic
 on their first read (integrity rule 4) reads the pictures' sizes from the list. On Vercel, where a function holds only
 what its traces name (and `outputFileTracingIncludes` adds) and `public/media/` is not in the repository, the site
 therefore passes its check, and its pictures come from the picture store: upload them first
-(`npm run media:upload -- --apply`), then set `MEDIA_BASE_URL` to the store's origin, which the upload's report gives,
-for the build and the server alike (a Vercel environment variable is read by both), and never give the site
-`BLOB_READ_WRITE_TOKEN`, which only the upload needs. `next start` in the project folder, on the owner's server and in
-`review-site.bat`, serves `public/media/` itself while `MEDIA_BASE_URL` is unset. The agent API's route still traces
-three of `public/media/`'s files through its store, and its store needs a disk it can write (`docs/agent-api.md`,
-Pictures): on Vercel it stays off. A standalone package never copies `public/` (Next.js asks for it to be copied beside
-it), and the brands' logos and the photographs of the other folders of `public/` are served from there.
+(`npm run media:upload -- --apply`, with `--plan` as the account's plan), then set `MEDIA_BASE_URL` to the store's
+origin, which the upload's report gives, for the build and the server alike (a Vercel environment variable is read by
+both). A build there without it stops (`VERCEL=1`, which Vercel sets, and no `MEDIA_BASE_URL`), since it would show no
+picture. Never give the site `BLOB_READ_WRITE_TOKEN`, which only the upload needs, and do not connect the store to the
+site's Vercel project, which would add write credentials to it: the site needs only `MEDIA_BASE_URL`. `next start` in
+the project folder, on the owner's server and in `review-site.bat`, serves `public/media/` itself while `MEDIA_BASE_URL`
+is unset. The agent API's route still traces three of `public/media/`'s files through its store, and its store needs a
+disk it can write (`docs/agent-api.md`, Pictures): on Vercel it stays off. A standalone package never copies `public/`
+(Next.js asks for it to be copied beside it), and the brands' logos and the photographs of the other folders of
+`public/` are served from there.
 
 ## Testing
 

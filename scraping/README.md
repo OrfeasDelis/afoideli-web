@@ -243,7 +243,7 @@ spec on its family's field, in the family's order; a spec printed without a labe
 translated Greek marked in `unknown` for the owner's review; its own technical table and its printed features, where the sidecar's `products.technical` and `products.features` show them, `scripts/lib/digest/product-extras.ts`).
 
 **The command.** `npm run digest -- scraping/<BRAND>/<COLLECTION>`, then `npm run media:manifest` and
-`npm run content:check`. Everything is read,
+`npm run content:check`, on a checkout that holds every picture of the list (`npm run media:pull`). Everything is read,
 mapped and checked against the site's schemas, and every picture against `collected.json`, before anything is written;
 the collection record is rewritten, the brand record written only if it does not exist yet. A rerun writes the same files
 and removes the pictures and product records of this collection that it no longer produces, and a product's picture
@@ -287,18 +287,25 @@ record does not show that `leftOut` does not name (or an entry of `leftOut` that
    options' mode and any `optionsGroup`, the surfaces with their code keys, the uses, the photographs with their alt text,
    the request types, and `unknown` for what the source does not give.
 5. Tie an image to an option only with proof (where the source prints the name against the image); record the proof.
-6. `npm run digest -- scraping/<BRAND>/<COLLECTION>`; fix the sidecar until it stops refusing.
-7. `npm run media:manifest`, which writes the picture list again from `public/media/` with the pictures the digest wrote
+6. Have every picture of the list in `public/media/` before the digest: the steps after it compare the list with the
+   disk, and refuse a list without a file the records name. A checkout that lacks them (a fresh clone, another computer,
+   a cloud session) fetches them from the picture store with `npm run media:pull -- --base=<the store's address>` (or
+   with `MEDIA_BASE_URL` set); `npm run media:pull -- --dry-run` says what is missing.
+7. `npm run digest -- scraping/<BRAND>/<COLLECTION>`; fix the sidecar until it stops refusing.
+8. `npm run media:manifest`, which writes the picture list again from `public/media/` with the pictures the digest wrote
    (and without those it removed); then `npm run content:check`, which holds the records to the list and the list to
    `public/media/`; then look at `/collections/<slug>` at 390 and 1440 px.
-8. Upload the pictures to the picture store: double-click `upload-images.bat` (it reads the store's token from a file
-   outside the repository, shows what it would upload, and uploads only after you type UPLOAD), or run
-   `npm run media:upload` (a dry run) and then `npm run media:upload -- --apply`, with `BLOB_READ_WRITE_TOKEN` set. It
-   uploads only what the store lacks, reads every upload back, never deletes, and says what failed or differs; run it
-   again until it ends with no failure. Its report is in `.media-upload/`.
-9. Commit the sidecars, `collected.json`, the list file, the records and the picture list
-   (`generated/media-manifest.json`), together; never `raw/`, `images/`, `documents/` or `public/media/`. A site built
-   with `MEDIA_BASE_URL` shows a picture only once it is in the store: upload before you push.
+9. Upload the pictures to the picture store: double-click `upload-images.bat` (it reads the store's token from a file
+   outside the repository, shows what it would upload and what that would use of the Vercel account's month, and uploads
+   only after you type UPLOAD and say which plan the account is on), or run `npm run media:upload` (a dry run) and then
+   `npm run media:upload -- --apply --plan=<hobby or pro>`, with `BLOB_READ_WRITE_TOKEN` set. A Hobby account includes
+   2,000 advanced and 10,000 simple operations a month and 1 GB of storage, and Vercel blocks the store for 30 days past
+   them, so a run that would go past them is refused unless `--plan=pro` says the account is on Pro. It uploads only
+   what the store lacks, reads every upload back, never deletes, and says what failed or differs; run it again until it
+   ends with no failure. Its report is in `.media-upload/`.
+10. Commit the sidecars, `collected.json`, the list file, the records and the picture list
+    (`generated/media-manifest.json`), together; never `raw/`, `images/`, `documents/` or `public/media/`. A site built
+    with `MEDIA_BASE_URL` shows a picture only once it is in the store: upload before you push.
 
 ## Fantini Nostromo, scraped 2026-10-07
 
