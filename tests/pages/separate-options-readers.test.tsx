@@ -112,6 +112,7 @@ beforeAll(() => {
   site = mkdtempSync(join(tmpdir(), "separate-options-"));
   cpSync(join(ROOT, "content"), join(site, "content"), { recursive: true });
   symlinkSync(join(ROOT, "public"), join(site, "public"));
+  symlinkSync(join(ROOT, "generated"), join(site, "generated"));
   collection = tapCollection(join(site, "content"));
   slug = `${collection.brand}-zz-separate-test`;
   writeFileSync(join(site, "content", "products", `${slug}.json`), `${JSON.stringify(testProduct(slug, collection), null, 2)}\n`);

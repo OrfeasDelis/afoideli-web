@@ -48,6 +48,7 @@ beforeAll(() => {
   site = mkdtempSync(join(tmpdir(), "compositions-"));
   cpSync(join(ROOT, "content"), join(site, "content"), { recursive: true });
   symlinkSync(join(ROOT, "public"), join(site, "public"), "dir");
+  symlinkSync(join(ROOT, "generated"), join(site, "generated"), "dir");
   const collections = join(site, "content", "collections");
   const products = join(site, "content", "products");
   const first = readdirSync(collections)

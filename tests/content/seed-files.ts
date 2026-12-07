@@ -2,18 +2,20 @@
 // status placeholder (three brands, six collections, eighteen products, eight pages and four stories), kept as test
 // fixtures under tests/fixtures/seed/, out of the served content. The seed is they and the site's own files under
 // content/ (the site, its navigation and redirects, the taxonomy and the showrooms), read by the JSON adapter's own
-// reader and checked as `npm run content:check` checks them (review stage, public/ on disk).
+// reader and checked as `npm run content:check` checks them (review stage, against the picture list).
 import { join } from "node:path";
 import { ContentError } from "@/lib/content/problems";
 import type { Problem } from "@/lib/content/problems";
 import type { ContentSet } from "@/lib/content/source";
-import { diskPublicFiles, readContentDir } from "@/lib/content/sources/files";
+import { readContentDir } from "@/lib/content/sources/files";
 import { checkContent } from "@/lib/content/sources/load";
 import type { ContentFiles } from "@/lib/content/sources/load";
+import { mediaManifestFiles, readMediaManifest } from "@/lib/content/sources/media-manifest";
 
 export const ROOT = join(import.meta.dirname, "..", "..");
 export const CONTENT_DIR = join(ROOT, "content");
-export const PUBLIC_DIR = join(ROOT, "public");
+/** The picture list, which integrity rule 4 reads in place of public/. */
+export const MANIFEST_FILE = join(ROOT, "generated", "media-manifest.json");
 /** The seed's placeholder records, kept out of content/ so that the site serves none of them. */
 export const SEED_DIR = join(ROOT, "tests", "fixtures", "seed");
 
@@ -42,7 +44,7 @@ function isSeedFile(file: string, data: unknown): boolean {
 export async function readSeed(): Promise<Seed> {
   const everything = { ...(await readContentDir(CONTENT_DIR)), ...(await readContentDir(SEED_DIR)) };
   const files = Object.fromEntries(Object.entries(everything).filter(([file, data]) => isSeedFile(file, data)));
-  const { content, problems } = checkContent(files, { publicFiles: diskPublicFiles(PUBLIC_DIR) });
+  const { content, problems } = checkContent(files, { publicFiles: mediaManifestFiles(await readMediaManifest(MANIFEST_FILE)) });
   if (content === null) throw new ContentError(problems);
   return { files, problems, content };
 }

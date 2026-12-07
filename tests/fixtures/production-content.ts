@@ -5,7 +5,7 @@
 // Nothing here is real copy or a real fact: every replaced string begins «Δοκιμή:» or "Test:", and the copy lives in a
 // temporary folder that the test removes.
 import { cpSync, mkdirSync, readdirSync, readFileSync, symlinkSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 
 /** What the copy publishes: records by their content-relative path, without .json («brands/tubes»), and a published collection's products but those held back. */
 export interface Publication {
@@ -74,8 +74,9 @@ function productsOf(content: string, collection: string): readonly string[] {
 
 /**
  * Makes `root` a site folder for the production stage: root/content, a copy of `fromContent` with the site record and the
- * publication's records published (a collection's products with it), and root/public, a link to `fromPublic`. Returns the
- * content-relative paths it published.
+ * publication's records published (a collection's products with it), root/public, a link to `fromPublic`, and
+ * root/generated, a link to the folder of the picture list beside `fromContent` (generated/media-manifest.json), which
+ * integrity rule 4 reads. Returns the content-relative paths it published.
  */
 export function publishedCopy(fromContent: string, fromPublic: string, root: string, publication: Publication = TEST_PUBLICATION): readonly string[] {
   const content = join(root, "content");
@@ -84,6 +85,7 @@ export function publishedCopy(fromContent: string, fromPublic: string, root: str
   // A junction, as the agent API's tests link folders: on Windows a "dir" link needs the right to create symbolic links
   // (an administrator, or Developer Mode), which an ordinary account lacks; elsewhere the kind is ignored.
   symlinkSync(fromPublic, join(root, "public"), "junction");
+  symlinkSync(join(dirname(fromContent), "generated"), join(root, "generated"), "junction");
   const collections = publication.records.filter((path) => path.startsWith("collections/")).map((path) => path.slice("collections/".length));
   const products = collections.flatMap((slug) => productsOf(content, slug)).filter((path) => !publication.holdBack.includes(path));
   const published = ["site/settings", ...publication.records, ...products];

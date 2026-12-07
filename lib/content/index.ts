@@ -39,11 +39,16 @@ export type { ErrorContact, ErrorShowroom } from "./error-contact.ts";
 
 let api: ContentApi | null = null;
 
+/**
+ * The adapter CONTENT_SOURCE names, over the project's content/ and its picture list (generated/media-manifest.json,
+ * MEDIA_MANIFEST_PATH): never public/, whose pictures need not be on the server's disk. Both paths are written out, so
+ * that the build's traces name the folder and the file, and a host that packages the traced files alone (Vercel) has them.
+ */
 function createSource(env: Env): ContentSource {
   const root = process.cwd();
   switch (env.CONTENT_SOURCE) {
     case "json":
-      return createJsonSource({ contentDir: join(root, "content"), publicDir: join(/*turbopackIgnore: true*/ root, "public"), stage: env.SITE_STAGE });
+      return createJsonSource({ contentDir: join(root, "content"), manifestFile: join(root, "generated", "media-manifest.json"), stage: env.SITE_STAGE });
   }
 }
 

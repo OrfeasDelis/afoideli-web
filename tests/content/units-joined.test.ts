@@ -89,7 +89,7 @@ function texts(value: unknown, at: string): readonly (readonly [string, string])
 
 describe("every record of content/", () => {
   it("gives no page a figure apart from the unit printed after it, in either language", { timeout: 120_000 }, async () => {
-    const content = createContentApi(createJsonSource({ contentDir: "content", publicDir: "public", stage: "review" }), { stage: "review" });
+    const content = createContentApi(createJsonSource({ contentDir: "content", manifestFile: "generated/media-manifest.json", stage: "review" }), { stage: "review" });
     const apart: string[] = [];
     for (const locale of LOCALES as readonly Locale[]) {
       const views: Record<string, unknown> = { site: await content.getSite(locale) };

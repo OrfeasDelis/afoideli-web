@@ -14,8 +14,9 @@
 import { join } from "node:path";
 import type { Stage } from "../content/constants.ts";
 import { summarize, type Problem } from "../content/problems.ts";
-import { diskPublicFiles, readContentDir } from "../content/sources/files.ts";
+import { readContentDir } from "../content/sources/files.ts";
 import { checkContent } from "../content/sources/load.ts";
+import { mediaManifestFiles, readMediaManifest } from "../content/sources/media-manifest.ts";
 import { parseEnv, type Env } from "../env.ts";
 import { builtSwitch, type Environment } from "../preview.ts";
 import { stageMismatch } from "../stage-guard.ts";
@@ -87,14 +88,17 @@ export function createHealthCheck(deps: HealthDeps): HealthCheck {
   };
 }
 
-/** The checks of the project at `root`, as the pages make them: the process's environment, the build's switch, content/ and public/. */
+/**
+ * The checks of the project at `root`, as the pages make them: the process's environment, the build's switch, content/
+ * and the picture list (generated/media-manifest.json), never public/.
+ */
 export function healthDepsAt(root: string, log: (line: string) => void = (line) => console.error(line)): HealthDeps {
   return {
     env: () => parseEnv(process.env),
     built: builtSwitch,
     contentProblems: async (stage) => {
-      const files = await readContentDir(join(root, "content"));
-      return checkContent(files, { stage, publicFiles: diskPublicFiles(join(/*turbopackIgnore: true*/ root, "public")) }).problems;
+      const [files, manifest] = await Promise.all([readContentDir(join(root, "content")), readMediaManifest(join(root, "generated", "media-manifest.json"))]);
+      return checkContent(files, { stage, publicFiles: mediaManifestFiles(manifest) }).problems;
     },
     log,
   };

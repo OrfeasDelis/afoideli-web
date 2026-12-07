@@ -4,25 +4,33 @@
 // the owner publishes; npm run serve checks a new server process and switches to it; the collection's page shows the
 // collection, and Next.js serves its photograph through the linked folder, directly and through the image optimizer;
 // the owner reverts, and the page and the photograph are gone again. The release is this checkout's build seen through
-// links (its code, .next, node_modules) with its own scripts/serve.ts, a copy of content/ and the pictures hard-linked;
-// nothing of the checkout is written but .next/cache. Requests only, in one engine. Ports: E2E_SERVE_PORT and the two
-// after it (3141 to 3143 by default). Run after npm run build.
+// links (its code, .next, node_modules) with its own scripts/serve.ts, a copy of content/ and of the picture list
+// (generated/), and the pictures hard-linked; nothing of the checkout is written but .next/cache. Requests only, in one
+// engine. Ports: E2E_SERVE_PORT and the two after it (3141 to 3143 by default). Run after npm run build, in a checkout
+// that holds public/media: the agent API checks a changeset against the pictures on its disk (docs/agent-api.md).
+//
+// The site shows a picture only when its picture list names it (lib/content/sources/media-manifest.ts), and the API adds
+// nothing to the list: a later change will (docs/agent-api.md, "Pictures"). So the release's own list names the
+// photograph before the agent uploads it, as npm run media:manifest names a picture an import writes; the API's upload,
+// publish, switch and revert are what this test proves.
 import { spawn, type ChildProcess } from "node:child_process";
 import { createHash, randomBytes } from "node:crypto";
-import { copyFileSync, cpSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync } from "node:fs";
+import { copyFileSync, cpSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
 import sharp from "sharp";
 import { pathFor } from "../../lib/content/routes.ts";
+import { formatMediaManifest, parseMediaManifest } from "../../lib/content/sources/media-manifest.ts";
+import { imageSize } from "../../lib/content/sources/image-size.ts";
 
 const REPO = fileURLToPath(new URL("../../", import.meta.url));
 const FRONT = Number(process.env.E2E_SERVE_PORT ?? "3141");
 const ORIGIN = `http://localhost:${FRONT}`;
 const API = `${ORIGIN}/api/agent/v1`;
-/** What the release does not take from the checkout through a link: its own content/, public/ and scripts/, no git and no settings. */
-const OWN = new Set(["content", "public", "scripts", ".git", ".agent-data", "test-results"]);
+/** What the release does not take from the checkout through a link: its own content/, picture list, public/ and scripts/, no git and no settings. */
+const OWN = new Set(["content", "generated", "public", "scripts", ".git", ".agent-data", "test-results"]);
 
 interface Release {
   readonly base: string;
@@ -54,6 +62,7 @@ function releaseLayout(): Release {
   mkdirSync(join(release, "public"), { recursive: true });
   mkdirSync(join(release, "scripts"), { recursive: true });
   cpSync(join(REPO, "content"), join(shared, "content"), { recursive: true });
+  cpSync(join(REPO, "generated"), join(release, "generated"), { recursive: true });
   linkTree(join(REPO, "public", "media"), join(shared, "media"));
   for (const entry of readdirSync(REPO)) {
     if (!OWN.has(entry) && !entry.startsWith(".env")) symlinkSync(join(REPO, entry), join(release, entry));
@@ -73,6 +82,15 @@ function releaseLayout(): Release {
 function buildEnv(): Record<string, string> {
   const files = JSON.parse(readFileSync(join(REPO, ".next", "required-server-files.json"), "utf8")) as { config: { env: Record<string, string> } };
   return Object.fromEntries(["SITE_STAGE", "DS_PREVIEW"].flatMap((key) => (files.config.env[key] ? [[key, files.config.env[key]]] : [])));
+}
+
+/** The release's picture list with one more picture in it, as npm run media:manifest would list a file of these bytes. */
+function listPicture(release: string, path: string, bytes: Uint8Array): void {
+  const file = join(release, "generated", "media-manifest.json");
+  const list = parseMediaManifest(readFileSync(file, "utf8"), file);
+  const pixels = imageSize(bytes);
+  const entry = { path, bytes: bytes.length, width: pixels?.width ?? null, height: pixels?.height ?? null, sha256: createHash("sha256").update(bytes).digest("hex"), rights: [] };
+  writeFileSync(file, formatMediaManifest({ files: [...list.files, entry] }));
 }
 
 const sleep = (ms: number): Promise<void> => new Promise((done) => setTimeout(done, ms));
@@ -125,6 +143,9 @@ test("an upload published through the agent API and npm run serve on the server'
     const id = `${model.brand}-agent-publish-test`;
     const photoPath = `media/${model.brand}/${id}/hero.png`;
     const photo = new Uint8Array(await sharp({ create: { width: 1200, height: 800, channels: 3, background: { r: 150, g: 140, b: 120 } } }).png().toBuffer());
+    // The picture list names the photograph, as it names every picture the site shows; the server reads the list when it
+    // starts, so the new process npm run serve starts after the publish reads it with the photograph in it.
+    listPicture(layout.release, `/${photoPath}`, photo);
     const name = "Agent publish test";
     const image = (slot: Record<string, unknown>) => ({ ...slot, src: `/${photoPath}`, width: 1200, height: 800 });
     const record = { ...model, id, slug: id, name, media: { ...model.media, card: image(model.media.card ?? {}), hero: image(model.media.hero ?? {}) } };

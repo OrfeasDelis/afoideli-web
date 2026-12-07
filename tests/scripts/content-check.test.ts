@@ -3,15 +3,25 @@
 // folder. A missing content folder is reported and fails. By the owner's decision a content folder holds no placeholder
 // record, since placeholder records are test fixtures: the check refuses one at both stages, by the rule the agent API
 // refuses one with (lib/content/integrity/placeholder-records.ts); a valid folder here is the fixtures' records in
-// review.
+// review. Rule 4 reads the picture list beside the content folder (generated/media-manifest.json), never public/; the
+// check then holds the list to public/media where the folder is on disk, and to the records' rights.
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { ROOT, main, parseArgs } from "../../scripts/content-check.ts";
-import { contentFiles, setIn, writeContent } from "../content/fixtures";
+import { contentFiles, manifestEntry, setIn, writeContent, writeMediaManifest } from "../content/fixtures";
 import type { Files } from "../content/fixtures";
+import { png } from "../content/image-bytes";
+
+/** A project folder for the check: content/ with `files`, and the picture list beside it, empty unless given. */
+function project(files: Files, entries: Parameters<typeof writeMediaManifest>[1] = []): string {
+  const root = tempDir();
+  const dir = writeContent(root, files);
+  writeMediaManifest(root, entries);
+  return dir;
+}
 
 /** The fixtures' records with status placeholder, put in review: a folder content:check passes. */
 function inReview(files: Files): Files {
@@ -40,16 +50,26 @@ async function run(argv: readonly string[], env: Readonly<Record<string, string 
 }
 
 describe("parseArgs", () => {
-  it("checks content/ and public/ of the project in the review stage by default", () => {
-    expect(parseArgs([], {})).toEqual({ stage: "review", dir: join(ROOT, "content"), publicDir: join(ROOT, "public") });
+  it("checks content/, the picture list and public/ of the project in the review stage by default", () => {
+    expect(parseArgs([], {})).toEqual({
+      stage: "review",
+      dir: join(ROOT, "content"),
+      publicDir: join(ROOT, "public"),
+      manifestFile: join(ROOT, "generated", "media-manifest.json"),
+    });
   });
 
-  it("takes the stage from SITE_STAGE or --stage, and the folders from --dir and --public", () => {
+  it("takes the stage from SITE_STAGE or --stage, and the folders from --dir, --public and --manifest", () => {
     const dir = tempDir();
     expect(parseArgs([], { SITE_STAGE: "production" }).stage).toBe("production");
     expect(parseArgs(["--stage=review"], { SITE_STAGE: "production" }).stage).toBe("review");
-    expect(parseArgs([`--dir=${join(dir, "content")}`], {})).toMatchObject({ dir: join(dir, "content"), publicDir: join(dir, "public") });
+    expect(parseArgs([`--dir=${join(dir, "content")}`], {})).toMatchObject({
+      dir: join(dir, "content"),
+      publicDir: join(dir, "public"),
+      manifestFile: join(dir, "generated", "media-manifest.json"),
+    });
     expect(parseArgs([`--dir=${dir}`, `--public=${join(dir, "assets")}`], {}).publicDir).toBe(join(dir, "assets"));
+    expect(parseArgs([`--manifest=${join(dir, "list.json")}`], {}).manifestFile).toBe(join(dir, "list.json"));
   });
 
   it("reads a --stage that npm kept as its own config, so `npm run content:check --stage=production` never skips the gates", () => {
@@ -68,17 +88,18 @@ describe("parseArgs", () => {
 
 describe("main", () => {
   it("passes a valid content folder", async () => {
-    const dir = writeContent(tempDir(), inReview(contentFiles()));
+    const dir = project(inReview(contentFiles()));
     const { code, output } = await run([`--dir=${dir}`]);
     expect(code).toBe(0);
     expect(output).toContain("no problems");
     expect(output).toContain("stage: review");
+    expect(output).toContain("the picture list (0 files) matches the records' rights; public/media is not on this disk, so its files were not compared");
   });
 
   it("prints every problem under its file with the field path, and fails", async () => {
     let files = setIn(inReview(contentFiles()), "brands/brand-a.json", ["slug"], "Brand A");
     files = setIn(files, "collections/brand-a-collection-1.json", ["formats", "surface-1", 0, "codes", "colour-9"], null);
-    const dir = writeContent(tempDir(), files);
+    const dir = project(files);
     const { code, output } = await run([`--dir=${dir}`]);
     expect(code).toBe(1);
     expect(output).toContain("2 problems in 2 files");
@@ -87,7 +108,7 @@ describe("main", () => {
   });
 
   it("refuses a placeholder record, naming its file and status, in the review stage and at the production stage", async () => {
-    const review = writeContent(tempDir(), setIn(inReview(contentFiles()), "brands/brand-a.json", ["status"], "placeholder"));
+    const review = project(setIn(inReview(contentFiles()), "brands/brand-a.json", ["status"], "placeholder"));
     const line = /brands\/brand-a\.json\n {2}- status: content\/ holds no placeholder record: write it with status "review", .* \(gate-placeholder\)/u;
 
     const inReviewStage = await run([`--dir=${review}`]);
@@ -95,7 +116,7 @@ describe("main", () => {
     expect(inReviewStage.output).toContain("1 problem in 1 file (stage: review)");
     expect(inReviewStage.output).toMatch(line);
 
-    const published = writeContent(tempDir(), setIn(contentFiles("production"), "brands/brand-a.json", ["status"], "placeholder"));
+    const published = project(setIn(contentFiles("production"), "brands/brand-a.json", ["status"], "placeholder"));
     const atProduction = await run([`--dir=${published}`, "--stage=production"]);
     expect(atProduction.code).toBe(1);
     expect(atProduction.output).toContain("(stage: production)");
@@ -103,12 +124,72 @@ describe("main", () => {
   });
 
   it("adds the publish gates with --stage=production", async () => {
-    const dir = writeContent(tempDir(), contentFiles());
+    const dir = project(contentFiles());
     const { code, output } = await run([`--dir=${dir}`, "--stage=production"]);
     expect(code).toBe(1);
     expect(output).toContain("stage: production");
     expect(output).toContain("site/settings.json\n  - status:");
-    expect(await run([`--dir=${writeContent(tempDir(), contentFiles("production"))}`, "--stage=production"])).toMatchObject({ code: 0 });
+    expect(await run([`--dir=${project(contentFiles("production"))}`, "--stage=production"])).toMatchObject({ code: 0 });
+  });
+
+  it("reads each picture from the picture list, never from public/", async () => {
+    const withCard = setIn(
+      setIn(setIn(inReview(contentFiles()), "brands/brand-a.json", ["media", "card", "src"], "/media/brand-a/card.png"), "brands/brand-a.json", ["media", "card", "width"], 8),
+      "brands/brand-a.json",
+      ["media", "card", "height"],
+      10,
+    );
+    const listed = await run([`--dir=${project(withCard, [manifestEntry("/media/brand-a/card.png", png(8, 10))])}`]);
+    expect(listed.code).toBe(0);
+    const unlisted = await run([`--dir=${project(withCard)}`]);
+    expect(unlisted.code).toBe(1);
+    expect(unlisted.output).toContain("media.card.src: /media/brand-a/card.png is not a file in the picture list (generated/media-manifest.json) (rule-4)");
+  });
+
+  it("holds the picture list to public/media where the folder is on disk, naming each difference, and fails on any", async () => {
+    const card = png(8, 10);
+    const dir = project(inReview(contentFiles()), [manifestEntry("/media/brand-a/card.png", card), manifestEntry("/media/brand-a/gone.png", png(4, 4))]);
+    const media = join(dirname(dir), "public", "media", "brand-a");
+    mkdirSync(media, { recursive: true });
+    writeFileSync(join(media, "card.png"), png(8, 12));
+    writeFileSync(join(media, "new.png"), card);
+    const { code, output } = await run([`--dir=${dir}`]);
+    expect(code).toBe(1);
+    expect(output).toContain("the picture list (2 files) and public/media or the records disagree (4): run npm run media:manifest and commit the list");
+    expect(output).toContain("/media/brand-a/card.png: the list says 8×10 px, the file is 8×12 px");
+    expect(output).toContain("/media/brand-a/card.png: the file's SHA-256 is not the list's");
+    expect(output).toContain("/media/brand-a/gone.png: in the list, not on disk");
+    expect(output).toContain("/media/brand-a/new.png: on disk, not in the list");
+  });
+
+  it("passes when the list is public/media's, and holds its rights to the records'", async () => {
+    const card = png(8, 10);
+    const rights = { status: "cleared" as const, source: "Test statement" };
+    const withCard = setIn(
+      setIn(
+        setIn(setIn(setIn(inReview(contentFiles()), "brands/brand-a.json", ["media", "card", "src"], "/media/brand-a/card.png"), "brands/brand-a.json", ["media", "card", "width"], 8),
+          "brands/brand-a.json", ["media", "card", "height"], 10),
+        "brands/brand-a.json", ["media", "card", "rights"], "cleared"),
+      "brands/brand-a.json", ["media", "card", "rightsSource"], "Test statement",
+    );
+    const dir = project(withCard, [manifestEntry("/media/brand-a/card.png", card, [rights])]);
+    mkdirSync(join(dirname(dir), "public", "media", "brand-a"), { recursive: true });
+    writeFileSync(join(dirname(dir), "public", "media", "brand-a", "card.png"), card);
+    const agreed = await run([`--dir=${dir}`]);
+    expect(agreed.code).toBe(0);
+    expect(agreed.output).toContain("the picture list (1 files) matches public/media and the records' rights");
+    const stale = project(withCard, [manifestEntry("/media/brand-a/card.png", card)]);
+    const { code, output } = await run([`--dir=${stale}`]);
+    expect(code).toBe(1);
+    expect(output).toContain("/media/brand-a/card.png: the list gives the rights none, the records cleared (Test statement)");
+  });
+
+  it("says so when there is no picture list, and fails", async () => {
+    const root = tempDir();
+    const dir = writeContent(root, inReview(contentFiles()));
+    const { code, output } = await run([`--dir=${dir}`]);
+    expect(code).toBe(1);
+    expect(output).toContain(`no picture list at ${join(root, "generated", "media-manifest.json")}: make it with npm run media:manifest`);
   });
 
   it("says so when there is no content folder yet, and fails", async () => {
@@ -127,7 +208,7 @@ describe("main", () => {
 
 describe("the command", () => {
   it("runs under Node's type stripping, as npm run content:check does", () => {
-    const dir = writeContent(tempDir(), inReview(contentFiles()));
+    const dir = project(inReview(contentFiles()));
     const script = join(ROOT, "scripts", "content-check.ts");
     // The stage is the default one whatever the caller's shell or npm set: Node leaves an undefined value out.
     const env = { ...process.env, SITE_STAGE: "", npm_config_stage: undefined };

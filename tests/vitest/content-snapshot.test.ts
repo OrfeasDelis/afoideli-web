@@ -1,6 +1,6 @@
 // tests/vitest/content-snapshot.ts: the run's one checked load of content/. It must answer exactly what the JSON
 // source answers when it reads content/ for itself, frozen as that is; it must serve only the run's own content folder,
-// public folder and stage, leaving every other to the real reader; and a content/ that fails its checks, or the switch
+// picture list and stage, leaving every other to the real reader; and a content/ that fails its checks, or the switch
 // VITEST_CONTENT_SNAPSHOT=off, must leave every test to read content/ for itself.
 import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -9,14 +9,14 @@ import { afterEach, describe, expect, inject, it, vi } from "vitest";
 import { ENTITY_TYPES, PAGE_KEYS } from "@/lib/content/constants";
 import type { ContentSource } from "@/lib/content/source";
 import { createJsonSource } from "@/lib/content/sources/json";
-import { contentFiles, setIn, writeContent } from "../content/fixtures";
+import { contentFiles, setIn, writeContent, writeMediaManifest } from "../content/fixtures";
 import { servesSnapshot, snapshotSource, withContentSnapshot, writeContentSnapshot } from "./content-snapshot";
 import type { ContentSnapshot } from "./content-snapshot";
 import { setupContentSnapshot } from "./content-snapshot-global";
 import type { SnapshotProject } from "./content-snapshot-global";
 
 const ROOT = process.cwd();
-const OWN = { contentDir: join(ROOT, "content"), publicDir: join(ROOT, "public"), stage: "review" } as const;
+const OWN = { contentDir: join(ROOT, "content"), manifestFile: join(ROOT, "generated", "media-manifest.json"), stage: "review" } as const;
 /** This one test reads all of content/ for itself, on purpose, to compare: the cost the snapshot spares the other files. */
 const READS_CONTENT_FOR_ITSELF_MS = 60_000;
 
@@ -32,7 +32,7 @@ function snapshot(): ContentSnapshot {
 }
 
 describe("the run's content snapshot", () => {
-  it("is in place for this run, for the run's own content/, public/ and the review stage", () => {
+  it("is in place for this run, for the run's own content/, picture list and the review stage", () => {
     expect(snapshot()).toMatchObject(OWN);
   });
 
@@ -70,12 +70,12 @@ describe("the run's content snapshot", () => {
     expect(Object.isFrozen(await snapshotSource(snapshot()).site())).toBe(true);
   });
 
-  it("serves only its own content folder, public folder and stage", () => {
+  it("serves only its own content folder, picture list and stage", () => {
     const own = snapshot();
     expect(servesSnapshot(own, OWN)).toBe(true);
     expect(servesSnapshot(own, { ...OWN, stage: "production" })).toBe(false);
     expect(servesSnapshot(own, { ...OWN, contentDir: "/elsewhere/content" })).toBe(false);
-    expect(servesSnapshot(own, { ...OWN, publicDir: "/elsewhere/public" })).toBe(false);
+    expect(servesSnapshot(own, { ...OWN, manifestFile: "/elsewhere/generated/media-manifest.json" })).toBe(false);
     expect(servesSnapshot(null, OWN)).toBe(false);
     const real = vi.fn((): ContentSource => ({ site: vi.fn(), page: vi.fn(), all: vi.fn(), bySlug: vi.fn() }) as unknown as ContentSource);
     const source = withContentSnapshot(real, own);
@@ -93,6 +93,7 @@ describe("the run's content snapshot", () => {
     const root = mkdtempSync(join(tmpdir(), "snapshot-rerun-"));
     made.push(root);
     writeContent(root, contentFiles());
+    writeMediaManifest(root);
     const provided: (ContentSnapshot | null)[] = [];
     let rerun: (() => Promise<void> | void) | undefined;
     const project = { provide: (_key: string, value: ContentSnapshot | null) => provided.push(value), onTestsRerun: (handler: () => Promise<void> | void) => (rerun = handler) };
@@ -110,11 +111,16 @@ describe("the run's content snapshot", () => {
     expect(existsSync(second.file)).toBe(false);
   });
 
-  it("is not made when content/ fails its checks, nor when VITEST_CONTENT_SNAPSHOT is off", async () => {
+  it("is not made when content/ fails its checks, nor without a picture list, nor when VITEST_CONTENT_SNAPSHOT is off", async () => {
     const root = mkdtempSync(join(tmpdir(), "snapshot-broken-"));
     made.push(root);
     writeContent(root, { "brands/brand-a.json": { id: "brand-a" } });
+    writeMediaManifest(root);
     expect(await writeContentSnapshot(root)).toBeNull();
+    const unlisted = mkdtempSync(join(tmpdir(), "snapshot-unlisted-"));
+    made.push(unlisted);
+    writeContent(unlisted, contentFiles());
+    expect(await writeContentSnapshot(unlisted)).toBeNull();
     expect(await writeContentSnapshot(ROOT, { VITEST_CONTENT_SNAPSHOT: "off" })).toBeNull();
   });
 });

@@ -42,11 +42,12 @@ afterEach(() => {
   vi.unstubAllEnvs();
 });
 
-/** A copy of content/ in a scratch folder, changed by `change`. */
+/** A copy of content/ in a scratch folder, changed by `change`, with the project's picture list beside it. */
 function contentCopy(change: (dir: string) => void): string {
   const dir = mkdtempSync(join(tmpdir(), "error-contact-"));
   scratch.push(dir);
   cpSync(CONTENT, join(dir, "content"), { recursive: true });
+  cpSync(join(CONTENT, "..", "generated"), join(dir, "generated"), { recursive: true });
   change(join(dir, "content"));
   return dir;
 }

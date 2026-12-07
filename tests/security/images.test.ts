@@ -14,6 +14,7 @@ import { SEARCH_THUMBNAIL_SIZE } from "@/components/ui/Search/SearchResults";
 import { SHORTLIST_THUMBNAIL_SIZE } from "@/components/ui/Shortlist/SavedItems";
 import { SWATCH_PIXELS } from "@/components/site/product-pictures";
 import { IMAGE_DEVICE_SIZES, IMAGE_FOLDERS, IMAGE_SIZES, imageLocalPatterns, isOptimizableImagePath } from "@/lib/security/images";
+import { parseMediaManifest } from "@/lib/content/sources/media-manifest";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const IMAGE_FILE = /\.(?:jpe?g|png|webp|avif|gif)$/iu;
@@ -46,10 +47,12 @@ describe("the image optimizer's folders", () => {
     expect(imageLocalPatterns()).toEqual(IMAGE_FOLDERS.map((folder) => ({ pathname: `${folder}**`, search: "" })));
   });
 
-  it("hold every image file in public/", () => {
-    const images = filesUnder(join(ROOT, "public"))
+  it("hold every image file in public/, and every picture of the picture list, whether or not public/media is on this disk", () => {
+    const onDisk = filesUnder(join(ROOT, "public"))
       .filter((file) => IMAGE_FILE.test(file))
       .map((file) => `/${file}`);
+    const listed = parseMediaManifest(readFileSync(join(ROOT, "generated", "media-manifest.json"), "utf8")).files.map((entry) => entry.path);
+    const images = [...new Set([...onDisk, ...listed])];
     expect(images.length).toBeGreaterThan(800);
     expect(images.filter((path) => !optimizerAllows(path) || !isOptimizableImagePath(path))).toEqual([]);
   });

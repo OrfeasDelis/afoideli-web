@@ -4,13 +4,14 @@
 // unprefixed path is rewritten to the Greek page, /el/… redirects to the unprefixed path. Under Vitest NODE_ENV is
 // "test", which is production for the policy. No colour or font literal appears here: npm run verify scans this file
 // too.
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import * as pageStaticInfo from "next/dist/build/analysis/get-page-static-info";
 import { getScriptNonceFromHeader } from "next/dist/server/app-render/get-script-nonce-from-header";
 import { getMiddlewareRouteMatcher } from "next/dist/shared/lib/router/utils/middleware-route-matcher";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { parseMediaManifest } from "@/lib/content/sources/media-manifest";
 import { contentSecurityPolicy } from "@/lib/security/headers";
 import { isFilePath } from "@/lib/security/paths";
 import { sha256Hex } from "@/lib/security/secrets";
@@ -141,10 +142,14 @@ describe("proxy.ts", () => {
     }
   });
 
-  it("finds every file of public/ under an image folder, whose header rule gives its policy even when it is missing", () => {
-    const files = readdirSync("public", { recursive: true, withFileTypes: true }).filter((entry) => entry.isFile());
-    expect(files.length).toBeGreaterThan(100);
-    for (const entry of files) expect(isFilePath(`/${relative("public", join(entry.parentPath, entry.name)).split(sep).join("/")}`)).toBe(true);
+  it("finds every file of public/ and every picture of the picture list under an image folder, whose header rule gives its policy even when it is missing", () => {
+    const files = readdirSync("public", { recursive: true, withFileTypes: true })
+      .filter((entry) => entry.isFile())
+      .map((entry) => `/${relative("public", join(entry.parentPath, entry.name)).split(sep).join("/")}`);
+    const listed = parseMediaManifest(readFileSync(join("generated", "media-manifest.json"), "utf8")).files.map((entry) => entry.path);
+    const paths = [...new Set([...files, ...listed])];
+    expect(paths.length).toBeGreaterThan(100);
+    for (const path of paths) expect(isFilePath(path), path).toBe(true);
   });
 
   it("knows every route of app/ that answers a dotted address", () => {

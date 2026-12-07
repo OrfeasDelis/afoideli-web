@@ -59,12 +59,12 @@ describe("@/lib/content", () => {
     for (const name of FUNCTIONS) expect(typeof content[name as keyof typeof content], name).toBe("function");
   });
 
-  it("reads content/ and public/ of the working folder through one JSON adapter, in the review stage by default", async () => {
+  it("reads content/ and the picture list of the working folder through one JSON adapter, in the review stage by default", async () => {
     const content = await import("@/lib/content");
     expect((await content.getSite("el")).company.email).toBe("info@example.test");
     expect((await content.listBrands("en")).total).toBe(2);
     expect(await content.listSlugs("collection")).toEqual(["brand-a-collection-1", "brand-b-collection-1"]);
-    expect(created).toEqual([{ contentDir: join(process.cwd(), "content"), publicDir: join(process.cwd(), "public"), stage: "review" }]);
+    expect(created).toEqual([{ contentDir: join(process.cwd(), "content"), manifestFile: join(process.cwd(), "generated", "media-manifest.json"), stage: "review" }]);
   });
 
   it("answers null for a slug that names no record, in every getter", async () => {

@@ -33,6 +33,7 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations:
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
 import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
 import { getProduct } from "@/lib/content";
+import { parseMediaManifest } from "@/lib/content/sources/media-manifest";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -110,6 +111,7 @@ describe("the two seats, as Flaminia prints them", () => {
 
   it("show their product picture first, as their card, then each room photograph their pages tie to them, captioned by role", () => {
     type Picture = { readonly src: string | null; readonly caption?: { readonly el: string; readonly en: string } };
+    const listed = new Set(parseMediaManifest(readFileSync(join(ROOT, "generated", "media-manifest.json"), "utf8")).files.map((entry) => entry.path));
     const items = (sidecar().products as { items: Readonly<Record<string, { captions?: Readonly<Record<string, unknown>> }>> }).items;
     for (const [code, slug] of Object.entries(SEATS)) {
       const gallery = record(slug).gallery as readonly Picture[];
@@ -120,7 +122,8 @@ describe("the two seats, as Flaminia prints them", () => {
       expect(gallery.length, code).toBe(1 + captioned.length);
       expect(card.src, code).toBe(gallery[0]?.src);
       expect(gallery[0], code).not.toHaveProperty("caption");
-      for (const picture of gallery) expect(existsSync(join(ROOT, "public", picture.src ?? "missing")), picture.src ?? code).toBe(true);
+      // A picture the site shows is one its picture list names (public/media need not be on this disk).
+      for (const picture of gallery) expect(listed.has(picture.src ?? "missing"), picture.src ?? code).toBe(true);
       for (const picture of gallery.slice(1)) {
         expect(picture.caption?.el, code).toMatch(new RegExp(`^Κάθισμα: ${name.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&")}(?: · |$)`, "u"));
         expect(picture.caption?.en, code).toMatch(new RegExp(`^Seat: ${name.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&")}(?: · |$)`, "u"));

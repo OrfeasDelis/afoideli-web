@@ -13,6 +13,7 @@ import { parseEnv, type Env } from "@/lib/env";
 import { problem, type Problem } from "@/lib/content/problems";
 import type { Stage } from "@/lib/content/constants";
 import { createHealthCheck, healthAnswer, healthDepsAt, healthRefusal, type HealthDeps } from "@/lib/security/health";
+import { contentFiles, writeContent, writeMediaManifest } from "../content/fixtures";
 
 const REVIEW = { SITE_STAGE: "", DS_PREVIEW: "" } as const;
 
@@ -132,11 +133,24 @@ describe("the health check of a project folder", () => {
     const root = mkdtempSync(join(tmpdir(), "health-"));
     made.push(root);
     mkdirSync(join(root, "content", "collections"), { recursive: true });
-    mkdirSync(join(root, "public"));
+    writeMediaManifest(root);
     writeFileSync(join(root, "content", "collections", "kronos-broken.json"), '{"id": "kronos-broken", slug');
     const logged: string[] = [];
     const check = createHealthCheck({ ...healthDepsAt(root, (line) => logged.push(line)), env: () => parseEnv({}), built: () => REVIEW });
     expect(await check.verdict()).toEqual({ ok: false, reason: "content" });
     expect(logged[0]).toMatch(/health: the server answers no page: the content fails its check \(\d+ problems? in \d+ files?\)/u);
+  });
+
+  it("reports a project without its picture list as content that cannot be checked, saying how to make the list, and reads no public/", async () => {
+    const root = mkdtempSync(join(tmpdir(), "health-"));
+    made.push(root);
+    writeContent(root, contentFiles());
+    const logged: string[] = [];
+    const check = createHealthCheck({ ...healthDepsAt(root, (line) => logged.push(line)), env: () => parseEnv({}), built: () => REVIEW });
+    expect(await check.verdict()).toEqual({ ok: false, reason: "content" });
+    expect(logged[0]).toContain(`(no picture list at ${join(root, "generated", "media-manifest.json")}: make it with npm run media:manifest)`);
+    writeMediaManifest(root);
+    const listed = createHealthCheck({ ...healthDepsAt(root), env: () => parseEnv({}), built: () => REVIEW });
+    expect(await listed.verdict()).toEqual({ ok: true });
   });
 });

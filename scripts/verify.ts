@@ -38,10 +38,10 @@ export const RECORD_PAGES = [
 /**
  * Sources the build is made from; a file here newer than the build makes the check meaningless. The build imports from
  * design-system/ the fonts, the logos and the gallery's demo data and images, and from configurator-data/ the two
- * configurators' data.
+ * configurators' data; the server reads content/ and the picture list (generated/) as it starts, as it reads public/.
  */
 const SOURCE_PATHS = [
-  "app", "components", "lib", "i18n", "messages", "styles", "content", "configurator-data", "public", "design-system", "proxy.ts",
+  "app", "components", "lib", "i18n", "messages", "styles", "content", "configurator-data", "generated", "public", "design-system", "proxy.ts",
   "next.config.ts",
 ];
 

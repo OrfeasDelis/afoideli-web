@@ -1,6 +1,7 @@
-// The content layer's sources: lib/content/sources/json.ts reads content/** once, validates every file, runs the
-// integrity pass and deep-freezes the result; sources/memory.ts serves fixtures to tests. Both answer the
-// ContentSource interface: site(), page(key), all(type), bySlug(type, slug).
+// The content layer's sources: lib/content/sources/json.ts reads content/** and the picture list once, validates every
+// file, runs the integrity pass and deep-freezes the result; sources/memory.ts serves fixtures to tests. Both answer the
+// ContentSource interface: site(), page(key), all(type), bySlug(type, slug). The JSON source never reads public/: a
+// picture is a file of the site when the list holds it.
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -11,7 +12,7 @@ import { InvalidJson } from "@/lib/content/sources/load";
 import { createJsonSource } from "@/lib/content/sources/json";
 import { createMemorySource } from "@/lib/content/sources/memory";
 import type { ContentSource } from "@/lib/content/source";
-import { contentFiles, memoryPublicFiles, setIn, writeContent } from "./fixtures";
+import { contentFiles, manifestEntry, memoryPublicFiles, setIn, writeContent, writeMediaManifest } from "./fixtures";
 import { png } from "./image-bytes";
 
 const made: string[] = [];
@@ -82,14 +83,14 @@ describe("diskPublicFiles", () => {
 describe("createJsonSource", () => {
   it("serves the validated records of content/", async () => {
     const root = tempDir();
-    const source = createJsonSource({ contentDir: writeContent(root, contentFiles()), publicDir: join(root, "public"), stage: "review" });
+    const source = createJsonSource({ contentDir: writeContent(root, contentFiles()), manifestFile: writeMediaManifest(root), stage: "review" });
     await expectRecords(source);
   });
 
   it("reads content/ once and deep-freezes what it serves", async () => {
     const root = tempDir();
     const contentDir = writeContent(root, contentFiles());
-    const source = createJsonSource({ contentDir, publicDir: join(root, "public"), stage: "review" });
+    const source = createJsonSource({ contentDir, manifestFile: writeMediaManifest(root), stage: "review" });
     const before = await source.bySlug("brand", "brand-a");
     writeContent(root, setIn(contentFiles(), "brands/brand-a.json", ["name"], "[PLACEHOLDER] Renamed"));
     expect(await source.bySlug("brand", "brand-a")).toBe(before);
@@ -102,7 +103,7 @@ describe("createJsonSource", () => {
   it("fails with the file name and the field path of a broken file", async () => {
     const root = tempDir();
     const files = setIn(contentFiles(), "collections/brand-a-collection-1.json", ["formats", "surface-1", 0, "thickness"], "6 mm");
-    const source = createJsonSource({ contentDir: writeContent(root, files), publicDir: join(root, "public"), stage: "review" });
+    const source = createJsonSource({ contentDir: writeContent(root, files), manifestFile: writeMediaManifest(root), stage: "review" });
     const error = await source.site().then(
       () => null,
       (reason: unknown) => reason,
@@ -115,10 +116,10 @@ describe("createJsonSource", () => {
     await expect(source.all("brand")).rejects.toBe(error);
   });
 
-  it("runs the gates of its stage and checks files under public/", async () => {
+  it("runs the gates of its stage and checks each picture against the picture list, never public/", async () => {
     const root = tempDir();
     const contentDir = writeContent(root, contentFiles());
-    await expect(createJsonSource({ contentDir, publicDir: join(root, "public"), stage: "production" }).site()).rejects.toThrow(
+    await expect(createJsonSource({ contentDir, manifestFile: writeMediaManifest(root), stage: "production" }).site()).rejects.toThrow(
       /site\/settings\.json\n {2}- status: "review": the production stage serves the site only when its record is published/,
     );
     const withCard = setIn(
@@ -127,11 +128,34 @@ describe("createJsonSource", () => {
       ["media", "card", "height"],
       1000,
     );
-    const imageRoot = tempDir();
-    mkdirSync(join(imageRoot, "public", "media"), { recursive: true });
-    writeFileSync(join(imageRoot, "public", "media", "card.png"), png(800, 1000));
-    const source = createJsonSource({ contentDir: writeContent(imageRoot, withCard), publicDir: join(imageRoot, "public"), stage: "review" });
+    // The list holds the picture and no public/ exists: the record is served.
+    const listed = tempDir();
+    const source = createJsonSource({ contentDir: writeContent(listed, withCard), manifestFile: writeMediaManifest(listed, [manifestEntry("/media/card.png", png(800, 1000))]), stage: "review" });
     expect((await source.bySlug("brand", "brand-a"))?.media?.card?.src).toBe("/media/card.png");
+    // The file on disk and not in the list: no file of the site, as rule 4 says.
+    const unlisted = tempDir();
+    mkdirSync(join(unlisted, "public", "media"), { recursive: true });
+    writeFileSync(join(unlisted, "public", "media", "card.png"), png(800, 1000));
+    await expect(createJsonSource({ contentDir: writeContent(unlisted, withCard), manifestFile: writeMediaManifest(unlisted), stage: "review" }).site()).rejects.toThrow(
+      /media\.card\.src: \/media\/card\.png is not a file in the picture list \(generated\/media-manifest\.json\) \(rule-4\)/u,
+    );
+    // Another pixel size in the list than in the record fails as a file of that size did.
+    const resized = tempDir();
+    await expect(
+      createJsonSource({ contentDir: writeContent(resized, withCard), manifestFile: writeMediaManifest(resized, [manifestEntry("/media/card.png", png(800, 600))]), stage: "review" }).site(),
+    ).rejects.toThrow(/media\.card\.height: 1000 recorded, but the file is 600 pixels high \(rule-4\)/u);
+  });
+
+  it("fails every call, saying how to make it, when the picture list is missing or broken", async () => {
+    const root = tempDir();
+    const contentDir = writeContent(root, contentFiles());
+    const missing = join(root, "generated", "media-manifest.json");
+    const source = createJsonSource({ contentDir, manifestFile: missing, stage: "review" });
+    await expect(source.site()).rejects.toThrow(`no picture list at ${missing}: make it with npm run media:manifest`);
+    await expect(source.all("brand")).rejects.toThrow(/no picture list/u);
+    mkdirSync(join(root, "generated"), { recursive: true });
+    writeFileSync(missing, "{ not json");
+    await expect(createJsonSource({ contentDir, manifestFile: missing, stage: "review" }).site()).rejects.toThrow(/is not valid JSON/u);
   });
 });
 
