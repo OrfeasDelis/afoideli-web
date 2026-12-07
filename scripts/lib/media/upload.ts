@@ -17,8 +17,11 @@
 //     read again unless --verify-all.
 //   - Requests run a few at a time, under the store's rate limits (Vercel's Pro plan: 4,500 advanced operations a
 //     minute, put and list; 7,200 simple ones, a read of an address the store's network has not kept), and a refused or
-//     failed request is tried again after a growing wait, or the wait the store names. A listing that says it holds more
-//     files but gives no cursor to them stops the run: an incomplete listing would make the store look emptier than it is.
+//     failed request is tried again after a growing wait, or the wait the store names. A request the network fails (no
+//     connection, or no answer within the client's time limit) is tried once more, so that a dead connection fails a
+//     file within a minute or two, and three files failed by the network in a row stop the run: the journal keeps what
+//     was done, and the next run takes it up. A listing that says it holds more files but gives no cursor to them stops
+//     the run: an incomplete listing would make the store look emptier than it is.
 // The token never passes through here: the client holds it, and every message that reaches the report has been through
 // the caller's redaction.
 import { createHash } from "node:crypto";
@@ -59,8 +62,13 @@ export interface BlobClient {
   read(url: string): Promise<StoreRead>;
 }
 
-/** How a request to the store failed, as the client reports it. */
-export type StoreErrorKind = "rate-limited" | "transient" | "exists" | "item" | "fatal";
+/**
+ * How a request to the store failed, as the client reports it: refused for its rate ("rate-limited") or by a passing
+ * fault of the store ("transient"), both tried again; failed by the network ("network": no connection, or no answer in
+ * time), tried once more; a file the store already holds ("exists"); refused for this file alone ("item"); or refused
+ * for every file, which ends the run ("fatal").
+ */
+export type StoreErrorKind = "rate-limited" | "transient" | "network" | "exists" | "item" | "fatal";
 
 export class StoreError extends Error {
   readonly kind: StoreErrorKind;
@@ -121,14 +129,20 @@ export interface RateLimits {
 }
 
 export interface RetryPolicy {
+  /** Tries of a request the store refused for its rate or a passing fault. */
   readonly attempts: number;
+  /** Tries of a request the network failed: with the client's time limit on each, a dead connection fails a file soon. */
+  readonly networkAttempts: number;
   readonly baseMs: number;
   readonly maxMs: number;
 }
 
 /** Below the Pro plan's limits (75 advanced and 120 simple operations a second), with room for anything else using the store. */
 export const DEFAULT_LIMITS: RateLimits = { advancedPerSecond: 50, simplePerSecond: 80 };
-export const DEFAULT_RETRY: RetryPolicy = { attempts: 6, baseMs: 1000, maxMs: 60_000 };
+export const DEFAULT_RETRY: RetryPolicy = { attempts: 6, networkAttempts: 2, baseMs: 1000, maxMs: 60_000 };
+
+/** Files the network failed in a row (each after its own tries) that stop the run: the connection is down. */
+export const NETWORK_FAILURES_TO_STOP = 3;
 
 /** A year: a path's bytes never change (a changed picture gets a new name), so browsers and the store's network may keep it. */
 export const CACHE_SECONDS = 31_536_000;
@@ -237,6 +251,8 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
   const advanced = rateLimiter(limits.advancedPerSecond, deps.now, deps.sleep);
   const simple = rateLimiter(limits.simplePerSecond, deps.now, deps.sleep);
   let stopped: string | null = null;
+  /** Files the network failed in a row; any file that succeeds sets it back to none. */
+  let networkFailures = 0;
   const failures: Failure[] = [];
   const conflicts: Conflict[] = [];
   const notes: string[] = [];
@@ -253,7 +269,8 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
         return await call();
       } catch (error) {
         const kind = error instanceof StoreError ? error.kind : "transient";
-        if ((kind !== "rate-limited" && kind !== "transient") || attempt >= retry.attempts) throw error;
+        const tries = kind === "network" ? retry.networkAttempts : kind === "rate-limited" || kind === "transient" ? retry.attempts : 1;
+        if (attempt >= tries) throw error;
         const backoff = Math.min(retry.maxMs, retry.baseMs * 2 ** (attempt - 1));
         const asked = error instanceof StoreError ? error.retryAfterMs : null;
         await deps.sleep(Math.max(backoff, asked ?? 0));
@@ -264,6 +281,10 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
   const fail = (pathname: string, stage: Failure["stage"], error: unknown): void => {
     const message = deps.redact(messageOf(error));
     if (error instanceof StoreError && error.kind === "fatal") stopped ??= message;
+    networkFailures = error instanceof StoreError && error.kind === "network" ? networkFailures + 1 : 0;
+    if (networkFailures >= NETWORK_FAILURES_TO_STOP) {
+      stopped ??= `the network failed ${networkFailures} files in a row (the last: ${message}): check the connection, then run this again; the journal keeps what was done`;
+    }
     failures.push({ pathname, stage, message });
     deps.log(`  failed (${stage}): ${pathname}: ${message}`);
   };
@@ -339,6 +360,7 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
       if (!cache.includes(`max-age=${CACHE_SECONDS}`)) notes.push(`${pathname}: the store serves it with "${cache}", not max-age=${CACHE_SECONDS}`);
       await deps.journal.append({ event: "verified", pathname, sha256: entry.sha256, ...(etag === undefined ? {} : { etag }), at: at() });
       verified.push(entry);
+      networkFailures = 0;
       return true;
     } catch (error) {
       fail(pathname, "verify", error);

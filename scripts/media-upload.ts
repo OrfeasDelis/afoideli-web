@@ -152,7 +152,37 @@ export async function writeReport(dir: string, report: UploadReport, lines: read
   return join(dir, `report-${stamp}.txt`);
 }
 
-/** How a failed request to the store is read: retried, refused for one file, or the end of the run. */
+/** How long one request to the store, or one read of a public address, may take: a picture is 1.3 MB at most. */
+export const REQUEST_TIMEOUT_MS = 60_000;
+
+/** The error codes of a connection that failed or went silent (Node's and undici's), as an error or its cause carries them. */
+const NETWORK_CODES: ReadonlySet<string> = new Set([
+  "ECONNRESET",
+  "ECONNREFUSED",
+  "ECONNABORTED",
+  "ENOTFOUND",
+  "EAI_AGAIN",
+  "ETIMEDOUT",
+  "EPIPE",
+  "ENETUNREACH",
+  "EHOSTUNREACH",
+  "UND_ERR_CONNECT_TIMEOUT",
+  "UND_ERR_HEADERS_TIMEOUT",
+  "UND_ERR_BODY_TIMEOUT",
+  "UND_ERR_SOCKET",
+  "UND_ERR_CLOSED",
+]);
+
+/** Whether a request failed for the network: no connection, a connection lost, or no answer within the time limit. */
+function isNetworkFailure(error: unknown): boolean {
+  if (!(error instanceof Error)) return false;
+  if (error.name === "TimeoutError" || error.name === "AbortError") return true;
+  if (error instanceof TypeError && /fetch failed|network|terminated|socket/iu.test(error.message)) return true;
+  const code = (error as { code?: unknown }).code ?? (error as { cause?: { code?: unknown } }).cause?.code;
+  return typeof code === "string" && NETWORK_CODES.has(code);
+}
+
+/** How a failed request to the store is read: retried, tried once more, refused for one file, or the end of the run. */
 export function storeErrorOf(error: unknown, classes: Readonly<Record<string, unknown>>): StoreError {
   if (error instanceof StoreError) return error;
   const message = error instanceof Error ? error.message : String(error);
@@ -163,7 +193,8 @@ export function storeErrorOf(error: unknown, classes: Readonly<Record<string, un
   }
   if (/already exists/iu.test(message)) return new StoreError("exists", message);
   if (is("BlobAccessError") || is("BlobStoreNotFoundError") || is("BlobStoreSuspendedError") || is("BlobClientTokenExpiredError")) return new StoreError("fatal", message);
-  if (is("BlobServiceNotAvailable") || is("BlobUnknownError") || is("BlobRequestAbortedError")) return new StoreError("transient", message);
+  if (is("BlobRequestAbortedError") || isNetworkFailure(error)) return new StoreError("network", message);
+  if (is("BlobServiceNotAvailable") || is("BlobUnknownError")) return new StoreError("transient", message);
   if (is("BlobError")) return new StoreError("item", message);
   return new StoreError("transient", message);
 }
@@ -173,6 +204,10 @@ export function storeErrorOf(error: unknown, classes: Readonly<Record<string, un
  * read back at its public address alone, which sends no token.
  */
 export async function vercelBlobClient(token: string): Promise<BlobClient> {
+  // The client would try a failed request ten times more on its own, with growing waits and no limit to them (about 17
+  // to 34 minutes for one call), under this command's own tries: set before it is loaded, it tries each request once,
+  // and every call carries a time limit, so that a dead connection fails a file in a minute or two.
+  process.env.VERCEL_BLOB_RETRIES = "0";
   const blob = await import("@vercel/blob");
   const classes = blob as unknown as Readonly<Record<string, unknown>>;
   const guarded = async <R>(call: () => Promise<R>): Promise<R> => {
@@ -185,7 +220,7 @@ export async function vercelBlobClient(token: string): Promise<BlobClient> {
   return {
     list: (cursor) =>
       guarded(async () => {
-        const page = await blob.list({ token, limit: 1000, ...(cursor === undefined ? {} : { cursor }) });
+        const page = await blob.list({ token, limit: 1000, abortSignal: AbortSignal.timeout(REQUEST_TIMEOUT_MS), ...(cursor === undefined ? {} : { cursor }) });
         return { blobs: page.blobs.map(({ pathname, size, url, etag }) => ({ pathname, size, url, etag })), hasMore: page.hasMore, ...(page.cursor === undefined ? {} : { cursor: page.cursor }) };
       }),
     put: (pathname, body, options) =>
@@ -197,12 +232,13 @@ export async function vercelBlobClient(token: string): Promise<BlobClient> {
           allowOverwrite: options.allowOverwrite,
           contentType: options.contentType,
           cacheControlMaxAge: options.cacheControlMaxAge,
+          abortSignal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
         });
         return { url: result.url, etag: result.etag };
       }),
     read: (url) =>
       guarded(async () => {
-        const response = await fetch(url, { cache: "no-store" });
+        const response = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
         if (response.status === 429 || response.status >= 500) throw new StoreError("transient", `the store's address answered ${response.status}`);
         if (!response.ok) throw new StoreError("item", `the store's address answered ${response.status}`);
         return { bytes: new Uint8Array(await response.arrayBuffer()), contentType: response.headers.get("content-type"), cacheControl: response.headers.get("cache-control") };

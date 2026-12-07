@@ -222,13 +222,19 @@ describe("the parts of the command", () => {
     }
     class BlobAccessError extends BlobError {}
     class BlobServiceNotAvailable extends BlobError {}
-    const classes = { BlobError, BlobServiceRateLimited, BlobAccessError, BlobServiceNotAvailable };
+    class BlobRequestAbortedError extends BlobError {}
+    const classes = { BlobError, BlobServiceRateLimited, BlobAccessError, BlobServiceNotAvailable, BlobRequestAbortedError };
+    expect(storeErrorOf(new BlobRequestAbortedError("aborted"), classes)).toMatchObject({ kind: "network" });
     expect(storeErrorOf(new BlobServiceRateLimited("slow down"), classes)).toMatchObject({ kind: "rate-limited", retryAfterMs: 12_000 });
     expect(storeErrorOf(new BlobAccessError("denied"), classes)).toMatchObject({ kind: "fatal" });
     expect(storeErrorOf(new BlobServiceNotAvailable("later"), classes)).toMatchObject({ kind: "transient" });
     expect(storeErrorOf(new BlobError("This blob already exists, use allowOverwrite"), classes)).toMatchObject({ kind: "exists" });
     expect(storeErrorOf(new BlobError("content type not allowed"), classes)).toMatchObject({ kind: "item" });
-    expect(storeErrorOf(new TypeError("fetch failed"), classes)).toMatchObject({ kind: "transient" });
+    expect(storeErrorOf(new TypeError("fetch failed"), classes)).toMatchObject({ kind: "network" });
+    expect(storeErrorOf(new DOMException("The operation was aborted due to timeout", "TimeoutError"), classes)).toMatchObject({ kind: "network" });
+    expect(storeErrorOf(Object.assign(new Error("read ECONNRESET"), { code: "ECONNRESET" }), classes)).toMatchObject({ kind: "network" });
+    expect(storeErrorOf(new Error("request failed", { cause: Object.assign(new Error("connect"), { code: "UND_ERR_CONNECT_TIMEOUT" }) }), classes)).toMatchObject({ kind: "network" });
+    expect(storeErrorOf(new Error("socket hang up"), classes)).toMatchObject({ kind: "transient" });
     const own = new StoreError("item", "as it is");
     expect(storeErrorOf(own, classes)).toBe(own);
     expect(storeErrorOf("text", classes)).toMatchObject({ kind: "transient", message: "text" });
@@ -277,9 +283,14 @@ describe("the client of Vercel Blob", () => {
       // A read back is the public address alone, as a browser reads it: no token, no head().
       expect(JSON.stringify(read)).not.toContain(TOKEN);
       expect(calls.map((call) => call.name)).toEqual(["list", "list", "put"]);
-      expect(calls[0]?.args).toEqual([{ token: TOKEN, limit: 1000 }]);
-      expect(calls[1]?.args).toEqual([{ token: TOKEN, limit: 1000, cursor: "next" }]);
-      expect(calls[2]?.args.slice(2)).toEqual([{ token: TOKEN, access: "public", addRandomSuffix: false, allowOverwrite: false, contentType: "image/webp", cacheControlMaxAge: 31_536_000 }]);
+      // The client's own tries are off, so that only this command's run; every call has a time limit.
+      expect(process.env.VERCEL_BLOB_RETRIES).toBe("0");
+      expect(calls[0]?.args).toEqual([{ token: TOKEN, limit: 1000, abortSignal: expect.any(AbortSignal) }]);
+      expect(calls[1]?.args).toEqual([{ token: TOKEN, limit: 1000, cursor: "next", abortSignal: expect.any(AbortSignal) }]);
+      expect(calls[2]?.args.slice(2)).toEqual([
+        { token: TOKEN, access: "public", addRandomSuffix: false, allowOverwrite: false, contentType: "image/webp", cacheControlMaxAge: 31_536_000, abortSignal: expect.any(AbortSignal) },
+      ]);
+      expect(read.every(({ init }) => (init as { signal?: unknown }).signal instanceof AbortSignal)).toBe(true);
     } finally {
       vi.doUnmock("@vercel/blob");
     }

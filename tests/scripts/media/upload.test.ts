@@ -7,8 +7,10 @@ import type { ManifestEntry, MediaManifest } from "@/lib/content/sources/media-m
 import {
   CACHE_SECONDS,
   contentTypeOf,
+  DEFAULT_RETRY,
   eachLimited,
   exitCodeOf,
+  NETWORK_FAILURES_TO_STOP,
   rateLimiter,
   runUpload,
   StoreError,
@@ -273,9 +275,56 @@ describe("a failure", () => {
   it("that goes on is reported once the tries are spent, its message as the caller cleans it", async () => {
     const store = fakeStore();
     const failing: UploadDeps["client"] = { ...store.client, put: async () => Promise.reject(new Error("socket hang up at secret-token-value")) };
-    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(failing, { redact: (text) => text.replace("secret-token-value", "[the token]"), retry: { attempts: 3, baseMs: 1, maxMs: 2 } }));
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(failing, { redact: (text) => text.replace("secret-token-value", "[the token]"), retry: { attempts: 3, networkAttempts: 2, baseMs: 1, maxMs: 2 } }));
     expect(report.failures).toEqual([{ pathname: "media/brand-a/a.webp", stage: "upload", message: "socket hang up at [the token]" }]);
     expect(JSON.stringify(report)).not.toContain("secret-token-value");
+  });
+
+  it("of the network is tried once more, not six times, so that a dead connection fails a file soon", async () => {
+    const store = fakeStore();
+    const tries: string[] = [];
+    const offline: UploadDeps["client"] = { ...store.client, put: async (pathname) => (tries.push(pathname), Promise.reject(new StoreError("network", "fetch failed"))) };
+    const waits: number[] = [];
+    const sleep = async (ms: number): Promise<void> => void waits.push(ms);
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(offline, { sleep }));
+    expect(DEFAULT_RETRY.networkAttempts).toBe(2);
+    expect(tries).toEqual(["media/brand-a/a.webp", "media/brand-a/a.webp"]);
+    // One wait between the two tries (the others are the rate gate's own): 1 s, and no growing series after it.
+    expect(waits.filter((ms) => ms >= DEFAULT_RETRY.baseMs)).toEqual([DEFAULT_RETRY.baseMs]);
+    expect(report.failures).toEqual([{ pathname: "media/brand-a/a.webp", stage: "upload", message: "fetch failed" }]);
+    expect(report.stopped).toBeNull();
+  });
+
+  it("of the network for three files in a row stops the run; a file that goes through in between sets the count back", async () => {
+    const files = Array.from({ length: 6 }, (_, i) => manifestEntry(`/media/net/${i}.webp`, png(i + 1, 1)));
+    const bytesOf = new Map(files.map((entry, i) => [entry.path, png(i + 1, 1)]));
+    const readFile = async (path: string): Promise<Uint8Array> => bytesOf.get(path) as Uint8Array;
+    const store = fakeStore();
+    const sent: string[] = [];
+    const down: UploadDeps["client"] = { ...store.client, put: async (pathname) => (sent.push(pathname), Promise.reject(new StoreError("network", "fetch failed"))) };
+    const report = await runUpload({ files }, { ...APPLY, concurrency: 1 }, deps(down, { readFile }));
+    expect(NETWORK_FAILURES_TO_STOP).toBe(3);
+    expect(new Set(sent)).toEqual(new Set(["media/net/0.webp", "media/net/1.webp", "media/net/2.webp"]));
+    expect(report.failures).toHaveLength(3);
+    expect(report.stopped).toBe("the network failed 3 files in a row (the last: fetch failed): check the connection, then run this again; the journal keeps what was done");
+    expect(exitCodeOf(report)).toBe(1);
+    // Down for two files, up for the third, down for two more: never three in a row, so the run goes on to its end.
+    const flaky = fakeStore();
+    let calls = 0;
+    const patchy: UploadDeps["client"] = {
+      ...flaky.client,
+      put: async (pathname, body, options) => {
+        calls += 1;
+        const index = Number(pathname.slice("media/net/".length, -".webp".length));
+        if (index === 2 || index === 5) return flaky.client.put(pathname, body, options);
+        return Promise.reject(new StoreError("network", "fetch failed"));
+      },
+    };
+    const report2 = await runUpload({ files }, { ...APPLY, concurrency: 1 }, deps(patchy, { readFile }));
+    expect(report2.stopped).toBeNull();
+    expect(report2.failures).toHaveLength(4);
+    expect(report2.verified.files).toBe(2);
+    expect(calls).toBe(4 * 2 + 2);
   });
 
   it("fatal, as a refused token, stops the run: nothing more is sent", async () => {
