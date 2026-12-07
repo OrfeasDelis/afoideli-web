@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 5,992 unit tests in 431 files, 28 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 5,991 unit tests in 431 files, 28 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 

@@ -340,6 +340,17 @@ address to `X-Forwarded-For` (otherwise every visitor counts as one address, and
 everyone for ten minutes); rate limits at that edge; an uptime check on `/healthz`. None of it is set up, and the
 deployment kit (service unit, proxy template, release script, runbook) is not written: `docs/launch-list.md`, Hosting.
 
+The build's file traces (its `.nft.json` files) name all of `content/` but only 25 of `public/`'s files, since the
+site's lookups in `public/` carry `/*turbopackIgnore: true*/` (without it Turbopack traced, and read into memory, the
+whole project folder, git-ignored downloads included). `next start` in the project folder reads both folders from disk
+whatever the traces name, so the owner's server and `review-site.bat` are not affected. A host that packages only the
+traced files is affected: on Vercel a function holds only what its traces name (and `outputFileTracingIncludes` adds),
+so the content check the pages run on their first read (integrity rule 4) would find no picture under `public/`, and the
+site, which fails closed, would answer every page with an error and `/healthz` with 503. A Vercel copy needs a reviewed
+change of its own first: the pictures' file and pixel sizes listed at build time for the check to read, or the image
+store the launch list plans (L-05). A standalone package never copies `public/` either (Next.js asks for it to be copied
+beside it), and the agent API's store needs a disk it can write (`docs/agent-api.md`).
+
 ## Testing
 
 | Folder | What it covers |
