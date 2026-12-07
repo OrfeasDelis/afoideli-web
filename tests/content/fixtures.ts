@@ -4,9 +4,12 @@
 // published: plain test copy, measured values and a source on every record, so the publish gates pass. A test copies a
 // set and changes one field with setIn or removeIn, so it names exactly what it breaks. Nothing here is real copy or a
 // real fact.
+import { createHash } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import type { PublicFiles } from "@/lib/content/integrity/files";
+import { imageSize } from "@/lib/content/sources/image-size";
+import { formatMediaManifest, type ManifestEntry, type ManifestRights } from "@/lib/content/sources/media-manifest";
 
 export type Files = Readonly<Record<string, unknown>>;
 export type Mode = "review" | "production";
@@ -396,6 +399,23 @@ export function memoryPublicFiles(entries: Readonly<Record<string, FakeFile>>): 
       return entry?.width !== undefined && entry.height !== undefined ? { width: entry.width, height: entry.height } : null;
     },
   };
+}
+
+/** A picture list's entry for a file of these bytes at `path`: its size, the pixel size its header gives, its SHA-256. */
+export function manifestEntry(path: string, bytes: Uint8Array, rights: readonly ManifestRights[] = []): ManifestEntry {
+  const pixels = imageSize(bytes);
+  return { path, bytes: bytes.length, width: pixels?.width ?? null, height: pixels?.height ?? null, sha256: createHash("sha256").update(bytes).digest("hex"), rights };
+}
+
+/**
+ * Writes the picture list at `<root>/generated/media-manifest.json`, as npm run media:manifest writes it, holding
+ * `entries` (none by default: the fixtures' records name no picture), and returns its path.
+ */
+export function writeMediaManifest(root: string, entries: readonly ManifestEntry[] = []): string {
+  const file = join(root, "generated", "media-manifest.json");
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, formatMediaManifest({ files: entries }));
+  return file;
 }
 
 /** Writes `files` as JSON under `<root>/content` and returns that folder. */
