@@ -26,6 +26,8 @@ export interface Catalog {
 export interface Context {
   readonly locale: Locale;
   readonly catalog: Catalog;
+  /** The picture store's origin (MEDIA_BASE_URL, lib/media-base.ts), or null: the site serves public/media itself. */
+  readonly media: string | null;
 }
 
 export function isServed(status: Status, stage: Stage): boolean {

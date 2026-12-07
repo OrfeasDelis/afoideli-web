@@ -216,6 +216,26 @@ describe("the saved-list store", () => {
     expect(store.getSnapshot()).toEqual([]);
   });
 
+  // With MEDIA_BASE_URL set (lib/media-base.ts: the build's value, the process's under the tests), a saved item's picture
+  // is the picture store's address, which the list keeps; the store's other folders and other sites stay refused.
+  it("keeps a picture of the store's /media/ folder with MEDIA_BASE_URL set, and refuses it without", () => {
+    const store = "https://abc123.public.blob.vercel-storage.com";
+    const saved = { ...HIGHLINE, image: `${store}/media/kronos/kronos-dave/highline.webp` };
+    const elsewhere = { ...PIERRE_VIVE, image: `${store}/private/a.webp` };
+    window.localStorage.setItem(SAVED_LIST_KEY, JSON.stringify([saved, elsewhere]));
+    vi.stubEnv("MEDIA_BASE_URL", store);
+    try {
+      const withStore = createSavedListStore();
+      withStore.load();
+      expect(withStore.getSnapshot()).toEqual([saved]);
+    } finally {
+      vi.unstubAllEnvs();
+    }
+    const without = createSavedListStore();
+    without.load();
+    expect(without.getSnapshot()).toEqual([]);
+  });
+
   it("keeps the valid items of a list that holds some invalid ones, and each item once", () => {
     window.localStorage.setItem(
       SAVED_LIST_KEY,

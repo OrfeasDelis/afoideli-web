@@ -42,6 +42,8 @@ const FUNCTIONS = [
   "listBrandMarks",
   "getStage",
   "getErrorContact",
+  // The address of a picture named outside the records (the configurators' data), as the views write theirs.
+  "pictureAddresses",
 ];
 
 beforeEach(() => {

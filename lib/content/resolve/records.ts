@@ -130,7 +130,7 @@ export function collectionView(ctx: Context, collection: Collection): Collection
     surfaces: collection.surfaces.map((surface) => surfaceView(ctx, surface)),
     formats,
     formatLegend: legendView(ctx, collection.formatLegend),
-    material: materialView(collection.material),
+    material: materialView(ctx, collection.material),
     applications: card.applications,
     thickness: thicknessList(ctx, collection.thickness),
     formatGroups: [...collection.formatGroups],

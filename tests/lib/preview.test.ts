@@ -74,7 +74,9 @@ describe("isPreviewEnabled", () => {
   });
 
   it("reads each variable as a literal process.env.NAME, the form the build replaces with the value it was built with", () => {
-    expect(processEnvReads(readFileSync(PREVIEW_FILE, "utf8")).sort()).toEqual(["DS_PREVIEW", "SITE_STAGE"]);
+    // MEDIA_BASE_URL is the build's too: lib/stage-guard.ts holds the server to the picture store the build was made with.
+    expect(processEnvReads(readFileSync(PREVIEW_FILE, "utf8")).sort()).toEqual(["DS_PREVIEW", "MEDIA_BASE_URL", "SITE_STAGE"]);
+    expect(processEnvReads(readFileSync(PREVIEW_FILE.replace(/preview\.ts$/u, "media-base.ts"), "utf8"))).toEqual(["MEDIA_BASE_URL"]);
     expect(processEnvReads("const a = process.env.X; const b = process.env; const c = process.env['Y'];")).toEqual([
       "X",
       "process.env",

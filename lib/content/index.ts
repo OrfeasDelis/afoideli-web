@@ -7,6 +7,7 @@ import "server-only";
 import { join } from "node:path";
 import { getEnv } from "../env.ts";
 import type { Env } from "../env.ts";
+import { mediaAddress } from "../media-base.ts";
 import { createContentApi } from "./api.ts";
 import type { ContentApi } from "./api.ts";
 import { readErrorContact } from "./error-contact.ts";
@@ -55,9 +56,20 @@ function createSource(env: Env): ContentSource {
 function content(): ContentApi {
   if (api === null) {
     const env = getEnv();
-    api = createContentApi(createSource(env), { stage: env.SITE_STAGE });
+    api = createContentApi(createSource(env), { stage: env.SITE_STAGE, mediaBase: env.MEDIA_BASE_URL });
   }
   return api;
+}
+
+/**
+ * The address the pages write for a picture named outside the records, by its path under public/media: the configurators'
+ * own data (configurator-data/), whose pictures are the site's files too. Under /media/, the picture store's with
+ * MEDIA_BASE_URL set (lib/media-base.ts), else the path itself, as every view's pictures are written; read once per call,
+ * for the many pictures of one page.
+ */
+export function pictureAddresses(): (path: string) => string {
+  const base = getEnv().MEDIA_BASE_URL;
+  return (path) => mediaAddress(base, path);
 }
 
 /**

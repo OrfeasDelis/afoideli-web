@@ -52,7 +52,7 @@ const WORDS: Readonly<Record<HealthReason, string>> = {
 /** What to do about each reason, for the line in the log. */
 const NEXT_STEP: Readonly<Record<HealthReason, string>> = {
   environment: "correct the environment file, then restart the server",
-  stage: "build again with the server's SITE_STAGE and DS_PREVIEW, or run it with the build's, then restart",
+  stage: "build again with the server's SITE_STAGE, DS_PREVIEW and MEDIA_BASE_URL, or run it with the build's, then restart",
   content: "run npm run content:check -- --stage=<the server's stage>, fix or restore the file it names, then restart the server",
 };
 

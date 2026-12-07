@@ -6,7 +6,8 @@ import { redirectTable, redirectsIn, type RedirectTable } from "./lib/content/re
 import { parseSiteAccessEnv } from "./lib/env";
 import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, FILE_CONTENT_SECURITY_POLICY, runtimeMode } from "./lib/security/headers";
 import { createHealthCheck, HEALTH_PATH, healthAnswer, healthDepsAt, healthRefusal, type HealthAnswer, type HealthCheck } from "./lib/security/health";
-import { isOptimizableImagePath } from "./lib/security/images";
+import { builtMediaBase } from "./lib/media-base";
+import { isOptimizableImageAddress } from "./lib/security/images";
 import { holdsRefusedEscape, isApiPath, isDottedPath, isFilePath, isReadablePath } from "./lib/security/paths";
 import { siteGateFromEnv, type GateDecision, type SiteGate } from "./lib/security/site-gate";
 
@@ -104,13 +105,16 @@ function refused(decision: Exclude<GateDecision, { kind: "pass" }>): NextRespons
  * needs one, and Next.js would resolve /%6Dedia/… to /media/… while matching next.config.ts's header rules against the
  * address as written, so the file would go out without its folder's policy (lib/security/headers.ts). Under next dev the
  * build's own chunk names hold escaped brackets and "@", which pass. The image optimizer answers 400 here to an
- * address it does not serve (lib/security/images.ts), before Next.js reads it, logs it or fetches it: an address with
- * an escape sequence would otherwise reach the server's log as it is. Each 400 carries the file policy itself, since no
- * header rule need match the address as written.
+ * address it does not serve (lib/security/images.ts: the site's image folders, and with MEDIA_BASE_URL the picture
+ * store's /media/ folder, the build's value), before Next.js reads it, logs it or fetches it: an address with an escape
+ * sequence would otherwise reach the server's log as it is. Each 400 carries the file policy itself, since no header
+ * rule need match the address as written.
  */
 function passFile(pathname: string, searchParams: URLSearchParams): NextResponse {
   if (holdsRefusedEscape(MODE, pathname)) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
-  if (pathname === "/_next/image" && !isOptimizableImagePath(searchParams.get("url") ?? "")) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
+  if (pathname === "/_next/image" && !isOptimizableImageAddress(searchParams.get("url") ?? "", builtMediaBase())) {
+    return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
+  }
   return NextResponse.next();
 }
 
@@ -163,7 +167,7 @@ export default function proxy(request: NextRequest): NextResponse | Promise<Next
   if (isFilePath(pathname) || isFilePath(decodedOrSame(pathname))) return passFile(pathname, searchParams);
   // Any other dotted path names no page and no file (/favicon.ico, /.env.local), written with escapes or not.
   if (isDottedPath(pathname) || isDottedPath(decodedOrSame(pathname))) return notFound();
-  const policy = contentSecurityPolicy(MODE, createNonce());
+  const policy = contentSecurityPolicy(MODE, createNonce(), builtMediaBase());
   // A path next-intl would decode into a broken address answers 400 here, rather than 500 further on (lib/security/paths.ts).
   if (!isReadablePath(pathname) || isEscapedApiPath(pathname)) {
     return new NextResponse("Bad Request", { status: 400, headers: { [CONTENT_SECURITY_POLICY]: policy, ...TEXT } });

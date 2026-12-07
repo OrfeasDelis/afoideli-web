@@ -16,6 +16,12 @@
 // without TLS (SMTP_SECURITY=none) is accepted only to a relay on this machine. No error repeats a mail setting's value:
 // the password is a secret, and the addresses are the owner's.
 //
+// MEDIA_BASE_URL (lib/media-base.ts) is the picture store's origin, from which every picture address under /media/ is
+// written; unset, the site serves its pictures from public/media. It must be an https origin written as one (no path, no
+// trailing slash, no user or password, no query); any other value fails closed, and no error repeats it, since a wrong
+// one may hold a password. The build writes its own value into itself, and lib/stage-guard.ts refuses a server whose
+// value is another.
+//
 // NEXT_SERVER_ACTIONS_ENCRYPTION_KEY is Next.js's own: next build derives every Server Action's id from it and
 // the server encrypts an action's bound values with it. Unset, each build makes a key of its own, so the enquiry form's
 // action changes its id with every release in a new folder and a form opened before the release cannot be sent after it.
@@ -27,6 +33,7 @@ import { z } from "zod";
 import { STAGES } from "./content/constants.ts";
 import type { Stage } from "./content/constants.ts";
 import { isEmailAddress } from "./mail/rules.ts";
+import { mediaBaseProblem } from "./media-base.ts";
 import { SHA256_HEX_PATTERN } from "./security/secrets.ts";
 
 /** How the connection to the mail server is protected: TLS from the start, STARTTLS, or none (a relay on this machine). */
@@ -43,6 +50,8 @@ export interface Env {
   readonly SITE_ACCESS_PASSWORD_SHA256: string | null;
   readonly SITE_ACCESS_SUPERVISOR_SHA256: string | null;
   readonly AGENT_DATA_DIR: string | null;
+  /** The picture store's origin (lib/media-base.ts), or null: the site serves its pictures from public/media. */
+  readonly MEDIA_BASE_URL: string | null;
   /** The enquiries' mail account, or null when SMTP_HOST is not set: the forms then say that nothing is sent. */
   readonly MAIL: MailEnv | null;
 }
@@ -62,7 +71,9 @@ const DIGESTS = ["AGENT_API_KEY_SHA256", "OWNER_API_KEY_SHA256", "SITE_ACCESS_PA
 const MAIL_SETTINGS = ["SMTP_HOST", "SMTP_PORT", "SMTP_SECURITY", "SMTP_USER", "SMTP_PASSWORD", "ENQUIRY_FROM", "ENQUIRY_TO"] as const;
 /** Next.js's key for Server Actions: a secret, never repeated. */
 const ACTIONS_KEY = "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY";
-const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS, ACTIONS_KEY]);
+/** The picture store's origin: an error never repeats it, since a wrong value may hold a user and a password. */
+const MEDIA_BASE = "MEDIA_BASE_URL";
+const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS, ACTIONS_KEY, MEDIA_BASE]);
 /** 32 bytes in base64 with its padding: 43 characters of the standard alphabet and "=", which atob reads as 32 bytes. */
 const ACTIONS_KEY_PATTERN = /^[A-Za-z0-9+/]{43}=$/u;
 const ACTIONS_KEY_HOWTO = `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`;
@@ -170,6 +181,16 @@ const EnvSchema = z
     SITE_ACCESS_PASSWORD_SHA256: digest(),
     SITE_ACCESS_SUPERVISOR_SHA256: digest(),
     AGENT_DATA_DIR: z.preprocess((value) => (typeof value === "string" && value.trim() !== "" ? value.trim() : undefined), z.string().optional()),
+    [MEDIA_BASE]: z.preprocess(
+      trimmed,
+      z
+        .string()
+        .check((ctx) => {
+          const problem = mediaBaseProblem(ctx.value);
+          if (problem !== null) ctx.issues.push({ code: "custom", message: problem, input: ctx.value });
+        })
+        .optional(),
+    ),
     ...mailShape,
     [ACTIONS_KEY]: z.preprocess(
       trimmed,
@@ -221,7 +242,7 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
       }),
     );
   }
-  const { SITE_URL, SITE_STAGE, CONTENT_SOURCE, DS_PREVIEW, AGENT_DATA_DIR } = result.data;
+  const { SITE_URL, SITE_STAGE, CONTENT_SOURCE, DS_PREVIEW, AGENT_DATA_DIR, MEDIA_BASE_URL } = result.data;
   return {
     SITE_URL: SITE_URL === undefined ? null : new URL(SITE_URL).origin,
     SITE_STAGE,
@@ -232,6 +253,7 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
     SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null,
     SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null,
     AGENT_DATA_DIR: AGENT_DATA_DIR ?? null,
+    MEDIA_BASE_URL: MEDIA_BASE_URL ?? null,
     MAIL: mailEnv(result.data),
   };
 }

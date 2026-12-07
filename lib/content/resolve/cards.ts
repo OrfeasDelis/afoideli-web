@@ -5,7 +5,7 @@ import { joinUnits } from "../../format.ts";
 import { pathFor } from "../routes.ts";
 import type { Brand, Collection, Product } from "../schemas/index.ts";
 import type { BrandCard, CardFinishView, CollectionCard, List, ProductCard } from "../views.ts";
-import { imageView, localized, optionView, text, texts } from "./common.ts";
+import { imageView, localized, optionView, pictureAddress, text, texts } from "./common.ts";
 import { recommended, refView } from "./context.ts";
 import type { Context } from "./context.ts";
 import { ownFinishes } from "./finishes.ts";
@@ -59,7 +59,9 @@ export function productCard(ctx: Context, product: Product): ProductCard {
  * its own finishes, never an article sold separately that it takes (a handle, a rosette: finishes.ts).
  */
 function documentedFinishes(ctx: Context, product: Product): readonly CardFinishView[] {
-  return ownFinishes(product).filter((finish) => finish.status === "documented").map((finish) => ({ name: text(ctx, finish.name), swatch: finish.swatch }));
+  return ownFinishes(product)
+    .filter((finish) => finish.status === "documented")
+    .map((finish) => ({ name: text(ctx, finish.name), swatch: finish.swatch === null ? null : pictureAddress(ctx, finish.swatch) }));
 }
 
 /**

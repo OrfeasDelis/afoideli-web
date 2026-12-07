@@ -6,6 +6,7 @@
 // copies them as they are, and so are addresses, ids and contact details, which are no text.
 import { PLACEHOLDER } from "../constants.ts";
 import { formatFileSize, formatMeasure, joinUnits } from "../../format.ts";
+import { mediaAddress } from "../../media-base.ts";
 import { contactPath, pagePath } from "../routes.ts";
 import type {
   Action,
@@ -83,11 +84,24 @@ function shownView(ctx: Context, row: ShownRow): ShownView {
   };
 }
 
+/**
+ * The address a page writes for a file the records name by its path: under /media/, the picture store's when
+ * MEDIA_BASE_URL is set (lib/media-base.ts), else the path itself, served from public/media; any other path as it is.
+ */
+export function pictureAddress(ctx: Context, path: string): string {
+  return mediaAddress(ctx.media, path);
+}
+
+/** A swatch as a view gives it: its file's address, or null where the record names none. */
+function swatchAddress(ctx: Context, swatch: string | null): string | null {
+  return swatch === null ? null : pictureAddress(ctx, swatch);
+}
+
 /** An image with its file, or null: the template shows the dot-grid image placeholder in its place. */
 export function imageView(ctx: Context, image: ImageRef): ImageView | null {
   if (image.src === null || image.width === null || image.height === null) return null;
   return {
-    src: image.src,
+    src: pictureAddress(ctx, image.src),
     width: image.width,
     height: image.height,
     alt: localized(ctx, image.alt),
@@ -131,7 +145,7 @@ export function optionView(ctx: Context, option: Option | ProductOption): Option
   const view = {
     id: option.id,
     name: text(ctx, option.name),
-    swatch: option.swatch,
+    swatch: swatchAddress(ctx, option.swatch),
     status: option.status,
     note: optionalLocalized(ctx, option.note),
     ...(group === undefined ? {} : { group }),
@@ -168,11 +182,11 @@ export function legendView(ctx: Context, legend: readonly FormatLegend[]): Forma
   return legend.map((entry) => ({ badge: joinUnits(entry.badge), meaning: localized(ctx, entry.meaning) }));
 }
 
-export function materialView(material: Readonly<Record<string, Readonly<Record<string, MaterialImage>>>>): Record<string, Record<string, MaterialView>> {
+export function materialView(ctx: Context, material: Readonly<Record<string, Readonly<Record<string, MaterialImage>>>>): Record<string, Record<string, MaterialView>> {
   return Object.fromEntries(
     Object.entries(material).map(([colour, bySurface]) => [
       colour,
-      Object.fromEntries(Object.entries(bySurface).map(([surface, image]) => [surface, { src: image.src, swatch: image.swatch }])),
+      Object.fromEntries(Object.entries(bySurface).map(([surface, image]) => [surface, { src: swatchAddress(ctx, image.src), swatch: swatchAddress(ctx, image.swatch) }])),
     ]),
   );
 }
@@ -214,7 +228,7 @@ export function downloadView(ctx: Context, download: Download): DownloadView {
     lang: download.languages.length ? download.languages.join(LIST_SEPARATOR) : NONE,
     source: joinUnits(download.source),
     status: download.status,
-    url: download.file ?? "",
+    url: download.file === null ? "" : pictureAddress(ctx, download.file),
   };
 }
 

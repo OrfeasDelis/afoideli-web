@@ -13,7 +13,7 @@ import { describe, expect, it } from "vitest";
 import { SEARCH_THUMBNAIL_SIZE } from "@/components/ui/Search/SearchResults";
 import { SHORTLIST_THUMBNAIL_SIZE } from "@/components/ui/Shortlist/SavedItems";
 import { SWATCH_PIXELS } from "@/components/site/product-pictures";
-import { IMAGE_DEVICE_SIZES, IMAGE_FOLDERS, IMAGE_SIZES, imageLocalPatterns, isOptimizableImagePath } from "@/lib/security/images";
+import { IMAGE_DEVICE_SIZES, IMAGE_FOLDERS, IMAGE_SIZES, imageLocalPatterns, isOptimizableImageAddress, isOptimizableImagePath } from "@/lib/security/images";
 import { parseMediaManifest } from "@/lib/content/sources/media-manifest";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
@@ -105,6 +105,33 @@ describe("an image path read back from the browser", () => {
   it("is kept when it is a file in one of the folders", () => {
     expect(isOptimizableImagePath("/media/kronos/kore/kore-p4-1.webp")).toBe(true);
     expect(isOptimizableImagePath("/_next/static/media/afoideli-logo-gr-ink.0a1b2c3d.svg")).toBe(true);
+  });
+});
+
+describe("an image address with MEDIA_BASE_URL set", () => {
+  const STORE = "https://abc123.public.blob.vercel-storage.com";
+
+  it("is kept for a picture of the store's /media/ folder, and for every file the site's own folders hold", () => {
+    expect(isOptimizableImageAddress(`${STORE}/media/kronos/kore/kore-p4-1.webp`, STORE)).toBe(true);
+    expect(isOptimizableImageAddress("/media/kronos/kore/kore-p4-1.webp", STORE)).toBe(true);
+    expect(isOptimizableImageAddress("/brands/fantini.svg", STORE)).toBe(true);
+  });
+
+  it.each([
+    ["another folder of the store", `${STORE}/brands/fantini.svg`],
+    ["a climbing path", `${STORE}/media/../secret.webp`],
+    ["a query", `${STORE}/media/a.webp?x=1`],
+    ["an encoded character", `${STORE}/media/a%20b.webp`],
+    ["a host that begins as the store's", "https://abc123.public.blob.vercel-storage.com.evil.example/media/a.webp"],
+    ["the store over http", "http://abc123.public.blob.vercel-storage.com/media/a.webp"],
+    ["another site", "https://example.com/media/a.webp"],
+  ])("is refused for %s", (_label, address) => {
+    expect(isOptimizableImageAddress(address, STORE)).toBe(false);
+  });
+
+  it("is refused for the store's pictures without the setting, which is the build's by default", () => {
+    expect(isOptimizableImageAddress(`${STORE}/media/a.webp`, null)).toBe(false);
+    expect(isOptimizableImageAddress(`${STORE}/media/a.webp`)).toBe(false);
   });
 });
 

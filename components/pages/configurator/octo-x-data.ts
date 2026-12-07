@@ -2,11 +2,13 @@
 // by hand, by the owner's decision, until the collection is collected again (its collection record says so). It is
 // reduced to the page's language (the data holds Greek and English), so that the page sends the client component only
 // what it shows. Nothing is added here: a size or a language the source does not state stays «—», as the Downloads
-// component (components/ui/Downloads) writes it.
+// component (components/ui/Downloads) writes it. Each picture is written at the address the page gives it (`address`: the
+// content layer's pictureAddresses, the picture store's with MEDIA_BASE_URL set), by default the data's own path.
 import octoJson from "@/configurator-data/octo-x.json";
 import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
 import { formatFixed, withUnit } from "@/lib/format";
+import type { PictureAddress } from "./itaca-data";
 import type { OctoData, OctoFinish, OctoGroup, OctoImage, OctoModel, OctoSwatch, OctoVariant } from "./octo-x";
 
 interface L {
@@ -57,7 +59,10 @@ function downloadType(type: string): DownloadType {
   return type as DownloadType;
 }
 
-function downloadView(raw: RawDownload, locale: Locale): DownloadView {
+/** The data's own path: the picture as public/media serves it. */
+const ownPath: PictureAddress = (path) => path;
+
+function downloadView(raw: RawDownload, locale: Locale, address: PictureAddress): DownloadView {
   return {
     label: raw.label[locale],
     type: downloadType(raw.type),
@@ -65,16 +70,16 @@ function downloadView(raw: RawDownload, locale: Locale): DownloadView {
     lang: raw.languages.length === 0 ? NOT_STATED : raw.languages.join(" · "),
     source: raw.source,
     status: raw.status,
-    url: raw.file ?? "",
+    url: raw.file === null ? "" : address(raw.file),
   };
 }
 
-function variantOf(raw: RawVariant, locale: Locale): OctoVariant {
-  const image: OctoImage | null = raw.image === null ? null : { ...raw.image, alt: raw.image.alt[locale] };
+function variantOf(raw: RawVariant, locale: Locale, address: PictureAddress): OctoVariant {
+  const image: OctoImage | null = raw.image === null ? null : { ...raw.image, src: address(raw.image.src), alt: raw.image.alt[locale] };
   return { finish: raw.finish, sku: raw.sku, image };
 }
 
-function modelOf(raw: RawModel, locale: Locale): OctoModel {
+function modelOf(raw: RawModel, locale: Locale, address: PictureAddress): OctoModel {
   return {
     code: raw.code,
     sourceUrl: raw.sourceUrl,
@@ -82,32 +87,36 @@ function modelOf(raw: RawModel, locale: Locale): OctoModel {
     included: raw.scope.included.map((entry) => entry[locale]),
     separate: raw.scope.separate.map((entry) => entry[locale]),
     combine: raw.scope.combine.map((entry) => entry[locale]),
-    downloads: raw.downloads.map((download) => downloadView(download, locale)),
-    variants: raw.variants.map((variant) => variantOf(variant, locale)),
+    downloads: raw.downloads.map((download) => downloadView(download, locale, address)),
+    variants: raw.variants.map((variant) => variantOf(variant, locale, address)),
   };
 }
 
-function groupOf(raw: RawGroup, locale: Locale): OctoGroup {
+function groupOf(raw: RawGroup, locale: Locale, address: PictureAddress): OctoGroup {
   return {
     id: raw.id,
     fn: raw.function.id,
     label: raw.label[locale],
     installations: raw.installations.map((entry) => ({ id: entry.id, label: entry.label[locale] })),
-    models: raw.models.map((model) => modelOf(model, locale)),
+    models: raw.models.map((model) => modelOf(model, locale, address)),
   };
 }
 
-/** The configurator's data in a language, in the data's order. */
-export function octoXData(locale: Locale): OctoData {
+/** The configurator's data in a language, in the data's order, each picture at the address `address` gives it. */
+export function octoXData(locale: Locale, address: PictureAddress = ownPath): OctoData {
   const raw = octoJson as unknown as RawData;
   const functions = new Map<string, string>();
   for (const group of raw.groups) if (!functions.has(group.function.id)) functions.set(group.function.id, group.function.label[locale]);
-  const finishes: readonly OctoFinish[] = raw.finishes.map((finish) => ({ ...finish, name: finish.name[locale] }));
+  const finishes: readonly OctoFinish[] = raw.finishes.map((finish) => ({
+    ...finish,
+    name: finish.name[locale],
+    swatch: finish.swatch === null ? null : { ...finish.swatch, src: address(finish.swatch.src) },
+  }));
   return {
     name: raw.collection.name,
     sourceUrl: raw.collection.sourceUrl,
     functions: [...functions].map(([id, label]) => ({ id, label })),
-    groups: raw.groups.map((group) => groupOf(group, locale)),
+    groups: raw.groups.map((group) => groupOf(group, locale, address)),
     finishes,
   };
 }

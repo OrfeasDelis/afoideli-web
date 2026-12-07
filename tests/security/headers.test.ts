@@ -131,6 +131,24 @@ describe("the page policy", () => {
     expect(getScriptNonceFromHeader(contentSecurityPolicy(mode, NONCE))).toBe(NONCE);
   });
 
+  it("admits the picture store's one origin for images only with MEDIA_BASE_URL set, and changes nothing else", () => {
+    const store = "https://abc123.public.blob.vercel-storage.com";
+    const withStore = contentSecurityPolicy("production", NONCE, store);
+    expect(withStore).toBe(PRODUCTION_POLICY.replace("img-src 'self' data:", `img-src 'self' data: ${store}`));
+    expect(contentSecurityPolicy("production", NONCE, null)).toBe(PRODUCTION_POLICY);
+    expect(contentSecurityPolicy("development", NONCE, store)).toBe(DEVELOPMENT_POLICY.replace("img-src 'self' data:", `img-src 'self' data: ${store}`));
+  });
+
+  it.each([
+    ["a directive smuggled in", "https://abc.example; script-src *"],
+    ["a wildcard", "https://*.example"],
+    ["a path", "https://abc.example/media"],
+    ["plain http", "http://abc.example"],
+    ["a quoted source", "'unsafe-inline'"],
+  ])("refuses a picture store that is not an https origin: %s", (_label, store) => {
+    expect(() => contentSecurityPolicy("production", NONCE, store)).toThrow(/the picture store must be an https origin/u);
+  });
+
   it("refuses a nonce that is not base64, which could otherwise close the directive and open another", () => {
     expect(() => contentSecurityPolicy("production", "abc'; script-src *")).toThrow(/nonce/u);
     expect(() => contentSecurityPolicy("production", "")).toThrow(/nonce/u);

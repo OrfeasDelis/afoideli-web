@@ -16,6 +16,8 @@ const ACCESS_UNSET = {
   SITE_ACCESS_PASSWORD_SHA256: null,
   SITE_ACCESS_SUPERVISOR_SHA256: null,
   AGENT_DATA_DIR: null,
+  // The picture store (lib/media-base.ts): none, so the site serves its pictures from public/media.
+  MEDIA_BASE_URL: null,
   // The enquiries' mail account (tests/mail/env-mail.test.ts): none, so nothing is sent.
   MAIL: null,
 } as const;
@@ -104,6 +106,32 @@ describe("the agent API's and the site password's settings", () => {
   it("keeps the data folder as given, trimmed, or null", () => {
     expect(parseEnv({ AGENT_DATA_DIR: " D:\\agent-data " }).AGENT_DATA_DIR).toBe("D:\\agent-data");
     expect(parseEnv({ AGENT_DATA_DIR: "" }).AGENT_DATA_DIR).toBeNull();
+  });
+});
+
+describe("the picture store's origin, MEDIA_BASE_URL", () => {
+  const STORE = "https://abc123.public.blob.vercel-storage.com";
+
+  it("is null unset or empty, and the store's origin, trimmed, when it is one", () => {
+    expect(parseEnv({ MEDIA_BASE_URL: "" }).MEDIA_BASE_URL).toBeNull();
+    expect(parseEnv({ MEDIA_BASE_URL: `  ${STORE} ` }).MEDIA_BASE_URL).toBe(STORE);
+  });
+
+  it.each([
+    ["with a trailing slash", `${STORE}/`],
+    ["over http", "http://abc123.public.blob.vercel-storage.com"],
+    ["with a path", `${STORE}/media`],
+    ["with a query", `${STORE}?a=1`],
+    ["with a user and a password", "https://owner:hunter2@abc123.public.blob.vercel-storage.com"],
+  ])("fails closed %s, naming the variable and never its value", (_label, value) => {
+    expect(() => parseEnv({ MEDIA_BASE_URL: value })).toThrow(EnvError);
+    expect(() => parseEnv({ MEDIA_BASE_URL: value })).toThrow(/MEDIA_BASE_URL: must be the picture store's origin/u);
+    try {
+      parseEnv({ MEDIA_BASE_URL: value });
+    } catch (error) {
+      expect((error as Error).message).not.toContain(value);
+      expect((error as Error).message).not.toContain("hunter2");
+    }
   });
 });
 

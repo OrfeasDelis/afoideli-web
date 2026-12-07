@@ -78,10 +78,10 @@ function releaseLayout(): Release {
   return { base, release, shared };
 }
 
-/** The stage and preview switch the build was made with, which the server must run with (lib/stage-guard.ts). */
+/** The stage, preview switch and picture store the build was made with, which the server must run with (lib/stage-guard.ts). */
 function buildEnv(): Record<string, string> {
   const files = JSON.parse(readFileSync(join(REPO, ".next", "required-server-files.json"), "utf8")) as { config: { env: Record<string, string> } };
-  return Object.fromEntries(["SITE_STAGE", "DS_PREVIEW"].flatMap((key) => (files.config.env[key] ? [[key, files.config.env[key]]] : [])));
+  return Object.fromEntries(["SITE_STAGE", "DS_PREVIEW", "MEDIA_BASE_URL"].flatMap((key) => (files.config.env[key] ? [[key, files.config.env[key]]] : [])));
 }
 
 /** The release's picture list with one more picture in it, as npm run media:manifest would list a file of these bytes. */
@@ -113,7 +113,7 @@ test("an upload published through the agent API and npm run serve on the server'
   const ownerKey = randomBytes(32).toString("base64url");
   const digest = (key: string): string => createHash("sha256").update(key).digest("hex");
   const environment: NodeJS.ProcessEnv = { ...process.env };
-  for (const key of ["SITE_STAGE", "DS_PREVIEW", "SITE_ACCESS_PASSWORD_SHA256", "AGENT_DATA_DIR"]) delete environment[key];
+  for (const key of ["SITE_STAGE", "DS_PREVIEW", "MEDIA_BASE_URL", "SITE_ACCESS_PASSWORD_SHA256", "AGENT_DATA_DIR"]) delete environment[key];
   Object.assign(environment, buildEnv(), { AGENT_API_KEY_SHA256: digest(agentKey), OWNER_API_KEY_SHA256: digest(ownerKey), AGENT_DATA_DIR: join(layout.shared, "agent-data") });
   let output = "";
   const serve: ChildProcess = spawn(process.execPath, [join(layout.release, "scripts", "serve.ts"), `--port=${FRONT}`, `--backends=${FRONT + 1},${FRONT + 2}`, "--poll=200"], {

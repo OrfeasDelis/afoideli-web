@@ -3,9 +3,10 @@
 // page loads (load(), from an effect), never while rendering; every access is guarded, and where storage is blocked or
 // full the list carries on in memory for the page's lifetime. What storage returns is validated, since another script
 // or an older version may have written it: an address that is not a path on this site is refused, and so is an image
-// that is not a file the image optimizer serves (lib/security/images.ts), which is how the list shows it.
+// that is not a picture the image optimizer serves (lib/security/images.ts: a file of the site's image folders, or, with
+// MEDIA_BASE_URL set, of the picture store's /media/ folder), which is how the list shows it.
 import * as z from "zod/mini";
-import { isOptimizableImagePath } from "@/lib/security/images";
+import { isOptimizableImageAddress } from "@/lib/security/images";
 
 /** The one storage key; the version changes if the stored shape ever does. */
 export const SAVED_LIST_KEY = "afoideli:saved-list:v1";
@@ -52,8 +53,11 @@ export interface SavedListStore {
  */
 const sitePath = z.string().check(z.regex(/^\/(?!\/)[^\\\p{Cc}]*$/u));
 
-/** A file under one of the image optimizer's folders, each segment a plain name: no query, no dot segment, no escape. */
-const optimizableImage = z.string().check(z.refine(isOptimizableImagePath));
+/**
+ * A file under one of the image optimizer's folders, or of the picture store's /media/ folder with MEDIA_BASE_URL set (the
+ * build's value), each segment a plain name: no query, no dot segment, no escape.
+ */
+const optimizableImage = z.string().check(z.refine((address) => isOptimizableImageAddress(address)));
 
 const savedItemSchema = z.object({
   id: z.string().check(z.minLength(1)),

@@ -84,7 +84,7 @@ export function createNonce(fill: RandomFill = cryptoFill): string {
 
 type Directive = readonly [name: string, sources: readonly string[]];
 
-function directives(mode: RuntimeMode, nonce: string): readonly Directive[] {
+function directives(mode: RuntimeMode, nonce: string, pictureStore: string | null): readonly Directive[] {
   const dev = mode === "development";
   return [
     // Whatever no directive below names: this origin only.
@@ -104,8 +104,9 @@ function directives(mode: RuntimeMode, nonce: string): readonly Directive[] {
     // would need 'unsafe-hashes' and a list of every value. CSS cannot run script, so this is the one relaxation.
     ["style-src-attr", [UNSAFE_INLINE]],
     // Images from this origin, and the data: images of the ticks the stylesheet draws in checked boxes (.ad-check,
-    // .ad-consent).
-    ["img-src", [SELF, "data:"]],
+    // .ad-consent); with MEDIA_BASE_URL set, also the picture store's one origin (lib/media-base.ts), whose pictures the
+    // optimizer serves from this origin and any page may still load directly. Without it, no other host.
+    ["img-src", [SELF, "data:", ...(pictureStore === null ? [] : [pictureStore])]],
     // Manrope, self-hosted through next/font/local.
     ["font-src", [SELF]],
     // Next.js's own fetches of page payloads; under next dev also its HMR socket, which 'self' covers.
@@ -124,14 +125,18 @@ function directives(mode: RuntimeMode, nonce: string): readonly Directive[] {
 }
 
 /**
- * The policy of one page response, with its nonce. upgrade-insecure-requests is left out: the local review copy is served
- * over plain http, on localhost and on the machine's address in the local network, and on the latter Chromium upgrades
- * every image and script request to https, which nothing answers. It belongs to an HTTPS host, where the site's
- * same-origin addresses gain nothing from it.
+ * The policy of one page response, with its nonce, and the picture store's origin when MEDIA_BASE_URL is set (an
+ * origin lib/media-base.ts has checked: https, a host, nothing else). upgrade-insecure-requests is left out: the local
+ * review copy is served over plain http, on localhost and on the machine's address in the local network, and on the
+ * latter Chromium upgrades every image and script request to https, which nothing answers. It belongs to an HTTPS host,
+ * where the site's same-origin addresses gain nothing from it.
  */
-export function contentSecurityPolicy(mode: RuntimeMode, nonce: string): string {
+export function contentSecurityPolicy(mode: RuntimeMode, nonce: string, pictureStore: string | null = null): string {
   if (!NONCE_PATTERN.test(nonce)) throw new Error("contentSecurityPolicy: the nonce must be base64, as createNonce writes it");
-  return directives(mode, nonce)
+  if (pictureStore !== null && !/^https:\/\/[a-z0-9.-]+(?::\d+)?$/u.test(pictureStore)) {
+    throw new Error("contentSecurityPolicy: the picture store must be an https origin, as lib/media-base.ts reads MEDIA_BASE_URL");
+  }
+  return directives(mode, nonce, pictureStore)
     .map(([name, sources]) => `${name} ${sources.join(" ")}`)
     .join("; ");
 }

@@ -32,9 +32,13 @@ function unsetIfEmpty(value: string | undefined): string | undefined {
   return value === undefined || value.trim() === "" ? undefined : value;
 }
 
-/** The switch's two variables as the build wrote them; under test and in scripts, the process's environment. */
+/**
+ * The switch's two variables as the build wrote them, and the picture store's origin the build was made with
+ * (MEDIA_BASE_URL, lib/media-base.ts), which lib/stage-guard.ts holds the server to as well; under test and in scripts,
+ * the process's environment.
+ */
 export function builtSwitch(): Environment {
-  return { SITE_STAGE: process.env.SITE_STAGE, DS_PREVIEW: process.env.DS_PREVIEW };
+  return { SITE_STAGE: process.env.SITE_STAGE, DS_PREVIEW: process.env.DS_PREVIEW, MEDIA_BASE_URL: process.env.MEDIA_BASE_URL };
 }
 
 /** The switch read: the stage, and DS_PREVIEW as on, off or unset. */

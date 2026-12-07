@@ -3,7 +3,8 @@
 // to the page's language (the data holds Greek and English) and to the products the configurator offers (the
 // washbasins and the fitting for the oval one). A finish is held once, by id, and each product lists the ids it offers:
 // the source lists a colour per product, and a colour a product does not list is one the configurator shows as
-// unavailable. Nothing is added here.
+// unavailable. Nothing is added here. Each picture is written at the address the page gives it (`address`: the content
+// layer's pictureAddresses, the picture store's with MEDIA_BASE_URL set), by default the data's own path.
 import itacaJson from "@/configurator-data/itaca.json";
 import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
@@ -57,7 +58,13 @@ const NOT_STATED = "—";
 const BYTES_PER_MB = 1024 * 1024;
 const DOWNLOAD_TYPES: readonly string[] = ["PDF", "DWG", "DXF", "3DS", "ZIP"];
 
-function downloadView(raw: RawDownload, locale: Locale): DownloadView {
+/** A picture's address as the page writes it, from the path the data names it by. */
+export type PictureAddress = (path: string) => string;
+
+/** The data's own path: the picture as public/media serves it. */
+const ownPath: PictureAddress = (path) => path;
+
+function downloadView(raw: RawDownload, locale: Locale, address: PictureAddress): DownloadView {
   if (!DOWNLOAD_TYPES.includes(raw.type)) throw new Error(`Itaca download of an unlisted type ${raw.type}`);
   return {
     label: raw.label[locale],
@@ -66,11 +73,13 @@ function downloadView(raw: RawDownload, locale: Locale): DownloadView {
     lang: raw.languages.length === 0 ? NOT_STATED : raw.languages.join(" · "),
     source: raw.source,
     status: raw.status,
-    url: raw.file ?? "",
+    url: raw.file === null ? "" : address(raw.file),
   };
 }
 
-const imageOf = (raw: RawImage | null | undefined, locale: Locale): ItacaImage | null => (raw ? { ...raw, alt: raw.alt[locale] } : null);
+const imageOf = (raw: RawImage | null | undefined, locale: Locale, address: PictureAddress): ItacaImage | null => (raw ? { ...raw, src: address(raw.src), alt: raw.alt[locale] } : null);
+
+const swatchOf = (swatch: ItacaSwatch | null, address: PictureAddress): ItacaSwatch | null => (swatch === null ? null : { ...swatch, src: address(swatch.src) });
 
 function first<T>(items: readonly T[], what: string): T {
   const [head] = items;
@@ -78,8 +87,8 @@ function first<T>(items: readonly T[], what: string): T {
   return head;
 }
 
-/** The configurator's data in a language, in the data's order. */
-export function itacaData(locale: Locale): ItacaData {
+/** The configurator's data in a language, in the data's order, each picture at the address `address` gives it. */
+export function itacaData(locale: Locale, address: PictureAddress = ownPath): ItacaData {
   const raw = itacaJson as unknown as RawData;
   const finishes: Record<string, ItacaFinish> = {};
   const groupLabels: Record<string, string> = {};
@@ -90,7 +99,7 @@ export function itacaData(locale: Locale): ItacaData {
     for (const group of product.finishGroups) {
       groupLabels[group.id] = group.label[locale];
       for (const finish of group.finishes) {
-        finishes[finish.id] ??= { id: finish.id, code: finish.code, name: finish.name[locale], group: group.id, swatch: finish.swatch };
+        finishes[finish.id] ??= { id: finish.id, code: finish.code, name: finish.name[locale], group: group.id, swatch: swatchOf(finish.swatch, address) };
       }
     }
     products[id] = {
@@ -100,9 +109,9 @@ export function itacaData(locale: Locale): ItacaData {
       dimensions: product.dimensions,
       articleCodes: product.articleCodes,
       sourceUrl: product.sourceUrl,
-      image: imageOf(product.image, locale),
-      finishes: product.finishGroups.flatMap((group) => group.finishes.map((finish) => ({ id: finish.id, image: imageOf(finish.image, locale) }))),
-      downloads: product.downloads.map((download) => downloadView(download, locale)),
+      image: imageOf(product.image, locale, address),
+      finishes: product.finishGroups.flatMap((group) => group.finishes.map((finish) => ({ id: finish.id, image: imageOf(finish.image, locale, address) }))),
+      downloads: product.downloads.map((download) => downloadView(download, locale, address)),
     };
   }
   const overflow = raw.variants["343"].overflow;

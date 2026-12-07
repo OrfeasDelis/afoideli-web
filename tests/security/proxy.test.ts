@@ -175,6 +175,37 @@ describe("proxy.ts", () => {
     }
   });
 
+  describe("with MEDIA_BASE_URL set", () => {
+    const STORE = "https://abc123.public.blob.vercel-storage.com";
+    beforeEach(() => vi.stubEnv("MEDIA_BASE_URL", STORE));
+    afterEach(() => vi.unstubAllEnvs());
+
+    it.each([
+      ["a picture of the store's /media/ folder", `/_next/image?url=${encodeURIComponent(`${STORE}/media/kronos/kore/kore-p4-1.webp`)}&w=640&q=75`, "pass"],
+      ["a photograph of the site's own image folder", "/_next/image?url=%2Fbrands%2Ffantini.svg&w=640&q=75", "pass"],
+      ["another folder of the store", `/_next/image?url=${encodeURIComponent(`${STORE}/private/a.webp`)}&w=640&q=75`, 400],
+      ["a climbing path in the store", `/_next/image?url=${encodeURIComponent(`${STORE}/media/../a.webp`)}&w=640&q=75`, 400],
+      ["a query on the store's picture", `/_next/image?url=${encodeURIComponent(`${STORE}/media/a.webp?x=1`)}&w=640&q=75`, 400],
+      ["another host that begins as the store's", `/_next/image?url=${encodeURIComponent("https://abc123.public.blob.vercel-storage.com.evil.example/media/a.webp")}&w=640&q=75`, 400],
+      ["the store over http", `/_next/image?url=${encodeURIComponent("http://abc123.public.blob.vercel-storage.com/media/a.webp")}&w=640&q=75`, 400],
+    ])("answers the image optimizer for %s as it should", (_label, path, expected) => {
+      const response = call(path);
+      if (expected === "pass") expect(response.headers.get("x-middleware-next")).toBe("1");
+      else expect(response.status).toBe(expected);
+    });
+
+    it("admits the store's origin for a page's images, and no other", () => {
+      const response = call("/collections/kronos-kore");
+      expect(response.headers.get("content-security-policy")).toBe(contentSecurityPolicy("production", nonceOf(response) ?? "", STORE));
+      expect(response.headers.get("content-security-policy")).toContain(`img-src 'self' data: ${STORE};`);
+    });
+  });
+
+  it("refuses the store's address at the optimizer, and admits no other origin for images, without MEDIA_BASE_URL", () => {
+    expect(call(`/_next/image?url=${encodeURIComponent("https://abc123.public.blob.vercel-storage.com/media/a.webp")}&w=640&q=75`).status).toBe(400);
+    expect(call("/collections/kronos-kore").headers.get("content-security-policy")).toContain("img-src 'self' data:;");
+  });
+
   it.each([
     ["an escaped letter in a folder's name", "/%6Dedia/kronos/kore/kore-p4-1.webp"],
     ["an escaped slash", "/media%2Fkronos/kore/kore-p4-1.webp"],

@@ -56,6 +56,11 @@ export interface ContentApi {
 
 export interface ContentApiOptions {
   readonly stage: Stage;
+  /**
+   * The picture store's origin (MEDIA_BASE_URL, lib/media-base.ts): every picture address under /media/ in a view is
+   * written from it. Null or left out, a view names each picture by the records' own path, served from public/media.
+   */
+  readonly mediaBase?: string | null;
 }
 
 function checkLocale(locale: Locale): Locale {
@@ -146,7 +151,7 @@ function createStageApi(source: ContentSource, options: ContentApiOptions): Cont
   const context = async (locale: Locale): Promise<Context> => {
     const checked = checkLocale(locale);
     catalog ??= loadCatalog(source, options.stage);
-    return { locale: checked, catalog: await catalog };
+    return { locale: checked, catalog: await catalog, media: options.mediaBase ?? null };
   };
   const servedBySlug = async <T extends RoutedType>(type: T, slug: string) => {
     const found = await source.bySlug(type, slug);

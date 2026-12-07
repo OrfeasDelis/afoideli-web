@@ -38,13 +38,29 @@ describe("next.config.ts", () => {
   ])("hands the preview switch to the build, with %s, as the build's environment gives it", async (_label, switched) => {
     vi.stubEnv("DS_PREVIEW", switched.DS_PREVIEW);
     vi.stubEnv("SITE_STAGE", switched.SITE_STAGE);
-    expect((await freshConfig()).env).toEqual(switched);
+    vi.stubEnv("MEDIA_BASE_URL", undefined);
+    expect((await freshConfig()).env).toEqual({ ...switched, MEDIA_BASE_URL: "" });
   });
 
   it("hands a variable that is not set as an empty one, which the switch reads as unset", async () => {
     vi.stubEnv("DS_PREVIEW", undefined);
     vi.stubEnv("SITE_STAGE", undefined);
-    expect((await freshConfig()).env).toEqual({ DS_PREVIEW: "", SITE_STAGE: "" });
+    vi.stubEnv("MEDIA_BASE_URL", undefined);
+    expect((await freshConfig()).env).toEqual({ DS_PREVIEW: "", SITE_STAGE: "", MEDIA_BASE_URL: "" });
+  });
+
+  it("hands the picture store's origin to the build, checked, and lets the optimizer fetch from it alone", async () => {
+    const store = "https://abc123.public.blob.vercel-storage.com";
+    vi.stubEnv("MEDIA_BASE_URL", ` ${store} `);
+    const config = await freshConfig();
+    expect(config.env?.MEDIA_BASE_URL).toBe(store);
+    expect(config.images?.remotePatterns).toEqual([{ protocol: "https", hostname: "abc123.public.blob.vercel-storage.com", port: "", pathname: "/media/**", search: "" }]);
+  });
+
+  it("stops the build at a value of MEDIA_BASE_URL that is not an https origin, naming the variable and never the value", async () => {
+    vi.stubEnv("MEDIA_BASE_URL", "https://owner:hunter2@abc123.public.blob.vercel-storage.com/");
+    await expect(freshConfig()).rejects.toThrow(/^MEDIA_BASE_URL must be the picture store's origin/u);
+    await expect(freshConfig()).rejects.not.toThrow(/hunter2/u);
   });
 });
 
@@ -72,7 +88,7 @@ describe("next.config.ts's security headers", () => {
 describe("next.config.ts's image optimizer", () => {
   const images = nextConfig.images ?? {};
 
-  it("fetches no remote image and passes no SVG through", () => {
+  it("fetches no remote image without MEDIA_BASE_URL, and passes no SVG through", () => {
     expect(images.remotePatterns).toEqual([]);
     expect(images.dangerouslyAllowSVG).toBe(false);
     expect(images.contentDispositionType).toBe("attachment");

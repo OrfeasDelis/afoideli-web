@@ -5,6 +5,7 @@
 // provides the section; a collection with no entry here gets the template alone, so a new record needs no code. Each
 // configurator is in the page's language, and its collection is the one its data names, so no slug is written here.
 import type { ConfiguratorSlot } from "@/components/templates/collection";
+import { pictureAddresses } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { ITACA_COLLECTION, itacaData } from "./configurator/itaca-data";
 import { ItacaConfigurator } from "./configurator/ItacaConfigurator";
@@ -21,13 +22,13 @@ const SLOTS: Readonly<Record<string, (locale: Locale) => CollectionSlots>> = {
   [ITACA_COLLECTION]: (locale) => ({
     configurator: {
       title: siteTranslator(locale, "site.configurator")("itacaTitle"),
-      content: <ItacaConfigurator data={itacaData(locale)} path={collectionPageHref(ITACA_COLLECTION, locale)} enquiryHref="#enquiry" />,
+      content: <ItacaConfigurator data={itacaData(locale, pictureAddresses())} path={collectionPageHref(ITACA_COLLECTION, locale)} enquiryHref="#enquiry" />,
     },
   }),
   [OCTO_X_COLLECTION]: (locale) => ({
     configurator: {
       title: siteTranslator(locale, "site.configurator")("octoTitle"),
-      content: <OctoXConfigurator data={octoXData(locale)} path={collectionPageHref(OCTO_X_COLLECTION, locale)} enquiryHref="#enquiry" />,
+      content: <OctoXConfigurator data={octoXData(locale, pictureAddresses())} path={collectionPageHref(OCTO_X_COLLECTION, locale)} enquiryHref="#enquiry" />,
     },
   }),
 };

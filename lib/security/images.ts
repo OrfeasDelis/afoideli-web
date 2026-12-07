@@ -1,9 +1,12 @@
 // What the image optimizer (/_next/image) may serve: the folders of public/ that hold the site's photographs and logos,
 // and the build's own media (static imports: the logo lockups, the preview route's demo images). next.config.ts builds
-// images.localPatterns from them, so the optimizer refuses every other local path (a page, a future API, a script) and,
-// with no remote pattern, every other site; the saved list checks an image read back from the browser's storage against
-// the same rule before it shows it (components/ui/behaviour/saved-list.ts). Pure data and one predicate, no import: the
-// saved list runs in the browser.
+// images.localPatterns from them, so the optimizer refuses every other local path (a page, a future API, a script); its
+// one remote pattern, when MEDIA_BASE_URL is set, is the picture store's /media/ folder (lib/media-base.ts), and it
+// fetches from no other site. proxy.ts answers 400 to an optimizer request for anything else, and the saved list checks an
+// image read back from the browser's storage against the same rule before it shows it
+// (components/ui/behaviour/saved-list.ts). Pure data and predicates, and one pure import: the saved list runs in the
+// browser.
+import { builtMediaBase, MEDIA_FOLDER } from "../media-base.ts";
 
 /** Each folder as a path prefix. A new folder of photographs in public/ is added here, or its images answer 400. */
 export const IMAGE_FOLDERS: readonly string[] = ["/media/", "/categories/", "/showrooms/", "/floor-bath/", "/brands/", "/_next/static/media/"];
@@ -45,4 +48,15 @@ export function isOptimizableImagePath(path: string): boolean {
     .slice(folder.length)
     .split("/")
     .every((segment) => NAME.test(segment) && segment !== "." && segment !== "..");
+}
+
+/**
+ * Whether an address names a picture the optimizer serves: a file of the site's folders (isOptimizableImagePath), or,
+ * with MEDIA_BASE_URL set (the build's, by default), a file of the picture store's /media/ folder, each segment a plain
+ * name, as the store holds public/media. Any other site, any other folder of the store and any query are refused.
+ */
+export function isOptimizableImageAddress(address: string, base: string | null = builtMediaBase()): boolean {
+  if (isOptimizableImagePath(address)) return true;
+  if (base === null || !address.startsWith(`${base}${MEDIA_FOLDER}`)) return false;
+  return isOptimizableImagePath(address.slice(base.length));
 }
