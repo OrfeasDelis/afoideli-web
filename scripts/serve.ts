@@ -28,6 +28,7 @@ import { recoverInterrupted } from "../lib/agent-api/recover.ts";
 import { terminalSafe } from "./lib/agent/terminal.ts";
 import { readRecord } from "../lib/agent-api/records.ts";
 import { parseEnv } from "../lib/env.ts";
+import { passwordOn } from "../lib/indexing.ts";
 import { randomSecret, sha256Hex } from "../lib/security/secrets.ts";
 import { BACKEND_HOST, startBackend } from "./lib/serve/backend.ts";
 import { createFrontProxy } from "./lib/serve/front-proxy.ts";
@@ -131,10 +132,11 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
     undefined,
     { workerRoot: ROOT },
   );
-  // With the site password on, the checks of a new server process carry a password of their own: random, held in this
-  // process only, accepted by its server processes alone (lib/security/site-gate.ts).
+  // With either site password on, the checks of a new server process carry a password of their own: random, held in
+  // this process only, accepted by its server processes alone, over Basic, by the browser's own prompt and the password
+  // page alike (lib/security/site-gate.ts, password-gate.ts).
   const secret = randomSecret();
-  const gated = parsed.SITE_ACCESS_PASSWORD_SHA256 !== null;
+  const gated = passwordOn(parsed);
   const authorization = gated ? `Basic ${Buffer.from(`serve:${secret}`).toString("base64")}` : null;
   const backendEnv = { ...env, ...(gated ? { SITE_ACCESS_SUPERVISOR_SHA256: sha256Hex(secret) } : {}) };
   // The server processes' output and the notes of publishes reach the terminal with their controls escaped.

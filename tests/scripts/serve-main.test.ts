@@ -136,8 +136,11 @@ describe("npm run serve", { timeout: 120_000 }, () => {
     await waitFor("the second process to stop", () => portIsFree(ports.second));
   });
 
-  it("with the site password on, checks a new process with credentials of its own, which the visitor never has", async () => {
-    serve({ SITE_ACCESS_PASSWORD_SHA256: sha256Hex("not the password") });
+  it.each([
+    ["the browser's own prompt", { SITE_ACCESS_PASSWORD_SHA256: sha256Hex("not the password") }],
+    ["the password page", { SITE_PASSWORD: "fake-password-of-this-test" }],
+  ])("with %s on, checks a new process with credentials of its own, which the visitor never has", async (_label, password) => {
+    serve(password);
     await waitFor("the first server process", async () => (await front()).headers.get("x-port") === String(ports.first));
     expect((await front()).status).toBe(401);
     await published(await submittedUpload());
