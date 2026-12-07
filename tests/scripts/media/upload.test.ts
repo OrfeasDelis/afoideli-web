@@ -1,0 +1,334 @@
+// The upload of the picture list to the store (scripts/lib/media/upload.ts), against a store in memory (blob-fake.ts):
+// a dry run uploads nothing; an upload sends what the store lacks and reads each file back; a second run sends nothing;
+// a file the store holds at another size, or with other bytes, is a conflict, never replaced unless asked; nothing is
+// ever deleted; a run stopped half-way is taken up again; a refused request is tried again; a failure is reported.
+import { describe, expect, it, vi } from "vitest";
+import type { ManifestEntry, MediaManifest } from "@/lib/content/sources/media-manifest";
+import {
+  CACHE_SECONDS,
+  contentTypeOf,
+  eachLimited,
+  exitCodeOf,
+  rateLimiter,
+  runUpload,
+  StoreError,
+  storePathname,
+  summaryLines,
+  type Journal,
+  type JournalEvent,
+  type UploadDeps,
+  type UploadOptions,
+} from "../../../scripts/lib/media/upload.ts";
+import { manifestEntry } from "../../content/fixtures";
+import { png } from "../../content/image-bytes";
+import { BASE, fakeStore } from "./blob-fake";
+
+/** Three pictures of public/media, as files and as the list's entries. */
+const FILES: Readonly<Record<string, Uint8Array>> = {
+  "/media/brand-a/a.webp": png(4, 3),
+  "/media/brand-a/b.webp": png(8, 6),
+  "/media/brand-b/c.jpg": png(2, 2),
+};
+const LIST: MediaManifest = { files: Object.entries(FILES).map(([path, bytes]) => manifestEntry(path, bytes)) };
+const ENTRY = (path: string): ManifestEntry => LIST.files.find((entry) => entry.path === path) as ManifestEntry;
+
+const DRY: UploadOptions = { apply: false, overwriteChanged: false, verifyAll: false, concurrency: 2 };
+const APPLY: UploadOptions = { ...DRY, apply: true };
+
+function memoryJournal(events: JournalEvent[] = []): Journal & { readonly events: JournalEvent[] } {
+  return { events, read: async () => [...events], append: async (event) => void events.push(event) };
+}
+
+function deps(client: UploadDeps["client"], overrides: Partial<UploadDeps> = {}): UploadDeps & { readonly lines: string[]; readonly journal: ReturnType<typeof memoryJournal> } {
+  const lines: string[] = [];
+  const journal = memoryJournal();
+  return {
+    client,
+    readFile: async (path) => {
+      const bytes = FILES[path];
+      if (bytes === undefined) throw new Error(`no file ${path}`);
+      return bytes;
+    },
+    journal,
+    now: () => 0,
+    sleep: async () => undefined,
+    log: (line) => void lines.push(line),
+    redact: (text) => text,
+    lines,
+    ...overrides,
+  } as UploadDeps & { readonly lines: string[]; readonly journal: ReturnType<typeof memoryJournal> };
+}
+
+describe("a dry run", () => {
+  it("lists the store and says what an upload would send, and sends nothing", async () => {
+    const store = fakeStore({ "media/brand-a/a.webp": FILES["/media/brand-a/a.webp"] as Uint8Array });
+    const report = await runUpload(LIST, DRY, deps(store.client));
+    expect(store.calls.put).toBe(0);
+    expect(store.calls.list).toBe(1);
+    expect(report).toMatchObject({
+      mode: "dry-run",
+      list: { files: 3 },
+      store: { listed: true, blobs: 1, baseUrl: BASE },
+      missing: { files: 2, bytes: (FILES["/media/brand-a/b.webp"]?.length ?? 0) + (FILES["/media/brand-b/c.jpg"]?.length ?? 0) },
+      uploaded: { files: 0, bytes: 0 },
+      present: { verifiedBefore: 0, notReadBack: 1 },
+      conflicts: [],
+      failures: [],
+      extras: [],
+    });
+    expect(exitCodeOf(report)).toBe(0);
+    expect(summaryLines(report)[0]).toBe("media:upload, dry run: nothing was uploaded");
+    expect(summaryLines(report).join("\n")).toContain(`the value of MEDIA_BASE_URL: ${BASE}`);
+  });
+
+  it("says the store's address is not known while the store holds nothing", async () => {
+    const report = await runUpload(LIST, DRY, deps(fakeStore().client));
+    expect(report.store.baseUrl).toBeNull();
+    expect(summaryLines(report).join("\n")).toContain("not known until the store holds a file");
+  });
+});
+
+describe("an upload", () => {
+  it("sends each missing file public, under its own path, with its type and a year's cache, and reads each back", async () => {
+    const store = fakeStore();
+    const run = deps(store.client);
+    const report = await runUpload(LIST, APPLY, run);
+    expect([...store.files.keys()].sort()).toEqual(["media/brand-a/a.webp", "media/brand-a/b.webp", "media/brand-b/c.jpg"]);
+    for (const [path, bytes] of Object.entries(FILES)) expect(store.files.get(storePathname(path))?.bytes).toEqual(bytes);
+    expect(store.calls.puts.map(({ pathname, options }) => [pathname, options])).toEqual(
+      expect.arrayContaining([
+        ["media/brand-a/a.webp", { contentType: "image/webp", allowOverwrite: false, cacheControlMaxAge: CACHE_SECONDS }],
+        ["media/brand-b/c.jpg", { contentType: "image/jpeg", allowOverwrite: false, cacheControlMaxAge: CACHE_SECONDS }],
+      ]),
+    );
+    expect(store.calls.head).toBe(3);
+    expect(store.calls.download).toBe(3);
+    expect(report).toMatchObject({ mode: "apply", uploaded: { files: 3 }, verified: { files: 3 }, failures: [], conflicts: [], store: { baseUrl: BASE } });
+    expect(run.journal.events.map((event) => event.event).sort()).toEqual(["begun", "begun", "begun", "uploaded", "uploaded", "uploaded", "verified", "verified", "verified"]);
+    expect(exitCodeOf(report)).toBe(0);
+    expect(run.lines).toContain("  3 of 3 sent");
+  });
+
+  it("sends nothing the second time, and counts the files the first run read back", async () => {
+    const store = fakeStore();
+    const journal = memoryJournal();
+    await runUpload(LIST, APPLY, deps(store.client, { journal }));
+    const puts = store.calls.put;
+    const again = await runUpload(LIST, APPLY, deps(store.client, { journal }));
+    expect(store.calls.put).toBe(puts);
+    expect(again).toMatchObject({ missing: { files: 0 }, uploaded: { files: 0 }, present: { verifiedBefore: 3, notReadBack: 0 } });
+    expect(exitCodeOf(again)).toBe(0);
+  });
+
+  it("takes up a run stopped after a file was sent and before it was read back, and reads it back without sending it again", async () => {
+    const path = "/media/brand-a/a.webp";
+    const store = fakeStore({ [storePathname(path)]: FILES[path] as Uint8Array });
+    const journal = memoryJournal([{ event: "begun", pathname: storePathname(path), sha256: ENTRY(path).sha256, at: "2026-12-07T10:00:00.000Z" }]);
+    const report = await runUpload(LIST, APPLY, deps(store.client, { journal }));
+    expect(store.calls.puts.map((put) => put.pathname).sort()).toEqual(["media/brand-a/b.webp", "media/brand-b/c.jpg"]);
+    expect(report.verified.files).toBe(3);
+    expect(journal.events.filter((event) => event.pathname === storePathname(path)).map((event) => event.event)).toEqual(["begun", "verified"]);
+  });
+
+  it("reads back every file the store holds with --verify-all, in a dry run too, and writes nothing", async () => {
+    const store = fakeStore(Object.fromEntries(Object.entries(FILES).map(([path, bytes]) => [storePathname(path), bytes])));
+    const report = await runUpload(LIST, { ...DRY, verifyAll: true }, deps(store.client));
+    expect(store.calls.put).toBe(0);
+    expect(report.verified.files).toBe(3);
+    expect(report.present).toEqual({ verifiedBefore: 0, notReadBack: 0 });
+  });
+
+  it("reads back a file another run put meanwhile, instead of failing", async () => {
+    const store = fakeStore();
+    const path = "media/brand-a/a.webp";
+    store.failNext("put", new StoreError("exists", "This blob already exists"));
+    store.files.set(path, { bytes: FILES["/media/brand-a/a.webp"] as Uint8Array, contentType: "image/webp", cacheControl: `public, max-age=${CACHE_SECONDS}`, etag: '"x"' });
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(store.client));
+    // The store held it already when listed: nothing was missing, and it was left.
+    expect(report.missing.files).toBe(0);
+    const raced = fakeStore();
+    const racing: UploadDeps["client"] = {
+      ...raced.client,
+      put: async (pathname, body, options) => {
+        await raced.client.put(pathname, body, options);
+        throw new StoreError("exists", "This blob already exists");
+      },
+    };
+    const report2 = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(racing));
+    expect(report2).toMatchObject({ uploaded: { files: 0 }, verified: { files: 1 }, failures: [] });
+  });
+});
+
+describe("a file the store holds that differs from the list", () => {
+  const SMALLER = png(1, 1);
+
+  it("is a conflict when its size differs: reported, never replaced, and the exit code says so", async () => {
+    const store = fakeStore({ "media/brand-a/a.webp": SMALLER.subarray(0, 10) });
+    const report = await runUpload(LIST, APPLY, deps(store.client));
+    expect(report.conflicts).toEqual([{ pathname: "media/brand-a/a.webp", listBytes: ENTRY("/media/brand-a/a.webp").bytes, storeBytes: 10, reason: "size" }]);
+    expect(store.files.get("media/brand-a/a.webp")?.bytes.length).toBe(10);
+    expect(store.calls.puts.map((put) => put.pathname)).not.toContain("media/brand-a/a.webp");
+    expect(exitCodeOf(report)).toBe(2);
+    expect(summaryLines(report).join("\n")).toContain(`media/brand-a/a.webp: 10 bytes in the store, ${ENTRY("/media/brand-a/a.webp").bytes} in the list`);
+  });
+
+  it("is replaced, and read back, only with --overwrite-changed", async () => {
+    const store = fakeStore({ "media/brand-a/a.webp": SMALLER.subarray(0, 10) });
+    const report = await runUpload(LIST, { ...APPLY, overwriteChanged: true }, deps(store.client));
+    expect(store.files.get("media/brand-a/a.webp")?.bytes).toEqual(FILES["/media/brand-a/a.webp"]);
+    expect(store.calls.puts.find((put) => put.pathname === "media/brand-a/a.webp")?.options.allowOverwrite).toBe(true);
+    expect(report.conflicts).toEqual([]);
+    expect(report.verified.files).toBe(3);
+    expect(exitCodeOf(report)).toBe(0);
+  });
+
+  it("is a conflict when its bytes read back are not the list's, at the same size", async () => {
+    const path = "media/brand-a/a.webp";
+    const bytes = FILES["/media/brand-a/a.webp"] as Uint8Array;
+    const changed = Uint8Array.from(bytes, (byte, i) => (i === bytes.length - 1 ? byte ^ 0xff : byte));
+    const store = fakeStore({ [path]: changed });
+    const report = await runUpload(LIST, { ...DRY, verifyAll: true }, deps(store.client));
+    expect(report.conflicts).toEqual([{ pathname: path, listBytes: bytes.length, storeBytes: bytes.length, reason: "content" }]);
+    expect(summaryLines(report).join("\n")).toContain("media/brand-a/a.webp: other bytes than the list's");
+    expect(exitCodeOf(report)).toBe(2);
+  });
+});
+
+describe("the store's other files", () => {
+  it("are named in the report, never deleted, and the client has no way to delete", async () => {
+    const store = fakeStore({ "media/old/gone.webp": png(1, 1), "other/notes.txt": new Uint8Array([1]) });
+    const report = await runUpload(LIST, APPLY, deps(store.client));
+    expect(report.extras).toEqual([
+      { pathname: "media/old/gone.webp", size: png(1, 1).length },
+      { pathname: "other/notes.txt", size: 1 },
+    ]);
+    expect([...store.files.keys()]).toEqual(expect.arrayContaining(["media/old/gone.webp", "other/notes.txt"]));
+    expect(Object.keys(store.client).sort()).toEqual(["download", "head", "list", "put"]);
+    expect(summaryLines(report).join("\n")).toContain("in the store and not in the list (never deleted): 2");
+  });
+
+  it("are listed page by page, however many there are", async () => {
+    const many = Object.fromEntries(Array.from({ length: 7 }, (_, i) => [`media/x/${i}.webp`, png(1, 1)]));
+    const store = fakeStore(many, 3);
+    const report = await runUpload(LIST, DRY, deps(store.client));
+    expect(store.calls.list).toBe(3);
+    expect(report.store.blobs).toBe(7);
+  });
+});
+
+describe("a failure", () => {
+  it("of a read back: a file of another size or type is a failure, never deleted or sent again", async () => {
+    const store = fakeStore();
+    const lying: UploadDeps["client"] = { ...store.client, head: async (pathname) => ({ ...(await store.client.head(pathname)), contentType: "text/html" }) };
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(lying));
+    expect(report.failures).toEqual([{ pathname: "media/brand-a/a.webp", stage: "verify", message: "the store serves it as text/html, not image/webp" }]);
+    expect(exitCodeOf(report)).toBe(1);
+    const short: UploadDeps["client"] = { ...store.client, head: async (pathname) => ({ ...(await store.client.head(pathname)), size: 1 }) };
+    const report2 = await runUpload({ files: [ENTRY("/media/brand-a/b.webp")] }, APPLY, deps(short));
+    expect(report2.failures[0]?.message).toBe(`the store holds 1 bytes, the list ${ENTRY("/media/brand-a/b.webp").bytes}`);
+  });
+
+  it("of a file on disk that is no longer the list's: not sent", async () => {
+    const store = fakeStore();
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(store.client, { readFile: async () => png(9, 9) }));
+    expect(store.calls.put).toBe(0);
+    expect(report.failures).toEqual([{ pathname: "media/brand-a/a.webp", stage: "read", message: "the file on disk is no longer the list's: run npm run media:manifest, then upload again" }]);
+  });
+
+  it("of a kind of file the store is not sent", async () => {
+    const odd = { ...manifestEntry("/media/a/notes.txt", new Uint8Array([1])) };
+    const report = await runUpload({ files: [odd] }, APPLY, deps(fakeStore().client, { readFile: async () => new Uint8Array([1]) }));
+    expect(report.failures).toEqual([{ pathname: "media/a/notes.txt", stage: "upload", message: "a kind of file the store is not sent" }]);
+  });
+
+  it("refused by the store's rate limit is tried again after the wait it names, then sent", async () => {
+    const store = fakeStore();
+    store.failNext("put", new StoreError("rate-limited", "Too many requests", 7000));
+    const sleep = vi.fn(async () => undefined);
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(store.client, { sleep }));
+    expect(report.uploaded.files).toBe(1);
+    expect(sleep).toHaveBeenCalledWith(7000);
+  });
+
+  it("that goes on is reported once the tries are spent, its message as the caller cleans it", async () => {
+    const store = fakeStore();
+    const failing: UploadDeps["client"] = { ...store.client, put: async () => Promise.reject(new Error("socket hang up at secret-token-value")) };
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(failing, { redact: (text) => text.replace("secret-token-value", "[the token]"), retry: { attempts: 3, baseMs: 1, maxMs: 2 } }));
+    expect(report.failures).toEqual([{ pathname: "media/brand-a/a.webp", stage: "upload", message: "socket hang up at [the token]" }]);
+    expect(JSON.stringify(report)).not.toContain("secret-token-value");
+  });
+
+  it("fatal, as a refused token, stops the run: nothing more is sent", async () => {
+    const store = fakeStore();
+    const refused: UploadDeps["client"] = { ...store.client, put: async () => Promise.reject(new StoreError("fatal", "Access denied, please provide a valid token for this resource.")) };
+    const report = await runUpload(LIST, { ...APPLY, concurrency: 1 }, deps(refused));
+    expect(report.failures).toHaveLength(1);
+    expect(report.stopped).toBe("Access denied, please provide a valid token for this resource.");
+    expect(exitCodeOf(report)).toBe(1);
+    expect(summaryLines(report).join("\n")).toContain("stopped: Access denied");
+  });
+
+  it("of the store's list stops before anything is sent", async () => {
+    const store = fakeStore();
+    store.failNext("list", new StoreError("fatal", "This store does not exist."));
+    const report = await runUpload(LIST, APPLY, deps(store.client));
+    expect(store.calls.put).toBe(0);
+    expect(report.store.listed).toBe(false);
+    expect(report.failures).toEqual([{ pathname: "(the store)", stage: "list", message: "This store does not exist." }]);
+    expect(exitCodeOf(report)).toBe(1);
+    expect(summaryLines(report).join("\n")).toContain("the store: could not be listed");
+  });
+
+  it("notes a file served with another cache rule than the year asked for, without failing it", async () => {
+    const store = fakeStore();
+    const short: UploadDeps["client"] = { ...store.client, head: async (pathname) => ({ ...(await store.client.head(pathname)), cacheControl: "public, max-age=2592000" }) };
+    const report = await runUpload({ files: [ENTRY("/media/brand-a/a.webp")] }, APPLY, deps(short));
+    expect(report.failures).toEqual([]);
+    expect(report.notes).toEqual(['media/brand-a/a.webp: the store serves it with "public, max-age=2592000", not max-age=31536000']);
+  });
+});
+
+describe("the upload's parts", () => {
+  it("gives each kind of file its type, and none to a kind the list never holds", () => {
+    expect(["a.webp", "a.JPG", "a.jpeg", "a.png", "a.avif", "a.gif", "a.pdf", "a.txt"].map((name) => contentTypeOf(`/media/${name}`))).toEqual([
+      "image/webp",
+      "image/jpeg",
+      "image/jpeg",
+      "image/png",
+      "image/avif",
+      "image/gif",
+      "application/pdf",
+      null,
+    ]);
+    expect(storePathname("/media/a/b.webp")).toBe("media/a/b.webp");
+  });
+
+  it("lets no more requests through in a second than the limit", async () => {
+    let time = 0;
+    const waits: number[] = [];
+    const gate = rateLimiter(4, () => time, async (ms) => {
+      waits.push(ms);
+      time += ms;
+    });
+    for (let i = 0; i < 6; i += 1) await gate();
+    expect(waits).toEqual([250, 250, 250, 250, 250]);
+  });
+
+  it("runs a few tasks at a time, and takes no new one once told to stop", async () => {
+    let running = 0;
+    let most = 0;
+    const done: number[] = [];
+    await eachLimited([1, 2, 3, 4, 5, 6], 2, async (item) => {
+      running += 1;
+      most = Math.max(most, running);
+      await new Promise((resolve) => setTimeout(resolve, 1));
+      done.push(item);
+      running -= 1;
+    }, () => false);
+    expect(most).toBe(2);
+    expect(done.sort()).toEqual([1, 2, 3, 4, 5, 6]);
+    const some: number[] = [];
+    await eachLimited([1, 2, 3], 1, async (item) => void some.push(item), () => some.length >= 1);
+    expect(some).toEqual([1]);
+  });
+});

@@ -23,6 +23,10 @@ screenshots/
 # marker. Uploads waiting for approval and copies of replaced files are never committed.
 .agent-data/
 
+# The picture upload's journal and reports (npm run media:upload, scripts/media-upload.ts): what each run sent and read
+# back, with the store's address. They stay on the computer that uploads.
+.media-upload/
+
 # Reference images and pages: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
 reference/
 product-pages-drafts/

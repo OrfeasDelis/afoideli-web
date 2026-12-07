@@ -1,0 +1,447 @@
+// The upload of the picture list's files to the picture store (npm run media:upload, scripts/media-upload.ts), with
+// the store behind a small interface (BlobClient) so that it runs against a fake in the tests and against Vercel Blob
+// (@vercel/blob) in the command. Each file of public/media goes to the store under the same path, less its leading
+// slash: public/media/x/y.webp is the store's media/x/y.webp, served at <the store's origin>/media/x/y.webp, which is
+// the address the site writes for it with MEDIA_BASE_URL set (lib/media-base.ts).
+//
+//   - A dry run (the default) lists the store and says what an upload would do; it uploads nothing. --verify-all reads
+//     the store's files back in either mode, which writes nothing.
+//   - The store is listed whole, page by page, and compared with the list by path and size. A file the store lacks is
+//     uploaded (with --apply); one it holds at the list's size is left; one it holds at another size, or whose bytes read
+//     back are not the list's, is a conflict: reported, never replaced unless --overwrite-changed is given.
+//   - Nothing is ever deleted: a file of the store that the list does not hold is only named in the report.
+//   - Every file uploaded is read back: head() for its size and type, then the public address itself, whose SHA-256 must
+//     be the list's. A journal (one line per event, in the git-ignored report folder) records each upload begun, done and
+//     verified, so that a run stopped half-way is taken up again: a file begun or uploaded and never verified is read back
+//     by the next run, and one verified before is not read again unless --verify-all.
+//   - Requests run a few at a time, under the store's rate limits (Vercel's Pro plan: 4,500 advanced operations a
+//     minute, put and list; 7,200 simple ones, head and a read of an address), and a refused or failed request is tried
+//     again after a growing wait, or the wait the store names.
+// The token never passes through here: the client holds it, and every message that reaches the report has been through
+// the caller's redaction.
+import { createHash } from "node:crypto";
+import type { ManifestEntry, MediaManifest } from "../../../lib/content/sources/media-manifest.ts";
+
+/** A file the store holds, as its list gives it. */
+export interface StoreBlob {
+  readonly pathname: string;
+  readonly size: number;
+  readonly url: string;
+  readonly etag: string;
+}
+
+export interface StorePage {
+  readonly blobs: readonly StoreBlob[];
+  readonly cursor?: string;
+  readonly hasMore: boolean;
+}
+
+export interface StoreHead {
+  readonly size: number;
+  readonly contentType: string;
+  readonly url: string;
+  readonly etag: string;
+  readonly cacheControl: string;
+}
+
+export interface PutOptions {
+  readonly contentType: string;
+  readonly allowOverwrite: boolean;
+  readonly cacheControlMaxAge: number;
+}
+
+/** What the upload asks of the store: its client, which holds the token, sends every file public and under its own name. */
+export interface BlobClient {
+  list(cursor: string | undefined): Promise<StorePage>;
+  put(pathname: string, body: Uint8Array, options: PutOptions): Promise<{ readonly url: string; readonly etag: string }>;
+  head(pathname: string): Promise<StoreHead>;
+  /** The bytes at a public address, read as any visitor's browser reads them. */
+  download(url: string): Promise<Uint8Array>;
+}
+
+/** How a request to the store failed, as the client reports it. */
+export type StoreErrorKind = "rate-limited" | "transient" | "exists" | "item" | "fatal";
+
+export class StoreError extends Error {
+  readonly kind: StoreErrorKind;
+  /** How long the store asks to wait before the next request, when it says. */
+  readonly retryAfterMs: number | null;
+
+  constructor(kind: StoreErrorKind, message: string, retryAfterMs: number | null = null) {
+    super(message);
+    this.name = "StoreError";
+    this.kind = kind;
+    this.retryAfterMs = retryAfterMs;
+  }
+}
+
+/** One line of the journal. */
+export interface JournalEvent {
+  readonly event: "begun" | "uploaded" | "verified";
+  readonly pathname: string;
+  readonly sha256: string;
+  readonly etag?: string;
+  readonly at: string;
+}
+
+export interface Journal {
+  /** The events of earlier runs, oldest first. */
+  read(): Promise<readonly JournalEvent[]>;
+  append(event: JournalEvent): Promise<void>;
+}
+
+export interface UploadOptions {
+  readonly apply: boolean;
+  readonly overwriteChanged: boolean;
+  readonly verifyAll: boolean;
+  /** Requests at a time. */
+  readonly concurrency: number;
+}
+
+export interface UploadDeps {
+  readonly client: BlobClient;
+  /** The bytes of a file of the list, by its address ("/media/x/y.webp"), from public/media. */
+  readonly readFile: (path: string) => Promise<Uint8Array>;
+  readonly journal: Journal;
+  readonly now: () => number;
+  readonly sleep: (ms: number) => Promise<void>;
+  /** A line of progress; never a secret (the caller redacts every message it is given). */
+  readonly log: (line: string) => void;
+  /** A message as it may be shown: the caller's redaction of the token. */
+  readonly redact: (text: string) => string;
+  readonly limits?: RateLimits;
+  readonly retry?: RetryPolicy;
+}
+
+export interface RateLimits {
+  /** put and list, per second. */
+  readonly advancedPerSecond: number;
+  /** head and a read of an address, per second. */
+  readonly simplePerSecond: number;
+}
+
+export interface RetryPolicy {
+  readonly attempts: number;
+  readonly baseMs: number;
+  readonly maxMs: number;
+}
+
+/** Below the Pro plan's limits (75 advanced and 120 simple operations a second), with room for anything else using the store. */
+export const DEFAULT_LIMITS: RateLimits = { advancedPerSecond: 50, simplePerSecond: 80 };
+export const DEFAULT_RETRY: RetryPolicy = { attempts: 6, baseMs: 1000, maxMs: 60_000 };
+
+/** A year: a path's bytes never change (a changed picture gets a new name), so browsers and the store's network may keep it. */
+export const CACHE_SECONDS = 31_536_000;
+
+const TYPES: Readonly<Record<string, string>> = {
+  webp: "image/webp",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  png: "image/png",
+  avif: "image/avif",
+  gif: "image/gif",
+  pdf: "application/pdf",
+};
+
+/** The type a file is sent and served with, by its extension; null for a kind the list never holds. */
+export function contentTypeOf(path: string): string | null {
+  const extension = path.slice(path.lastIndexOf(".") + 1).toLowerCase();
+  return TYPES[extension] ?? null;
+}
+
+/** The store's name for a file of the list: its address less the leading slash. */
+export function storePathname(path: string): string {
+  return path.replace(/^\//u, "");
+}
+
+export interface Conflict {
+  readonly pathname: string;
+  readonly listBytes: number;
+  readonly storeBytes: number;
+  /** "size": the store's file has another size; "content": the same size, other bytes. */
+  readonly reason: "size" | "content";
+}
+
+export interface Failure {
+  readonly pathname: string;
+  readonly stage: "list" | "read" | "upload" | "verify";
+  readonly message: string;
+}
+
+export interface UploadReport {
+  readonly mode: "dry-run" | "apply";
+  readonly list: { readonly files: number; readonly bytes: number };
+  readonly store: { readonly listed: boolean; readonly blobs: number; readonly bytes: number; readonly baseUrl: string | null };
+  /** Files of the list the store lacked when the run began. */
+  readonly missing: { readonly files: number; readonly bytes: number };
+  readonly uploaded: { readonly files: number; readonly bytes: number };
+  readonly verified: { readonly files: number; readonly bytes: number };
+  /** Files the store held at the list's size and this run did not read back: verified by an earlier run, or never. */
+  readonly present: { readonly verifiedBefore: number; readonly notReadBack: number };
+  readonly conflicts: readonly Conflict[];
+  readonly failures: readonly Failure[];
+  /** Files of the store that the list does not hold: named, never deleted. */
+  readonly extras: readonly { readonly pathname: string; readonly size: number }[];
+  /** Verified uploads whose cache rule is not the year asked for: named, not failed. */
+  readonly notes: readonly string[];
+  /** Whether the run stopped before its end (a fatal answer from the store). */
+  readonly stopped: string | null;
+}
+
+const sha256 = (bytes: Uint8Array): string => createHash("sha256").update(bytes).digest("hex");
+
+/** A gate that lets `perSecond` requests through in any second, in order of arrival. */
+export function rateLimiter(perSecond: number, now: () => number, sleep: (ms: number) => Promise<void>): () => Promise<void> {
+  const interval = 1000 / perSecond;
+  let next = 0;
+  return async () => {
+    const at = Math.max(now(), next);
+    next = at + interval;
+    const wait = at - now();
+    if (wait > 0) await sleep(wait);
+  };
+}
+
+/** Runs `task` for each item, `concurrency` at a time; stops taking new items once `stop()` is true. */
+export async function eachLimited<T>(items: readonly T[], concurrency: number, task: (item: T) => Promise<void>, stop: () => boolean): Promise<void> {
+  let index = 0;
+  const worker = async (): Promise<void> => {
+    while (!stop() && index < items.length) {
+      const item = items[index] as T;
+      index += 1;
+      await task(item);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.max(1, Math.min(concurrency, items.length)) }, worker));
+}
+
+function messageOf(error: unknown): string {
+  return error instanceof Error ? error.message : String(error);
+}
+
+/** The most recent event of each path, from the journal. */
+function lastEvents(events: readonly JournalEvent[]): ReadonlyMap<string, JournalEvent> {
+  const last = new Map<string, JournalEvent>();
+  for (const event of events) last.set(event.pathname, event);
+  return last;
+}
+
+/** The origin of a store address: the value MEDIA_BASE_URL takes. */
+function originOf(url: string): string | null {
+  return URL.canParse(url) ? new URL(url).origin : null;
+}
+
+export async function runUpload(manifest: MediaManifest, options: UploadOptions, deps: UploadDeps): Promise<UploadReport> {
+  const limits = deps.limits ?? DEFAULT_LIMITS;
+  const retry = deps.retry ?? DEFAULT_RETRY;
+  const advanced = rateLimiter(limits.advancedPerSecond, deps.now, deps.sleep);
+  const simple = rateLimiter(limits.simplePerSecond, deps.now, deps.sleep);
+  let stopped: string | null = null;
+  const failures: Failure[] = [];
+  const conflicts: Conflict[] = [];
+  const notes: string[] = [];
+  let baseUrl: string | null = null;
+  const seeUrl = (url: string): void => {
+    baseUrl ??= originOf(url);
+  };
+
+  /** A request, through its rate gate, tried again on a refused or failed answer; a fatal answer stops the run. */
+  const request = async <R>(gate: () => Promise<void>, call: () => Promise<R>): Promise<R> => {
+    for (let attempt = 1; ; attempt += 1) {
+      await gate();
+      try {
+        return await call();
+      } catch (error) {
+        const kind = error instanceof StoreError ? error.kind : "transient";
+        if ((kind !== "rate-limited" && kind !== "transient") || attempt >= retry.attempts) throw error;
+        const backoff = Math.min(retry.maxMs, retry.baseMs * 2 ** (attempt - 1));
+        const asked = error instanceof StoreError ? error.retryAfterMs : null;
+        await deps.sleep(Math.max(backoff, asked ?? 0));
+      }
+    }
+  };
+
+  const fail = (pathname: string, stage: Failure["stage"], error: unknown): void => {
+    const message = deps.redact(messageOf(error));
+    if (error instanceof StoreError && error.kind === "fatal") stopped ??= message;
+    failures.push({ pathname, stage, message });
+    deps.log(`  failed (${stage}): ${pathname}: ${message}`);
+  };
+
+  // The store, page by page.
+  const blobs = new Map<string, StoreBlob>();
+  let listed = true;
+  try {
+    let cursor: string | undefined;
+    do {
+      const page = await request(advanced, () => deps.client.list(cursor));
+      for (const blob of page.blobs) {
+        blobs.set(blob.pathname, blob);
+        seeUrl(blob.url);
+      }
+      cursor = page.hasMore ? page.cursor : undefined;
+    } while (cursor !== undefined);
+  } catch (error) {
+    listed = false;
+    fail("(the store)", "list", error);
+  }
+
+  const entries = new Map(manifest.files.map((entry) => [storePathname(entry.path), entry]));
+  const extras = [...blobs.values()].filter((blob) => !entries.has(blob.pathname)).map((blob) => ({ pathname: blob.pathname, size: blob.size }));
+  const journal = lastEvents(listed ? await deps.journal.read() : []);
+  const missing: ManifestEntry[] = [];
+  const toVerify: { readonly entry: ManifestEntry; readonly blob: StoreBlob }[] = [];
+  let verifiedBefore = 0;
+  let notReadBack = 0;
+  for (const [pathname, entry] of listed ? entries : new Map<string, ManifestEntry>()) {
+    const blob = blobs.get(pathname);
+    if (blob === undefined) {
+      missing.push(entry);
+      continue;
+    }
+    if (blob.size !== entry.bytes) {
+      conflicts.push({ pathname, listBytes: entry.bytes, storeBytes: blob.size, reason: "size" });
+      continue;
+    }
+    const last = journal.get(pathname);
+    const pending = last !== undefined && last.sha256 === entry.sha256 && last.event !== "verified";
+    const verified = last !== undefined && last.sha256 === entry.sha256 && last.event === "verified" && last.etag === blob.etag;
+    if (options.verifyAll || pending) toVerify.push({ entry, blob });
+    else if (verified) verifiedBefore += 1;
+    else notReadBack += 1;
+  }
+
+  const uploaded: ManifestEntry[] = [];
+  const verified: ManifestEntry[] = [];
+  const at = (): string => new Date(deps.now()).toISOString();
+
+  /** Reads a file of the store back: its size and type, then its bytes at its public address. */
+  const verify = async (entry: ManifestEntry, pathname: string): Promise<boolean> => {
+    try {
+      const head = await request(simple, () => deps.client.head(pathname));
+      seeUrl(head.url);
+      const type = contentTypeOf(entry.path);
+      if (head.size !== entry.bytes) throw new Error(`the store holds ${head.size} bytes, the list ${entry.bytes}`);
+      if (type !== null && head.contentType.split(";")[0]?.trim().toLowerCase() !== type) throw new Error(`the store serves it as ${head.contentType}, not ${type}`);
+      const bytes = await request(simple, () => deps.client.download(head.url));
+      if (bytes.length !== entry.bytes || sha256(bytes) !== entry.sha256) {
+        conflicts.push({ pathname, listBytes: entry.bytes, storeBytes: bytes.length, reason: bytes.length === entry.bytes ? "content" : "size" });
+        deps.log(`  differs: ${pathname}: the store's bytes are not the list's`);
+        return false;
+      }
+      if (!head.cacheControl.includes(`max-age=${CACHE_SECONDS}`)) notes.push(`${pathname}: the store serves it with "${head.cacheControl}", not max-age=${CACHE_SECONDS}`);
+      await deps.journal.append({ event: "verified", pathname, sha256: entry.sha256, etag: head.etag, at: at() });
+      verified.push(entry);
+      return true;
+    } catch (error) {
+      fail(pathname, "verify", error);
+      return false;
+    }
+  };
+
+  /** Sends one file and reads it back; `overwrite` for a conflict the owner asked to replace. */
+  const upload = async (entry: ManifestEntry, overwrite: boolean): Promise<void> => {
+    const pathname = storePathname(entry.path);
+    let bytes: Uint8Array;
+    try {
+      bytes = await deps.readFile(entry.path);
+      if (bytes.length !== entry.bytes || sha256(bytes) !== entry.sha256) throw new Error("the file on disk is no longer the list's: run npm run media:manifest, then upload again");
+    } catch (error) {
+      fail(pathname, "read", error);
+      return;
+    }
+    const contentType = contentTypeOf(entry.path);
+    if (contentType === null) {
+      fail(pathname, "upload", new Error("a kind of file the store is not sent"));
+      return;
+    }
+    try {
+      await deps.journal.append({ event: "begun", pathname, sha256: entry.sha256, at: at() });
+      const result = await request(advanced, () => deps.client.put(pathname, bytes, { contentType, allowOverwrite: overwrite, cacheControlMaxAge: CACHE_SECONDS }));
+      seeUrl(result.url);
+      await deps.journal.append({ event: "uploaded", pathname, sha256: entry.sha256, etag: result.etag, at: at() });
+      uploaded.push(entry);
+    } catch (error) {
+      // Another run put it meanwhile: it is read back like any file the store holds.
+      if (error instanceof StoreError && error.kind === "exists") {
+        await verify(entry, pathname);
+        return;
+      }
+      fail(pathname, "upload", error);
+      return;
+    }
+    await verify(entry, pathname);
+  };
+
+  deps.log(`media:upload: the store holds ${blobs.size} files; the list ${manifest.files.length}, of which ${missing.length} are not in the store`);
+  await eachLimited(toVerify, options.concurrency, ({ entry, blob }) => verify(entry, blob.pathname).then(() => undefined), () => stopped !== null);
+  if (options.apply) {
+    const replaced = options.overwriteChanged ? manifest.files.filter((entry) => conflicts.some((conflict) => conflict.pathname === storePathname(entry.path))) : [];
+    const overwriting = new Set(replaced.map((entry) => storePathname(entry.path)));
+    if (overwriting.size > 0) conflicts.splice(0, conflicts.length, ...conflicts.filter((conflict) => !overwriting.has(conflict.pathname)));
+    const jobs = [...missing.map((entry) => ({ entry, overwrite: false })), ...replaced.map((entry) => ({ entry, overwrite: true }))];
+    let done = 0;
+    await eachLimited(
+      jobs,
+      options.concurrency,
+      async ({ entry, overwrite }) => {
+        await upload(entry, overwrite);
+        done += 1;
+        if (done % 100 === 0 || done === jobs.length) deps.log(`  ${done} of ${jobs.length} sent`);
+      },
+      () => stopped !== null,
+    );
+  }
+
+  const total = (list: readonly ManifestEntry[]) => ({ files: list.length, bytes: list.reduce((sum, entry) => sum + entry.bytes, 0) });
+  return {
+    mode: options.apply ? "apply" : "dry-run",
+    list: total(manifest.files),
+    store: { listed, blobs: blobs.size, bytes: [...blobs.values()].reduce((sum, blob) => sum + blob.size, 0), baseUrl },
+    missing: total(missing),
+    uploaded: total(uploaded),
+    verified: total(verified),
+    present: { verifiedBefore, notReadBack },
+    conflicts: [...conflicts].sort((a, b) => (a.pathname < b.pathname ? -1 : 1)),
+    failures,
+    extras: extras.sort((a, b) => (a.pathname < b.pathname ? -1 : 1)),
+    notes,
+    stopped,
+  };
+}
+
+/** The run's outcome as an exit code: 0 when all is well, 2 when the store holds files that differ from the list, 1 on any failure. */
+export function exitCodeOf(report: UploadReport): number {
+  if (report.failures.length > 0 || report.stopped !== null || !report.store.listed) return 1;
+  return report.conflicts.length > 0 ? 2 : 0;
+}
+
+const count = (n: number): string => n.toLocaleString("en-US");
+const megabytes = (bytes: number): string => `${(bytes / 1_000_000).toFixed(1)} MB`;
+
+/** The report in a few lines, for the terminal and the summary file. */
+export function summaryLines(report: UploadReport): string[] {
+  const dry = report.mode === "dry-run";
+  const lines = [
+    `media:upload, ${dry ? "dry run: nothing was uploaded" : "upload"}`,
+    `  the picture list: ${count(report.list.files)} files, ${megabytes(report.list.bytes)}`,
+    report.store.listed ? `  the store: ${count(report.store.blobs)} files, ${megabytes(report.store.bytes)}` : "  the store: could not be listed",
+    `  not in the store when the run began: ${count(report.missing.files)} files, ${megabytes(report.missing.bytes)}${dry && report.missing.files > 0 ? " (an upload would send them)" : ""}`,
+  ];
+  if (!dry) lines.push(`  uploaded: ${count(report.uploaded.files)} files, ${megabytes(report.uploaded.bytes)}`);
+  lines.push(`  read back and found the list's: ${count(report.verified.files)} files`);
+  lines.push(`  in the store already: ${count(report.present.verifiedBefore)} read back by an earlier run, ${count(report.present.notReadBack)} not read back (npm run media:upload -- --verify-all reads them)`);
+  lines.push(`  in the store and different from the list (never replaced without --overwrite-changed): ${count(report.conflicts.length)}`);
+  for (const conflict of report.conflicts.slice(0, 20)) lines.push(`    ${conflict.pathname}: ${conflict.reason === "size" ? `${conflict.storeBytes} bytes in the store, ${conflict.listBytes} in the list` : "other bytes than the list's"}`);
+  lines.push(`  failed: ${count(report.failures.length)}`);
+  for (const failure of report.failures.slice(0, 20)) lines.push(`    ${failure.pathname} (${failure.stage}): ${failure.message}`);
+  lines.push(`  in the store and not in the list (never deleted): ${count(report.extras.length)}`);
+  for (const extra of report.extras.slice(0, 20)) lines.push(`    ${extra.pathname}`);
+  lines.push(
+    report.store.baseUrl === null
+      ? "  the store's address: not known until the store holds a file"
+      : `  the store's address, the value of MEDIA_BASE_URL: ${report.store.baseUrl}`,
+  );
+  if (report.stopped !== null) lines.push(`  stopped: ${report.stopped}`);
+  return lines;
+}
