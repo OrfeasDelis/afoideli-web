@@ -3,6 +3,9 @@
 // sentence from content, the mail settings from this process's environment, and keeps one set of limits per process.
 // Next's request headers and the content layer are the test's; with no mail settings nothing is sent; with settings that
 // point at the fake mail server, the real SMTP client sends, and the email quotes the consent sentence the visitor read.
+// A form written by one server process and sent to another (on Vercel, another instance) is taken when the two share
+// NEXT_SERVER_ACTIONS_ENCRYPTION_KEY, from which the forms' token key is derived (lib/mail/form-token.ts), and answered
+// as an old form otherwise; another process is played by a fresh process key.
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { issueFormToken } from "@/lib/mail/form-token";
 import { ENQUIRY_LIMITS } from "@/lib/mail/limits";
@@ -119,5 +122,34 @@ describe("sendEnquiry with mail settings", () => {
   ])("refuses an argument that is not form data, %s, without throwing", async (_label, argument) => {
     request.headers = new Headers({ "x-forwarded-for": "203.0.113.77" });
     await expect(sendEnquiry(IDLE, argument as unknown as FormData)).resolves.toEqual({ outcome: "refused" });
+  });
+});
+
+describe("a form written by one server process and sent to another", () => {
+  const ACTIONS_KEY = "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY";
+  /** Two actions keys of this test's own, of the right form and no real one. */
+  const ONE = Buffer.alloc(32, 0x41).toString("base64");
+  const OTHER = Buffer.alloc(32, 0x42).toString("base64");
+
+  /** The outcome of a form written with one actions key and sent, after a minute, to a fresh process with another. */
+  async function sentElsewhere(written: string, sent: string, address: string): Promise<string> {
+    vi.stubEnv(ACTIONS_KEY, written);
+    const data = form();
+    delete (globalThis as Record<symbol, unknown>)[Symbol.for("afoideli.enquiry.form-key")];
+    vi.stubEnv(ACTIONS_KEY, sent);
+    request.headers = new Headers({ "x-forwarded-for": address });
+    return (await sendEnquiry(IDLE, data)).outcome;
+  }
+
+  it("is taken when both share the Server Actions key", async () => {
+    expect(await sentElsewhere(ONE, ONE, "198.18.70.1")).toBe("unconfigured");
+  });
+
+  it("is answered as an old form without it, each process signing with its own key, as before", async () => {
+    expect(await sentElsewhere("", "", "198.18.71.1")).toBe("expired");
+  });
+
+  it("is answered as an old form when the two keys differ", async () => {
+    expect(await sentElsewhere(ONE, OTHER, "198.18.72.1")).toBe("expired");
   });
 });

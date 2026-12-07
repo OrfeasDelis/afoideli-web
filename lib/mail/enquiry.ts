@@ -88,7 +88,7 @@ export interface EnquiryDeps {
   readonly spent: SpentTokens;
   readonly site: () => Promise<EnquirySite>;
   readonly now: () => number;
-  /** The token key; this process's own when not given. */
+  /** The token key; the site's (siteFormKey, lib/mail/form-token.ts) when not given. */
   readonly tokenKey?: Buffer;
   /** Where a send's failure is noted, without a word of the request. */
   readonly log: (line: string) => void;
@@ -137,7 +137,7 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   // A value that is no token at all is not the form's: refused, with no new token to send again with.
   if (!isTokenShaped(read.token)) return { outcome: "refused", values };
   const age = checkFormToken(read.token, now, deps.tokenKey);
-  // A token too old, or another process's, is renewed once per counted request: no cheaper than loading the page.
+  // A token too old, or signed with another key, is renewed once per counted request: no cheaper than loading the page.
   const renewed = age === "expired" ? { token: issueFormToken(now, deps.tokenKey) } : {};
   // The fields first, then the time: a form sent too soon that also leaves fields wrong is told what to fix, as one sent
   // later is, rather than only to wait; sent without scripts, that answer stands in the summary at the top of the form.
