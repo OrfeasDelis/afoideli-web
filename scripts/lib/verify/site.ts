@@ -86,10 +86,10 @@ const LEAVE_WITH_VERIFY = 'data:text/javascript,process.on("disconnect",()=>proc
 
 const nextStart = (root: string) => (port: number): readonly string[] => [join(root, "node_modules", "next", "dist", "bin", "next"), "start", "-p", String(port), "-H", "localhost"];
 
-/** `next start` on a free port of localhost, ready to answer; the site password and the API off. */
+/** `next start` on a free port of localhost, ready to answer; both site passwords and the API off. */
 export async function startSite(root: string, options: SiteOptions = {}): Promise<RunningSite> {
   const port = await freePort();
-  const env = { ...process.env, SITE_ACCESS_PASSWORD_SHA256: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" };
+  const env = { ...process.env, SITE_ACCESS_PASSWORD_SHA256: "", SITE_PASSWORD: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" };
   const server = options.server ?? nextStart(root);
   const child: ChildProcess = spawn(process.execPath, ["--import", LEAVE_WITH_VERIFY, ...server(port)], {
     cwd: root,

@@ -82,9 +82,9 @@ describe("the end-to-end step", () => {
   });
 
   /** The settings npm run verify's server is started without (scripts/lib/verify/site.ts), each given empty. */
-  const IGNORED = { SITE_ACCESS_PASSWORD_SHA256: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" };
+  const IGNORED = { SITE_ACCESS_PASSWORD_SHA256: "", SITE_PASSWORD: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" };
 
-  it("starts its servers without the site password and the agent API's keys, as npm run verify starts its own", () => {
+  it("starts its servers without the site passwords and the agent API's keys, as npm run verify starts its own", () => {
     expect(playwright.webServer).toMatchObject({ env: IGNORED });
     // The run's own environment, which each spec's own server inherits (tests/e2e/next-server.ts).
     expect(process.env).toMatchObject(IGNORED);
@@ -106,8 +106,8 @@ describe("the end-to-end step", () => {
             { cwd: ROOT, env: { PATH: process.env.PATH ?? "", NODE_ENV: "production", ...env }, encoding: "utf8" },
           ),
         );
-      expect(loaded({}), "without the configuration's settings, .env.local's are taken").toEqual([digest, digest, digest]);
-      expect(loaded((playwright.webServer as { env?: Record<string, string> } | undefined)?.env ?? {})).toEqual(["", "", ""]);
+      expect(loaded({}), "without the configuration's settings, .env.local's are taken").toEqual(Object.keys(IGNORED).map(() => digest));
+      expect(loaded((playwright.webServer as { env?: Record<string, string> } | undefined)?.env ?? {})).toEqual(Object.keys(IGNORED).map(() => ""));
     } finally {
       rmSync(project, { recursive: true, force: true });
     }
