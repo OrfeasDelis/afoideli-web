@@ -168,7 +168,7 @@ describe("the list's parts", () => {
 
   it("names every address under /media/ in any field of the records, once, and nothing else", () => {
     const files = {
-      "brands/brand-a.json": { media: { card: { src: "/media/a.webp" } }, options: [{ swatch: "/media/s.webp" }, { swatch: "#ffffff" }], logo: "/brands/a.svg" },
+      "brands/brand-a.json": { media: { card: { src: "/media/a.webp" } }, options: [{ swatch: "/media/s.webp" }, { swatch: "var(--swatch-white)" }], logo: "/brands/a.svg" },
       "collections/c.json": { downloads: [{ file: "/media/c/sheet.pdf" }, { file: null }], again: "/media/a.webp", count: 3 },
       "notes.txt": null,
     };
