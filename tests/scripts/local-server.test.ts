@@ -47,7 +47,7 @@ describe("the commands that serve the review copy on the owner's computer", () =
     expect(playwright).toContain("const BASE_URL = `http://localhost:${PORT}`;");
   });
 
-  it.each(["review-site.bat", "push-to-github.bat"])("keeps CRLF at the end of every line of %s, and no bare LF", (file) => {
+  it.each(["review-site.bat", "push-to-github.bat", "upload-images.bat"])("keeps CRLF at the end of every line of %s, and no bare LF", (file) => {
     const text = readFileSync(file, "utf8");
     expect(text.endsWith("\r\n")).toBe(true);
     expect(text.replaceAll("\r\n", "")).not.toMatch(/[\r\n]/u);
