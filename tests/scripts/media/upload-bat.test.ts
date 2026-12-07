@@ -1,8 +1,10 @@
 // upload-images.bat, the owner's double-click upload of the pictures to the store: the token file is one setting at its
 // top, outside the repository, which AFOIDELI_BLOB_ENV may replace; the batch file never reads the token itself (the
 // Node.js way in reads the file, scripts/media-upload-with-file.ts), so no line of it can show the token; it refuses a
-// file inside the folder; it runs the dry run first and the upload only after the owner types a word; it ends with the
-// report's summary.
+// file inside the folder; it runs the dry run first and stops on any answer of it but 0 and 2; it uploads only after the
+// owner types a word, and goes past a Hobby account's month only after the owner types that the account is on Pro; it
+// ends with the report's summary and a closing line for each answer the upload can give. These are checks of its text:
+// cmd's own reading of it is not run here.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
@@ -20,8 +22,10 @@ describe("upload-images.bat", () => {
     for (const line of code) expect(line, line).not.toMatch(/BLOB_READ_WRITE_TOKEN=%|%BLOB_READ_WRITE_TOKEN%|type "%BLOB_ENV%"|type %BLOB_ENV%|findstr/u);
     expect(code.filter((line) => line.includes("%BLOB_ENV%") && line.startsWith("node "))).toEqual([
       'node scripts\\media-upload-with-file.ts "%BLOB_ENV%" --dry-run',
-      'node scripts\\media-upload-with-file.ts "%BLOB_ENV%" --apply',
+      'node scripts\\media-upload-with-file.ts "%BLOB_ENV%" --apply %PLAN_ARG%',
     ]);
+    // Inside a block in parentheses, the path is quoted, so that a ")" in it cannot end the block.
+    for (const line of code.filter((each) => each.includes("(echo") && each.includes("%BLOB_ENV%"))) expect(line, line).toContain('"%BLOB_ENV%" &');
   });
 
   it("refuses a token file inside the folder, before anything runs", () => {
@@ -30,14 +34,37 @@ describe("upload-images.bat", () => {
     expect(refusal).toBeLessThan(code.findIndex((line) => line.includes("--dry-run")));
   });
 
-  it("runs the dry run first, then uploads only after the word UPLOAD, and ends with the report's summary", () => {
+  it("runs the dry run first, then uploads only after the word UPLOAD and the plan's question, and ends with the report's summary", () => {
     const dry = code.findIndex((line) => line.includes("--dry-run"));
     const ask = code.findIndex((line) => line.startsWith('set /p "ANSWER='));
     const check = code.findIndex((line) => line.startsWith('if /i not "%ANSWER%"=="UPLOAD"'));
+    const plan = code.findIndex((line) => line.startsWith('set /p "PLAN='));
     const apply = code.findIndex((line) => line.includes("--apply"));
     const report = code.findIndex((line) => line.includes("type .media-upload\\latest.txt"));
-    expect([dry, ask, check, apply, report].every((index) => index > 0)).toBe(true);
-    expect(dry < ask && ask < check && check < apply && apply < report).toBe(true);
+    expect([dry, ask, check, plan, apply, report].every((index) => index > 0)).toBe(true);
+    expect(dry < ask && ask < check && check < plan && plan < apply && apply < report).toBe(true);
     expect(code.at(-1)).toBe("pause");
+  });
+
+  it("stops after the dry run on any answer but 0 (all is well) and 2 (pictures that differ, never replaced)", () => {
+    const stop = code.findIndex((line) => line.startsWith('if not "%CHECKED%"=="0" if not "%CHECKED%"=="2" ('));
+    expect(stop).toBeGreaterThan(code.findIndex((line) => line.includes("--dry-run")));
+    expect(stop).toBeLessThan(code.findIndex((line) => line.startsWith('set /p "ANSWER=')));
+    expect(code[stop]).toContain("exit /b 1");
+  });
+
+  it("passes --plan=pro only when the owner types PRO, and --plan=hobby otherwise", () => {
+    expect(code).toContain('set "PLAN_ARG=--plan=hobby"');
+    expect(code).toContain('if /i "%PLAN%"=="PRO" set "PLAN_ARG=--plan=pro"');
+    expect(code.filter((line) => line.includes("--plan=pro"))).toEqual(['if /i "%PLAN%"=="PRO" set "PLAN_ARG=--plan=pro"']);
+    expect(code.findIndex((line) => line === 'set "PLAN_ARG=--plan=hobby"')).toBeLessThan(code.findIndex((line) => line.includes("--plan=pro")));
+  });
+
+  it("closes with a line for each answer of the upload, and claims no read back it did not make", () => {
+    const done = code.filter((line) => line.startsWith('if "%UPLOADED%"=="0" ('));
+    expect(done).toHaveLength(1);
+    expect(done[0]).toContain("how many were only compared by size");
+    expect(code.filter((line) => line.startsWith('if "%UPLOADED%"=="2" ('))[0]).toContain("will not replace them");
+    expect(code.filter((line) => line.startsWith('if not "%UPLOADED%"=="0" if not "%UPLOADED%"=="2" ('))).toHaveLength(1);
   });
 });

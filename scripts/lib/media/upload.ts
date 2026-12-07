@@ -553,7 +553,7 @@ export function summaryLines(report: UploadReport): string[] {
   }
   if (!dry) lines.push(`  uploaded: ${count(report.uploaded.files)} files, ${megabytes(report.uploaded.bytes)}`);
   lines.push(`  read back and found the list's: ${count(report.verified.files)} files`);
-  lines.push(`  in the store already: ${count(report.present.verifiedBefore)} read back by an earlier run, ${count(report.present.notReadBack)} not read back (npm run media:upload -- --verify-all reads them)`);
+  lines.push(`  in the store already: ${count(report.present.verifiedBefore)} read back by an earlier run, ${count(report.present.notReadBack)} compared by size only, not read back (npm run media:upload -- --verify-all reads them)`);
   lines.push(`  in the store and different from the list (never replaced without --overwrite-changed): ${count(report.conflicts.length)}`);
   for (const conflict of report.conflicts.slice(0, 20)) lines.push(`    ${conflict.pathname}: ${conflict.reason === "size" ? `${conflict.storeBytes} bytes in the store, ${conflict.listBytes} in the list` : "other bytes than the list's"}`);
   lines.push(`  failed: ${count(report.failures.length)}`);
