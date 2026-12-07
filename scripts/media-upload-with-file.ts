@@ -15,12 +15,16 @@ export const ROOT = join(import.meta.dirname, "..");
 
 const USAGE = "usage: node scripts/media-upload-with-file.ts <token file> [the arguments of npm run media:upload]";
 
-/** Whether a path lies in a folder, by their real paths (links followed; letter case ignored on Windows). */
+/**
+ * Whether a path lies in a folder, by their real paths (links followed; letter case ignored on Windows). A name that
+ * merely begins with two dots ("..blob.env.txt") is inside: only ".." itself, or ".." and a separator, leads out.
+ */
 export function isInside(folder: string, path: string, platform: NodeJS.Platform = process.platform): boolean {
   const paths = platform === "win32" ? win32 : posix;
   const fold = (value: string): string => (platform === "win32" ? value.toLowerCase() : value);
   const rel = paths.relative(fold(folder), fold(path));
-  return rel === "" || (!rel.startsWith("..") && !paths.isAbsolute(rel));
+  const out = rel === ".." || rel.startsWith(`..${paths.sep}`) || paths.isAbsolute(rel);
+  return !out;
 }
 
 export interface WithFileDeps {
@@ -43,12 +47,13 @@ export async function main(argv: readonly string[] = process.argv.slice(2), deps
   }
   let real: string;
   try {
-    real = realpathSync(file);
+    // The system's own resolution: on Windows it also spells out a short 8.3 name (AFOIDE~1) in full.
+    real = realpathSync.native(file);
   } catch {
     deps.err(`media:upload: no token file at ${named}: put the line BLOB_READ_WRITE_TOKEN=<the token> in a file outside this folder, and name it`);
     return 1;
   }
-  if (isInside(realpathSync(deps.root), real)) {
+  if (isInside(realpathSync.native(deps.root), real)) {
     deps.err(`media:upload: the token file ${named} is inside the project's folder, where it could reach a commit: move it out of the folder, then name it again`);
     return 1;
   }

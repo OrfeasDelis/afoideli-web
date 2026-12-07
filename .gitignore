@@ -17,6 +17,10 @@ screenshots/
 .env
 .env.*
 !.env.example
+# The picture store's token file (upload-images.bat reads it from outside the repository): should one be put here by
+# mistake, under the names it is given, it is never committed.
+blob.env*
+*.env.txt
 .DS_Store
 
 # The agent API's data folder (lib/agent-api, docs/agent-api.md): changesets, backups, the audit log and the publish

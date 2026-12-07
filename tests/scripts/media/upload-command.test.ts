@@ -383,6 +383,12 @@ describe("upload-images.bat's way in", () => {
     expect(upload).not.toHaveBeenCalled();
     expect(err[0]).toContain("is inside the project's folder");
     expect(err.join("\n")).not.toContain(TOKEN);
+    // A name that merely begins with two dots is inside the folder too.
+    const dotted = join(root, "..blob.env.txt");
+    writeFileSync(dotted, `BLOB_READ_WRITE_TOKEN=${TOKEN}`);
+    expect(await withFile([dotted], { root, upload, err: (line) => void err.push(line), env: {} })).toBe(1);
+    expect(err.at(-1)).toContain("is inside the project's folder");
+    expect(upload).not.toHaveBeenCalled();
   });
 
   it("refuses a missing file, no file named, a folder, and a file with no usable token, repeating none of its lines", async () => {
@@ -407,6 +413,10 @@ describe("upload-images.bat's way in", () => {
     expect(isInside("/repo", "/repository/b.txt", "linux")).toBe(false);
     expect(isInside("/repo", "/elsewhere/b.txt", "linux")).toBe(false);
     expect(isInside("/Repo", "/repo/b.txt", "linux")).toBe(false);
+    expect(isInside("/repo", "/repo/..blob.env.txt", "linux")).toBe(true);
+    expect(isInside("/repo/a", "/repo/b.txt", "linux")).toBe(false);
+    expect(isInside("C:\\repo", "C:\\repo\\..blob.env.txt", "win32")).toBe(true);
+    expect(isInside("C:\\repo", "D:\\blob.env.txt", "win32")).toBe(false);
     expect(isInside("C:\\Users\\user\\Desktop\\afoideli-web", "C:\\Users\\user\\Desktop\\AFOIDELI-WEB\\blob.env.txt", "win32")).toBe(true);
   });
 });
