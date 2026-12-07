@@ -57,6 +57,17 @@ describe("next.config.ts", () => {
     expect(config.images?.remotePatterns).toEqual([{ protocol: "https", hostname: "abc123.public.blob.vercel-storage.com", port: "", pathname: "/media/**", search: "" }]);
   });
 
+  it("stops a build on Vercel without MEDIA_BASE_URL, which would show no picture, naming the setting", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.stubEnv("MEDIA_BASE_URL", undefined);
+    await expect(freshConfig()).rejects.toThrow(/^MEDIA_BASE_URL is not set: on Vercel the site has no public\/media/u);
+    vi.stubEnv("MEDIA_BASE_URL", "https://abc123.public.blob.vercel-storage.com");
+    expect((await freshConfig()).env?.MEDIA_BASE_URL).toBe("https://abc123.public.blob.vercel-storage.com");
+    vi.stubEnv("VERCEL", undefined);
+    vi.stubEnv("MEDIA_BASE_URL", undefined);
+    expect((await freshConfig()).env?.MEDIA_BASE_URL).toBe("");
+  });
+
   it("stops the build at a value of MEDIA_BASE_URL that is not an https origin, naming the variable and never the value", async () => {
     vi.stubEnv("MEDIA_BASE_URL", "https://owner:hunter2@abc123.public.blob.vercel-storage.com/");
     await expect(freshConfig()).rejects.toThrow(/^MEDIA_BASE_URL must be the picture store's origin/u);

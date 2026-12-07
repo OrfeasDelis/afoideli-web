@@ -11,6 +11,15 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 // value. Unset, the site serves its pictures from public/media, as it always has, and the optimizer fetches from no site.
 const mediaBase = parseMediaBase(process.env.MEDIA_BASE_URL);
 
+// On Vercel (VERCEL=1, which it sets for its builds) the site has no public/media, since the pictures are not in git: a
+// build there without the store would write every picture's address to a file that is not there, every one a 404 while
+// /healthz says ok. Such a build stops, naming the setting.
+if (process.env.VERCEL === "1" && mediaBase === null) {
+  throw new Error(
+    "MEDIA_BASE_URL is not set: on Vercel the site has no public/media, so its pictures must come from the picture store. Set MEDIA_BASE_URL in the project's environment variables to the store's address (npm run media:upload reports it), then build again",
+  );
+}
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
