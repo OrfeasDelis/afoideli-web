@@ -208,8 +208,8 @@ export async function createFsStore(options: FsStoreOptions): Promise<AgentStore
   if ([contentRoot, publicRoot].some((root) => overlap(root, dataRoot))) {
     throw new Error("fs-store: the agent data folder must lie outside content/ and public/");
   }
-  await mkdir(join(publicRoot, MEDIA_FOLDER), { recursive: true });
-  const mediaRoot = await realpath(join(publicRoot, MEDIA_FOLDER));
+  await mkdir(/*turbopackIgnore: true*/ join(/*turbopackIgnore: true*/ publicRoot, MEDIA_FOLDER), { recursive: true });
+  const mediaRoot = await realpath(/*turbopackIgnore: true*/ join(/*turbopackIgnore: true*/ publicRoot, MEDIA_FOLDER));
   if (overlap(mediaRoot, contentRoot) || overlap(mediaRoot, dataRoot) || isInside(mediaRoot, publicRoot)) {
     throw new Error("fs-store: the media folder (public/media, or the folder it links to) must lie outside content/ and the agent data folder, hold neither, and not hold public/");
   }

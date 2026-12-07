@@ -43,7 +43,7 @@ function createSource(env: Env): ContentSource {
   const root = process.cwd();
   switch (env.CONTENT_SOURCE) {
     case "json":
-      return createJsonSource({ contentDir: join(root, "content"), publicDir: join(root, "public"), stage: env.SITE_STAGE });
+      return createJsonSource({ contentDir: join(root, "content"), publicDir: join(/*turbopackIgnore: true*/ root, "public"), stage: env.SITE_STAGE });
   }
 }
 

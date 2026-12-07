@@ -94,7 +94,7 @@ export function healthDepsAt(root: string, log: (line: string) => void = (line) 
     built: builtSwitch,
     contentProblems: async (stage) => {
       const files = await readContentDir(join(root, "content"));
-      return checkContent(files, { stage, publicFiles: diskPublicFiles(join(root, "public")) }).problems;
+      return checkContent(files, { stage, publicFiles: diskPublicFiles(join(/*turbopackIgnore: true*/ root, "public")) }).problems;
     },
     log,
   };

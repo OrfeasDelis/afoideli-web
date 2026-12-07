@@ -31,7 +31,7 @@ export function configFromEnv(env: Env, root: string): AgentApiConfig | null {
     keys: { agent: env.AGENT_API_KEY_SHA256, owner: env.OWNER_API_KEY_SHA256 },
     stage: env.SITE_STAGE,
     contentDir: join(root, "content"),
-    publicDir: join(root, "public"),
+    publicDir: join(/*turbopackIgnore: true*/ root, "public"),
     dataDir: dataDirOf(env, root),
   };
 }

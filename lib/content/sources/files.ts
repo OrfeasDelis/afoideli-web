@@ -71,17 +71,17 @@ export function diskPublicFiles(publicDir: string): PublicFiles {
   const locate = (publicPath: string): string | null => {
     const target = resolve(root, `.${publicPath}`);
     if (!target.startsWith(`${root}${sep}`)) return null;
-    return existsSync(target) && statSync(target).isFile() ? target : null;
+    return existsSync(/*turbopackIgnore: true*/ target) && statSync(/*turbopackIgnore: true*/ target).isFile() ? target : null;
   };
   return {
     size(publicPath) {
       const file = locate(publicPath);
-      return file === null ? null : statSync(file).size;
+      return file === null ? null : statSync(/*turbopackIgnore: true*/ file).size;
     },
     dimensions(publicPath): PixelSize | null {
       const file = locate(publicPath);
       if (file === null) return null;
-      const size = statSync(file).size;
+      const size = statSync(/*turbopackIgnore: true*/ file).size;
       const head = readHead(file, Math.min(size, HEAD_BYTES));
       return imageSize(head) ?? (size > HEAD_BYTES ? imageSize(readHead(file, size)) : null);
     },
