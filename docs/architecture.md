@@ -14,7 +14,8 @@ is `/((?!api(?:/|$)).*)`. In order, it:
    address locked out (`lib/security/site-gate.ts`);
 3. sends an old address to its new page with a `308`, from `content/site/redirects.json` (`lib/content/redirects.ts`);
 4. passes a file of `public/` or of the build (`/_next/…`) on untouched, but answers `400` to a file path written with
-   escapes and to an optimizer request for anything but the site's own images (`lib/security/paths.ts`, `images.ts`);
+   escapes and to an optimizer request for anything but the site's own images, and the picture store's when
+   `MEDIA_BASE_URL` is set (`lib/security/paths.ts`, `images.ts`);
 5. answers any other dotted path (`/favicon.ico`, `/.env.local`) with a plain `404`, rendering nothing;
 6. makes a nonce and the page's Content-Security-Policy (`lib/security/headers.ts`), answers `400` to a path next-intl
    could not decode, sets the policy on the request (Next.js reads the nonce there and puts it on every script it
@@ -48,8 +49,9 @@ dynamic route's `generateStaticParams` only lists its known slugs, for tests; no
 - `(site)/[...rest]/page.tsx` catches every unknown address, so that `not-found.tsx` renders inside the frame; errors
   show in it (`(site)/error.tsx`), without it (`app/[locale]/error.tsx`) or alone (`app/global-error.tsx`).
 - `instrumentation.ts` runs `assertBuiltStage` (`lib/stage-guard.ts`) as the server starts, and the locale layout on
-  every page: `next.config.ts` writes `SITE_STAGE` and `DS_PREVIEW` into the build, and a server whose values differ
-  stops, so that a review build is never served as the production site.
+  every page: `next.config.ts` writes `SITE_STAGE`, `DS_PREVIEW` and `MEDIA_BASE_URL` into the build, and a server whose
+  values differ stops, so that a review build is never served as the production site, nor a build that shows its
+  pictures from one place by a server that has them in another.
 
 The stylesheets are imported once, in order, through `styles/index.css` (`docs/styling.md`).
 
@@ -92,7 +94,8 @@ Today every record is `review`; `content/` holds no placeholder record (those ar
   its brand's. `references.ts`: every reference resolves; a product's brand is its collection's.
 - `keys.ts`: the keys inside a record name its own options and surfaces; with `separate.ts`, a product's articles sold
   separately stand in groups of their own and name no size's code or photograph. `files.ts`: every image, swatch and
-  download exists under `public/`, and an image's stored size is its file's.
+  download is a file of the picture list, and an image's stored size is the one the list gives its file (Pictures,
+  below); the site never looks for the file on its disk.
 - `parity.ts`: both languages are non-empty, and `[PLACEHOLDER]` stands in both or in neither.
 - `placeholders.ts`, `redirects.ts`, `synonyms.ts`: placeholder copy is marked; a redirect is one hop and never takes
   the address of a page the site serves; a synonyms group leads to words the records hold.
@@ -101,9 +104,10 @@ Today every record is `review`; `content/` holds no placeholder record (those ar
   `null` in a declared row and references no hidden record, and the site record is published.
 
 `npm run content:check` runs the schemas and these checks without a build, prints the problems by file and field, and
-exits 1 on any; it also refuses a placeholder record. Today it passes (1,252 files). With `-- --stage=production` it stops
-at the unpublished site record; with every record marked published, it finds 47 problems: the 19 the launch list names,
-and the Florim import's five flagged collections and 23 null technical cells.
+exits 1 on any; it also refuses a placeholder record. Where `public/media/` is on disk it also holds the picture list to
+it, file by file, and to the rights the records state. Today it passes (1,252 files). With `-- --stage=production` it
+stops at the unpublished site record; with every record marked published, it finds 47 problems: the 19 the launch list
+names, and the Florim import's five flagged collections and 23 null technical cells.
 
 ### What the templates receive
 
@@ -131,15 +135,17 @@ what only words can: the slug, the category, the copy in both languages, which i
 the request types, what stays unknown. `npm run digest -- scraping/<BRAND>/<COLLECTION>` maps the two with the brand's
 `brand.json` and the families' fields (`scraping/schemas/categories.json`), checks the result against the site's
 schemas, and writes the records and the pictures (WebP, under `public/media/<brand>/`); a rerun writes the same files.
-The mapping is `scripts/lib/digest/`. `scraping/README.md` is the procedure; `docs/family-schemas.md` lists each
-family's fields.
+`npm run media:manifest` then lists the pictures in the picture list, which is committed with the records, and
+`npm run media:upload` puts them in the picture store (Pictures, below). The mapping is `scripts/lib/digest/`.
+`scraping/README.md` is the procedure; `docs/family-schemas.md` lists each family's fields.
 
 **The agent API**, for changes on the server (`lib/agent-api`, `docs/agent-api.md`). An agent with the agent key drafts
 a changeset of records, photographs and PDFs over `/api/agent/v1`, validates it against the site and submits it. The
 owner reviews it from the command line (`npm run agent:review -- <id>` shows every value as it was and will be, every
 file and every address), then publishes, rejects or later reverts it (`agent:publish`, `agent:reject`, `agent:revert`).
 A publish writes `content/` and `public/media/`, keeps a backup and an audit line in the data folder (`.agent-data/`)
-and moves the publish marker.
+and moves the publish marker. It adds nothing to the picture list, so its records may name only pictures the list
+already names (`docs/agent-api.md`, Pictures).
 
 **Four collections are kept by hand**: Fantini Nostromo, Scavolini Poetica, Ceramica Cielo Itaca and Zucchetti Octo X,
 with Zucchetti's accessories, which belong to no collection. Their importers are deleted, and each record says so in
@@ -149,6 +155,52 @@ its `unknown`: change them in their files, from the sources they name. The confi
 **Three demonstration products**, Highline, Backwall and Flow, are no records: they come from the first design
 package's demo data through `components/pages/demo-catalogue.ts` and `components/ds-preview/demo/`, at the review stage
 only, until launch. `demo-catalogue.ts` lists what to delete then; making its `demoShown()` answer `false` hides them.
+
+## Pictures
+
+Git holds the records, the code and a list of the pictures; the pictures themselves, the files of `public/media/` that
+the records name, are not in git (`.gitignore`). The rest of `public/` (the brands' and the site's logos and the
+category, landing and showroom photographs: 34 files) stays in git and is served by the site itself.
+
+**The picture list**, `generated/media-manifest.json`, names every picture of `public/media/` (JPEG, PNG, WebP, AVIF,
+GIF and PDF) with its path, bytes, pixel size (`null` for a PDF), SHA-256 and the rights the records give it, one entry
+a line in the order of the paths, so that writing it again from the same files gives the same bytes.
+`npm run media:manifest` writes it from `public/media/` (`scripts/media-manifest.ts`, `scripts/lib/media/`), but no
+list that lacks a file the records name, and `-- --check` only compares; it is committed with the records. `lib/content/sources/media-manifest.ts` reads it, and
+refuses a list out of order, with a path twice or with an unknown key. The JSON adapter and the health check read it
+beside `content/`, once per server process, and integrity rule 4 asks it, never the disk, whether a file exists and its
+size: a record that names a picture the list lacks fails, even when the file is on the server's disk.
+`npm run content:check` reads the list in the same way and, where `public/media/` holds the pictures, compares the two
+file by file (bytes, pixel size, SHA-256) and the list's rights with the records', and fails on any difference until
+the list is written again; a missing or empty `public/media/` is no copy of the pictures, and only the rights are
+compared.
+
+**Where the pages take them from** is one setting, `MEDIA_BASE_URL` (`lib/media-base.ts`). Unset, every address is the
+records' own path, `/media/<brand>/<folder>/<file>`, served by the site from `public/media/`, and the pages are the
+same, byte for byte, as before the setting existed. Set, it is the picture store's origin,
+`https://<store id>.public.blob.vercel-storage.com`, and every address under `/media/` is written in the store: the
+views' images, swatches, material pictures and downloads, and the cards' finishes (`pictureAddress`,
+`lib/content/resolve/common.ts`), the configurators' (`pictureAddresses()` from `@/lib/content`), and through them the
+search results' thumbnails, the structured data and the saved list. The value must be an `https` origin written exactly
+so: lower case, no path, query, user or trailing slash. `next.config.ts` refuses another and writes it into the build,
+which derives from it the image optimizer's one remote pattern (that host, `/media/**`, over HTTPS, no query), the
+proxy's check of optimizer requests and the page policy's `img-src`; `lib/env.ts` validates it again on the server,
+which fails closed on a bad value without repeating it, and the stage guard stops a server whose value is not its
+build's.
+
+**The picture store** is one public Vercel Blob store whose paths are the repository's: `public/media/x/y.webp` is
+`media/x/y.webp` there, at `<MEDIA_BASE_URL>/media/x/y.webp`. `npm run media:upload` (`scripts/media-upload.ts`,
+`scripts/lib/media/upload.ts`) fills it with the official `@vercel/blob` client and the store's write token,
+`BLOB_READ_WRITE_TOKEN`, from its own environment: the site never reads the token, and nothing named `NEXT_PUBLIC_`
+holds it. It lists the store page by page and compares by path and size; a dry run unless given `--apply`; it then
+uploads only what the store lacks (public, the path as given with no random suffix, the type by the file's extension,
+kept a year by caches), reads each upload back (its size and type, then its bytes over the public address, against the
+list's SHA-256), and reports a picture the store holds at another size, or with other bytes when read back, as a
+conflict, replaced only with `--overwrite-changed`. It never deletes: what the store holds and the list does not is only
+listed. Requests run six at a time by default, under the store's rate limits, with retries; a journal in
+`.media-upload/` lets an interrupted run take up where it stopped, and each run's report (JSON and a summary) is written
+there too, git-ignored. It exits 1 on a failure and 2 on a conflict. `upload-images.bat` runs it on the owner's computer
+from a token file outside the repository, a dry run first.
 
 ## Pages and templates
 
@@ -290,15 +342,17 @@ holds every group to a word the records hold and every word to one group.
 ## Security
 
 - **Page policy** (`lib/security/headers.ts`): a 16-byte nonce per response; scripts only with it (`'strict-dynamic'`);
-  styles and images from the site itself; no frames, objects or workers; forms post only to the site. No other host is
-  admitted: a third-party tag needs its host added here. `tests/security/headers.test.ts` holds the policy.
+  styles and images from the site itself, and images from the picture store's origin when `MEDIA_BASE_URL` is set; no
+  frames, objects or workers; forms post only to the site. No other host is admitted: a third-party tag needs its host
+  added here. `tests/security/headers.test.ts` holds the policy.
 - **Site password** (`lib/security/site-gate.ts`): the SHA-256 of a password made with
   `npm run agent:keygen -- --site-password`, checked over HTTP Basic in constant time (`lib/security/secrets.ts`), over
   pages and files alike; `/api` and `/healthz` are outside it. Wrong passwords and wrong API keys meet a lock-out
   (`lib/security/rate-limit.ts`), kept in memory like every limit.
 - **Paths** (`lib/security/paths.ts`): escapes in a file's path, dotted paths that name no file and paths next-intl
   would decode badly are answered before Next.js reads them. The image optimizer serves only the site's image folders,
-  never an SVG, at the widths the pages ask for (`lib/security/images.ts`).
+  and the picture store's `/media/` when `MEDIA_BASE_URL` is set, never an SVG, at the widths the pages ask for
+  (`lib/security/images.ts`; `images.remotePatterns` in `next.config.ts` admits that one host and path, over HTTPS).
 - **The agent API's keys** (`lib/agent-api/auth.ts`): `Authorization: Bearer <key>` only. The environment holds the
   digests of the agent key and the owner key, never the keys; with neither, every `/api` address answers 404. The agent
   key cannot publish, reject or revert. `docs/agent-api.md` has the limits.
@@ -306,7 +360,7 @@ holds every group to a word the records hold and every word to one group.
 ## Running in production
 
 ```sh
-npm run build    # with the server's environment: SITE_STAGE and DS_PREVIEW are written into the build
+npm run build    # with the server's environment: SITE_STAGE, DS_PREVIEW and MEDIA_BASE_URL are written into the build
 npm run serve    # or npm run start, for a site whose content never changes on the server
 ```
 
@@ -326,6 +380,7 @@ the old one. A publish the new process cannot serve is rolled back from its back
 | `SITE_URL` | the site's origin; required at the production stage, for absolute canonical, hreflang and sitemap addresses |
 | `SITE_STAGE`, `CONTENT_SOURCE` | `review` (default) or `production`; `json`, the one adapter |
 | `DS_PREVIEW` | the gallery: on by default at the review stage, never at the production stage |
+| `MEDIA_BASE_URL` | the picture store's origin, from which every picture's address is written; unset, the site serves `public/media/` itself (Pictures) |
 | `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` | Next.js's key for the Server Action's id: the same for every build |
 | `AGENT_API_KEY_SHA256`, `OWNER_API_KEY_SHA256`; `AGENT_DATA_DIR` | the agent API's key digests (`npm run agent:keygen`), without which the API is off; its data folder, by default `.agent-data/` |
 | `SITE_ACCESS_PASSWORD_SHA256` | the site password's digest; unset, the site is open |
@@ -340,16 +395,18 @@ address to `X-Forwarded-For` (otherwise every visitor counts as one address, and
 everyone for ten minutes); rate limits at that edge; an uptime check on `/healthz`. None of it is set up, and the
 deployment kit (service unit, proxy template, release script, runbook) is not written: `docs/launch-list.md`, Hosting.
 
-The build's file traces (its `.nft.json` files) name all of `content/` but only 25 of `public/`'s files, since the
-site's lookups in `public/` carry `/*turbopackIgnore: true*/` (without it Turbopack traced, and read into memory, the
-whole project folder, git-ignored downloads included). `next start` in the project folder reads both folders from disk
-whatever the traces name, so the owner's server and `review-site.bat` are not affected. A host that packages only the
-traced files is affected: on Vercel a function holds only what its traces name (and `outputFileTracingIncludes` adds),
-so the content check the pages run on their first read (integrity rule 4) would find no picture under `public/`, and the
-site, which fails closed, would answer every page with an error and `/healthz` with 503. A Vercel copy needs a reviewed
-change of its own first: the pictures' file and pixel sizes listed at build time for the check to read, or the image
-store the launch list plans (L-05). A standalone package never copies `public/` either (Next.js asks for it to be copied
-beside it), and the agent API's store needs a disk it can write (`docs/agent-api.md`).
+The build's file traces (its `.nft.json` files) name, for every page and for the proxy, all of `content/` and the
+picture list, `generated/media-manifest.json`, and none of `public/media/`'s pictures: the content check the pages run
+on their first read (integrity rule 4) reads the pictures' sizes from the list. On Vercel, where a function holds only
+what its traces name (and `outputFileTracingIncludes` adds) and `public/media/` is not in the repository, the site
+therefore passes its check, and its pictures come from the picture store: upload them first
+(`npm run media:upload -- --apply`), then set `MEDIA_BASE_URL` to the store's origin, which the upload's report gives,
+for the build and the server alike (a Vercel environment variable is read by both), and never give the site
+`BLOB_READ_WRITE_TOKEN`, which only the upload needs. `next start` in the project folder, on the owner's server and in
+`review-site.bat`, serves `public/media/` itself while `MEDIA_BASE_URL` is unset. The agent API's route still traces
+three of `public/media/`'s files through its store, and its store needs a disk it can write (`docs/agent-api.md`,
+Pictures): on Vercel it stays off. A standalone package never copies `public/` (Next.js asks for it to be copied beside
+it), and the brands' logos and the photographs of the other folders of `public/` are served from there.
 
 ## Testing
 

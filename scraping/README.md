@@ -5,9 +5,11 @@ line). Everything scraped from it is saved beside the list. The schemas in `sche
 category, so every supplier is collected the same way and a collected record maps onto a site record.
 
 The photographs, documents and cached pages a collector downloads are not committed: `raw/`, `images/` and `documents/`
-are git-ignored. The collected data, the sidecars and the schemas are, and so are the pictures the digest writes for the
-site, each with the rights its brand file states (`rights`, below: cleared on the owner's statement of 2026-11-20, D-02
-and I-01).
+are git-ignored. The collected data, the sidecars and the schemas are. The pictures the digest writes for the site, in
+`public/media/`, are not committed either: the picture list, `generated/media-manifest.json`, is, naming each picture
+with its bytes, pixel size and SHA-256 and the rights its brand file states (`rights`, below: cleared on the owner's
+statement of 2026-11-20, D-02 and I-01), and the pictures go to the picture store, from which the site shows them
+(`docs/architecture.md`, Pictures).
 
 ## Layout
 
@@ -240,7 +242,8 @@ family, one product record per collected product (type, description and file tit
 spec on its family's field, in the family's order; a spec printed without a label is left out and named in `unknown`;
 translated Greek marked in `unknown` for the owner's review; its own technical table and its printed features, where the sidecar's `products.technical` and `products.features` show them, `scripts/lib/digest/product-extras.ts`).
 
-**The command.** `npm run digest -- scraping/<BRAND>/<COLLECTION>`, then `npm run content:check`. Everything is read,
+**The command.** `npm run digest -- scraping/<BRAND>/<COLLECTION>`, then `npm run media:manifest` and
+`npm run content:check`. Everything is read,
 mapped and checked against the site's schemas, and every picture against `collected.json`, before anything is written;
 the collection record is rewritten, the brand record written only if it does not exist yet. A rerun writes the same files
 and removes the pictures and product records of this collection that it no longer produces, and a product's picture
@@ -285,8 +288,17 @@ record does not show that `leftOut` does not name (or an entry of `leftOut` that
    the request types, and `unknown` for what the source does not give.
 5. Tie an image to an option only with proof (where the source prints the name against the image); record the proof.
 6. `npm run digest -- scraping/<BRAND>/<COLLECTION>`; fix the sidecar until it stops refusing.
-7. `npm run content:check`, then look at `/collections/<slug>` at 390 and 1440 px.
-8. Commit the sidecars, `collected.json`, the list file, the records and the pictures; never `raw/`, `images/` or `documents/`.
+7. `npm run media:manifest`, which writes the picture list again from `public/media/` with the pictures the digest wrote
+   (and without those it removed); then `npm run content:check`, which holds the records to the list and the list to
+   `public/media/`; then look at `/collections/<slug>` at 390 and 1440 px.
+8. Upload the pictures to the picture store: double-click `upload-images.bat` (it reads the store's token from a file
+   outside the repository, shows what it would upload, and uploads only after you type UPLOAD), or run
+   `npm run media:upload` (a dry run) and then `npm run media:upload -- --apply`, with `BLOB_READ_WRITE_TOKEN` set. It
+   uploads only what the store lacks, reads every upload back, never deletes, and says what failed or differs; run it
+   again until it ends with no failure. Its report is in `.media-upload/`.
+9. Commit the sidecars, `collected.json`, the list file, the records and the picture list
+   (`generated/media-manifest.json`), together; never `raw/`, `images/`, `documents/` or `public/media/`. A site built
+   with `MEDIA_BASE_URL` shows a picture only once it is in the store: upload before you push.
 
 ## Fantini Nostromo, scraped 2026-10-07
 

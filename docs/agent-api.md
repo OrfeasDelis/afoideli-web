@@ -299,8 +299,9 @@ the commands' own. The API refuses such characters in a note and in a reason.
 
 ## How a publish reaches the site
 
-Every page is rendered when it is asked for, but each server process reads `content/` once and lists `public/` once, when
-it starts. A publish is therefore shown by a new server process; nothing is rebuilt. `npm run serve` does it:
+Every page is rendered when it is asked for, but each server process reads `content/` and the picture list once and
+lists `public/` once, when it starts. A publish is therefore shown by a new server process; nothing is rebuilt.
+`npm run serve` does it:
 
 - A front proxy holds the public port (3000 by default) and hands every request to one `next start` on `localhost`
   (ports 3001 and 3002 by default; `--port`, `--backends`, `--host`, `--poll`).
@@ -336,6 +337,44 @@ Two tests hold this: `tests/scripts/serve-main.test.ts` runs `npm run serve` who
 front, a publish switched in, a revert emptying the image cache, a publish rolled back, the site password's own
 credentials, what it does when it starts and when it stops), and `tests/e2e/agent-publish.spec.ts` publishes one
 collection from the upload to its page and reverts it, against the real build.
+
+## Pictures
+
+The site holds its records to the picture list, `generated/media-manifest.json`, not to the files on its disk
+(`docs/architecture.md`, Pictures): a record that names a picture the list does not name fails integrity rule 4, and a
+server process whose content fails answers every page with an error. The API does not know the list. With its keys set,
+it works as it did before the list:
+
+- `PUT /changesets/<id>/media/<media path>` keeps the upload in the changeset; validation, submit and publish check the
+  records against the pictures on the server's disk, the folder `public/media` leads to, with the changeset's own
+  uploads laid over them (`lib/agent-api/checks.ts`, `overlay.ts`);
+- a publish writes the photographs and documents into `public/media` and the records into `content/`, and a revert
+  takes them away again; neither writes the picture list or reaches the picture store.
+
+So a publish whose records name a picture the list lacks, such as a photograph its own changeset uploaded, passes the
+API's checks and is written, but the next server process refuses it. Under `npm run serve`, the new process answers its
+pages with an error, the publish is rolled back from its backup and its changeset rejected, and the old process goes
+on. Under `npm start`, the site goes on until it restarts, then fails closed until the list names the pictures
+(`npm run media:manifest` on the server, then a restart) or the publish is reverted. A publish whose records name only
+pictures the list already names (copy, facts, a picture already published) works as before.
+`tests/e2e/agent-publish.spec.ts` therefore adds its photograph to the release's list before the agent uploads it.
+
+On Vercel the pictures are read-only, by the owner's decision: the site there has no writable disk and no
+`public/media`, so the API is to stay off there (set neither key digest). A picture reaches the site through an import:
+the digest, `npm run media:manifest`, `npm run media:upload` and a commit of the records and the list.
+
+For the API to publish pictures again, a later change would need, at least:
+
+1. the publish to add an entry to the list for each picture it writes (its bytes, pixel size and SHA-256 from the
+   upload, its rights from the records) and the revert to take it away, inside the same backup and put-back as the
+   files, so that the list is a file the API writes under the same rules as `content/`;
+2. the API's checks, the refusal to replace a published file among them, to read the list with the changeset's uploads
+   laid over it, rather than the disk, so that they agree with the site;
+3. with `MEDIA_BASE_URL` set, the publish to upload each picture to the picture store and read it back before it moves
+   the marker: the store's write token would then be on the server, for the publish alone and never for the pages, and
+   a revert would leave the picture in the store, since nothing deletes there;
+4. on Vercel, a store of the API's own that writes a publish as one commit of the records and the list (the Git-backed
+   store under "What is not covered"), its pictures uploaded first.
 
 ## The site password
 
@@ -485,7 +524,8 @@ which no guard limits anyway.
 
 - No browser screen for the API: the owner decides from the command line or with the owner key.
 - No deleting of published photographs or documents (they stay in `public/media/` when their records go), and no
-  changing of the record schemas, templates or code: the API writes `content/` and `public/media/` only.
+  changing of the record schemas, templates or code: the API writes `content/` and `public/media/` only, never the
+  picture list or the picture store (Pictures, above).
 - No sending of enquiries, no database, no hosting set-up (TLS, tunnel, firewall).
 - No scan of a PDF's contents. A document is checked to be a whole PDF of at most 40 MB, and visitors' browsers download
   it rather than open it (`Content-Disposition: attachment`) under a policy that runs nothing (`sandbox`); but a PDF can
@@ -497,6 +537,6 @@ which no guard limits anyway.
   cache nothing there.
 - One store only, on this machine's disk (`lib/agent-api/store/fs-store.ts`). For a host that keeps no files written at
   run time (Vercel), a Git-backed store would implement the same interface (`lib/agent-api/store/types.ts`) over a
-  repository: read `content/` and `public/` from the deployed commit, write a publish as one commit for the host to
-  build and deploy, keep changesets and the audit log in a branch or another store, and take the lock as a ref update
-  that fails when the ref has moved.
+  repository: read `content/` and the picture list from the deployed commit, upload a publish's pictures to the picture
+  store, write the publish (its records and the list) as one commit for the host to build and deploy, keep changesets
+  and the audit log in a branch or another store, and take the lock as a ref update that fails when the ref has moved.

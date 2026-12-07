@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 5,991 unit tests in 431 files, 28 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 6,162 unit tests in 438 files, 28 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -407,7 +407,9 @@ flowchart TD
   api["Agent API: a changeset"]
   owner["The owner publishes"]
   content["content/: records"]
-  media["public/media/"]
+  media["public/media/: pictures, not in git"]
+  piclist["generated/: the picture list"]
+  store["The picture store, a Vercel Blob store"]
   subgraph server["The server, for each request"]
     proxy["proxy.ts"]
     routes["app/: routes"]
@@ -427,19 +429,25 @@ flowchart TD
   digest --> media
   owner -->|publish| content
   owner -->|publish| media
+  media -->|npm run media:manifest| piclist
+  media -->|npm run media:upload| store
   content --> data
+  piclist --> data
   proxy --> routes --> views
   data --> views
   views --> templates --> ui --> styles
   styles -->|HTML and CSS| browser
   media -->|pictures| browser
+  store -->|pictures, with MEDIA_BASE_URL| browser
   browser -->|a request| action
   action -->|one email| inbox
 ```
 
 Content enters through the digest, which turns what a maker prints into records; by hand, for four collections; and,
 on the server, through the agent API, whose changes only the owner can publish. Pages read the records through
-`lib/content` alone. An enquiry leaves the site as one email, and nothing of it is kept.
+`lib/content` alone. The pictures are not in git: the picture list, `generated/media-manifest.json`, names each with its
+size and digest, the site holds the records to that list, and the pictures are served from `public/media/` or, with
+`MEDIA_BASE_URL` set, from the picture store. An enquiry leaves the site as one email, and nothing of it is kept.
 
 #### A request's life
 
@@ -654,8 +662,10 @@ flowchart TD
   families["categories.json: fields"]
   digest["npm run digest, which refuses until every rule holds"]
   records["content/: records"]
-  pictures["public/media/: pictures"]
+  pictures["public/media/: pictures, not in git"]
+  piclist["npm run media:manifest: the picture list"]
   check["npm run content:check"]
+  store["npm run media:upload: the picture store"]
   look["A look at the page"]
 
   list --> maker
@@ -671,9 +681,11 @@ flowchart TD
   families --> digest
   digest --> records
   digest --> pictures
+  pictures --> piclist
   records --> check
-  pictures --> check
+  piclist --> check
   check --> look
+  check --> store
 ```
 
 The collected file holds the facts as printed and is never edited for the site. The sidecar holds what facts cannot
@@ -896,8 +908,9 @@ field's path from the collected file to the page.
   disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: ten
   products and seven collections are flagged today.
 - **Rights to pictures.** Each brand file states who cleared the maker's pictures and when (the owner's statement); a
-  picture without that statement stays `review`. Downloaded photographs and documents are never committed; only the
-  pictures the digest writes for the site are.
+  picture without that statement stays `review`. Downloaded photographs and documents are never committed, nor are the
+  pictures the digest writes for the site: the picture list, `generated/media-manifest.json`, is, and names each with
+  its size, its SHA-256 and the rights its records state.
 - **Politely.** Collectors honour `robots.txt`, wait between requests to one site and fetch each file once.
 
 The procedure, the sidecar's fields and what the digest refuses are in [`scraping/README.md`](scraping/README.md).
@@ -912,9 +925,12 @@ The procedure, the sidecar's fields and what the digest refuses are in [`scrapin
 3. Write the sidecar, `data/site.json`: slug, category, copy in both languages, the photographs with their alt text,
    each picture tied to an option with its proof, the request types, and what stays unknown.
 4. Run `npm run digest -- scraping/<BRAND>/<COLLECTION>` and fix the sidecar until the digest stops refusing.
-5. Run `npm run content:check`, then look at `/collections/<slug>` at 390 and 1440 pixels wide.
-6. Commit the list, `collected.json`, the sidecar, the records and the pictures; never `raw/`, `images/` or
-   `documents/`.
+5. Run `npm run media:manifest`, which lists the pictures the digest wrote, and `npm run content:check`, then look at
+   `/collections/<slug>` at 390 and 1440 pixels wide.
+6. Upload the new pictures to the picture store: double-click `upload-images.bat`, which shows what it would upload and
+   uploads only after you type UPLOAD, or run `npm run media:upload -- --apply` with `BLOB_READ_WRITE_TOKEN` set.
+7. Commit the list, `collected.json`, the sidecar, the records and the picture list (`generated/media-manifest.json`);
+   never `raw/`, `images/`, `documents/` or the pictures themselves (`public/media/`).
 
 On the server, the same records can arrive through the agent API instead, as a changeset the owner publishes.
 
@@ -1137,9 +1153,11 @@ Nothing else is needed. Without a `.env.local`:
 | `npm run start` | Serves the build on `localhost`, port 3000, for this machine only. |
 | `npm run lint` | ESLint, with the content boundary, and Stylelint on `styles/**/*.css`. |
 | `npm run typecheck` | Next.js's route types (`next typegen`), then `tsc --noEmit`. |
-| `npm test` | The unit suite: about 5,990 Vitest tests in 431 files, about six minutes on an idle machine. |
+| `npm test` | The unit suite: about 6,160 Vitest tests in 438 files, about six minutes on an idle machine. |
 | `npm run e2e` | Playwright on Chromium against the build. Run `npm run build` first, and `npx playwright install chromium` once; it starts its own server on port 3100. |
-| `npm run content:check` | Every file in `content/` against its schema and the integrity rules, in about a second. `-- --stage=production` adds the publish gates. |
+| `npm run content:check` | Every file in `content/` against its schema and the integrity rules, and the picture list against `public/media/` where the folder is there, in about three seconds. `-- --stage=production` adds the publish gates. |
+| `npm run media:manifest` | Writes the picture list, `generated/media-manifest.json`, from `public/media/`: every picture's path, bytes, pixel size, SHA-256 and rights, in a fixed order. It writes no list that lacks a file the records name. `-- --check` only compares. Run it after an import and commit the list with the records. |
+| `npm run media:upload` | Uploads the pictures the list names to the picture store, with `BLOB_READ_WRITE_TOKEN` set: a dry run unless given `-- --apply`. It uploads only what the store lacks, reads each picture back, never deletes, and writes its report in `.media-upload/`. `upload-images.bat` runs it on the owner's computer. |
 | `npm run verify` | After a build: every record has a page, or a redirect to one, in both languages; every internal link leads somewhere; no colour or font family is written outside the token files; every spec value has a source. Under a minute. |
 | `npm run check` | The gate before a merge: `audit` (needs the network), `lint`, `typecheck`, the unit suite with coverage, `content:check`, `ds:verify`, `build`, `e2e` and `verify`, in that order, stopping at the first failure. The slowest command: the unit suite with coverage alone takes about seven minutes. |
 
@@ -1163,6 +1181,7 @@ configurator-data/    the data of the two configurators (Ceramica Cielo Itaca, Z
 content/              the catalogue: a JSON record per brand, collection, product and showroom; site/ and taxonomy/
 design-system/        the two original design packages, kept for reference; the site's styles are in styles/
 docs/                 the architecture, reference documents, the launch list and the decision log
+generated/            the picture list, media-manifest.json: every picture of public/media/ (npm run media:manifest)
 i18n/                 next-intl's routing (Greek at the root, English under /en) and message loading
 lib/
   content/            the only door to content/: schemas, integrity checks, the JSON adapter, views, addresses
@@ -1172,7 +1191,7 @@ lib/
   security/           page policy and headers, site password, rate limits, path checks, health check
   *.ts                env.ts (the environment), format.ts (numbers), the stage guard, the gallery switch, indexing
 messages/             the interface's words: el.json and en.json, with the same keys
-public/               files served as they are: photographs, documents and logos (media/ holds the records' own)
+public/               files served as they are: photographs and logos; media/, the records' pictures, is not in git
 scraping/             how supplier data is collected and turned into records (scraping/README.md)
 scripts/              command-line tools: content check, digest, serve, verify, the owner's agent commands
 styles/               the site's stylesheets (docs/styling.md)
@@ -1183,6 +1202,7 @@ next.config.ts        security headers, the image optimizer, next-intl
 .env.example          every setting the site reads, without values
 CLAUDE.md             the design, content and architecture rules, written for AI coding agents
 review-site.bat       the owner's double-click helper on Windows: build the site and open it at localhost:3000
+upload-images.bat     the owner's double-click helper on Windows: upload the pictures to the picture store
 push-to-github.bat    the owner's double-click helper on Windows; it pushes his own folder's branches and fails in a fresh clone
 ```
 
@@ -1217,7 +1237,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
 | A page's layout | Home, the collection pages, the product sheet and the brand pages: the template in `components/templates/` and its sheet in `styles/pages/`. Every other page (categories, contact, showrooms, search, credits): its `*View.tsx` in `components/pages/` and its sheet in `styles/pages/`. |
 | The header, menu or footer | `components/shell/Header`, `MenuPanel` and `Footer`, styled in `styles/shell/`; what they list comes from `components/pages/PageFrame.tsx`, `shell-data.ts` and `nav.ts`. |
 | Interface wording | `messages/el.json` and `messages/en.json`, with the same keys in the same order (a test fails otherwise). Never a visible string in a component. Two guards watch the words: the keys under `ds` are the original design package's dictionary, and a value changed there must be recorded in `messages/register.json` or `tests/parity/dictionary.test.ts` fails; and `tests/site/visit-enquiry-wording.test.ts` holds one name per action in each language («Κλείστε ραντεβού» / "Book a visit"). A label is often shared: the product sheet's request button takes its words from the same keys as the collection head and the showroom cards. |
-| A product's or a collection's content | Its record, `content/products/<slug>.json` or `content/collections/<slug>.json`. Most records are written by the digest: edit the collection's sidecar, `scraping/<BRAND>/<COLLECTION>/data/site.json`, and run `npm run digest -- scraping/<BRAND>/<COLLECTION>` (`scraping/README.md`). Four collections are kept by hand. On the server, an agent drafts changes through the agent API and the owner publishes them. Then `npm run content:check`. |
+| A product's or a collection's content | Its record, `content/products/<slug>.json` or `content/collections/<slug>.json`. Most records are written by the digest: edit the collection's sidecar, `scraping/<BRAND>/<COLLECTION>/data/site.json`, and run `npm run digest -- scraping/<BRAND>/<COLLECTION>` (`scraping/README.md`). Four collections are kept by hand. On the server, an agent drafts changes through the agent API and the owner publishes them. Then `npm run media:manifest` when pictures changed, and `npm run content:check`. |
 | Site-wide texts: the footer line, the help block, the consent line, the SEO texts | `content/site/settings.json` |
 | Categories and sub-categories | `content/taxonomy/categories.json` |
 | Navigation and addresses | `components/pages/nav.ts` for the site's own pages, categories and spaces; `lib/content/routes.ts` for every record's address. No other file should build a path. |
@@ -1233,11 +1253,21 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
   password, redirects, files, unknown dotted paths, nonce, then next-intl. Its parts are in `lib/security`.
 - **Broken content stops every page.** A record that fails its schema or an integrity rule makes every page answer an
   error and `/healthz` answer 503, rather than show part of the site. `npm run content:check` names the file and field.
+- **The pictures are not in git, and the site's checks never look for them on its disk.** `public/media/` is
+  git-ignored. The records are held to the picture list, `generated/media-manifest.json`, which names every picture with
+  its bytes, pixel size, SHA-256 and rights: a record naming a picture the list lacks fails closed, as above, even when
+  the file is on disk. After an import run `npm run media:manifest` and commit the list; `npm run content:check` fails
+  while the list and `public/media/` differ. With `MEDIA_BASE_URL` set, every picture's address is written in the
+  picture store (`lib/media-base.ts`), which `npm run media:upload` fills, so a host without `public/media/` (Vercel)
+  serves the pages; unset, the site serves `public/media/` itself, as before. A checkout that had the pictures and moves
+  past the commit that took them out of git, `802226bd`, loses them from its disk, as git deletes any file a commit
+  removes: `git restore --source=802226bd~1 -- public/media` puts them back, ignored and unstaged.
 - **A hand-written SMTP client**, `lib/mail/smtp.ts`, and no mail library: the job is one plain-text message to the
   owner's own account, every path is tested against a fake server (`tests/mail/`), and no dependency is added.
 - **Agents edit content through an API, and the owner publishes.** `/api/agent/v1` (`lib/agent-api`) takes drafts as
   changesets; nothing reaches `content/` or `public/media/` until the owner reviews and publishes it from the command
-  line (`npm run agent:review`, `npm run agent:publish`). See `docs/agent-api.md`.
+  line (`npm run agent:review`, `npm run agent:publish`). It adds nothing to the picture list, so a record it publishes
+  may name only pictures the list already names. See `docs/agent-api.md`.
 - **On the server, `npm run serve`, not `npm start`.** A server process reads `content/` once, so a publish needs a new
   process: `npm run serve` is a front proxy that starts a second `next start` when the publish marker moves, checks it
   and switches to it between two requests (`scripts/serve.ts`).
