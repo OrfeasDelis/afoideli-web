@@ -2254,3 +2254,387 @@ For the developer: the search matches inside words and shows at most twelve resu
 The full gate (`npm run check`) ran on `4af7ff28`, while the review read the same commit, from about 16:32 to 17:11 (`gate-1.log`, in the workspace: the log was begun at 16:32:17, the unit suite at 16:32:57, the build was made at 16:40:08, the log was last written at 17:11:22), one run from its first step, exit 0: `npm audit --audit-level=high` passed at its level, reporting one low-severity advisory, GHSA-3924-r96c-gp9w on minimatch 11.0.6 to 11.0.9, in the TypeScript ESLint parser, as at round 22's gate; lint and type check clean; the unit suite with coverage, 431 files and 5,920 tests, 94.49% of statements, 89.32% of branches, 96.07% of functions and 95.66% of lines, every threshold met; `content:check`, 834 files, no problems; `ds:verify`, the vendored package matches its manifest; the build compiles, generating 1,824 pages; the browser tests in Chromium and the controls project, 856 passed and 2 skipped, as designed (30.8 minutes); `verify`, all 4 checks: 1,654 record pages (827 records in two languages, 18 of them permanent redirects), 74,208 links on 1,716 served pages, 2,116 source files, 10,046 spec values, all in sourced records. After it, the review's eleven fixes changed 69 files (What changed), and on `7a8a83bf` the lint, the type check, the unit suite and `content:check` ran again, passing (`gate-2.log`: begun at 17:38:56, the suite at 17:39:21, last written at 17:44:44; 431 files and 5,921 tests, without coverage; 834 files). The build, the browser tests and the crawl were not run again; the record keeper's counts of `7a8a83bf` equal those of `4af7ff28` but for one picture's bytes.
 
 **Not merged / handed over.** GitHub's `main` stood at `00efd1ae` when the branch was cloned from it; the branch holds, after it, 99 commits (94 and 5 merges) in his name, and these documents add two, in his name, with no co-author line or other trailer. The branch goes to his folder as a git bundle named after the branch's last commit (`scraping\_fetch\raw\imports-2026-12-06-wow\imp4-branch-<last commit>.bundle`), and his `main`, once fast-forwarded to it on his word, stands at that commit. Nothing is pushed by anyone but him. `CLAUDE.md` is frozen and was not edited.
+
+## Round 25: Florim, seventy collections imported from its pages (2026-12-06 and 07)
+
+This branch starts from his `main` at `94211963`, round 24's last commit, where this log is still one file: pull request #3 (round 23), which divides it into `docs/decisions/`, was left open by his word of 6 December (round 24), so this entry follows round 24's here.
+
+**The owner's words.** 6 December, 20:09, in this chat, as the orchestrator's brief (`BRIEF.md`) records them: "Start building florim. Delegate work to subagents for maximum efficiency while you orchestrate everything". The seventy collections of Florim (Florim S.p.A. SB, of Fiorano Modenese, Italy; florim.com) that the site lacked. Florim has been on the site since round 17 with Glam Luxe and SensiTerre, which this round leaves as they were but for two Greek words in Glam Luxe's record. The seventy: Araldica, Archeologie, Ardoise, Artifact, Atmosphères, Authentic Luxe, B&W_Marble, Biotech, Buildtech/2.0, Casual Life, Cement, Chimera, Color, Compatta, Coretech, Crayons, Cromatica, Earthtech, Easy Life, Eccentric Luxe, Elemental Stone, Essential Mood, Euridice, FLORIM skin, Flowtech, Formatech, Heritage Luxe, I Filati, I Marmi, Iconic Life, Industrial, La Roche, Lapis, Les Origines, Maps, Marble, Match-Up, Matières, Matrice, Metal, Mystic Luxe, Natural Stone, Nature Mood, Neutra 6.0, Oaky Life, Onyx&More, Plimatech, Policroma, Rawtech, Rêves, Rilievi, Rinascenza, Rock Salt, Segnature, Sensi, SensiColore, SensiEtna, SensiVenezia, Stone, Stone Life, Stones & More 2.0, Stontech/4.0, Storie, Tesori, Timeless, Tonalia, Trav3rse Life, Walks/1.0, Wooden Tile and Woodslate Life. Thirteen of them are CEDIT's, a line of Florim's.
+
+**His answers, and what each decided.**
+
+- His standing rules, as the brief records them (not his words verbatim): one supplier at a time, the whole supplier (5 December), so every collection the scraping session saved and the site lacked is built in this round; commits in his name only, `OrfeasDelis <orfeasdel@gmail.com>` as author and committer, with no attribution or co-author line; no emails to the makers, no price anywhere, nothing published. The photographs: his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, already covered Florim. Every picture reference the round adds names it (`rightsSource`), and `scripts/lib/rights.ts` and the brand file are unchanged. For Florim's photographs he chose, on 6 December, one photograph per article and every setting photograph, which is what the scraping session saved (the brief's record of it, not his words).
+- Three questions of one dialog, answered by 21:37, with the option labels the brief gives verbatim. The brief dates the answers «~22:00»: that is later than its own last change (21:50:18) and than the builders' logs. Batch b's log records the orchestrator relaying the second answer at 21:37 (19:37 UTC), and batch e, which the pilot asked to wait for the first, began at 21:37.
+  - CEDIT, thirteen collections whose page data names a line and no brand: «Under Florim (Recommended)». They are Florim's records, with CEDIT named on each as the key fact «Σειρά / Line», and the author as the page prints it as «Δημιουργός / Author». There is no CEDIT brand record.
+  - The 41 title–size codes (SensiColore 30, Nature Mood 6, Wooden Tile 5). Their size field prints «5,7x23,2», «11,6x11,6» or «26,5x180», where their titles and inch sizes print the same digits without the comma. He answered «Show 26,5x180, flagged (Recommended)», over withholding them as round 17 withheld SensiTerre's six bricks. They are shown at the size field's value, and each of the three records carries a flag naming every code, its title and its inch size.
+  - The pictures: «Commit as before (Recommended)». Site-sized pictures go into git, WebP at most 1,600 px, as in rounds 22 and 24.
+- 21:50, on the inch sizes: "Go on, i dont care about inches at all to be honest in the website". It answered the orchestrator's rule of about 21:49, after batch b found the fault at 21:48 (`bee8bd56`, `4a705539`) and batch a read the rule at 21:49; the brief dates that rule «~22:40». The page data computes the inch size of a decimal cm size from its digits without the comma, and the rule had shown such codes flagged, by analogy with his plank ruling. Since his word, where only the inch field is wrong and the catalogue prints the same cm size, the cm size is shown with no inch size and no flag. Each such record closes its note «on the owner's word of 2026-12-06, 21:50» with his sentence: 77 codes in nine records (below). A catalogue that prints another article size still withholds the code, and the 41 title–size codes stay flagged by his own ruling.
+- 7 December: whether Match-Up, filed under the concrete look while its copy prints «terrazzo effect», moves under terrazzo or has its copy reworded. The body of `43f37fab` records the question («asked 7 Dec»); he had not answered when this entry was written (Open).
+- **Not asked of him**: the orchestrator's rulings, his to overturn.
+  - His Kronos answer «Trust the website, 9 mm» (round 22) was not extended to Florim, as round 24 did not extend it to WOW. The four collections whose catalogue prints 10 mm where the page and the sheet print 9 mm take one form, a flag (`7f1de555`). Batch c had extended the Kronos answer to Ardoise unasked.
+  - Onyx&More's three porphyry skirtings are withheld (`aca9db23`). Timeless's three spellings of «Ceppo di Grè» are left as printed, with the colour named once.
+  - The digest's variants sentence was reworded (`04526594`), and the 14 records of other makers that carry it were committed in the new words (`ac5186a7`), so that the digest reproduces every committed record. The import tool's own proof sentence was corrected at its source (`3e4d414a`).
+  - The test of the terrazzo search reads from the records which collections print the word (`43f37fab`) while his answer on Match-Up is open; it reverts alone.
+  - The browser tests that walk every collection page with a technical table take their time limit from the number of those pages (`7e33a9ca`), the catalogue having outgrown the fixed one.
+  - The build's memory fix, three lines of site code, is not made: site code waits for his word (Open).
+  - The readings the builders took and the reviews left to him are under Open.
+
+**How it was done.** On the branch `import/2026-12-06-florim`, in the workspace's copy of the repository, from his `main` at `94211963`, which is 101 commits ahead of GitHub's `main`. The scraping session read the 72 collection pages through the page reader (Firecrawl) on 6 December, 18:27 to 18:29, and saved each byte for byte with its embedded data. Its index (`_index/report.md`) counts 6,272 articles, 5,898 of them in the seventy. The photographs and PDFs it saved came from his folder (`scraping\_fetch\raw\imports-2026-12-06-florim\transfer\`) as fourteen sets of tar archives. A Sonnet agent verified all 7,253 files against the sizes and sha256 the scraping session recorded: 6,925 photographs and 328 PDFs in 73 places (the 72 collections and `_SHARED`), 9.8 GB (9,800,041,872 bytes), from 20:16 to 21:06 (`reports/transfer.md`). The orchestrator was Claude Fable, as his standing instruction assigns it. The pilot, the six builders, the integrator, both reviewers and the fixing builder were Claude Opus 5.5; the transfer and the three independent checks were Claude Sonnet 5.5. In order:
+
+- The pilot, Artifact (20:16 to 21:35): the import's tools (`build_florim.py` with `florim_lib.py`, `tech_sheet.py`, `catalogue.py` and `place_files.py`), the recipe for the batches (`RECIPE.md`), Artifact's records, its pages photographed at 390 and 1440 px (`shots/`), and a dry run of all 72.
+- His three answers and his word on the inch sizes.
+- Six Opus builders, each in its own worktree on a branch of its own from `9700cc25`, from 21:36 to 22:45 (batches a to f, What changed). They were merged at 22:46 with no conflict and no file changed by two branches (`d4b3460d`, `e45c2f33`, `706ccd0c`, `fadc6a23`, `98ff4893`, `609770eb`).
+- Side by side: three independent checks by Sonnet of the merged records (reports by 23:05), and the integration by one Opus builder (22:47 to 23:52, nine commits).
+- A review by Opus of `94211963..9c20984d` (23:53 to 00:01, `reports/review-1.md`).
+- The fixes by one Opus builder (00:02 to 01:44, nine commits, `reports/fixes-1.md`), the last two on the orchestrator's decisions, and the terrazzo test (`43f37fab`, 01:45).
+- The full gate on `43f37fab` (gate 1, from about 02:01), and the build alone (gate 2), both stopped by the workspace's memory limit; the cause found (`reports/build-memory.md`); the full gate again, in a clean worktree (gate 3, to 04:00), failing seven browser tests on a fixed time limit; the browser test's limit made to grow with the pages (`7e33a9ca`, 05:07, `reports/e2e-timeouts.md`).
+- A second review by Opus, of `9c20984d..43f37fab` and of the whole branch (`reports/review-2.md`, 02:00).
+- The full gate on `7e33a9ca`, in one run, in a clean worktree (gate 4, to 06:07): exit 0 (The final gate).
+
+173 commits (167 and 6 merges), all authored and committed in his name, none with a co-author line or any other trailer. The brief, the recipe, the tools, the readings, the reports and the logs stay in the workspace (`/home/claude/florim/`), outside the repository. This entry is compiled from them, from the orchestrator's account and from the repository.
+
+**The method** is the earlier imports', for a maker whose collection pages carry their whole range in their embedded data.
+
+- **What the tool reads.** `build_florim.py` reads only the saved page data (`next.json`, the page's `props.pageProps.item`, and `page.md` for the size table's column order and the thickness list), the scraping session's record of the files it saved, and the collection's own PDFs.
+- **What it writes.** `collected.json` holds every article once (code, colour, size, thickness, surface and family; the decors and special pieces), the technical sheets read from their rulings with pdfplumber, the uses, the photographs and the documents. It also writes the sidecar's skeleton with its mechanical parts filled.
+- **What it checks.** Before writing, it checks every code, colour, size, surface, thickness and family against `next.json`, every thickness against the page's list, every word of every technical label, value and norm against its PDF page, and every image against the files saved. It stops on anything it does not understand.
+- **No typed values.** No maker's value is typed by a model, and `collected.json` is never edited by hand: a reading goes into `per/<SLUG>/readings.json`, from which the tool rebuilds.
+- **The second source.** The tool's catalogue cross-check pairs each code with its colour and size on a catalogue page. At the pilot's survey of the other 69, 4,226 of the 5,662 codes their catalogues print were found so; 283 were in no text layer, and 1,153 printed the colour or size in another form.
+- **What the builders did.** They read the rest on the rendered pages: the technical sheets at 110 dpi, the covers for the documents' titles, and every mismatch on its rendered page. They chose the card, head and band photographs from contact sheets. They selected the copy from each page's printed paragraphs and wrote the Greek. Each collection then went through the digest, `content:check`, the content, page and script tests, and two commits: its collected files, then its records.
+- **Conflicts.** A real conflict between two sources keeps the page's value in `collected.json` and withholds the code, with a note naming both sources. A source contradicting itself, or a thickness that two sources print two ways where withholding would drop the format itself, is shown as the page prints it and flagged, in the form round 24 gave Pottery and Stardust.
+
+**What limited it.**
+
+- **No technical sheet.** The five FLORIM stone collections (Cement, Color, Marble, Metal, Stone; the line's shared sheet is another template) and Lapis have none of their own, so they show no technical table.
+- **No catalogue.** Those five and Tonalia have no main catalogue, so their 190 codes have no second source. Other codes printed only by a page are named in their records' `unknown` (15 records in all).
+- **Codes read by eye.** CEDIT's books print their codes in tables whose sizes are rotated column heads, so the tool paired none of them with its size; batch e read all 455 on the rendered pages. Walks/1.0's catalogue has no text layer and was read at 200 dpi.
+- **Inch sizes.** The page data computes the inch size of a decimal cm size from its digits without the comma («278¾″x241¾″» for 70,8x61,4 cm). This gives the 41 title–size codes, the 77 codes shown with a note, and Plimatech's Hive, withheld because its catalogue prints another size.
+- **Deep abrasion at 20 mm.** The 20 mm sheets print «Average value 140 N/mm3» beside a requirement in mm3, SensiTerre's case since round 17. 28 of the seventy records leave it out, as SensiTerre's does; 23 of them show the row with an empty cell, which stops publication, and 5 have no such row.
+- **The photographs.** Florim serves some photographs under another article's code (SensiEtna's Crosta Avorio and Ocra), and tags setting photographs with other collections' articles. One shared certification PDF was never saved.
+- **Glam Luxe.** Its round-17 pictures are not in the workspace (three of its swatches are in no transfer), so its record was written by the digest's own mapping run in memory, which reproduces it byte for byte.
+- **Three failing tests.** Once the records were in, the two terrazzo searches failed (Match-Up's copy prints «terrazzo»), and so did the stone look's test, whose gallery matcher stops at twelve results (Florim Stone was the 56th of 68). The stone look's test was answered by `7cd54c97`, the terrazzo searches by `43f37fab`.
+- **When things were checked.** The independent checks read the merged records at `609770eb`, before the integration's changes. The build, the browser tests and the crawl ran only in the full gate, at the end, and it took four runs (The final gate).
+- **The build's memory.** `next build` traces the whole project folder, git-ignored files and `.git` included, because of three lines of `lib/content/sources/files.ts` (74, 79 and 84), and reads every traced file into memory, about a byte of memory per byte of file. The main checkout held 8.7 GB of Florim's downloads, git-ignored, under `scraping/FLORIM/*/`, so its build needed about 12 GB and was stopped at the workspace's 6 GiB; a clean worktree of the same commit builds in about 40 s at about 2 GB (`reports/build-memory.md`).
+- **The browser tests' time limit.** Ten tests of `tests/e2e/technical-phones.spec.ts` open every collection page whose record holds a technical table, 76 at `94211963` and 140 at the tip, under a fixed 90 s (`reports/e2e-timeouts.md`).
+
+### What changed
+
+- **The pilot, Artifact** (`3e68416d` and `14b20cf4`, 20:50): 5 colours as its colour list prints them (Aged_White, Worn_Sand, Used_Grey, Vintage_Taupe, Worked_Charcoal), 6 size rows, 26 codes at 9 and 20 mm, 4 products of 20 codes, and a technical table of 22 rows in 3 columns. Nothing is withheld or flagged. Two fixes of its `collected.json` came from the survey of all 72, with the records unchanged: each decor row keeps its printed title (`c5f49e93`, 21:01), and the cover's tag reads its code from Florim's record (`9700cc25`, 21:07).
+- **The other sixty-nine, by batch.** Each builder worked in its own worktree from `9700cc25` and made two commits per collection: `feat(scraping)`, the collected files, and `feat(content)`, the sidecar, the records and the pictures. Each content commit's body states what the record shows and the readings taken, and each batch was merged with `--no-ff`. The content commits:
+  - **a**, Architectural Design (merged in `d4b3460d`, 22:46): `2aa72170` Earthtech, `5d1a8abe` Industrial, `c1f4f155` Buildtech/2.0, `4ab17d62` Stontech/4.0, `4f53e254` Walks/1.0, `194de9e2` B&W_Marble, `b08c321a` Biotech, `de49f859` Rawtech, `3b771282` Formatech and `4b06659f` Flowtech, 21:48 to 22:26. Also `023919ac` (22:18): Biotech withholds two trims whose catalogue prints another surface.
+  - **b**, Creative Design (`e45c2f33`): `4a705539` Neutra 6.0, `5ebc3c50` Sensi, `a74c69ba` Stones & More 2.0, `3c4ca816` Rinascenza, `6f4900bc` Onyx&More, `34011df1` Essential Mood, `8fe186f0` SensiVenezia, `d0cebb15` SensiColore, `0bacb2e9` Nature Mood and `b295de80` Wooden Tile, 21:48 to 22:33. Also `6a53e44d` (21:52): Neutra 6.0's Shades decors lose the flag the orchestrator's inch rule had given them, by his word of 21:50.
+  - **c**, Luxury Design (`706ccd0c`): `bad08d7b` Ardoise, `e55d3c87` Rêves, `64cea1a9` La Roche, `dee43655` Matières, `a439fa37` Authentic Luxe, `9e85ac0c` Heritage Luxe, `70d1bb76` I Marmi, `d0fca600` Les Origines, `dbdef665` Atmosphères and `2ed6b9f6` I Filati, 21:45 to 22:31. Also `aeb47f23` (22:00): Ardoise's 3D brick modules Gris and Plomb are withheld, the catalogue printing them the other way round.
+  - **d**, Contemporary Design (`fadc6a23`): `b2eca9da` Match-Up, `75dc0da8` Easy Life, `cf2a2167` Rock Salt, `87431094` Woodslate Life, `54e9b6d5` Elemental Stone, `ad184a5d` Trav3rse Life, `93b4ce3e` Iconic Life, `1fbb9fe8` Timeless, `3670005d` Stone Life, `9a3ba8a4` Casual Life, `26b1252e` Maps and `b65c46ed` Oaky Life, 21:54 to 22:34. Also `bcfb3ba7` (22:12): Rock Salt names no material for its 20 mm tiles.
+  - **e**, CEDIT (`98ff4893`): `6aff2835` Policroma, `69f14807` Chimera, `97edd950` Segnature, `d771c19b` Tesori, `6963dfa2` Matrice, `84bad81a` Rilievi, `5df831a0` Compatta, `8daba3fe` Cromatica, `f1aa1a95` Araldica, `6d83a2bf` Archeologie, `d6c39730` Euridice, `932f854c` Storie and `c601e34f` Lapis, 21:47 to 22:44.
+  - **f**, FLORIM stone, FLORIM skin and eight others (`609770eb`): `fd0fdd56` Marble, `d93dd378` Stone, `37aaaafe` Color, `34b3c527` Cement, `c2db49af` Metal, `5ac67b26` FLORIM skin, `3c6d4040` Coretech, `b1097b08` Plimatech, `084c4ece` Tonalia, `a06fadf0` SensiEtna, `1a3b98d8` Mystic Luxe, `9039d911` Eccentric Luxe, `c62c0388` Natural Stone and `4ac0665c` Crayons, 21:42 to 22:30. Also `47e6f27b` (22:12): FLORIM skin's bending radius and fire class read in Greek.
+  - Three content commits are amends, as the batches' reflogs record. `2aa72170` amends `bbc389b6` (Earthtech's subject line). `5ac67b26` amends `314e6b95` (one figure in FLORIM skin's body, 1.5 MB where it said 1.9). `c601e34f` (22:44) amends `884e6e55`: Lapis's key fact «Achille and Pier Giacomo Castiglioni», whose «and» `tests/content/greek-words.test.ts` named, takes its Greek «και». The three replaced commits are in no branch.
+
+  At the tip, by collection: the look (`sub`), the colours, the size rows, the codes shown (and withheld), the products, the technical table's rows and columns, the thicknesses the records show (in mm, as the sources print them) and the flags:
+
+  | Batch | Collection | Look | Colours | Size rows | Codes shown | Products | Technical rows × columns | Thickness, mm | Flagged |
+  | --- | --- | --- | ---: | ---: | --- | ---: | --- | --- | --- |
+  | pilot | Artifact | concrete | 5 | 6 | 46 | 4 | 22 × 3 | 9; 20 | |
+  | a | Earthtech | none | 12 | 13 | 226 (13 withheld) | 13 | 21 × 4 | 6; 9; 20 | |
+  | a | Industrial | concrete | 6 | 19 | 217 (6 withheld) | 14 | 22 × 7 | 6; 9; 14; 20 | |
+  | a | Buildtech/2.0 | concrete | 14 | 27 | 210 (1 withheld) | 9 | 22 × 7 | 6; 9; 20 | |
+  | a | Stontech/4.0 | stone | 4 | 23 | 95 | 10 | 21 × 9 | 6; 9; 20 | |
+  | a | Walks/1.0 | stone | 4 | 10 | 64 | 6 | 21 × 3 | 9; 20 | thickness, surface |
+  | a | B&W_Marble | marble | 3 | 16 | 94 | 10 | 19 × 4 | 6; 9 | |
+  | a | Biotech | stone | 5 | 22 | 88 (3 withheld) | 6 | 22 × 7 | 6; 9; 20 | |
+  | a | Rawtech | concrete | 4 | 11 | 64 | 7 | 22 × 4 | 6; 9; 20 | |
+  | a | Formatech | none | 14 | 12 | 143 | 2 | 22 × 5 | 6; 9; 20 | |
+  | a | Flowtech | metal | 3 | 5 | 39 | 8 | 19 × 2 | 6; 9 | |
+  | b | Neutra 6.0 | none | 14 | 8 | 106 (12 withheld) | 9 | 18 × 2 | 6; 9 | |
+  | b | Sensi | none | 20 | 25 | 247 (15 withheld) | 6 | 21 × 8 | 3; 6; 9; 20 | |
+  | b | Stones & More 2.0 | marble | 5 | 24 | 116 | 9 | 21 × 7 | 6; 9 | |
+  | b | Rinascenza | stone | 10 | 14 | 85 | 4 | 22 × 5 | 6; 9; 20 | |
+  | b | Onyx&More | stone | 9 | 18 | 156 (3 withheld) | 6 | 22 × 7 | 6; 9; 20 | |
+  | b | Essential Mood | none | 9 | 7 | 77 | 3 | 22 × 4 | 6; 9 | |
+  | b | SensiVenezia | terrazzo | 12 | 11 | 113 | 4 | 21 × 4 | 9; 20 | |
+  | b | SensiColore | none | 15 | 2 | 75 | 3 | 17 × 1 | 8,5 | title–size (two) |
+  | b | Nature Mood | marble | 11 | 18 | 150 (12 withheld) | 7 | 22 × 8 | 6; 9 | title–size |
+  | b | Wooden Tile | wood | 5 | 6 | 59 | 9 | 20 × 3 | 9 | title–size, thickness |
+  | c | Ardoise | stone | 6 | 8 | 104 (4 withheld) | 12 | 21 × 3 | 6; 9 | thickness |
+  | c | Rêves | stone | 8 | 20 | 204 | 7 | 19 × 4 | 6; 9 | |
+  | c | La Roche | stone | 4 | 10 | 79 | 11 | 22 × 5 | 6; 9; 20 | |
+  | c | Matières | none | 6 | 12 | 124 | 12 | 22 × 5 | 6; 9; 20 | |
+  | c | Authentic Luxe | stone | 9 | 37 | 206 (1 withheld) | 6 | 22 × 11 | 6; 9; 20 | |
+  | c | Heritage Luxe | marble | 6 | 11 | 103 | 6 | 22 × 6 | 6; 9 | |
+  | c | I Marmi | marble | 7 | 21 | 125 (1 withheld) | 8 | 19 × 6 | 6; 9 | |
+  | c | Les Origines | marble | 4 | 16 | 116 | 7 | 19 × 4 | 6; 9 | |
+  | c | Atmosphères | stone | 7 | 11 | 79 | 5 | 22 × 5 | 6; 9; 20 | |
+  | c | I Filati | decorative | 34 | 3 | 102 | 0 | 12 × 1 | 6 | |
+  | d | Match-Up | concrete | 12 | 11 | 169 (6 withheld) | 15 | 21 × 5 | 6; 9; 20 | |
+  | d | Easy Life | concrete | 8 | 14 | 152 (8 withheld) | 5 | 21 × 4 | 9; 20 | |
+  | d | Rock Salt | stone | 5 | 16 | 124 | 7 | 23 × 6 | 6; 9; 20 | |
+  | d | Woodslate Life | stone | 8 | 11 | 78 | 7 | 22 × 4 | 6; 9; 20 | |
+  | d | Elemental Stone | stone | 9 | 12 | 135 (6 withheld) | 4 | 22 × 4 | 9; 20 | |
+  | d | Trav3rse Life | stone | 10 | 8 | 104 | 3 | 22 × 5 | 6; 9; 20 | |
+  | d | Iconic Life | stone | 4 | 17 | 100 | 4 | 22 × 5 | 6; 9 | |
+  | d | Timeless | marble | 6 | 7 | 90 | 4 | 21 × 3 | 9 | |
+  | d | Stone Life | stone | 4 | 8 | 52 | 5 | 21 × 3 | 6; 9 | |
+  | d | Casual Life | stone | 4 | 9 | 52 | 4 | 21 × 4 | 9; 20 | |
+  | d | Maps | concrete | 5 | 6 | 47 | 4 | 22 × 3 | 9; 20 | |
+  | d | Oaky Life | wood | 4 | 2 | 20 | 3 | 21 × 2 | 9 | |
+  | e | Policroma | marble | 6 | 8 | 85 | 7 | 18 × 2 | 6 | |
+  | e | Chimera | decorative | 8 | 6 | 52 | 8 | 16 × 2 | 6 | |
+  | e | Segnature | none | 10 | 3 | 50 | 5 | 21 × 2 | 9 | |
+  | e | Tesori | patterned | 8 | 3 | 38 | 7 | 18 × 1 | 6 | |
+  | e | Matrice | concrete | 7 | 15 | 70 | 4 | 21 × 6 | 6; 9; 10 | thickness |
+  | e | Rilievi | decorative | 6 | 3 | 34 (7 withheld) | 3 | 19 × 1 | 6; 50 | |
+  | e | Compatta | none | 8 | 6 | 32 | 3 | 22 × 4 | 6; 9; 20 | |
+  | e | Cromatica | none | 7 | 8 | 42 | 1 | 18 × 2 | 6 | |
+  | e | Araldica | decorative | 5 | 4 | 21 | 4 | 18 × 1 | 6 | |
+  | e | Archeologie | artistic | 2 | 3 | 12 | 2 | 19 × 1 | 6 | |
+  | e | Euridice | artistic | 1 | 3 | 9 | 2 | 18 × 1 | 6 | |
+  | e | Storie | none | 6 | 3 | 15 | 1 | 20 × 1 | 6 | |
+  | e | Lapis | none | 0 | 0 | 0 | 0 | none | none | |
+  | f | Marble | marble | 32 | 14 | 112 | 0 | none | 6; 12; 20 | |
+  | f | Stone | stone | 22 | 11 | 48 | 0 | none | 6; 12; 20 | |
+  | f | Color | none | 3 | 4 | 7 | 0 | none | 6; 12; 20 | |
+  | f | Cement | concrete | 3 | 4 | 5 | 0 | none | 6; 12 | |
+  | f | Metal | metal | 1 | 2 | 2 | 0 | none | 6; 12 | |
+  | f | FLORIM skin | none | 12 | 3 | 13 | 0 | 15 × 1 | 3 | |
+  | f | Coretech | stone | 4 | 22 | 38 | 2 | 22 × 8 | 6; 9; 20 | |
+  | f | Plimatech | stone | 3 | 10 | 37 (1 withheld) | 5 | 22 × 4 | 6; 9; 20 | |
+  | f | Tonalia | none | 8 | 0 | 16 | 2 | 17 × 2 | 9; 10 | thickness |
+  | f | SensiEtna | stone | 18 | 5 | 48 | 0 | 3 × 1 | 10; 20 | |
+  | f | Mystic Luxe | none | 22 | 6 | 82 | 0 | 12 × 2 | 6 | |
+  | f | Eccentric Luxe | stone | 6 | 6 | 37 | 3 | 22 × 3 | 6; 9 | |
+  | f | Natural Stone | stone | 5 | 5 | 35 | 2 | 22 × 3 | 9; 20 | |
+  | f | Crayons | none | 8 | 3 | 24 | 0 | 18 × 1 | 6 | |
+
+  Rilievi's 50 mm is the height of Rilievo #1 and #3, which the page prints «50» and the author's book «h 5 cm». Tonalia has no size row: its two products, Lineare (9 mm) and Morbida (10 mm), hold all its codes.
+
+  In all:
+  - 575 colours and 727 size rows.
+  - 5,799 codes shown, 3,577 in size rows and 2,222 in 349 products, and 99 withheld, of the 5,898 the seventy pages print. Each code is printed by one page only, and none is shown twice.
+  - 64 technical tables, 1,279 rows.
+  - 1,775 pictures in git under `public/media/florim/`, WebP, at most 1,600 px, 489.6 MB (489,582,000 bytes, by git's sizes).
+- **The integration** (22:47 to 23:52, by one Opus builder; every collection it touched digested again, `content:check` clean):
+  - `ef1525c0` (22:56): one Greek for one English across the 72 sidecars, the import's glossary merged from 66 terms to 97. Glam Luxe's «Λεπτό πορσελανάτο» and «Αντοχή σε λεκέδες» now read as the others', «Λεπτόκοκκο γρες πορσελανάτο» and «Αντοχή στους λεκέδες». «ΚΛΑΣΗ» becomes «κλάση» in I Marmi's five cells and Tonalia's one, and SensiColore's edge fact reads as Cement's, Color's and Metal's. Glam Luxe's record was written by the digest's mapping in memory, its pictures untouched.
+  - `c1f8c207`: the left-out 20 mm deep-abrasion cell stays unknown in every record. Ten sidecars also carried the skeleton's «blank», which showed the cell empty as though the page printed no such row; they lose it.
+  - `bc40ab7b`: the ten records' inch notes close alike, on his word of 21:50, and Sensi's and Plimatech's notes no longer name the workspace.
+  - `63f8cf50`: four notes say what their sources print. SensiEtna's designer, «Matteo Thun & Partners», stands beside the catalogue's «Matteo Thun & Benedetto Fasciana»; Heritage Luxe Trinity's colour is Heritage Azure; La Roche's and Matières' L-shaped elements are described alike (check 2's notes 1 and 2).
+  - `aca9db23`: Onyx&More withholds its three porphyry skirtings, printed «Matte - Naturale» on the page and «MATTE PTV» in the catalogue (check 2's one unexplained finding).
+  - `7f1de555`: Ardoise and Wooden Tile flag their 9 and 10 mm, as Walks/1.0 and Matrice do (check 3's one unexplained finding was Wooden Tile).
+  - `5160bb25`: Eccentric Luxe moves under the stone look, as Onyx&More: both pages call onyx a stone.
+  - `e942441a`: CEDIT's line and author get `leftOut` reasons of their own in the 13 sidecars (the import tool, outside the repository, too); no record changes.
+  - `9c20984d` (23:39): the README's and `docs/architecture.md`'s figures are counted again, and `docs/family-schemas.md` is regenerated, its list of collections digested from a sidecar gaining the seventy.
+- **The fixes after review 1** (00:02 to 01:09, by one Opus builder, from `reports/review-1.md`):
+  - `7cd54c97` (test only, 00:13): the stone-look test checks each of the 34 stone-look collections through the site's own matcher (`findAll` over the search document, with no cap), and keeps the gallery's own check of the look's words. The gallery's matcher (`findEntries`, twelve results, used only under `components/ds-preview/`) had found Florim Stone the 56th of 68 entries for «stone look Stone». This is the integrator's patch, which review 1 had validated.
+  - `45328b9e` (M1): 25 collections whose outdoor use is read from the catalogue's «… OUTDOOR» page state beside it «Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page N).» / «Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF N).», in the form round 24 gave Vestige. Walks/1.0 keeps its outdoor use without the fact, since its catalogue's introduction gives outdoor spaces to the whole series. FLORIM skin and Sensi keep theirs on their own sources.
+  - `a37b9f59` (L3): four intros lose the maker's praise (Storie, Lapis, Euridice, Archeologie).
+  - `ded01447` (L12): the joint fact's Greek keeps the printed «1/12"» and «1/8"» in 53 collections, as the English does.
+  - `04526594` (M3, the digest): `variantsNote` (`scripts/lib/digest/decor-variants.ts`) now writes «Where a row names no colour of the collection, its finish is named by the variant it prints (…)». It wrote «Its rows name no colour of the collection: each finish is named by the variant its row prints (…)», which is untrue of a family that also holds rows naming a colour. Its unit test reads the new words and gains a family of both kinds. `248ad7f8` (test only): that new case reads a product's `unknown` as optional, as the record types it; `04526594` alone fails the type check.
+  - `05af56ae`: the 84 Florim decor products that carry the sentence take the new words, and nothing else in them changes.
+- **The second pass** (01:10 to 01:44, the same builder, on the orchestrator's decisions):
+  - `ac5186a7`: the 14 decor products of other makers that carry the sentence take the new words, each changing in that sentence alone, so that the digest reproduces them again. They are Kronos 7 (Les Bois Baguette 3d, Batonnet Dark 3d and Chevry Mix Dark, Metallique Texture Mix, Piasentina Stone Flamed Milled Mix and Mosaico Mix, Wood Side Wood Medium), WOW Design 6 (Abbey Stone Roots S, Bejmat Decor, Terre Neuve Half and Mix, Twister Er and Twist) and Ceramica Sant'Agostino 1 (Lunaris Deco). Their pictures are not in the workspace, so they were written by the digest's mapping in memory.
+  - `3e4d414a`: the fixer found the import tool's proof sentence for a family given variants («The rows of «X» print no colour of the collection as the colour list writes it: …») untrue in 19 Florim products of nine collections (Atmosphères 4, Timeless 4, Industrial 3, Policroma 2, Woodslate Life 2, and Araldica, Chimera, Compatta and Segnature 1 each). The tool (outside the repository) now states what each family's rows print, and the 19 proofs, in the nine sidecars and their records, follow it.
+- **The terrazzo tests** (`43f37fab`, 01:45, test only): the two terrazzo searches of `tests/pages/terrazzo-natural-materials.test.tsx` read from the records the tile collections filed under another look whose own summary prints «terrazzo» (today Match-Up, in both languages). They still compare exact sets, and the look's words never find Euval Matheria. The commit is the fixer's patch (`fixes/test-terrazzo-option-a.patch`) line for line, taken on the recommendation of the integrator and review 1 while his choice on Match-Up is open. It reverts alone, and review 2 found from its logic, without running them, that it holds under each of his three possible answers.
+- **The browser tests' time limit** (`7e33a9ca`, 05:07, test only): the whole-catalogue tests of `tests/e2e/technical-phones.spec.ts` take `PAGE_BUDGET_MS`, 2 s, for each page they open, so their limit is that times the pages (280 s at 140) where it was a fixed 90 s, and the ten product-sheet tests that times the sheets (136 s at 68) where it was 180 s. Gate 3 had failed seven of them on the limit alone: no assertion failed, three had reached the last of the 140 pages, a page took 0.65 to 0.87 s on average and none more than 1.63 s. No page, width or assertion changed. In a clean copy of `43f37fab` the spec then passed twice, 582 of 582 tests (29.8 and 26.0 minutes), and a planted impossible value failed at the page that showed it, on the first page in 1.8 s and on the last in 87.9 s. With `7cd54c97` and `43f37fab`, the round's three test changes.
+- **Documents** (`docs(decisions)` and `docs(readme)`, the commits after this entry). The figures of the README, `docs/architecture.md` and `docs/family-schemas.md`, counted in `9c20984d`, checked again at the tip: every count stands (records, collections, products, looks, layouts, folders, flags, empty cells, 49 problems, 2,560 pages, which gate 4's crawl confirms); `docs/family-schemas.md` equals its generator's output. The launch list's R-01, R-09, N-01 and L-05, in the Markdown and the JSON, each gain a line «Round 25 (2026-12-06 and 07):», and its opening sentence names them. The README's test counts are gate 4's: 5,992 unit tests in 431 files, where it said 5,991; the 28 browser spec files are unchanged.
+
+### Withheld and flagged
+
+Counted from the records, against the codes each page prints. Every printed code is shown once or withheld with a note, which stands in the sidecar's `withheld` and in the record's `unknown` and names both sources.
+
+**Withheld: 99 codes in 16 collections.**
+
+- **Earthtech, 13.** The 60x120 cm Leaves and Fronds pieces 772737 to 772740, 772745 to 772748 and 772753 to 772756: the page prints four codes alike for each design, which the catalogue numbers 1 to 4 (PDF pages 89 to 95), and a finish named by its title cannot tell them apart. And 772716 (Twist): «Matte PTV» on the page, Carbon_Flakes Glossy with Pumice_Flakes Matte PTV in the catalogue (PDF page 96).
+- **Industrial, 6.** The 60x60 cm 9 mm Grip - R11 tiles 784938 to 784943: every colour's catalogue table prints «-» in that cell (PDF pages 53 to 58).
+- **Buildtech/2.0, 1.** 767497, which the catalogue prints «749497» (PDF page 29).
+- **Biotech, 3.** 779357 (Squares Soap Stone: Matte on the page, MATTE SOFT in the catalogue, PDF page 60); 779583 (a skirting: Matte Naturale against MATTE SOFT); 779036 (a step: Matte Soft against MATTE, PDF page 61).
+- **Neutra 6.0, 12.** Mosaico esagono 749580 to 749583, Mosaico trapezio 7 749586 to 749589 and Modulo triangolo 749604 to 749607. The page's sizes (10x10, 7,5x15, 10x15) are the piece's; the catalogue prints the sheet's (30x26, 30x30, 30x35; PDF page 49).
+- **Sensi, 15.** The 9 mm Sand skirtings, steps and L-elements, 770958 to 771014, every fourth code: Grip on the page, «matte» in the catalogue's special-pieces tables (PDF pages 106 to 108).
+- **Onyx&More, 3.** The porphyry skirtings 767689 to 767691: «Matte - Naturale» on the page, «MATTE PTV» in the catalogue (PDF page 41).
+- **Nature Mood, 12.** Chevron 775374 to 775384 and 775386: 11,2x53,2 on the page, 10x53 in the catalogue (PDF page 115) and in the page's own article names.
+- **Ardoise, 4.** Mosaico 5x5 739359 and 739360, and Modulo muretto 3D 739371 and 739372. The page prints their Gris and Plomb the other way round from the catalogue's code table (PDF pages 60 and 61), and the page's own photographs side with the catalogue.
+- **Authentic Luxe, 1.** 781621 (Rustic edge 60x60 Stone Jura): «Matte Leather» on the page, «MATTE SILK» in the catalogue (PDF page 73).
+- **I Marmi, 1.** 794153 («Fondo»): a skirting on the page, Brèche Capraia's 60x60 cm Glossy tile in the catalogue (PDF page 63).
+- **Match-Up, 6.** The glossy Mosaico magnum and Staggered module rows 772553 to 772555 and 772562 to 772564. Their titles name Sugar, Cookie and Earl Grey, where the article name, the colour field, the catalogue (PDF page 74) and the photograph give the «Mix» colour.
+- **Easy Life, 8.** Craggy Brick 10x60 cm, 781635 to 781642: Matte PTV on the page, MATTE SOFT in the catalogue's code table (PDF page 66).
+- **Elemental Stone, 6.** The Matte 3D mosaics 767173, 767175, 767184, 767188, 767191 and 767194, which the rendered code table prints as 760173 to 760194 (PDF page 34).
+- **Rilievi, 7.** Rilievo #2, 760362 to 760368: thickness «4.5» on the page, «h 4,5 cm» in the author's book (PDF page 58).
+- **Plimatech, 1.** Hive 776709: «30x34,5» on the page, «30x34» cm in the catalogue (PDF pages 44, 45, 47 and 88) and in Florim's own photograph list.
+
+**Flagged: 7 collections, 10 flags.** Each record stays unpublished, with its products (43 in all), until the maker or the owner settles it.
+
+- **SensiColore, 2 flags, 30 codes**, by his ruling: the fifteen 5,7x23,2 cm tiles 786002 to 786016 and the fifteen 11,6x11,6 cm tiles 785987 to 786001. Its 3 Onda products (45 codes) wait with it.
+- **Nature Mood, 1 flag, 6 codes**, by his ruling: the 26,5x180 cm planks 774679 to 774684.
+- **Wooden Tile, 2 flags.**
+  - The five 26,5x180 cm planks 741863 to 741867, by his ruling.
+  - The thickness: the catalogue heads its two code pages «10mm SPESSORE / THICKNESS» (`cat_wooden_tile_of_cdc.pdf`, PDF pages 60 and 61), over 35 of the 59 codes that the page and the sheet print at 9 mm. Its trims page (PDF page 64) prints no thickness.
+- **Ardoise, 1 flag, 80 codes**: the 9 mm tiles (30 codes, 80x80, 60x120 and 40x80 cm) and their decors and special pieces (50 codes). They are 9 mm on the page and on the sheet (PDF page 2), and «10 mm 3/8”» in the catalogue's code table (PDF page 60); the 6 mm slabs agree.
+- **Matrice, 1 flag, 54 codes**: the 80x80, 40x80 and 20x80 cm tiles of all seven colours (21 codes) and Trama 2 and Trama 3 (33 codes). They are 9 mm on the page and on the sheet's 9 mm page, and 10 mm in the author's book of 2021 (PDF pages 57, 62 and 65).
+- **Walks/1.0, 2 flags.**
+  - The thickness: 60 codes (32 tile codes and 28 of special pieces) are 9 mm on the page and the sheet, and 10 mm in the 2020 catalogue (PDF page 34); the 20 mm slabs agree.
+  - The surface: the page's «Grip - R11» (16 tile codes, and 16 special-piece codes shown as Grip) is «MATTE» on the sheet, «NATURALE / MATTE» in the catalogue, and «NAT.» and «Matte Naturale» in the page data's own article names.
+- **Tonalia, 1 flag, 8 codes**: the Lineare strips 794265 to 794272 are 9 mm on the page and 8,5 mm on the sheet's Lineare page (PDF page 1); the 8 Morbida strips agree at 10 mm.
+
+**Shown with a note, not flagged**, by his word of 21:50: 77 codes whose inch size on the page drops the comma, in nine records. They are SensiColore 45 (its Onda decors), Easy Life 8, Biotech 7, Neutra 6.0 4, Stone Life 4, Match-Up 3, Nature Mood 2, Sensi 2 and Woodslate Life 2. Plimatech's Hive is withheld for the catalogue's other size, and Biotech's 779357 for its surface.
+
+### The catalogue before and after
+
+Counted by the record keeper's scripts (`count.py`, `florim.py`, `variants.py` and `table.py`, in `/home/claude/florim/keeper/scripts/`, in the workspace) from `content/` and `scraping/` at `94211963` and at `43f37fab`, each by `git archive`. The pictures were measured by git's own sizes (`git ls-tree -l`). The problems come from `content:check --stage=production` on a scratch copy of each with every record marked published. The pages in each language come from the routes: one page per brand, collection and product record, the kitchen compositions leading to their collection, and one per sub-category that holds something. The crawl's figures are the gates': round 24's on `4af7ff28`, whose counts are `94211963`'s, and this round's gate 4 on `7e33a9ca`, whose counts are `43f37fab`'s (it changes one test).
+
+| | At `94211963` | At `43f37fab` |
+| --- | ---: | ---: |
+| Brands | 22 | 22 |
+| Collections | 111 | 181 |
+| Products | 694 | 1,043 |
+| Records (with the 2 showrooms) | 829 | 1,248 |
+| Records with a page (brands, collections, products) | 827 | 1,246 |
+| Product sheets (the products less Poetica's 9 compositions) | 685 | 1,034 |
+| Pages in each language, from the routes | 858 | 1,280 |
+| Record pages in the crawl of `verify` (18 of them permanent redirects) | 1,654 | 2,492 |
+| Links checked, on the pages served | 74,208, on 1,716 | 109,400, on 2,560 |
+| Flagged records | 12 | 19 |
+| Problems at the production stage | 19 | 49 |
+| Content files | 834 | 1,253 |
+| Picture references with a file, every one cleared | 3,139 | 4,785 |
+| Pictures under `public/media` in git | 3,172, 195.6 MB | 4,947, 685.1 MB |
+| Collection folders, under brand folders | 104, under 23 | 174, under 23 |
+| Collections digested from a sidecar | 107 | 177 |
+
+- **Where the new records go.** The round adds 70 collections and 349 products, all to tiles (149 collections and 551 products, where there were 79 and 202), and all of them Florim's (72 collections and 364 products, where there were 2 and 15).
+- **The looks.** Stone goes from 11 collections to 34, concrete from 4 to 13, marble from 4 to 13, wood from 3 to 5, metal from 2 to 4, and terrazzo from 1 to 2 (SensiVenezia). Three looks hold a collection for the first time, so each now has its page in both languages: decorative (Chimera, Rilievi, Araldica, I Filati), artistic (Archeologie, Euridice) and patterned (Tesori). The sub-category pages that hold something go from 11 to 14. 17 of the 70 name no look, as do 66 of the 149 tile collections.
+- **The pages.** Each language has 858 pages and 70 collection pages, 349 product sheets and 3 look pages more; the crawl of gate 4 served 2,560, the same. The tile layout serves 161 collections, where it served 91.
+- **Collections without products.** Twenty-nine collections have no product record of their own, eleven of them new Florim ones: Cement, Color, Crayons, FLORIM skin, I Filati, Lapis, Marble, Metal, Mystic Luxe, SensiEtna and Stone.
+- **Flagged records.** They are round 24's twelve and seven Florim collections (Ardoise, Matrice, Nature Mood, SensiColore, Tonalia, Walks/1.0, Wooden Tile). Their 43 products carry no flag of their own, but cannot be published while their collection is not.
+- **Picture references.** The 1,646 new ones are cleared on his statement of 2026-11-20.
+- **Problems at the production stage.** The 30 new ones are the seven flags and 23 null cells: the 20 mm deep abrasion of 23 collections. Walks/1.0 holds both kinds, so the 30 lie in 29 files, and the 49 in 48 files.
+- **Pictures in git.** They grow by 1,775 files and 489.6 MB, to 685.1 MB under `public/media`. That is 688.5 MB in `public/`, and 767.1 MB for every tracked file.
+
+### Checked
+
+- **By the builders.** Each record was digested until the digest stopped refusing, then went through `content:check`, a second digest writing the same bytes, and the tool's sidecar check (differing only where a commit says why). `inchcheck.py` was run as the orchestrator's inch rule asked. At the end of each batch, `npx vitest run tests/content tests/pages tests/scripts` (179 files):
+  - a, b and c passed (1,908 tests each);
+  - d failed the two terrazzo searches (Match-Up);
+  - e failed the Greek-words test (Lapis's «and»), fixed in the amended `c601e34f`;
+  - f failed the stone look's test (Florim Stone).
+
+  Each failure was reported with its cause and left to the integration. The pilot ran the same tests (1,898 passing), the type check and the lint.
+- **The independent checks** (Sonnet, of the merged records, 22:48 to 23:05). Each used scripts of its own over the saved pages, the PDFs and the pictures, trusting none of the builders' files.
+  - **Check 1**, Araldica to FLORIM skin (24 collections): 1,797 codes on the pages; 1,761 shown, each once, and 36 withheld with notes that match the catalogues. Nothing wrong, lost or unexplained. 1,409 picture references, every file present, and 866 distinct pictures matching their sources. 110 technical rows read against the sheets: 105 agree, and 5 pendulum rows are scattered by the text layer (Authentic Luxe's were read on the rendered page). Six notes, among them Cromatica's column headings printing «48"x48"» as its sheet does (N2), and 36 finishes showing a sibling's photograph, the same file byte for byte (N3).
+  - **Check 2**, Flowtech to Plimatech (23): 2,175 codes, nothing wrong or lost. One unexplained finding, Onyx&More's three skirtings (settled in `aca9db23`). Seven notes, of which the L-shaped elements and Trinity were settled in `63f8cf50`. 372 technical cells: 358 match, and 14 are wrapped by the text layer.
+  - **Check 3**, Policroma to Woodslate Life (23): 1,926 codes, 1,904 shown and 22 withheld, nothing wrong or lost; a planted swap of two colours, a surface and a size was caught. One unexplained finding, Wooden Tile's catalogue printing 10 mm (settled in `7f1de555`). Three notes: Timeless's spellings (left), the «Smart In&Out» surfaces, and decor colours named by their titles. Every row of 22 technical tables read, none missing.
+- **The integrator's checks** (23:29 to 23:51, at `9c20984d`):
+  - lint and type check clean; `content:check`, 1,253 files, no problems;
+  - the unit suite: 431 files and 5,991 tests, 5,988 passing and the 3 known searches failing (454 s);
+  - the digest over the seventy, with their pictures, writing the same bytes; SensiTerre's real digest, its round-17 pictures supplied from the transfer, the same; Glam Luxe's in memory, its 5 records the same.
+- **Review 1** (Opus, of `94211963..9c20984d`, 162 commits, `reports/review-1.md`, 00:01). No High. «Not «merge as it is»», the unit suite being red: apply the integrator's patch for test 3 (`7cd54c97`), and give tests 1 and 2 to him (`43f37fab` meanwhile).
+  - M1: «Outdoor» for the whole collection where the catalogue names the 20 mm slabs. Fixed in `45328b9e` (25 records); Walks/1.0, FLORIM skin and Sensi keep theirs on their own sources.
+  - M2: Lapis, three vases filed under Tiles. His (Open).
+  - M3: the digest's variants prefix untrue. Fixed in `04526594`, `248ad7f8`, `05af56ae` and `ac5186a7`.
+  - Of its twelve Lows, L3 (`a37b9f59`) and L12 (`ded01447`) were fixed; L8 is the corrections below; L4, L5 and L6 are his (Open); L1, L2, L7, L9, L10 and L11 are left for the developer.
+  - It reproduced the production count, 49 problems in 48 files, and rendered six pages at 390 and 1440 px: Match-Up, Lapis, Trav3rse Life, a Step product, Decoro Lock and the Patterned look page.
+- **The fixer's checks**, on `248ad7f8` (00:47 to 01:08) and again on `3e4d414a` (01:24 to 01:44):
+  - lint and type check clean; `content:check`, 1,253 files, no problems;
+  - the unit suite: 431 files and 5,992 tests, 5,990 passing and the two terrazzo searches failing;
+  - the real digest over the 71 Florim folders whose pictures are in the workspace, writing the same bytes; Glam Luxe in memory, and on the second pass the nine other makers' collections (44 records) too, the same.
+- **Review 2** (Opus, of `9c20984d..43f37fab`, ten commits, and of the whole branch, `reports/review-2.md`, 02:00). Verdict «merge as it is».
+  - Every change read against the sources. Planted faults F1 to F6, in an export, were each caught by a test, so `43f37fab` cannot pass vacuously. The 84 and the 14 records each change in the one sentence, and the 19 proofs are true against the raw page data.
+  - All 172 commits in his name, with no trailer. The net diff adds 2,404 files and modifies 22; no code changed but the digest's one file and two tests.
+  - On `43f37fab`: lint and type check clean; `content:check`, 1,253 files, no problems; the unit suite, 431 files and 5,992 tests, all passing (460 s).
+  - No High and no Medium. Three Lows: L-A, two commit bodies miscount (below); L-B, the new prefix says nothing true about the rows of 14 records (for the developer); L-C, review 1's option (c) for Match-Up overstates the work, since the search reads a collection's summary, not its intro (Open).
+- **By the pilot**: Artifact's collection page, two of its product sheets and its technical table, photographed at 390 and 1440 px and looked at (`shots/`). A band photograph too narrow for the band (1.57) was replaced by one of 1.78 before the commit.
+- **By the record keeper.**
+  - The figures above, by script, from `content/` and `scraping/` at both commits.
+  - Each collection's codes both ways: the 5,898 codes the seventy pages print are 5,799 shown, each once, and 99 withheld, every one in its sidecar's `withheld` with a note. No code is printed by two pages, and no record shows a code its page does not print.
+  - The checks' totals: 1,797, 2,175 and 1,926 codes; 36, 41 and 22 withheld at the tip (check 2's 38 and Onyx&More's 3).
+  - The flags, and the codes each concerns.
+  - The production check on scratch copies of both commits, 19 and 49 problems, the 30 new ones named.
+  - `docs/family-schemas.md` against its generator, run in memory over the tip's sidecars and written to the workspace only: equal.
+  - The README's table of collected folders against the records: 171 rows, no difference.
+  - The 1,775 new pictures, all WebP, none over 1,600 px, 489,582,000 bytes; the 1,646 new picture references, all cleared.
+  - The 39 of 98, by the digest's whole-word rule.
+  - The 173 commits' authors, committers and trailers; the three amends against the reflogs; `43f37fab` against the fixer's patch, line for line.
+  - The transfer's figures against its log; Vercel's limits page, read on 7 December; every quotation of the owner against the brief.
+  - Gate 4's figures against `gate-4.log`, and gates 1 to 3 against theirs.
+  - In its worktree, with these documents, at `7e33a9ca`: `npm run content:check`, 1,253 files, no problems; `npm run lint`, clean; the launch list's JSON parsed. No build, test or digest was run by the record keeper.
+
+### Not checked
+
+- No maker was asked anything, by his word of 22 November: no emails to the makers for now.
+- The Greek of the seventy sidecars, written by models and read by models, not by him or a native reader.
+- Pages in a browser beyond the pilot's Artifact and review 1's six at 390 and 1440 px, and review 2's two renders: the other collection pages were not photographed or looked at after the merge. Nor Firefox and WebKit, real phones, or the pages on his computer.
+- The 190 codes of the five FLORIM stone collections and Tonalia against any second source. Check 1's 24 Authentic Luxe codes on pages with no text layer, and check 3's two Walks/1.0 20 mm columns, against the rendered catalogue.
+- Glam Luxe's real digest, three of its round-17 swatches being in no transfer (proved in memory only).
+- The documents committed after gate 4 (`docs/` and the README only): checked by `content:check` and the lint, not gated again; nothing else changed after it, as in rounds 22 and 24.
+- Florim's main checkout building with its downloads in place: it cannot in this workspace (The final gate); `review-site.bat` on his computer was not tried.
+
+### Open
+
+For him:
+
+1. **9 and 10 mm**, flagged: Ardoise (80 codes), Matrice (54), Walks/1.0 (60) and Wooden Tile (35 of its 59). The page and the technical sheet print 9 mm; a catalogue prints 10 mm. His Kronos answer «Trust the website, 9 mm», extended to Florim, would clear the four flags together. Wooden Tile would keep its title–size flag, and Walks/1.0 its surface flag.
+2. **Tonalia, 9 or 8,5 mm**: the eight Lineare strips (794265 to 794272) are 9 mm on the page and 8,5 mm on the sheet. Flagged, with the Lineare and Morbida products.
+3. **Match-Up**, asked 7 December. It is filed under concrete, the builder's reading (7 of its 12 colours are cement), while its summary and intro print «terrazzo effect» («όψη terrazzo»), so the site's search finds it by «terrazzo». The choices:
+   - keep it so, and the test `43f37fab` stands;
+   - file it under terrazzo, one word in the sidecar: the look grows to 3 collections and concrete falls to 12;
+   - reword its summary, the field the search reads; review 2's L-C corrects review 1, which said the intro.
+
+   `43f37fab` reverts alone and passes under each.
+4. **Lapis** (review 1's M2): three ceramic vases (Achille and Pier Giacomo Castiglioni, 1968), filed under Tiles because a record needs a category, with no colour, size or product. Its page shows the breadcrumb «Tiles» and a samples request. Keep it, leave it off the site, or file it elsewhere.
+5. **The slug `florim-florim-skin`**, from the tool's skeleton and the maker's name «FLORIM skin». A change moves its address and its pictures' folder.
+6. **Cromatica's two technical column headings** print «Cenere 120x120 cm 48"x48"», as its sheet does, so an inch size shows in the headings and in the source line, against his word of 21:50 that inches do not matter to the site. Keep them as printed, or drop the inch.
+7. **The shared certification PDF** «EPD Florim Spa SB» (`EPD Florim Spa SB - 01.pdf`), listed on 62 of the seventy pages, was never saved; no record offers it.
+8. **Pictures in git**: 4,947 files and 685.1 MB under `public/media`, of which Florim's are 1,865 files and 508.7 MB. That is 688.5 MB in `public/`, and 767.1 MB for every tracked file. Vercel's limits page gives 1 GB for static file uploads on its Pro plan (100 MB on Hobby). The plan recorded on 22 November (16:25; L-05) has pictures leave git before they pass about 1 GB. His «Commit as before (Recommended)» set this round's way; another import of Florim's size would pass the limit.
+9. **The 20 mm deep abrasion**: 23 new null cells (24 with SensiTerre's), «Average value 140 N/mm3» beside a requirement in mm3. His answer of 23 November, "ask Florim about «140 N/mm3»" (round 17, wave 9), would settle all of them (N-01).
+10. **The withheld codes** (99 in 16 collections), each with both sources named, and the readings in them: Industrial's «-» read as «not offered»; Buildtech/2.0's «749497» as a misprint; Earthtech's twelve pieces withheld though the catalogue numbers them, because a finish is named by its title; Sensi's fifteen Sand pieces withheld on the catalogue's single «matte»; Rilievo #2's «4.5», likely a unit slip for the book's 4,5 cm; Match-Up's six «Mix» rows, which naming by the article name could show.
+11. **The looks**, the builders' readings (the table): 23 of the seventy stone, 9 concrete, 9 marble, 4 decorative, 2 each artistic, metal and wood, 1 each terrazzo and patterned, and 17 none. The integrator moved Eccentric Luxe from marble to stone. The three new look pages' labels («Διακοσμητικά», «Καλλιτεχνικές επιφάνειες», «Μοτίβα») await his confirmation (review 1's L5); «Μοτίβα» holds one collection and «Καλλιτεχνικές επιφάνειες» two.
+12. **Other readings.**
+    - «Smart In&Out - R11 + PTV» is shown as the page prints it where titles, sheets or catalogues print «Grip» (ten records say so; SensiTerre's precedent).
+    - Production types differ between page, sheet and catalogue. Rêves' and Les Origines' rows are named by the page's type. Rock Salt, Maps and Natural Stone name the material for the thicknesses the sources agree on; Elemental Stone and Stone Life name none.
+    - Codes only the page prints are shown, and named in 15 records' `unknown`.
+    - Uses are read from catalogue pages: outdoor, now stated as the 20 mm tiles in 25 records; worktop from «table top», «kitchen island» or «sink top»; I Filati wall only. Walks/1.0 keeps its outdoor use for the whole series.
+    - Colour names keep their underscores, as the colour list prints them (Artifact 5, Earthtech 12, Stontech/4.0 4, Marble 1; review 1's L4).
+    - Alt texts name the collection only where Florim's list and the file name disagree.
+    - «iconic» (Flowtech, Rinascenza), «elegance» (Onyx&More) and «uniqueness» (Rinascenza) are kept in intros, read as words for the material imitated.
+    - CEDIT's authors are given as printed, pipes included.
+    - Tonalia's uses, printed only in its page's text («For floors and walls in residential and contract spaces»), are stated as a fact, so the use filter misses it.
+13. **The build's memory** (`reports/build-memory.md`). `next build` reads every file in the project folder, git-ignored ones included, because of three lines of `lib/content/sources/files.ts`. The fix, `/*turbopackIgnore: true*/` on lines 74, 79 and 84 (and, to make the build independent of the pictures, on five `public` paths in four more files), was measured in a throwaway worktree, 1.8 GB (1.1 GB with all eight lines) with every download present, and is not made: it is site code, and waits for his word. Until it is made, `review-site.bat` builds in his own folder, whose `scraping/` holds over 12 GB of downloads, and needs about a byte of memory for each byte of that folder: it may not build, or build very slowly. Each supplier of Florim's size adds about 0.55 GB of pictures, and as much again in `.git`.
+14. **The Greek** of the seventy sidecars (R-06).
+15. **Pull request #3**, open on his word of 6 December. Whichever of it and this branch reaches `main` second has the log's end and the launch list joined by hand, this entry going into a file of its own.
+16. **The push**: nothing is pushed by anyone but him.
+
+For the makers, none asked: the four 9 and 10 mm, and Tonalia's 9 and 8,5; Walks/1.0's surface; the 41 title–size codes and the inch sizes the page data computes without the comma; every withheld code (above); the 20 mm deep abrasion in N/mm3; La Roche's and Matières' L-shaped elements (Grip on the page, MATTE in the catalogue); SensiEtna's 20 mm sheet page, headed GLOSSY for tiles that are Matte; the production types that page, sheet and catalogue print differently; the photographs served under another article's code; the EPD PDF.
+
+For the developer, the Lows left:
+
+- **Review 1's L1**: 122 Florim product cards whose English alt reads «Step, step», the digest's `name, type` form, Glam Luxe's since round 17. **L2**: 22 decor alts, by review 1's count, that double the name («Decoro Lock Decor Lock, decor»). Both come from the digest.
+- **L7**: Tonalia's uses. The import tool reads uses only from documents, and the digest maps only what `collected.json` holds.
+- **L9**: Glam Luxe's real digest, to run once where its three round-17 swatches are.
+- **L10**: Mutina's two records keeping «Αντοχή σε λεκέδες».
+- **L11**: the sidecars' notes and `collected.json` name workspace paths, and the import's tools are not in the repository, so phase 1 cannot be rerun from it.
+- **Review 2's L-B**: `variantsNote`'s prefix in the 14 records whose every row names a colour inside its variant (Florim 7, Kronos 2, WOW Design 5). It is true there only because no row names none, and its comment «(which keep it)» is untrue for them. The smallest change gives it the family's shown rows and leaves the prefix out when none names no colour: a digest change, with its own review.
+- **Batch c's note**: the digest's prestige filter refuses the Greek «αποκλειστικά» in its sense «only» (I Filati's fact uses «μόνο»).
+- **The build's memory**: the `turbopackIgnore` fix above, a change of site code for review once he agrees; with it, a future standalone or serverless package no longer carries `public/`, and files read while the site runs would need `outputFileTracingIncludes` or the planned image store. And `tests/e2e/english.spec.ts:184` walks a fixed list of 46 pages under the default 30 s and took 64% of it at 1440 px: a later import may push it past.
+- **Round 24's points stand**: the search matches inside words («stone» in «stoneware»), and `content:check` never digests.
+
+### Corrections
+
+Four commit bodies of this round give wrong counts, and history is not rewritten:
+
+- **`04526594` and `05af56ae`.** The first says the old variants sentence was untrue in «25 such records (23 Florim, 2 Kronos)», and gives the example «Aged White»; the second says «23 of them were untrue». By the digest's own whole-word rule, it was untrue in 39 of the 98 records that carry it:
+  - Florim 31: 24 whose family holds rows of both kinds, and 7 whose every row names a colour inside its variant;
+  - Kronos 3: one and two;
+  - WOW Design 5, all of the second kind.
+
+  fixes-1 and review 2 (L-A) found 39, and the record keeper's recount gives it. The example of a family of both kinds is I Marmi's Step («Breche Capraia») or La Roche's («La Roche Ecrù»), as `05af56ae` corrects; Artifact's skirting rows all print variants.
+- **`ef1525c0`** gives «the other 71 tables» for «Αντοχή στους λεκέδες». 65 Florim tables carry the row, Glam Luxe's and 64 others, so it is the other 64 (the integrator's report).
+- **`c1f8c207`** says 30, 20 and 30. In fact 29 Florim records leave the 20 mm deep-abrasion cell out, SensiTerre's among them; 19 had kept it unknown before, and it is now null in 24 of them, with no row in the other 5. `9c20984d`'s body already corrects it.
+
+### The final gate and the hand-over
+
+The full gate (`npm run check`) took four runs (the logs in the workspace):
+
+- **Gate 1**, on `43f37fab` in the main checkout, from about 02:01 (`gate-1.log`). It passed `npm audit --audit-level=high` at its level, reporting one low-severity advisory, GHSA-3924-r96c-gp9w on minimatch 11.0.6 to 11.0.9, as at round 24's gate; the lint and the type check; the unit suite with coverage; `content:check`; and `ds:verify`. It was stopped during the build at about 02:11, exit 137: the kernel's log shows `next build`, holding 6,168,528 KiB (5.9 GiB), killed by the out-of-memory killer of the workspace's memory group, whose limit is 6 GiB and which the agents' shell commands share.
+- **Gate 2**, the build alone in the same checkout (`gate-2-build.log`, to 02:20): stopped the same way. The cause (`reports/build-memory.md`, What limited it) is the build tracing the whole folder, with Florim's 8.7 GB of git-ignored downloads in it; the commit itself builds in about 40 s at about 2 GB.
+- **Gate 3**, on `43f37fab` in a clean worktree (`/home/claude/wt-build`, `gate-3.log`, to 04:00): every step through the build passed, the build generating 2,662 pages; the browser tests, 1,105 passed, 2 skipped and 7 failed (52.0 minutes), every failure the 90 s limit of `tests/e2e/technical-phones.spec.ts` and none an assertion; exit 1. Answered by `7e33a9ca`.
+- **Gate 4**, on `7e33a9ca` in the same clean worktree, one run from its first step (`gate-4.log`: the build made at 05:19:57, the log last written at 06:07:18), **exit 0**: `npm audit --audit-level=high` passed at its level, reporting the same one low-severity advisory; lint and type check clean; the unit suite with coverage, 431 files and 5,992 tests, 94.49% of statements, 89.32% of branches, 96.07% of functions and 95.66% of lines, every threshold met; `content:check`, 1,253 files, no problems; `ds:verify`, the vendored package matches its manifest; the build compiles, generating 2,662 pages; the browser tests in Chromium and the controls project, 1,112 passed and 2 skipped, as designed (46.6 minutes); `verify`, all 4 checks: 2,560 pages served, 2,492 record pages (1,246 records in two languages, 18 of them permanent redirects), 109,400 links on 2,560 served pages, 2,535 source files, 25,867 spec values, all in sourced records.
+
+After gate 4 only these documents changed (`docs/` and the README), checked by `content:check` and the lint, not gated again, as in rounds 22 and 24.
+
+**Not merged / handed over.** His `main` stood at `94211963` when the branch was started from it. The branch holds, after it, 173 commits (167 and 6 merges) in his name, and these documents add two, in his name, with no co-author line or other trailer. The branch goes to his folder as a git bundle named after this branch's tip (`scraping\_fetch\raw\imports-2026-12-06-florim\imp5-branch-<tip>.bundle`), and his `main`, once fast-forwarded to it on his word, stands at that commit. Nothing is pushed by anyone but him. `CLAUDE.md` is frozen and was not edited.
