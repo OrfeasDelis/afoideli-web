@@ -332,7 +332,7 @@ language and whether this server can send. Its action goes through `useActionSta
 `sendEnquiry` (`components/pages/enquiry-action.ts`, `"use server"`) hands the request to `handleEnquiry` in
 `lib/mail/enquiry.ts`, which in order: counts it against its address's limits; reads it with the form's rules
 (`lib/mail/request.ts`); checks the honeypot, the token and every field; refuses a form sent under 3 seconds after the
-page was written, and gives a new token to one over a day old or from another server process; looks the page and each
+page was written, and gives a new token to one over a day old or signed with another key; looks the page and each
 attached item up in the content, so the email holds only the records' words; says that nothing was sent when no mail
 is set; checks the network's and the site's limits; and sends one email.
 
@@ -344,9 +344,16 @@ is set; checks the network's and the site's limits; and sends one email.
 - **Limits** (`lib/mail/limits.ts`): per client address, 5 requests in 10 minutes and 20 a day; per network, 10 emails
   an hour and 30 a day; for the site, 30 an hour and 150 a day. They live in memory, per server process. The address
   is the last `X-Forwarded-For` entry (`lib/security/client-address.ts`), which `npm run serve` sets.
+- **Token** (`lib/mail/form-token.ts`): the time the form was written, signed with HMAC-SHA256, and nothing about the
+  visitor. With `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` set, the key is derived from it by HKDF-SHA256 under a label of its
+  own, never that key itself, so every server process, every Vercel instance and every release that shares the setting
+  takes the others' forms; unset, each process makes a random key of its own, and a form written by another one is
+  answered as open too long. A token sends one message per server process: the spent tokens live in memory, like the
+  limits, and a fresh token is one page load away, so the limits are what bound sending.
 - **Kept:** nothing about a request is stored on the server, and the only line logged about one is a failed send's
   stage and reply code. The saved list stays in the visitor's browser. An action's body is capped at 256 kB
-  (`next.config.ts`); `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` keeps the action's id across builds.
+  (`next.config.ts`); `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` keeps the action's id across builds, and the token's key
+  across processes and releases.
 
 ## Search
 
@@ -427,7 +434,7 @@ the old one. A publish the new process cannot serve is rolled back from its back
 | `SITE_STAGE`, `CONTENT_SOURCE` | `review` (default) or `production`; `json`, the one adapter |
 | `DS_PREVIEW` | the gallery: on by default at the review stage, never at the production stage |
 | `MEDIA_BASE_URL` | the picture store's origin, from which every picture's address is written; unset, the site serves `public/media/` itself (Pictures) |
-| `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` | Next.js's key for the Server Action's id: the same for every build |
+| `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` | Next.js's key for the Server Action's id: the same for every build; the enquiry form's token key is derived from it (Enquiries) |
 | `AGENT_API_KEY_SHA256`, `OWNER_API_KEY_SHA256`; `AGENT_DATA_DIR` | the agent API's key digests (`npm run agent:keygen`), without which the API is off; its data folder, by default `.agent-data/` |
 | `SITE_ACCESS_PASSWORD_SHA256` | the digest of the password the browser asks for itself (HTTP Basic); unset, no such prompt |
 | `SITE_PASSWORD` | the password page's password, as typed into the host's settings (12 to 256 characters); unset, no password page; never with the one above |
@@ -458,6 +465,17 @@ is unset. The agent API's route still traces three of `public/media/`'s files th
 disk it can write (`docs/agent-api.md`, Pictures): on Vercel it stays off. A standalone package never copies `public/`
 (Next.js asks for it to be copied beside it), and the brands' logos and the photographs of the other folders of
 `public/` are served from there.
+
+On Vercel, also set `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` among the project's environment variables. Without it each
+deployment makes its own action ids, so a form opened before a deployment cannot be sent after it, and each instance
+signs the forms' tokens with a key of its own, so a form sent to an instance other than the one that wrote it is
+answered «Η φόρμα ήταν ανοιχτή πολλή ώρα.» ("The form was open for a long time."); with it, every instance of every
+deployment takes them (Enquiries, Token). Two more things hold there. What the site keeps in memory holds per
+instance: the enquiry limits, the spent tokens and the lock-outs of the password and the API's keys, which each
+instance counts alone and a new one starts from zero. And the agent API, with either key digest set, answers `500` on
+every `/api` request, since its store makes its data folder and `public/media/` before it answers anything and a
+function's disk is read-only: keep `AGENT_API_KEY_SHA256` and `OWNER_API_KEY_SHA256` unset there, and it answers
+`404`.
 
 ## Testing
 

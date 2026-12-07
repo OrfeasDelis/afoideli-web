@@ -362,8 +362,10 @@ own test projects) is not held to one. `tests/e2e/agent-publish.spec.ts` adds it
 before the agent uploads it, as an import would.
 
 On Vercel the pictures are read-only, by the owner's decision: the site there has no writable disk and no
-`public/media`, so the API is to stay off there (set neither key digest). A picture reaches the site through an import:
-the digest, `npm run media:manifest`, `npm run media:upload` and a commit of the records and the list.
+`public/media`, so the API is to stay off there (set neither key digest, and it answers `404`). With either digest set
+there, every `/api` request answers `500`, since the store makes its data folder and `public/media` before the API
+answers anything, and a function's disk is read-only. A picture reaches the site through an import: the digest,
+`npm run media:manifest`, `npm run media:upload` and a commit of the records and the list.
 
 For the API to publish pictures again, a later change would need, at least:
 
@@ -509,8 +511,9 @@ ceiling's lines. A right key's requests refused for its rate limits (`429 rate_l
 most, one line for all of them, so that a key looping past its limits adds a line a minute, not one per request.
 
 These limits are kept in memory: they cover one server process, and a restart, or a switch to a new server process,
-starts them from zero. A copy hosted on the internet also needs a limit at its edge (its proxy or CDN), which is the only
-thing that can slow guessing. An address is the visitor's own only when visitors reach `npm run serve`'s port directly.
+starts them from zero; on Vercel each instance keeps its own, as it keeps the enquiry form's. A copy hosted on the
+internet also needs a limit at its edge (its proxy or CDN), which is the only thing that can slow guessing. An address
+is the visitor's own only when visitors reach `npm run serve`'s port directly.
 Anything on this machine that connects to `npm run serve` on the visitor's behalf, a reverse proxy for HTTPS (nginx,
 Caddy) or an HTTP tunnel (cloudflared, `ngrok http`), makes every visitor arrive from this machine's address, unless
 `npm run serve` is started with `--tunnel`: the front then takes the visitor's address from the last `X-Forwarded-For`
