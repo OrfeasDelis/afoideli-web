@@ -42,7 +42,10 @@ node scripts\media-upload-with-file.ts "%BLOB_ENV%" --apply %PLAN_ARG%
 set "UPLOADED=%errorlevel%"
 echo.
 if exist .media-upload\latest.txt (echo The report, kept in the .media-upload folder: & type .media-upload\latest.txt & echo.) else (echo No report was written. The lines above say why.)
+set "STOREWIDE=0"
+findstr /c:"the store refuses every upload" .media-upload\latest.txt >nul 2>nul && set "STOREWIDE=1"
 if "%UPLOADED%"=="0" (echo Done: nothing failed, and no picture read back differs from this folder's. The report above says how many were sent and read back, and how many were only compared by size.)
 if "%UPLOADED%"=="2" (echo Some pictures in the store differ from this folder's. They are in the report above, and running this again will not replace them: a changed picture should get a new name.)
-if not "%UPLOADED%"=="0" if not "%UPLOADED%"=="2" (echo The upload did not finish. The report above says why: where it stopped on a failure, run this again to take it up where it stopped.)
+if not "%UPLOADED%"=="0" if not "%UPLOADED%"=="2" if "%STOREWIDE%"=="0" (echo The upload did not finish. The report above says why: where it stopped on a failure, run this again to take it up where it stopped.)
+if not "%UPLOADED%"=="0" if "%STOREWIDE%"=="1" (echo The store itself refused the upload, so running this again as it is would only fail again. The report above says what it means and what to do first.)
 pause

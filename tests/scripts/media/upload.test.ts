@@ -418,6 +418,46 @@ describe("a failure", () => {
     expect(summaryLines(report).join("\n")).toContain("stopped: Access denied");
   });
 
+  it("for the whole store, as a private store's, stops at the first file, whatever the requests at a time", async () => {
+    const store = fakeStore();
+    let puts = 0;
+    const refusal = "the store refuses every upload: it is a private store, and the site's pictures must be public";
+    const privateStore: UploadDeps["client"] = {
+      ...store.client,
+      put: async () => {
+        puts += 1;
+        return Promise.reject(new StoreError("fatal", refusal));
+      },
+    };
+    const report = await runUpload(LIST, { ...APPLY, concurrency: 6 }, deps(privateStore));
+    expect(LIST.files.length).toBeGreaterThan(1);
+    expect(puts).toBe(1);
+    expect(report.failures).toHaveLength(1);
+    expect(report.uploaded.files).toBe(0);
+    expect(report.stopped).toBe(refusal);
+    expect(exitCodeOf(report)).toBe(1);
+    expect(summaryLines(report).join("\n")).toContain(`stopped: ${refusal}`);
+  });
+
+  it("sends the rest at the requests at a time asked once the first file went through", async () => {
+    const store = fakeStore();
+    let inFlight = 0;
+    let most = 0;
+    const counted: UploadDeps["client"] = {
+      ...store.client,
+      put: async (pathname, body, options) => {
+        inFlight += 1;
+        most = Math.max(most, inFlight);
+        await new Promise((resolve) => setTimeout(resolve, 1));
+        inFlight -= 1;
+        return store.client.put(pathname, body, options);
+      },
+    };
+    const report = await runUpload(LIST, { ...APPLY, concurrency: 6 }, deps(counted));
+    expect(report.uploaded.files).toBe(LIST.files.length);
+    expect(most).toBe(Math.min(6, LIST.files.length - 1));
+  });
+
   it("of the store's list stops before anything is sent", async () => {
     const store = fakeStore();
     store.failNext("list", new StoreError("fatal", "This store does not exist."));

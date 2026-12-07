@@ -197,6 +197,39 @@ function isNetworkFailure(error: unknown): boolean {
   return typeof code === "string" && NETWORK_CODES.has(code);
 }
 
+/**
+ * The start of every message of an answer that holds for the whole store rather than for one file, which stops the run
+ * at once; upload-images.bat looks for it in the report, so as not to tell the owner to run the same upload again.
+ */
+export const STORE_REFUSES = "the store refuses every upload";
+
+/**
+ * What an answer that holds for the whole store means and what to do, or null for any other answer. @vercel/blob 2.4.0
+ * gives a class to a refused token (BlobAccessError, "forbidden"), a store that does not exist (BlobStoreNotFoundError),
+ * a suspended store (BlobStoreSuspendedError), an expired client token and a token of an environment OIDC is not
+ * enabled for. A public upload to a private store has no class of its own: Vercel answers it as a bad request, which
+ * the library throws as a plain BlobError with Vercel's own words, "Cannot use public access on a private store. The
+ * store is configured with private access.", so it is known by those words.
+ */
+export function storeRefusal(error: unknown, classes: Readonly<Record<string, unknown>>): string | null {
+  const message = error instanceof Error ? error.message : String(error);
+  const is = (name: string): boolean => typeof classes[name] === "function" && error instanceof (classes[name] as new (...args: never[]) => unknown);
+  const said = `(Vercel answered: ${message})`;
+  if (/private store|configured with private access/iu.test(message)) {
+    return `${STORE_REFUSES}: it is a private store, and the site's pictures must be public ${said}. A store's access cannot be changed: in Vercel, create a new Blob store with Public access, put its read-write token in the token file in place of this one, and run the upload again. Nothing more was sent.`;
+  }
+  if (is("BlobAccessError") || is("BlobClientTokenExpiredError") || is("BlobOidcEnvironmentNotAllowedError")) {
+    return `${STORE_REFUSES}: the token was refused ${said}. Copy the store's read-write token again from the store's page in Vercel, put it in the token file in place of this one, and run the upload again. Nothing more was sent.`;
+  }
+  if (is("BlobStoreNotFoundError")) {
+    return `${STORE_REFUSES}: the store the token names does not exist ${said}; it may have been deleted. Create a Blob store with Public access in Vercel, put its read-write token in the token file, and run the upload again. Nothing more was sent.`;
+  }
+  if (is("BlobStoreSuspendedError")) {
+    return `${STORE_REFUSES}: the store is suspended ${said}, as Vercel does for 30 days to a Hobby store past its month's allowances. See the store in Vercel, and do not upload to it until Vercel lifts it. Nothing more was sent.`;
+  }
+  return null;
+}
+
 /** How a failed request to the store is read: retried, tried once more, refused for one file, or the end of the run. */
 export function storeErrorOf(error: unknown, classes: Readonly<Record<string, unknown>>): StoreError {
   if (error instanceof StoreError) return error;
@@ -207,7 +240,8 @@ export function storeErrorOf(error: unknown, classes: Readonly<Record<string, un
     return new StoreError("rate-limited", message, typeof seconds === "number" && seconds > 0 ? seconds * 1000 : null);
   }
   if (/already exists/iu.test(message)) return new StoreError("exists", message);
-  if (is("BlobAccessError") || is("BlobStoreNotFoundError") || is("BlobStoreSuspendedError") || is("BlobClientTokenExpiredError")) return new StoreError("fatal", message);
+  const refusal = storeRefusal(error, classes);
+  if (refusal !== null) return new StoreError("fatal", refusal);
   if (is("BlobRequestAbortedError") || isNetworkFailure(error)) return new StoreError("network", message);
   if (is("BlobServiceNotAvailable") || is("BlobUnknownError")) return new StoreError("transient", message);
   if (is("BlobError")) return new StoreError("item", message);

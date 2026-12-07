@@ -3,10 +3,12 @@
 // Node.js way in reads the file, scripts/media-upload-with-file.ts), so no line of it can show the token; it refuses a
 // file inside the folder; it runs the dry run first and stops on any answer of it but 0 and 2; it uploads only after the
 // owner types a word, and goes past a Hobby account's month only after the owner types that the account is on Pro; it
-// ends with the report's summary and a closing line for each answer the upload can give. These are checks of its text:
+// ends with the report's summary and a closing line for each answer the upload can give, which never tells the owner to
+// run it again when the store itself refused the upload. These are checks of its text:
 // cmd's own reading of it is not run here.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { STORE_REFUSES } from "../../../scripts/media-upload.ts";
 
 const lines = readFileSync("upload-images.bat", "utf8").split("\r\n");
 const code = lines.filter((line) => line.trim() !== "" && !/^rem\b/iu.test(line.trim()));
@@ -19,7 +21,7 @@ describe("upload-images.bat", () => {
   });
 
   it("never reads, sets or shows the token itself: only the Node.js way in reads the file", () => {
-    for (const line of code) expect(line, line).not.toMatch(/BLOB_READ_WRITE_TOKEN=%|%BLOB_READ_WRITE_TOKEN%|type "%BLOB_ENV%"|type %BLOB_ENV%|findstr/u);
+    for (const line of code) expect(line, line).not.toMatch(/BLOB_READ_WRITE_TOKEN=%|%BLOB_READ_WRITE_TOKEN%|type "%BLOB_ENV%"|type %BLOB_ENV%|findstr[^&]*BLOB_ENV/u);
     expect(code.filter((line) => line.includes("%BLOB_ENV%") && line.startsWith("node "))).toEqual([
       'node scripts\\media-upload-with-file.ts "%BLOB_ENV%" --dry-run',
       'node scripts\\media-upload-with-file.ts "%BLOB_ENV%" --apply %PLAN_ARG%',
@@ -65,6 +67,20 @@ describe("upload-images.bat", () => {
     expect(done).toHaveLength(1);
     expect(done[0]).toContain("how many were only compared by size");
     expect(code.filter((line) => line.startsWith('if "%UPLOADED%"=="2" ('))[0]).toContain("will not replace them");
-    expect(code.filter((line) => line.startsWith('if not "%UPLOADED%"=="0" if not "%UPLOADED%"=="2" ('))).toHaveLength(1);
+    expect(code.filter((line) => line.startsWith('if not "%UPLOADED%"=="0" if not "%UPLOADED%"=="2" if "%STOREWIDE%"=="0" ('))).toHaveLength(1);
+  });
+
+  it("tells the owner not to run it again as it is when the store itself refused the upload, which the report says", () => {
+    const report = code.indexOf(code.find((line) => line.includes("type .media-upload\\latest.txt")) ?? "");
+    const reset = code.indexOf('set "STOREWIDE=0"');
+    const found = code.indexOf(`findstr /c:"${STORE_REFUSES}" .media-upload\\latest.txt >nul 2>nul && set "STOREWIDE=1"`);
+    expect(report).toBeGreaterThan(0);
+    expect(reset).toBeGreaterThan(report);
+    expect(found).toBe(reset + 1);
+    const closing = code.filter((line) => line.includes("%UPLOADED%") && line.includes("(echo"));
+    const refused = closing.filter((line) => line.includes('"%STOREWIDE%"=="1"'));
+    expect(refused).toHaveLength(1);
+    expect(refused[0]).toContain("would only fail again");
+    for (const line of closing.filter((each) => each.includes("run this again"))) expect(line, line).toContain('if "%STOREWIDE%"=="0"');
   });
 });

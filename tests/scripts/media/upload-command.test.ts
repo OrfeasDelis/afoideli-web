@@ -17,8 +17,10 @@ import {
   parseUploadArgs,
   PROJECT_DEPS,
   redactor,
+  STORE_REFUSES,
   storeErrorOf,
   storeIdOf,
+  storeRefusal,
   vercelBlobClient,
   type MainDeps,
 } from "../../../scripts/media-upload.ts";
@@ -254,6 +256,35 @@ describe("the parts of the command", () => {
     const own = new StoreError("item", "as it is");
     expect(storeErrorOf(own, classes)).toBe(own);
     expect(storeErrorOf("text", classes)).toMatchObject({ kind: "transient", message: "text" });
+  });
+
+  it("read an answer that holds for the whole store as the end of the run, saying what it means and what to do", () => {
+    class BlobError extends Error {}
+    class BlobAccessError extends BlobError {}
+    class BlobStoreNotFoundError extends BlobError {}
+    class BlobStoreSuspendedError extends BlobError {}
+    class BlobClientTokenExpiredError extends BlobError {}
+    class BlobOidcEnvironmentNotAllowedError extends BlobError {}
+    const classes = { BlobError, BlobAccessError, BlobStoreNotFoundError, BlobStoreSuspendedError, BlobClientTokenExpiredError, BlobOidcEnvironmentNotAllowedError };
+    const privateStore = new BlobError("Vercel Blob: Cannot use public access on a private store. The store is configured with private access.");
+    const said = storeErrorOf(privateStore, classes);
+    expect(said.kind).toBe("fatal");
+    expect(said.message.startsWith(`${STORE_REFUSES}: it is a private store`)).toBe(true);
+    expect(said.message).toContain("(Vercel answered: Vercel Blob: Cannot use public access on a private store.");
+    expect(said.message).toContain("A store's access cannot be changed: in Vercel, create a new Blob store with Public access, put its read-write token in the token file");
+    expect(storeErrorOf(new BlobAccessError("Vercel Blob: Access denied, please provide a valid token for this resource."), classes).message).toMatch(new RegExp(`^${STORE_REFUSES}: the token was refused`, "u"));
+    expect(storeErrorOf(new BlobClientTokenExpiredError("expired"), classes).message).toMatch(/: the token was refused/u);
+    expect(storeErrorOf(new BlobOidcEnvironmentNotAllowedError("oidc"), classes).message).toMatch(/: the token was refused/u);
+    expect(storeErrorOf(new BlobStoreNotFoundError("Vercel Blob: This store does not exist."), classes).message).toMatch(new RegExp(`^${STORE_REFUSES}: the store the token names does not exist`, "u"));
+    expect(storeErrorOf(new BlobStoreSuspendedError("Vercel Blob: This store has been suspended."), classes).message).toMatch(new RegExp(`^${STORE_REFUSES}: the store is suspended`, "u"));
+    for (const error of [new BlobAccessError("x"), new BlobStoreNotFoundError("x"), new BlobStoreSuspendedError("x"), privateStore]) {
+      expect(storeErrorOf(error, classes).kind).toBe("fatal");
+      expect(storeRefusal(error, classes)).toContain("Nothing more was sent.");
+    }
+    // Another bad request is the one file's, not the store's.
+    expect(storeRefusal(new BlobError("Vercel Blob: Content type mismatch, image/x is not allowed."), classes)).toBeNull();
+    expect(storeErrorOf(new BlobError("Vercel Blob: Content type mismatch, image/x is not allowed."), classes).kind).toBe("item");
+    expect(storeRefusal("text", classes)).toBeNull();
   });
 });
 

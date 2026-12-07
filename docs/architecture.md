@@ -221,11 +221,16 @@ go past them is refused unless `--plan=pro` states that the account is on Pro. `
 advanced and 15 simple operations a second, under its 15 and 20; Pro's 50 and 80 when none is stated. The client's own
 retries are turned off (`VERCEL_BLOB_RETRIES=0`) and every call has a 60-second limit, so that the command's own tries
 alone run: a refusal for the rate or a passing fault up to six times, after the wait the store names; a request the
-network fails twice; and three files failed by the network in a row stop the run. A journal in `.media-upload/` lets an
-interrupted run take up where it stopped, and each run's report (JSON and a summary) is written there too, git-ignored.
-It exits 1 on a failure and 2 on a conflict. `upload-images.bat` runs it on the owner's computer from a token file
-outside the repository: a dry run first, then the upload only after he types UPLOAD and says which plan the account is
-on, `--plan=pro` only when he types PRO.
+network fails twice; and three files failed by the network in a row stop the run. An answer that holds for the whole
+store stops it at once, with what it means and what to do: a public upload to a private store (a store's access cannot
+be changed, so a new Public store and its token are needed), a refused token, a store that does not exist or one
+suspended; the first file is sent alone, so such an answer comes before a second is sent. No call of the library tells a
+dry run whether a store is public, so a private store shows only at the first upload. A journal in `.media-upload/` lets
+an interrupted run take up where it stopped, and each run's report (JSON and a summary) is written there too,
+git-ignored. It exits 1 on a failure and 2 on a conflict. `upload-images.bat` runs it on the owner's computer from a
+token file outside the repository: a dry run first, then the upload only after he types UPLOAD and says which plan the
+account is on, `--plan=pro` only when he types PRO; when the store itself refused the upload, its closing line does not
+tell him to run it again as it is.
 
 ## Pages and templates
 

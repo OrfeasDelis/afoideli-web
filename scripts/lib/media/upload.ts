@@ -493,16 +493,15 @@ export async function runUpload(manifest: MediaManifest, options: UploadOptions,
     if (overwriting.size > 0) conflicts.splice(0, conflicts.length, ...conflicts.filter((conflict) => !overwriting.has(conflict.pathname)));
     const jobs = [...missing.map((entry) => ({ entry, overwrite: false })), ...replaced.map((entry) => ({ entry, overwrite: true }))];
     let done = 0;
-    await eachLimited(
-      jobs,
-      options.concurrency,
-      async ({ entry, overwrite }) => {
-        await upload(entry, overwrite);
-        done += 1;
-        if (done % 100 === 0 || done === jobs.length) deps.log(`  ${done} of ${jobs.length} sent`);
-      },
-      () => stopped !== null,
-    );
+    const send = async ({ entry, overwrite }: (typeof jobs)[number]): Promise<void> => {
+      await upload(entry, overwrite);
+      done += 1;
+      if (done % 100 === 0 || done === jobs.length) deps.log(`  ${done} of ${jobs.length} sent`);
+    };
+    // The first file goes alone: an answer that holds for the whole store (a private store, a refused token) then stops
+    // the run before a second file is sent, rather than after a file of each request at a time.
+    await eachLimited(jobs.slice(0, 1), 1, send, () => stopped !== null);
+    await eachLimited(jobs.slice(1), options.concurrency, send, () => stopped !== null);
   }
 
   const total = (list: readonly ManifestEntry[]) => ({ files: list.length, bytes: list.reduce((sum, entry) => sum + entry.bytes, 0) });
