@@ -53,12 +53,12 @@ the developer who works on it: how to run it, where things are, and what will su
 | Topic | In short |
 | --- | --- |
 | **What it is** | A catalogue of the makers the business carries, with each collection's and product's technical data and files, the two showrooms, and enquiry forms that send one email to the shop. |
-| **Stage** | Built and browsable in both languages; in review, not launched. All 1,248 records have the status `review`; none is `published`. |
+| **Stage** | Built and browsable in both languages; in review, not launched. All 1,247 records have the status `review`; none is `published`. |
 | **Languages** | Greek at the root, English under `/en`. Every text exists in both. |
 | **What a visitor does** | Browses by category, by space (bathroom, kitchen, floors and walls, outdoors), by brand or by collection; searches; keeps a list; asks for information, samples, help with a project or a showroom visit. |
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
-| **The catalogue** | 22 brands, 181 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
-| **Pages** | 2,560 pages, 1,280 in each language, as the site check (`npm run verify`) crawls a build. |
+| **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
+| **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
 | **Tests** | 5,992 unit tests in 431 files, 28 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
@@ -92,12 +92,12 @@ Screens of a production build of this repository, in Greek, at the review stage.
 
 ### Scope
 
-**Built**, in Greek and in English, 1,280 pages each:
+**Built**, in Greek and in English, 1,279 pages each:
 
 - **Home**: the opener with five product worlds, the categories by kind and by space, the company band with its line of
   brands, the services, the two showrooms.
 - **The catalogue**: 14 category pages and the 14 sub-category pages that hold something; 4 spaces; the Collections
-  index and 181 collection pages, each in the layout of its product family; 1,034 product sheets; the Brands index and 22
+  index and 180 collection pages, each in the layout of its product family; 1,034 product sheets; the Brands index and 22
   brand pages. Two configurators stand inside their collection pages: Ceramica Cielo Itaca and Zucchetti Octo X.
 - **Visiting and asking**: the Showrooms index and a page for each showroom; Contact, with four kinds of request
   (information, samples, a project, a showroom visit); the request band on every collection and product page; the
@@ -280,11 +280,11 @@ should build one.
 
 ### The catalogue
 
-22 brands, 181 collections and 1,043 products. Every figure below is counted from the records in `content/`.
+22 brands, 180 collections and 1,043 products. Every figure below is counted from the records in `content/`.
 
 | Category | Κατηγορία | Collection layout | Collections | Products |
 | --- | --- | --- | ---: | ---: |
-| Tiles | Πλακάκια | tile | 149 | 551 |
+| Tiles | Πλακάκια | tile | 148 | 551 |
 | Natural materials | Φυσικά υλικά | tile | 1 | 0 |
 | Sanitary ware | Είδη υγιεινής | fittings | 4 | 47 |
 | Taps | Μπαταρίες | fittings | 6 | 256 |
@@ -298,10 +298,10 @@ should build one.
 | Wall panels | Πάνελ τοίχου | tile | 7 | 88 |
 | Sunbreaks | Σκίαστρα | tile | 1 | 1 |
 | Accessories | Αξεσουάρ | fittings | 3 | 29 |
-| **14 categories** | | | **181** | **1,039** |
+| **14 categories** | | | **180** | **1,039** |
 
 The categories stand in the menu's order. A product is counted under its own category: four of Itaca's fittings name
-none, which makes 1,043, and 50 of Zucchetti's taps and accessories belong to no collection. Twenty-nine collections
+none, which makes 1,043, and 50 of Zucchetti's taps and accessories belong to no collection. Twenty-eight collections
 have no product records of their own; their pages show the range, sizes and codes the collection record holds. The 9
 kitchen products are Poetica's compositions, which have no page of their own. The labels «Φυσικά υλικά» and «Πάνελ
 τοίχου», and 14 of the 27 sub-category labels, await the owner's confirmation.
@@ -341,7 +341,7 @@ kitchen products are Poetica's compositions, which have no page of their own. Th
 
 A collection names its own sub-category; a sanitary product is filed by the words of its type line. Only the
 sub-categories of tiles, sanitary ware and natural materials have pages, and only while they hold something; an empty
-one is hidden from the menu. Of the 149 tile collections, 66 name no look.
+one is hidden from the menu. Of the 148 tile collections, 65 name no look.
 </details>
 
 **Families and layouts.** A collection's page takes the layout of its record's category (`FAMILIES` in
@@ -350,7 +350,7 @@ brand.
 
 | Layout | Families | Collections | What leads the page |
 | --- | --- | ---: | --- |
-| tile | tiles, natural materials, wellness, radiators, parquet, wall panels, sunbreaks | 161 | The material. An opener photograph (natural materials open on their name), a sideways row of photographs, the options as 4:5 slabs on the range band (parquet: whole planks in the widest frame), then the products. |
+| tile | tiles, natural materials, wellness, radiators, parquet, wall panels, sunbreaks | 160 | The material. An opener photograph (natural materials open on their name), a sideways row of photographs, the options as 4:5 slabs on the range band (parquet: whole planks in the widest frame), then the products. |
 | fittings | taps, sanitary ware, bathroom furniture, mirrors, accessories | 19 | The products. A head with the designer and the finishes, then product cells four across, grouped by use (taps) or by piece (sanitary ware), each group showing its first eight, then «Εμφάνιση όλων (n)». |
 | kitchen | kitchens | 1 | The compositions, two across, then the door types and the words. Kitchens are made to measure, so nothing is picked on the page, and the action books a design appointment. |
 | standard | any category without a family; today only shower enclosures, which holds nothing | 0 | The standard sections in one order: range, sizes, products, configurations, codes, configurator, editorial, documents. |
@@ -376,7 +376,7 @@ without a page.
 | Euval | Matheria | 0 |
 | Fantini | Nostromo | 42 |
 | Fima | Slide, Snap | 88 |
-| Florim | Araldica, Archeologie, Ardoise, Artifact, Atmosphères, Authentic Luxe, B&W_Marble, Biotech, Buildtech/2.0, Casual Life, Cement, Chimera, Color, Compatta, Coretech, Crayons, Cromatica, Earthtech, Easy Life, Eccentric Luxe, Elemental Stone, Essential Mood, Euridice, FLORIM skin, Flowtech, Formatech, Glam Luxe, Heritage Luxe, I Filati, I Marmi, Iconic Life, Industrial, La Roche, Lapis, Les Origines, Maps, Marble, Match-Up, Matières, Matrice, Metal, Mystic Luxe, Natural Stone, Nature Mood, Neutra 6.0, Oaky Life, Onyx&More, Plimatech, Policroma, Rawtech, Rêves, Rilievi, Rinascenza, Rock Salt, Segnature, Sensi, SensiColore, SensiEtna, SensiTerre, SensiVenezia, Stone, Stone Life, Stones & More 2.0, Stontech/4.0, Storie, Tesori, Timeless, Tonalia, Trav3rse Life, Walks/1.0, Wooden Tile, Woodslate Life | 364 |
+| Florim | Araldica, Archeologie, Ardoise, Artifact, Atmosphères, Authentic Luxe, B&W_Marble, Biotech, Buildtech/2.0, Casual Life, Cement, Chimera, Color, Compatta, Coretech, Crayons, Cromatica, Earthtech, Easy Life, Eccentric Luxe, Elemental Stone, Essential Mood, Euridice, FLORIM skin, Flowtech, Formatech, Glam Luxe, Heritage Luxe, I Filati, I Marmi, Iconic Life, Industrial, La Roche, Les Origines, Maps, Marble, Match-Up, Matières, Matrice, Metal, Mystic Luxe, Natural Stone, Nature Mood, Neutra 6.0, Oaky Life, Onyx&More, Plimatech, Policroma, Rawtech, Rêves, Rilievi, Rinascenza, Rock Salt, Segnature, Sensi, SensiColore, SensiEtna, SensiTerre, SensiVenezia, Stone, Stone Life, Stones & More 2.0, Stontech/4.0, Storie, Tesori, Timeless, Tonalia, Trav3rse Life, Walks/1.0, Wooden Tile, Woodslate Life | 364 |
 | Inda | Testadura | 21 |
 | Kronos | Block, Carrière du Kronos, Crush, Essence, Giant, Kore, Le Reverse, Les Bois, Materia, Metallique, Nativa, Piasentina Stone, Pierre Vive, Prima Materia, Rocks, Talco, Terra Crea, Wood Side | 72 |
 | Mutina | DIN, Emisferi, Faces & Figures | 9 |
@@ -388,7 +388,7 @@ without a page.
 | WOW Design | 3D Bars, Abbey Stone, Alchemist, Aqua, Aquarelle, Bejmat, Bits, Casablanca, Casbah, Colour Notes, Cottage, Crafted, Cross Cut, Drops, Ensō, Faces, Fayenza, FEZ, Gea, Glow, Grace, Gradient, Halo, Icon, London Calling, Love Affairs, Marble, Melange, Mestizaje, Micare, Nagare, Nouvelle, Potters, Pottery, Pure, Raster, Rebels, Reef, Roots, Sabil, Skin, Solid, Stardust, Stripes, Sukabumi, Sweet Bars, Terre, Tesserae, Texiture, Trencadis, Twin Peaks, Twister, Vestige, Yōko, Zellige Hexa | 93 |
 | Zebis | Smile | 20 |
 | Zucchetti | Octo X, Veloce | 133 |
-| **22 brands** | **181 collections** | **1,043** |
+| **22 brands** | **180 collections** | **1,043** |
 
 ### Architecture
 
@@ -693,8 +693,9 @@ scraping/
   _fetch/fetch.py          downloads the files the collectors list, politely
 ```
 
-**Collected so far.** 174 collection folders under 23 brand folders. 177 collections are digested; 4 are kept by hand
-until they are collected again; 3 folders have no record yet.
+**Collected so far.** 174 collection folders under 23 brand folders. 176 collections are digested; 4 are kept by hand
+until they are collected again; 4 folders have no record: three not yet, and Florim's Lapis, left out on the owner's
+word of 2026-12-07.
 
 | Folder under `scraping/` | Collections | Family | Products | How it is kept |
 | --- | --- | --- | ---: | --- |
@@ -746,7 +747,7 @@ until they are collected again; 3 folders have no record yet.
 | `FLORIM/ICONIC-LIFE/` | Florim Iconic Life | Tiles | 4 | digested |
 | `FLORIM/INDUSTRIAL/` | Florim Industrial | Tiles | 14 | digested |
 | `FLORIM/LA-ROCHE/` | Florim La Roche | Tiles | 11 | digested |
-| `FLORIM/LAPIS/` | Florim Lapis | Tiles | 0 | digested |
+| `FLORIM/LAPIS/` | none | | | collected, sidecar written; left out of the site on the owner's word of 2026-12-07, «Leave Lapis out» |
 | `FLORIM/LES-ORIGINES/` | Florim Les Origines | Tiles | 7 | digested |
 | `FLORIM/MAPS/` | Florim Maps | Tiles | 4 | digested |
 | `FLORIM/MARBLE/` | Florim Marble | Tiles | 0 | digested |
