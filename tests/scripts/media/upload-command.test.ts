@@ -109,6 +109,19 @@ describe("the environment", () => {
     const redact = redactor(TOKEN);
     expect(redact(`failed with ${TOKEN} and Zx9secretSECRETsecret0 again`)).toBe("failed with [the token] and [the token] again");
     expect(redact("nothing secret here")).toBe("nothing secret here");
+    // A secret part may hold underscores: all of it after vercel_blob_rw_<store id>_ is the secret.
+    const underscored = "vercel_blob_rw_abc123_Zx9_secret_SECRET_s0";
+    expect(redactor(underscored)("the secret Zx9_secret_SECRET_s0 alone")).toBe("the secret [the token] alone");
+    // Another token shaped text, pasted somewhere, is not shown either.
+    expect(redact("and vercel_blob_rw_other99_AAAAaaaa1111 too")).toBe("and [a token] too");
+  });
+
+  it("never repeats a token typed where an argument or a file's name goes", async () => {
+    expect(() => parseUploadArgs([TOKEN])).toThrow("unknown argument [a token]");
+    const err: string[] = [];
+    expect(await withFile([TOKEN], { root: tempDir(), upload: vi.fn(async () => 0), err: (line) => void err.push(line), env: {} })).toBe(1);
+    expect(err.join("\n")).toContain("no token file at [a token]");
+    expect(err.join("\n")).not.toContain("Zx9secret");
   });
 });
 

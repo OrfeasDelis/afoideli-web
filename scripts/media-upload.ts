@@ -31,6 +31,7 @@ import { pathToFileURL } from "node:url";
 import { MEDIA_MANIFEST_PATH, MediaManifestError, readMediaManifest } from "../lib/content/sources/media-manifest.ts";
 import type { MediaManifest } from "../lib/content/sources/media-manifest.ts";
 import { hasMediaFolder, MediaScanError, scanMediaFolder } from "./lib/media/manifest.ts";
+import { maskTokens } from "./lib/media/token-file.ts";
 import {
   exitCodeOf,
   runUpload,
@@ -68,7 +69,7 @@ export function parseUploadArgs(argv: readonly string[]): UploadOptions {
     else if (arg === "--plan=hobby" || arg === "--plan=pro") plan = arg === "--plan=pro" ? "pro" : "hobby";
     else if (arg.startsWith("--plan=")) throw new Error("--plan is hobby or pro, the plan of the Vercel account that holds the store");
     else if (/^--concurrency=\d+$/u.test(arg)) concurrency = Number(arg.slice("--concurrency=".length));
-    else throw new Error(`unknown argument ${arg}`);
+    else throw new Error(`unknown argument ${maskTokens(arg)}`);
   }
   if (apply && dryRun) throw new Error("--apply and --dry-run cannot go together");
   if (overwriteChanged && !apply) throw new Error("--overwrite-changed replaces files, so it goes with --apply");
@@ -98,13 +99,17 @@ export function environmentProblem(env: Readonly<Record<string, string | undefin
   return null;
 }
 
-/** Every message as it may be shown: the token, and its secret part on its own, replaced by words. */
+/**
+ * Every message as it may be shown: the token, and its secret part on its own (everything after
+ * vercel_blob_rw_<store id>_, which may itself hold underscores), replaced by words, and anything else shaped as a token.
+ */
 export function redactor(token: string): (text: string) => string {
-  const secret = token.slice(token.lastIndexOf("_") + 1);
+  const id = storeIdOf(token);
+  const secret = id === null ? token : token.slice(`vercel_blob_rw_${id}_`.length);
   return (text) => {
     let out = text;
     for (const part of [token, secret]) if (part.length >= 8) out = out.split(part).join("[the token]");
-    return out;
+    return maskTokens(out);
   };
 }
 

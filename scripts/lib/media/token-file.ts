@@ -10,6 +10,16 @@ const NAME = "BLOB_READ_WRITE_TOKEN";
 const LINE = /^(?:export\s+)?BLOB_READ_WRITE_TOKEN\s*=(.*)$/u;
 /** A store's read-write token, as scripts/media-upload.ts checks it again. */
 const TOKEN = /^vercel_blob_rw_[A-Za-z0-9]+_[A-Za-z0-9_-]{8,}$/u;
+/** Anything shaped as a token, anywhere in a text. */
+const ANY_TOKEN = /vercel_blob_rw_[A-Za-z0-9]+_[A-Za-z0-9_-]+/gu;
+
+/**
+ * A text as it may be shown: anything shaped as a store's token replaced by words, for the messages that repeat what was
+ * typed (an argument, a file's name), where a token pasted by mistake would otherwise be shown.
+ */
+export function maskTokens(text: string): string {
+  return text.replace(ANY_TOKEN, "[a token]");
+}
 
 /** The file's text: UTF-16 where its byte-order mark says so, else UTF-8, without the mark. */
 export function decodeTokenFile(bytes: Uint8Array): string {

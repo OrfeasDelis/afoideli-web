@@ -8,7 +8,7 @@
 import { readFileSync, realpathSync } from "node:fs";
 import { join, posix, win32 } from "node:path";
 import { pathToFileURL } from "node:url";
-import { tokenFromText, decodeTokenFile } from "./lib/media/token-file.ts";
+import { decodeTokenFile, maskTokens, tokenFromText } from "./lib/media/token-file.ts";
 import { main as upload } from "./media-upload.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
@@ -35,6 +35,8 @@ export const PROJECT_DEPS: WithFileDeps = { root: ROOT, upload: (argv) => upload
 
 export async function main(argv: readonly string[] = process.argv.slice(2), deps: WithFileDeps = PROJECT_DEPS): Promise<number> {
   const [file, ...rest] = argv;
+  // The file's name as messages repeat it: a token pasted in its place by mistake is not shown.
+  const named = maskTokens(file ?? "");
   if (file === undefined || file.startsWith("--")) {
     deps.err(`media:upload: name the token file first\n${USAGE}`);
     return 1;
@@ -43,23 +45,23 @@ export async function main(argv: readonly string[] = process.argv.slice(2), deps
   try {
     real = realpathSync(file);
   } catch {
-    deps.err(`media:upload: no token file at ${file}: put the line BLOB_READ_WRITE_TOKEN=<the token> in a file outside this folder, and name it`);
+    deps.err(`media:upload: no token file at ${named}: put the line BLOB_READ_WRITE_TOKEN=<the token> in a file outside this folder, and name it`);
     return 1;
   }
   if (isInside(realpathSync(deps.root), real)) {
-    deps.err(`media:upload: the token file ${file} is inside the project's folder, where it could reach a commit: move it out of the folder, then name it again`);
+    deps.err(`media:upload: the token file ${named} is inside the project's folder, where it could reach a commit: move it out of the folder, then name it again`);
     return 1;
   }
   let text: string;
   try {
     text = decodeTokenFile(readFileSync(real));
   } catch {
-    deps.err(`media:upload: the token file ${file} cannot be read`);
+    deps.err(`media:upload: the token file ${named} cannot be read`);
     return 1;
   }
   const result = tokenFromText(text);
   if (!result.ok) {
-    deps.err(`media:upload: ${file}: ${result.problem}`);
+    deps.err(`media:upload: ${named}: ${result.problem}`);
     return 1;
   }
   deps.env.BLOB_READ_WRITE_TOKEN = result.token;
