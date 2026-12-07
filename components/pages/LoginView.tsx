@@ -1,8 +1,8 @@
 // The password page (app/[locale]/login/page.tsx; lib/security/password-gate.ts), drawn as the site's error page without
 // its frame is (components/site/FramelessError.tsx): inside .ad-page, in the page's margin, from the site's own classes
 // and components alone. No header, menu, footer or search, whose links would all lead back here; no fact about the
-// business. In order: the supplied logo of the page's language, an image named by its lockup's text since it links
-// nowhere; the page's one h1; one line of what to do; the form, a plain HTML post to the page's own address (the proxy
+// business. In order: the supplied logo of the page's language at the header's width (.ad-logo), an image named by its
+// lockup's text since it links nowhere; the page's one h1; one line of what to do; the form, a plain HTML post to the page's own address (the proxy
 // reads it, so it works with scripts off), holding the error summary after a refused password, the password field with
 // its visible label and the one filled button; and the language switch, «EL» and «EN», between the two password pages,
 // each carrying where the visitor was going. The page's words are in messages (site.login).
@@ -52,7 +52,7 @@ export function LoginView({ locale, next, problem }: LoginViewProps): ReactEleme
   return (
     <main id="main" className="site-main">
       <div className="ad-wrap ad-stack">
-        <Logo />
+        <Logo className="ad-logo" />
         <h1 className="ad-h1" id={TITLE_ID}>
           {t("title")}
         </h1>

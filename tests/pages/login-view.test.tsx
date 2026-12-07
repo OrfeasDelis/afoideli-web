@@ -38,6 +38,8 @@ describe.each(["el", "en"] as const)("the password page in %s", (locale) => {
     expect(logo.getAttribute("alt")).toBe(words.tpl.footer.logoAlt);
     expect(logo.getAttribute("src")).toContain(locale === "el" ? "afoideli-logo-gr-ink" : "afoideli-logo-en-ink");
     expect(logo.closest("a")).toBeNull();
+    // The logo's own class draws it at the header's width (styles/components/logo.css), as no placing component does here.
+    expect(logo.className).toBe("ad-logo");
     const headings = main.querySelectorAll("h1");
     expect(headings).toHaveLength(1);
     expect(headings[0]?.textContent).toBe(words.site.login.title);

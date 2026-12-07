@@ -3,7 +3,8 @@
 // it is the link home, named by the link (tpl.header.logoLabel), so its image is decorative (alt=""); where it links
 // nowhere, as in a footer, it is an image named by the lockup's text (tpl.footer.logoAlt). Both forms write the display
 // size the original templates write; the component that places the logo sizes it with CSS (.ad-header__logo,
-// .ad-footer__brand img). The original templates load it at once (no loading attribute), so it is eager here too.
+// .ad-footer__brand img), or gives the image the logo's own class, .ad-logo, at the header's width, as the password page
+// does. The original templates load it at once (no loading attribute), so it is eager here too.
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
@@ -29,6 +30,8 @@ export interface LogoAsLinkProps extends LogoBaseProps {
 /** A logo that links nowhere, as in the footer. */
 export interface LogoAsImageProps extends LogoBaseProps {
   readonly href?: undefined;
+  /** The image's class, where no placing component sizes it: ad-logo. */
+  readonly className?: string;
 }
 
 export type LogoProps = LogoAsLinkProps | LogoAsImageProps;
@@ -38,7 +41,7 @@ export function Logo(props: LogoProps): ReactElement {
   const locale = useLocale();
   const lockup = lockupFor(locale, props.ground ?? "light");
   if (props.href === undefined) {
-    return <Image src={lockup} alt={t("footer.logoAlt")} {...LOGO_DISPLAY_SIZE} loading="eager" />;
+    return <Image className={props.className} src={lockup} alt={t("footer.logoAlt")} {...LOGO_DISPLAY_SIZE} loading="eager" />;
   }
   return (
     <Link className={props.className} href={props.href} aria-label={t("header.logoLabel")}>
