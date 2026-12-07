@@ -12,7 +12,7 @@ import type { Changeset, Operation, PutMedia } from "../../../lib/agent-api/chan
 import { AgentApiError } from "../../../lib/agent-api/errors.ts";
 import { blockingActions } from "../../../lib/agent-api/pdf-actions.ts";
 import { readRecord } from "../../../lib/agent-api/records.ts";
-import { validateChangeset } from "../../../lib/agent-api/validation.ts";
+import { pictureListOf, validateChangeset } from "../../../lib/agent-api/validation.ts";
 import { formatProblems, summarize } from "../../../lib/content/problems.ts";
 import type { Problem } from "../../../lib/content/problems.ts";
 import { addressesIn, addressLines } from "./addresses.ts";
@@ -107,7 +107,10 @@ export async function reviewChangeset(services: ApiServices, id: string): Promis
   // A decided changeset is not checked again: a published one's uploads are on the site and its copies of them are gone.
   if (changeset.state === "published") return [...lines, "", "Published: not validated again (what it put is on the site, and its copies of the photographs and documents are gone)."];
   if (changeset.state === "rejected") return [...lines, "", "Rejected: not validated again."];
-  const problems = await validateChangeset({ store: services.store, changesets: services.changesets, stage: services.config.stage }, changeset);
+  const problems = await validateChangeset(
+    { store: services.store, changesets: services.changesets, stage: services.config.stage, pictureList: pictureListOf(services.config.contentDir) },
+    changeset,
+  );
   lines.push("", problems.length === 0 ? "Validation against the site as it is now: no problems." : `Validation against the site as it is now: ${summarize(problems)}`);
   if (problems.length > 0) lines.push(problemLines(problems));
   return lines;

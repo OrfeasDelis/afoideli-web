@@ -14,6 +14,7 @@ import { inlineChecks } from "./checks.ts";
 import type { Found } from "./checks.ts";
 import { LOWEST_PRIORITY, MAX_PROBLEMS } from "./limits.ts";
 import { createFsStore } from "./store/fs-store.ts";
+import { pictureListOf } from "./validation.ts";
 
 const port = parentPort;
 if (port === null) throw new Error("check-worker: run it as a worker thread (lib/agent-api/check-runner.ts)");
@@ -26,7 +27,7 @@ if (process.platform === "linux") {
 }
 const target = workerData as CheckTarget;
 const store = await createFsStore(target);
-const checks = inlineChecks(store, changesetRepo(store.data), target.stage);
+const checks = inlineChecks(store, changesetRepo(store.data), target.stage, pictureListOf(target.contentDir));
 
 const first = (all: Found): Found => ({ problems: all.problems.slice(0, MAX_PROBLEMS), count: all.count });
 

@@ -10,9 +10,9 @@
 // that holds public/media: the agent API checks a changeset against the pictures on its disk (docs/agent-api.md).
 //
 // The site shows a picture only when its picture list names it (lib/content/sources/media-manifest.ts), and the API adds
-// nothing to the list: a later change will (docs/agent-api.md, "Pictures"). So the release's own list names the
-// photograph before the agent uploads it, as npm run media:manifest names a picture an import writes; the API's upload,
-// publish, switch and revert are what this test proves.
+// nothing to the list (a later change will: docs/agent-api.md, "Pictures"), so it refuses a record naming a picture the
+// list lacks. So the release's own list names the photograph before the agent uploads it, as npm run media:manifest
+// names a picture an import writes; the API's upload, publish, switch and revert are what this test proves.
 import { spawn, type ChildProcess } from "node:child_process";
 import { createHash, randomBytes } from "node:crypto";
 import { copyFileSync, cpSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";

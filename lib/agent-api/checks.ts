@@ -64,10 +64,10 @@ export function listingOf(files: ContentFiles): ListedFile[] {
   });
 }
 
-/** The checks on the calling thread, over the store as it is when each is asked for. */
-export function inlineChecks(store: AgentStore, changesets: ChangesetRepo, stage: Stage): Checks {
+/** The checks on the calling thread, over the store as it is when each is asked for; a changeset's records held to `pictureList`. */
+export function inlineChecks(store: AgentStore, changesets: ChangesetRepo, stage: Stage, pictureList?: string): Checks {
   return {
-    changeset: async (changeset) => found(await validateChangeset({ store, changesets, stage }, changeset)),
+    changeset: async (changeset) => found(await validateChangeset({ store, changesets, stage, ...(pictureList === undefined ? {} : { pictureList }) }, changeset)),
     site: async () => found(checkContent(await store.content.snapshot(), { stage, publicFiles: store.media.publicFiles() }).problems),
     planned: async (planned) =>
       found(checkContent(plannedContent(await store.content.snapshot(), planned), { stage, publicFiles: plannedPublicFiles(store.media.publicFiles(), planned) }).problems),

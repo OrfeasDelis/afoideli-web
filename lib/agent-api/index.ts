@@ -15,6 +15,7 @@ import { createLimiters, handleRequest } from "./handler.ts";
 import type { ApiDeps } from "./handler.ts";
 import { publishRepo } from "./publish-record.ts";
 import { createFsStore } from "./store/fs-store.ts";
+import { pictureListOf } from "./validation.ts";
 
 export interface ServicesOptions {
   /** The project's root: the whole-site checks then run in a worker over its source; in place when it is absent. */
@@ -26,7 +27,7 @@ export async function createServices(config: NonNullable<ReturnType<typeof confi
   const store = await createFsStore(config);
   const changesets = changesetRepo(store.data);
   const { contentDir, publicDir, dataDir, stage } = config;
-  const checks = options.workerRoot === undefined ? inlineChecks(store, changesets, stage) : workerChecks({ contentDir, publicDir, dataDir, stage }, options.workerRoot);
+  const checks = options.workerRoot === undefined ? inlineChecks(store, changesets, stage, pictureListOf(contentDir)) : workerChecks({ contentDir, publicDir, dataDir, stage }, options.workerRoot);
   return { config, store, changesets, publishes: publishRepo(store.data), checks, now };
 }
 
