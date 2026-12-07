@@ -31,8 +31,10 @@
 // the server encrypts an action's bound values with it. Unset, each build makes a key of its own, so the enquiry form's
 // action changes its id with every release in a new folder and a form opened before the release cannot be sent after it.
 // Set once in the environment file that every build and every server reads, the ids stay the same. It is checked here
-// for the form Next.js needs (32 bytes in base64, an AES-256 key, as Next.js makes its own), never repeated in an error,
-// and not part of Env: the site's own code never reads it.
+// for the form Next.js needs (32 bytes in base64, an AES-256 key, as Next.js makes its own) and never repeated in an
+// error. It is not part of Env, so that no Env the site passes around holds it: the site's own code reads it only
+// through serverActionsKey, to derive from it the key that signs the enquiry forms' tokens (lib/mail/form-token.ts),
+// never to use it as it is.
 import { isIP } from "node:net";
 import { z } from "zod";
 import { STAGES } from "./content/constants.ts";
@@ -86,6 +88,7 @@ const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS, ACT
 /** 32 bytes in base64 with its padding: 43 characters of the standard alphabet and "=", which atob reads as 32 bytes. */
 const ACTIONS_KEY_PATTERN = /^[A-Za-z0-9+/]{43}=$/u;
 const ACTIONS_KEY_HOWTO = `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`;
+const ACTIONS_KEY_PROBLEM = `must be 32 random bytes in base64 (44 characters, the last one =), the same for every build: make it once with ${ACTIONS_KEY_HOWTO}`;
 
 /** The most addresses ENQUIRY_TO names: every enquiry goes to each of them. */
 export const MAX_ENQUIRY_RECIPIENTS = 5;
@@ -251,7 +254,7 @@ const EnvSchema = z
       trimmed,
       z
         .string()
-        .regex(ACTIONS_KEY_PATTERN, { error: `must be 32 random bytes in base64 (44 characters, the last one =), the same for every build: make it once with ${ACTIONS_KEY_HOWTO}` })
+        .regex(ACTIONS_KEY_PATTERN, { error: ACTIONS_KEY_PROBLEM })
         .optional(),
     ),
   })
@@ -318,6 +321,18 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
 /** The environment of this process, read and validated on every call. */
 export function getEnv(): Env {
   return parseEnv(process.env);
+}
+
+/**
+ * Next.js's Server Actions key (NEXT_SERVER_ACTIONS_ENCRYPTION_KEY) as its 32 bytes, or null while it is not set: what
+ * the enquiry forms derive the key of their tokens from (lib/mail/form-token.ts), read alone from `source`, the
+ * process's environment by default. A value of another form fails closed (EnvError), naming the setting, never the value.
+ */
+export function serverActionsKey(source: Readonly<Record<string, string | undefined>> = process.env): Buffer | null {
+  const value = source[ACTIONS_KEY]?.trim() ?? "";
+  if (value === "") return null;
+  if (!ACTIONS_KEY_PATTERN.test(value)) throw new EnvError([`${ACTIONS_KEY}: ${ACTIONS_KEY_PROBLEM}`]);
+  return Buffer.from(value, "base64");
 }
 
 export type SiteAccessEnv = Pick<Env, "SITE_ACCESS_PASSWORD_SHA256" | "SITE_ACCESS_SUPERVISOR_SHA256" | "SITE_PASSWORD">;
