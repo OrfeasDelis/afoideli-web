@@ -27,6 +27,11 @@ screenshots/
 # back, with the store's address. They stay on the computer that uploads.
 .media-upload/
 
+# The records' pictures: the digest writes them into public/media, npm run media:manifest lists them in
+# generated/media-manifest.json, which is committed, and npm run media:upload puts them in the picture store the site
+# shows them from with MEDIA_BASE_URL set (docs/architecture.md, Pictures). The rest of public/ stays in git.
+public/media/
+
 # Reference images and pages: evidence of patterns only, publication rights unknown (CLAUDE.md, section 1)
 reference/
 product-pages-drafts/
