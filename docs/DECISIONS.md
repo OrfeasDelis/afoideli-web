@@ -2747,3 +2747,248 @@ Brands (22), products (1,043), product sheets (1,034), the collection folders (1
 - **For the hand-over**: the tracker, to be rebuilt from the final tip and placed in his folder (the one in the import's folder, `scraping\_fetch\raw\imports-2026-12-06-florim\collections-tracker-imp5.xlsx`, was built from `b2fb4eea` and lists 181 collections, Lapis among them); and Florim's git-ignored `images/` and `documents/`, not yet laid out from `raw/` in his folder (the orchestrator's account).
 
 **The hand-over.** His `main` stood at `b2fb4eea` when this part was written: none of the three commits is in his folder yet. The branch holds, after `b2fb4eea`, the three commits and these documents, two more, every one authored and committed by him, none with a trailer. Nothing is pushed by anyone but him. `CLAUDE.md` is frozen and was not edited; these answers made no sentence of it untrue.
+
+## Round 26: the pictures leave git for a Vercel Blob store (2026-12-07)
+
+This branch starts from his `main` at `2f65e9f6`, the last commit of round 25's part «After the round: the owner's four answers». Pull request #3 (round 23), which divides this log into `docs/decisions/`, has not reached his `main`, where the log is still one file, so this entry follows round 25's here (round 25, Open 15).
+
+**The owner's words.** 7 December, in this chat. At 12:21: "i need to keep a gallery of the photos like a carousel of each collection in the future, we are using only one picture and I don't like it." At 12:26: "it should sit lower, i like the header photo. How should i do it in order to not bloat git? Start using vercel blob and vercel and keep building git from there?" At 12:29: «go for vercel blob. In the next phase I want to enrich the photo gallery, and also correct some categorization of wow tiles since they do not show in "bricklane" categories etc. So prepare me the next phase I want to run and we go like that from there on. Git for updates, instant vercel renewal and vercel blob to store all photos we scrape». The phase was prepared as a project note, `next-phase-blob-gallery.md`, in six steps: 0, he creates the Vercel account, the Blob store and its token; 1, the pictures go to the store; 2, he pushes; 3, the site on Vercel, behind the site password and not indexed; 4, the gallery; 5, the tile sub-categories. At 16:24 he wrote: "lets run next-phase-blob-gallery.md". This round is step 1; steps 3 to 5 are later rounds. At 21:03, before the gate had passed: "I dont mind too much about the history and the mapping, we are just moving to a new architecture so treat it as the new norm. Finish up the reviews so I can run upload images bat. I want to test vercel". At 22:44, after the first upload had failed: "its uploading normally now".
+
+**His answers, and what each decided.**
+
+- **12:29, Vercel Blob for every picture.** Git keeps the records, the code and a list of the pictures; the pictures, the files of `public/media/` that the records name, leave it for one Vercel Blob store, which an upload fills and from which the site shows them once `MEDIA_BASE_URL` names the store. Vercel building the site on every push ("instant vercel renewal") is step 3.
+- **17:11, "leave older pictures"**, to the orchestrator's question «Older pictures already on GitHub: leave them (my recommendation), or remove them with a force push?». The pictures GitHub's `main` already holds (`00efd1ae`, round 22's last commit: 2,343 files, 148,009,251 bytes, Kronos's among them) stay in its history: no pushed history is rewritten, and nothing is forced. The rewrite of the 281 commits his folder held and GitHub did not (`00efd1ae..2f65e9f6`, rounds 24 and 25, 11 of them merges), so that WOW Design's and Florim's pictures never reach GitHub, was in the plan he asked to run at 16:24 and in the orchestrator's summary to him of 17:07; he gave no separate word for it until 21:03, above, which also dropped the map of old hashes to new that the plan had offered.
+- **17:43, the repository stays public**, to the orchestrator's finding that the repository can be cloned without a login, with the offer to make it private: "no we remain public for now, save it when we do the next site maintenance to do privacy stuff". The GitHub repository is public, as round 19 found («Found and left, for the owner or the developer»); he keeps it so, and making it private waits for the next maintenance of the site. `CLAUDE.md` says that it stays private («`CLAUDE.md` lines this round made untrue», below).
+- **20:44, the Vercel account is on Pro**, to the question whether it is: "Its ok pro subscription, continue with everything". The first upload, 4,946 advanced operations (one listing, then 4,945 puts) and 4,945 simple ones (the reads back) into an empty store, goes past the 2,000 advanced operations of a Hobby account's month, so it runs with `--plan=pro`, which `upload-images.bat` passes when he types PRO. Review 2 asks for this word before the first upload (R2-M2); his answer came eight minutes before its report.
+- **21:03, the history and the map.** The rewrite is the new norm, with no map of old hashes to new. The hashes this entry and the earlier entries cite for commits after `00efd1ae` are the hashes before the rewrite; those commits are kept in his folder, under the branch `backup/main-before-blob-2f65e9f6`, and in the bundle (below). The same message asked for the upload before the gate had passed: his folder's `main` was moved then (The rewrite and his folder).
+- **Accepted by not objecting.** Two recommendations of the orchestrator, which he accepted by not objecting when asked to object: the picture gallery, a later round, holds at most about 12 photographs a collection; and picture uploads through the publishing API, the agent API, stay off on Vercel.
+- **What he set up himself.** The Vercel account, on Pro, and a Blob store, `store_tvbD0Li4wbLaI4vn`, whose read-write token he put in a file outside the repository, `C:\Users\user\Desktop\secrets\blob.env.txt`, the path `upload-images.bat` reads by default; no session has seen a token. Whether he created the store public was asked twice and not answered. It was private: at 22:29 he sent a screenshot of his first upload, every picture failed with «Vercel Blob: Cannot use public access on a private store. The store is configured with private access.», and nothing was uploaded. A store's access cannot be changed; he made a new store, public, with its token in the same file, and the upload went through (The first upload, below). Whether he deleted the private store is not known. The shell this chat has on his computer cannot reach Vercel's Blob service (the connection is refused, where the npm registry answers), so the upload runs on his side, from `upload-images.bat`.
+- **Not asked of him**: the builders' choices, each reviewed, his to overturn. `@vercel/blob` is pinned at 2.4.0, a devDependency, since 2.9.0 fails the gate's audit (What limited it). `npm run check` is unchanged: `content:check` now holds the list to the disk, and `CLAUDE.md`, which is frozen, names the gate's steps. Integrity rule 4 reads the list alone, never the disk. The page policy and the image optimizer admit the store only when `MEDIA_BASE_URL` is set, and then only its `/media/` folder. The agent API keeps its writes and refuses at validation a record that names a picture the list lacks (review 1's M2); an API that writes the list is a later change (`docs/agent-api.md`, Pictures). `npm run media:pull` reads the store's address from the environment or `--base`, not from `.env.local`. An answer that holds for the whole store ends the upload at its first file (`54f92a04`).
+
+**How it was done.** On the branch `blob/2026-12-07-pictures`, in the workspace's copy of the repository, from his `main` at `2f65e9f6`, 281 commits ahead of GitHub's `main`. The orchestrator was Claude Fable 5.2, as his standing instruction assigns it; the three builders, the three reviewers and the record keeper were Claude Opus 5.5 at max effort, and the independent check Claude Sonnet 5.5. In order:
+
+- Builder 1: the picture list, rule 4 on the list, `MEDIA_BASE_URL`, the upload and its batch file, the pictures out of git and the documents. Ten commits, `cff096d2` to `7c510314`, authored from 18:22 to 18:54 and committed by 19:05: the branch was rewritten three times before delivery, never pushed, so that every commit passes in a clean checkout (`reports/builder-1.md`, 19:13).
+- Check 1, by Sonnet, of `7c510314`: the list against the disk and against git, and the pictures of the 281 commits, by a script of its own (`reports/check-1.md`, 19:15).
+- Review 1, by Opus, of `2f65e9f6..7c510314`: «fix first» (`reports/review-1.md`, 19:48).
+- Builder 2: review 1's findings, eleven commits, `2e674ced` to `2a250625`, 19:56 to 20:23 (`reports/builder-2.md`, 20:41).
+- His word on the Vercel plan, 20:44; the copies in his folder, measured by the orchestrator about 20:50 (below).
+- Review 2, by Opus, of `7c510314..2a250625`: «merge as it is» (`reports/review-2.md`, 20:52).
+- Gate run 1 on `2a250625`, from about 20:56, ended at about 21:20 by a restart of the session's cloud environment, in the browser tests, with no failure until then.
+- His word of 21:03; the rewrite, in a scratch clone, and his folder's `main` moved to the rewritten `2a250625`, about 21:16.
+- Gate run 2 on `2a250625`, from 21:39 (`gate-2.log`): exit 1, at its last step alone, `verify`'s check 3.
+- His first upload, which a private store refused (22:29), and, with a new public store, the upload of every picture (report written 22:48).
+- Builder 3: two commits, `40745393` (22:43) for check 3 and `54f92a04` (22:47) for the private store's answer (`reports/builder-3.md`); review 3, by Opus, of `2a250625..54f92a04`: «merge as it is» (`reports/review-3.md`).
+- Gate run 3 on `54f92a04`, from 22:53 to about 23:55, in a clean worktree (`gate-3.log`): exit 0 (The final gate).
+
+23 commits, none a merge, all authored and committed in his name, `OrfeasDelis <orfeasdel@gmail.com>`, none with a co-author line or any other trailer. Their hashes in this entry and in the reports are the branch's before the rewrite. The reports, the reviewers' harnesses and the logs stay in the workspace (`/home/claude/blobphase/`), outside the repository. This entry is compiled from them, from the orchestrator's account and from the repository.
+
+**What limited it.**
+
+- **No token and no Blob service in the workspace.** No token was shown to a session, and neither this chat's shell on his computer nor the workspace reaches the store, so the upload ran on his computer, and nothing in the workspace uploaded to the store or read from it. The upload was tested against an in-memory store, and the reviewers and builder 3 ran the real client, `@vercel/blob` 2.4.0, against a local imitation of the Blob API.
+- **A private store cannot be seen beforehand.** No call of the client tells whether a store is public (a listing gives no access, and there is no call for the store itself), so a dry run cannot see it; his first upload met it at every file, and since `54f92a04` such an answer ends the run at the first file.
+- **No Windows.** `upload-images.bat` was read, never run in the workspace: its tests check its text and its CRLF line endings. He ran the batch file of `2a250625`, before `54f92a04`.
+- **Vercel's plan.** Vercel's pricing page, as review 1 read it on 7 December, gives a Hobby account 2,000 advanced and 10,000 simple operations a month and 1 GB of storage, and blocks a store for 30 days past any of them. Until his word of 20:44 the plan was unknown: hence the upload's refusal on Hobby and the batch file's question.
+- **The client's version.** `@vercel/blob` 2.9.0, the latest, brings a high-severity advisory (GHSA-mrhx-c7xc-m3w5, through `@vercel/oidc`, `@vercel/cli-config` and `zod`), which fails `npm audit --audit-level=high`. The advisory covers every version from 2.4.1, so 2.4.0 is the last that passes (review 1).
+- **The history.** A commit that takes the pictures out of the tree leaves them in the history; hence the rewrite of the commits not yet pushed (The rewrite and his folder).
+- **A checkout that moves past `802226bd`** loses the pictures from its disk, as git deletes any file a commit removes, even one its `.gitignore` now names (review 1's H2, shown in a scratch repository): hence the copies in his folder before anything moved there, and the move by `git reset --mixed`.
+- **The workspace's memory**, which every session's commands share: the builders ran the unit suite whole and the reviewers in parts; none ran the browser tests, the crawl of `verify` or `npm run check`, which the gate ran alone. A restart of the session's environment ended the gate's first run.
+
+### What changed
+
+**Builder 1** (`2f65e9f6..7c510314`):
+
+- `cff096d2` (18:22): the picture list, `generated/media-manifest.json`: every picture of `public/media` with its path, bytes, pixel size, SHA-256 and the rights its records give it, one entry a line in the order of the paths, so that writing it again from the same files gives the same bytes. `lib/content/sources/media-manifest.ts` reads it strictly (a list out of order, with a path twice or with an unknown key is refused); `npm run media:manifest` writes it, and `-- --check` only compares.
+- `ce5a112b`: integrity rule 4 asks the list, never the disk, whether a file exists and for its bytes and pixel size, in the JSON adapter and the health check alike, at build and at request time. A record naming a picture the list lacks fails as a missing file did, even when the file is on the server's disk, and nothing the pages run reads `public/media`: the lookups in `public/` of `lib/content/index.ts` and `lib/security/health.ts` are gone, and with them two of the eight lines `939d044` marked `turbopackIgnore`. `npm run content:check` holds the list to `public/media` where the folder is on the disk, file by file, and to the records' rights; `npm run verify` counts `generated/` among the build's sources.
+- `e2ccc28e`: `MEDIA_BASE_URL` (`lib/media-base.ts`). Unset, every address is the records' own `/media/` path, as before. Set, it is the picture store's origin, and every address under `/media/` is written in the store: the views' images, swatches, material pictures and downloads, the cards' finishes and the two configurators', and through them the search results' thumbnails, the colour charts' links, the structured data and the saved list. The value must be an https origin written exactly so: another stops the build and fails the server closed, and is never repeated. The build writes it into itself and derives from it the optimizer's one remote pattern, the proxy's check of optimizer requests and the page policy's `img-src`; the stage guard stops a server whose value is not its build's.
+- `be6e4d87`: `npm run media:upload` (`scripts/media-upload.ts`, `scripts/lib/media/upload.ts`). The listed pictures go to the store at the repository's own paths, public, with no random suffix, kept a year by caches. It is a dry run unless given `--apply`; only what the store lacks is sent; a picture the store holds at another size, or reads back with other bytes, is a conflict, replaced only with `--overwrite-changed`; nothing is deleted. A journal and a report per run go to `.media-upload/`, git-ignored; it exits 1 on a failure and 2 on a conflict. The token is read from the command's own environment and is never printed or written; `scripts/media-upload-with-file.ts` reads it from a file outside the repository.
+- `dd377a59`: `upload-images.bat`, his double-click upload on Windows, with CRLF line endings.
+- `3bce9e79`: `.gitignore` takes `public/media/` and `.media-upload/`.
+- `ffd12f00`: `npm run media:manifest` writes no list that lacks a file the records name, and an empty `public/media` counts as none.
+- `7414aaee` (test only): the whole-site check's test removes the empty `public/media` its store makes.
+- `802226bd` (18:25): `git rm -r --cached public/media` and nothing else, 4,945 deletions. The files stay on the disk, ignored.
+- `7c510314` (18:30): the README, `docs/architecture.md` (a section, Pictures), `scraping/README.md`'s recipe, `docs/agent-api.md` (a section, Pictures) and `.env.example`.
+
+**Builder 2**, review 1's findings (`7c510314..2a250625`), with the finding each answers:
+
+- `2e674ced` (H1, and L8 in part; 19:56): each picture is read back once, at its public address, its bytes against the list's SHA-256 and its type and cache rule from the same answer, with no `head()`, which halves the reads; a listing that says the store holds more but gives no cursor stops the run.
+- `4f75d234` (M1): the client's own retries off (`VERCEL_BLOB_RETRIES=0`), a 60-second limit on every call, a request the network fails tried twice, and three files failed by the network in a row stop the run.
+- `2a6dadab` (H1): every run counts its operations as Vercel does and prints them beside a Hobby month; `--plan=hobby|pro` sets the pace (Hobby's 10 advanced and 15 simple operations a second; Pro's 50 and 80, the default); a run that sends or reads past a Hobby month is refused unless `--plan=pro`.
+- `0942ee4b` (L3): the token's whole secret part, and any token typed as an argument or as a file's name, are kept out of messages.
+- `944103e8` (L2): a token file whose name begins with two dots is inside the folder; its real path is `realpathSync.native`'s; `.gitignore` takes `blob.env*` and `*.env.txt`.
+- `d60cba4b` (L1, and H1's batch file): after UPLOAD the batch file asks whether the account is on Pro (PRO passes `--plan=pro`, anything else `--plan=hobby`); after the dry run it goes on only on 0 or 2; it quotes the token file's path; and it says what a run did.
+- `992b9253` (H3): `npm run media:pull` (`scripts/media-pull.ts`, `scripts/lib/media/pull.ts`) fetches every listed picture `public/media` lacks from the store, with no token, and checks its bytes and SHA-256 against the list before a hard link gives it its name; a file that differs is named and never replaced, nothing is deleted, six requests run at a time, 60 seconds each, and `--dry-run` fetches nothing.
+- `98e2ee4e` (M2): the agent API's validation, and with it submit, publish and the owner's review, refuses a record naming a picture the list lacks, even when the changeset uploads it, since the API cannot add to the list.
+- `1192a550` (L5): `images.maximumRedirects` is 0, and the page policy's `img-src` names the store's `/media/` folder, not its whole origin.
+- `32ae0c4c` (L10): a build on Vercel (`VERCEL=1`) without `MEDIA_BASE_URL` stops, naming the setting.
+- `2a250625` (H1 to H3, M2 to M4, L5 and L10; 20:23): the README, `docs/architecture.md`, `docs/agent-api.md`, `scraping/README.md` and `.env.example`, and the comments of `proxy.ts` and `lib/security/site-gate.ts`: the pull before an import, the plan, a restore from a copy rather than from a commit, and the store outside the site password, not to be connected to the site's Vercel project.
+
+**Builder 3**, after gate run 2 and his first upload (`2a250625..54f92a04`):
+
+- `40745393` (test only, 22:43): the picture list's test named the swatch it expects to be passed over as `#ffffff`, a colour value written out, which `verify`'s check 3 refuses in any tracked file, tests included; it now names `var(--swatch-white)`, as much not a path, and the test checks what it checked.
+- `54f92a04` (22:47): Vercel answers a public upload to a private store as a bad request, which the client throws as a plain error, so `media:upload` had read it as one file's failure and gone on to the next, 4,945 times. That answer, a refused or expired token, a store that does not exist and a suspended store now end the run with one message, «the store refuses every upload: …», with Vercel's words and what to do (for a private store: a new store with Public access, and its token in the token file); the first file is sent alone, the rest at the asked concurrency, so that such an answer comes before a second file is sent. `upload-images.bat` finds that message in the report and then does not tell him to run it again as it is. `docs/architecture.md` says that no dry run can see a private store. A new test runs the real client against `undici`'s mock agent, with no network.
+
+In all, outside `public/media`: 87 files, 23 added and 64 modified, 10,542 lines added and 282 removed, of which the list is 4,950 lines. No file of `content/` or `configurator-data/` changed, and of `scraping/` only its README. The unit suite has 441 files and 6,208 tests (gate run 3), where it had 431 and 5,991.
+
+**Documents** (the two commits after this entry, `docs(decisions)` and `docs(readme)`). The launch list's L-05, R-15 and R-45, in the Markdown and the JSON, each gain a line «Round 26 (2026-12-07):», and its opening sentence names them. The README's «nineteen records whose sources contradict themselves» reads «seventeen» (Corrections), and its test counts are gate run 3's, 6,208 unit tests in 441 files. The rest, written by the builders and read by the reviews, was checked again against the code and the reports and stands: `docs/architecture.md`'s Pictures and «Running in production», `docs/agent-api.md`'s Pictures, `scraping/README.md`'s recipe, the README's workflow, «Run it», commands, map and «Things that will surprise you», and `.env.example`.
+
+### What git holds, before and after
+
+Counted by the record keeper with git's own sizes (`git ls-tree -r -l`) at each commit, before the rewrite.
+
+| | GitHub's `main`, `00efd1ae` | His `main`, `2f65e9f6` | This branch, `54f92a04` |
+| --- | ---: | ---: | ---: |
+| Pictures under `public/media` | 2,343, 148,009,251 bytes | 4,945, 685,059,539 bytes | none |
+| Files under `public/` | 2,377, 151.4 MB | 4,979, 688.4 MB | 34, 3.4 MB |
+| Every tracked file | 5,015, 203.6 MB | 8,561, 767.1 MB | 3,639, 84.1 MB |
+| The picture list | none | none | 4,945 entries, a file of 1.7 MB |
+
+- **What stays under `public/`**: 34 files, 3,356,807 bytes, which the site serves itself: the brands' logos (20), the category photographs (6), Floor + Bath's logos and landing photographs (6) and the showrooms' photographs (2).
+- **The list**: 4,945 entries, 4,913 WebP and 32 JPEG, every one with its pixel size, 685,059,539 bytes; 3,598 carry the cleared rights of the records that show them, and 1,347 no rights of their own, every one named by a record as a finish's or a colour's swatch or a material's close-up (39 of them by the configurators' data too); none is `review`.
+- **What GitHub did not hold**: 2,602 files of `2f65e9f6` that GitHub's `main` lacks, Florim's 1,773 and WOW Design's 829 (review 1). Their contents are 2,453 blobs, 536,037,494 bytes, files of the same bytes sharing one; with four contents the 281 commits added and later removed (Florim Lapis's two pictures and Ardoise's two 3D brick modules, 103,506 bytes), they are the 2,457 blobs and 536,141,000 bytes check 1 counts. The 281 commits change or remove none of the pictures GitHub's `main` holds.
+
+### The copies in his folder
+
+Made before anything moved, and measured by the orchestrator about 20:50 (review 1's H2). All are in `scraping\_fetch\raw\imports-2026-12-07-blob\` in his folder:
+
+- `public-media-copy\`: 4,945 files, each equal to git's blob at `2f65e9f6` by `git hash-object`;
+- `all-before-blob-2f65e9f6-a1.bundle`: 717,324,898 bytes, sha256 `ae7450d693ef8bee43aa86712f782348c5d44fc17aa257bdb9ea8baa09bad8f2`; `git bundle verify` finds the complete history, every branch and every tag;
+- and, from the move: the transfer's parts `unpushed-2f65e9f6.bundle.part00` and `.part01`, the rewritten commits as `blob-rewritten-7e1e83d4.bundle`, and a leftover of 920 bytes, `all-before-blob-2f65e9f6.bundle.lock`.
+
+With the branch `backup/main-before-blob-2f65e9f6` in his folder, these and the store are the way back to the pictures the rewrite took out of the history; keeping or removing them is his decision.
+
+### The rewrite and his folder
+
+**The method** (the orchestrator's, in a scratch clone): `git filter-branch --index-filter` over `00efd1ae` to the tip. In every commit whose tree holds `public/media`, that folder is replaced by `00efd1ae`'s (2,343 files, 148,009,251 bytes); the commits without it (`802226bd` and after) are left as they are; nothing else is touched.
+
+**The proof**, by the orchestrator, on the 302 commits then on the branch (the 281 and the branch's 21), paired old with new in topological order: for every pair, every file outside `public/media` with its blob is the same, the author, the committer, both dates and the whole message are the same, and so is the number of parents; `public/media` equals `00efd1ae`'s in 289 commits and is absent from 13; all 302 are by him. The rewritten commits carry no signature: `filter-branch` drops them, and they were not signed again. A bundle of the 302 rewritten commits is 3,877,130 bytes, where the same commits before were 539,761,803.
+
+**What follows from it**, plainly:
+
+- GitHub's history keeps the 2,343 older pictures, by his «leave older pictures»; WOW Design's and Florim's reach no history he pushes.
+- The rewritten commits from the WOW Design import up to `802226bd` name pictures their own trees lack, so their own content check fails in a clean checkout of any of them. The tip is whole: its records are held to the list, and the pictures are in the store or on the disk.
+- `802226bd`'s body is no longer true for the pictures added after `00efd1ae` (Corrections).
+
+**His folder.** About 21:16, on his 21:03 request and before the gate had passed, so that he could upload, his `main` was moved from `2f65e9f6` to the rewritten `2a250625` (`7e1e83d4`) by `git reset --mixed` and `git restore -- .`, with deleting allowed in his folder for the session. His 4,945 pictures stayed on the disk, counted after, now ignored by git, and his working tree was clean. He was told not to push until the gate had passed.
+
+### The first upload
+
+On his computer, with the `upload-images.bat` of `2a250625` (rewritten), before `54f92a04`:
+
+- **22:29**, a screenshot: every picture failed with «Vercel Blob: Cannot use public access on a private store. The store is configured with private access.» The store `store_tvbD0Li4wbLaI4vn` had been created private, and nothing was uploaded.
+- He made a new store, public. **22:44**: "its uploading normally now".
+- **The report** in his folder (`.media-upload\latest.txt`, written 22:48): the picture list, 4,945 files, 685.1 MB; the store, 0 files before; uploaded 4,945 files, 685.1 MB; read back and found the list's, 4,945; different 0; failed 0; not in the list 0; operations used, 4,946 advanced and 4,945 simple; `--plan=pro`; the store's address, the value of `MEDIA_BASE_URL`: `https://qcmbbidm4w2r3nrh.public.blob.vercel-storage.com`.
+- **Not verified independently**: the orchestrator's workspace cannot reach that host (40 sampled pictures, no connection). The read-back on his computer is the only check.
+
+### Checked
+
+- **By builder 1** (`reports/builder-1.md`), at `7c510314`, and in a fresh worktree without `public/media`:
+  - the type check and the lint clean; `content:check`, 1,252 files, no problems, the list matching `public/media` and the records' rights; at the production stage one problem, the unpublished site record, as before; `media:manifest -- --check`, and a second write giving the same bytes; `ds:verify`; the build, with and without `public/media`;
+  - the unit suite, 438 files and 6,162 tests, all passing, with the pictures on the disk (301 s) and without them (311 s); each of the first four commits type-checked and tested on its own; the coverage of `scripts/lib/media/`, 99.70, 95.74, 98.66 and 99.62%, above its thresholds of 99, 95, 98 and 99;
+  - `npm audit --audit-level=high`: one low-severity advisory, GHSA-3924-r96c-gp9w on minimatch, as on his `main`;
+  - **the same pages without the setting**: the builds of `2f65e9f6` and of the branch, both without `MEDIA_BASE_URL`, crawled from `/` and `/en`: 2,618 addresses (2,074 product, 362 collection, 56 category, 52 gallery, 46 brand, 8 space, 6 showroom, 6 search, 2 home, 2 contact and 2 credits pages, the sitemap and `robots.txt`), 257,685,369 bytes of HTML, every one the same in body, status, type, redirect and page policy once the nonces, the build id, the chunks' names, the Server Actions' ids and the form's token were set aside;
+  - **with a stand-in store** (`https://store.example.test`, never contacted): a build whose four sampled pages carry store addresses and no local `/media/` one, and whose search results page 23 store thumbnails, a page policy naming the store, the optimizer refusing another site and another folder, `/healthz` 200; four bad values, each stopping the build without repeating it; and a build with the store started without it, which stops.
+- **Check 1** (Sonnet, `reports/check-1.md`, of `7c510314`, by a script of its own over the disk and git):
+  - the list's 4,945 entries are the 4,945 files of `public/media`, with no difference of bytes, SHA-256 or pixel size, and the 4,945 files of `2f65e9f6`'s tree, each with git's own blob id;
+  - 34 files stay under `public/` (brands 20, 221,705 bytes; categories 6, 1,074,980; floor-bath 6, 1,734,428; showrooms 2, 325,694; 3,356,807 in all), and `802226bd` holds 4,945 deletions under `public/media` and nothing else;
+  - the 1,808 tracked JSON files name 4,945 distinct addresses under `/media/` (10,657 times in `content/`, 247 in `configurator-data/`): none is missing from the list, and every entry is named;
+  - the list is in order, with no path twice: 685,059,539 bytes, 4,913 WebP and 32 JPEG, 1,347 entries with no rights;
+  - the 281 commits from `00efd1ae` to `2f65e9f6` add 2,457 picture blobs, 536,141,000 bytes, to GitHub's 2,343 files and 148,009,251 bytes;
+  - its note: 441 strings in `/media/…` in tracked text files other than JSON (placeholders in documents and comments, makers' addresses in `scraping/**/*.txt`) were not sorted one by one.
+- **Review 1** (Opus, `reports/review-1.md`, of `7c510314`, in a worktree of its own with the pictures put back): «fix first».
+  - Three High. H1: the upload was sized for Pro, and on Hobby its first `--apply` would use up the month and have the store blocked for 30 days. H2: a checkout that moves past `802226bd` loses the pictures, and after a rewrite the README's restore line, pinned to `802226bd~1`, would be wrong. H3: no command fetched the pictures back, so an import could be finished only where all 4,945 were on the disk.
+  - Four Medium. M1: the client's own retries ran under the script's, with no time limit. M2: the agent API published records the site then refused. M3: the README's «Run it» was untrue for a fresh clone. M4: with the setting, the pictures are outside the site password, where the documents said otherwise.
+  - Eleven Low, L1 to L11 (Open).
+  - What it verified: the list (written again byte for byte, `sha256sum` of every file, a reader of the pictures' headers of its own, the configurators' 55 and 192 pictures listed, no PDF); rule 4 giving the same problems from the list as from the disk on mutated records; the tests the branch touched (31 files and 799 tests and 8 and 65 with the pictures, 81 and 1,306 without), the type check, the lint and the coverage; one build with a stand-in store and no `public/media` (exit 0, 44 s), whose traces name the list in 24 of 29 files, the proxy's among them, and no picture; no token and no Blob code in the build; 15 crafted optimizer addresses refused; the stage guard; the real client against a local imitation of the API (the headers it sends, a 429 waited for, a 503 tried again inside the client, a token echoed in an error and redacted, a tampered read-back made a conflict, nothing deleted); the token's way through the batch file and the scripts; and the pin.
+- **By builder 2** (`reports/builder-2.md`), at `2a250625` unless said:
+  - the type check and the lint clean; before each commit, the type check, ESLint on the files it changed and the tests it touched;
+  - the unit suite, 440 files and 6,199 tests, all passing, at `32ae0c4c` (324 s; the last commit changes documents and comments only) and in a fresh worktree of `2a250625` without `public/media` (307 s), which the suite left without the folder;
+  - `content:check`, 1,252 files, no problems; `media:manifest -- --check`, 4,945 files, 685,059,539 bytes; `npm audit`, the one low advisory; the build with and without `public/media`; `media:pull --dry-run` on an empty disk, 4,945 files and 685.1 MB missing;
+  - 505 pages of its build against `2f65e9f6`'s, compared as builder 1 compared them, all the same: a sample, not the whole crawl;
+  - the coverage of `scripts/lib/media/`, 99.58, 96.49, 98.96 and 99.73%, and of `lib/agent-api/`, 99.18, 95.41, 98.8 and 100%, each above its thresholds.
+- **Review 2** (Opus, `reports/review-2.md`, of `7c510314..2a250625`): «merge as it is», and no High.
+  - Every fix checked: H1 (for a single run), H2's README part, H3, M1 to M4, L1 to L3, L5, L8's cursor and L10. By its harnesses with the real client and with `media:pull`'s own disk and fetch code (`review-logs/`), by tracing every way into the agent API's validation, and by tests: 32 files and 688 tests, and the agent API's and its commands', 40 files and 610, passing; the type check and the lint clean.
+  - Two Medium: R2-M1, `media:pull` stops with a stack trace after its first file where deleting is refused, as in his folder through the device tools; R2-M2, the Hobby refusal covers one run, not the month. One Low, R2-L1, and five more for the developer (Open).
+- **By builder 3** (`reports/builder-3.md`), at `54f92a04`: the type check and the lint clean; the media tests, 6 files and 120 tests; the unit suite, 441 files and 6,208 tests, all passing (297 s); `npm audit`, the one low advisory; `verify`'s check 3 run alone over the whole tree, 2,555 files and no problem, after each commit; the coverage of `scripts/lib/media/`, 99.59, 96.49, 98.97 and 99.73%, above its thresholds. Vercel's answer to a private store as the real client throws it, against `undici`'s mock agent.
+- **Review 3** (Opus, `reports/review-3.md`, of `2a250625..54f92a04`, read-only): «merge as it is», no High and no Medium. The store-wide stop cannot fire on one file's ordinary error, by the client's error classes; sending the first file alone leaves the resume, the journal, the counts and the Hobby refusal as they were; no token reaches the report or the batch file's output; the batch file's new lines are right under cmd's rules. The media tests, 6 files and 120 tests, passing. Two Lows, L1 and L2 (Open).
+- **By the orchestrator**: the copies in his folder; the rewrite's proof (The rewrite and his folder); his folder after the move, its 4,945 pictures counted.
+- **On his computer**: the first upload's read-back of all 4,945 pictures (The first upload).
+- **The gate**: three runs (The final gate).
+- **By the record keeper.**
+  - The table above, from git's own sizes at the three commits; the list against `2f65e9f6`'s tree, the same 4,945 paths at the same sizes; the list's entries, kinds and rights, and the record fields that name its 1,347 entries with no rights.
+  - The pictures GitHub did not hold: the 2,602 files, the 2,453 contents, and, by a walk of the objects under `public/media`, check 1's 2,457 blobs and 536,141,000 bytes, the four others being contents the 281 commits added and later removed.
+  - The 281 commits: round 24's 101 (5 merges) and round 25's 180 (6 merges), every one authored and committed by him, none with a trailer; and the branch's 23, likewise, none a merge.
+  - That nothing under `content/` or `configurator-data/`, and nothing of `scraping/` but its README, changed on the branch.
+  - The flagged records, counted again: 17, ten products and seven collections (Corrections).
+  - Every figure of this entry against the reports and the gate's logs, and the owner's words against the orchestrator's account.
+  - The launch list's JSON parsed, its 113 items and totals unchanged, and its rows the same in the Markdown and the JSON, but for N-10's backticks, as before; the links and anchors of the documents it changed, by a script of its own; `git diff --check`. No build, test, digest or content check was run by the record keeper.
+
+### Not checked
+
+- The store itself, by anyone but him: the workspace cannot reach it, so his computer's read-back is the only proof that it holds the 4,945 pictures. The public read's headers, the etag of a listing against an upload's and the store's network after an overwrite are read from the client's code and Vercel's pages, not seen.
+- Whether he deleted the private store, `store_tvbD0Li4wbLaI4vn`.
+- Windows in the workspace: `upload-images.bat` never ran here, and the `findstr` line of `54f92a04` has not run anywhere; the 8.3 names that `realpathSync.native` spells out were not tried. He ran the batch file of `2a250625`.
+- Vercel: nothing is deployed. Not seen either: its image optimizer, which has limits and a price of its own (builder 1), and whether `vercel env pull` writes `VERCEL="1"` into `.env.local` (R2-L1).
+- The page policy's narrowed `img-src` in a served page: the headers' tests hold it, and the builds with a stand-in store were made at `7c510314`, before `1192a550`.
+- The rewritten commits before `802226bd`, built or checked one by one: their content check fails without the pictures, as said; the proof compares their files.
+- `review-site.bat` in his folder after the move.
+- Vercel's Hobby figures, read by review 1 on 7 December, were not read again.
+
+### Open
+
+For him:
+
+1. **Step 2, his push**, once these documents are committed and the branch is rewritten again (The final gate and the hand-over).
+2. **Step 3, the site on Vercel**, behind the site password and not indexed: `MEDIA_BASE_URL` set there to `https://qcmbbidm4w2r3nrh.public.blob.vercel-storage.com`, for the build and the server alike; the store not connected to the project; no `BLOB_READ_WRITE_TOKEN` and no agent API keys there.
+3. **Steps 4 and 5**, later rounds: the gallery, a carousel of each collection's photographs lower on its page, under the header photograph he likes, at most about 12; and the WOW Design tiles that do not show in sub-categories such as «Bricklane».
+4. **Where the public site runs.** His way of working of 7 December points the test site at Vercel; the README, `CLAUDE.md` and the launch list (R-43, R-46, Hosting), which name his own server (20 November), stand until he decides where the public site runs.
+5. **The private store**, `store_tvbD0Li4wbLaI4vn`, if it still exists: his to delete.
+6. **The repository's privacy**, at the next maintenance of the site, by his word of 17:43, and with it the two sentences of `CLAUDE.md` below.
+7. **Pull request #3**: whichever of it and this branch reaches `main` second joins the log's end and the launch list by hand (round 25, Open 15).
+8. **Round 25's points.** Closed by this round: its Open 8, the pictures in git, and M1 of its part «After the round», a Vercel test site needing a reviewed change of its own (`ce5a112b`, `e2ccc28e`). Standing: Tonalia's 9 or 8,5 mm, Walks/1.0's surface, the 41 title–size codes, Match-Up, the slug `florim-florim-skin`, Cromatica's headings, the EPD PDF, its Open 9 to 12 and 14, and the questions for the makers.
+9. **The push**: nothing is pushed by anyone but him.
+
+For the developer, the findings left open:
+
+- **Review 1's L4**: `mediaBaseProblem` (`lib/media-base.ts`) accepts what its message refuses: IP addresses, `localhost`, empty labels and a trailing dot. No injection is possible; the fix is a dotted name with non-empty labels and no IPv4 literal.
+- **L6**: `--overwrite-changed` against a cache of a year. Right after an overwrite the read-back may meet the store's older copy, for up to 60 s, and report a false conflict, and visitors keep the old picture: retry the read-back for about 90 s, and give a replaced picture a new name.
+- **L7**: the saved list drops a visitor's whole saved item when its picture's address is not the current build's store's, so changing or unsetting `MEDIA_BASE_URL` (a later move from Vercel to his own server, say) empties every saved item with a picture: drop the picture alone, or root `/media/` paths again.
+- **L8, the rest**: a file the store holds at the list's size is read back only with `--verify-all` or a pending journal entry, though the journal's etag and SHA-256 could say when; and a wrong type in the store is a failure, not a conflict, so `--overwrite-changed` cannot repair it.
+- **L9**: a PDF served from the store loses the site's `Content-Disposition: attachment` and `sandbox`. There is none today; write `?download=1` links, or keep PDFs out of the store.
+- **L11**: `tests/scripts/media/upload-bat.test.ts` reads the batch file's text and cannot catch what cmd does with it, and `upload-command.test.ts` mocks `@vercel/blob` whole, so the suite never runs the real client (the reviewers' harnesses did, outside it).
+- **Review 2's R2-M1**: `media:pull` stops with a stack trace after its first file where removing its temporary file is refused (`scripts/lib/media/pull.ts`, its `finally`): catch it, say so once, and go on.
+- **R2-M2**: the Hobby refusal compares one run with a month, so several runs in a month, and the site's own reads of the store, can pass the month unseen: say so in the batch file and the documents, or add up the month's reports in `.media-upload/`. The account is on Pro, by his word.
+- **R2-L1**: `next.config.ts` stops a build where `VERCEL` is `"1"` and `MEDIA_BASE_URL` is unset; should `vercel env pull` write `VERCEL="1"` into `.env.local`, local builds, `review-site.bat` and `npm run dev` stop too: require `VERCEL_ENV` to be `production` or `preview` as well.
+- **Review 2's five more**: `media:pull` reads a whole answer into memory with no limit (stop past the listed size); its rename, on a disk without hard links, can replace a file that appears meanwhile; the batch file says to run it again after a Hobby refusal; the list's schema accepts Windows device names such as `CON.webp`; and a pull killed midway leaves hidden temporary files.
+- **The agent API and pictures**: it publishes no new picture until it writes the list, the four steps of `docs/agent-api.md`, Pictures.
+- **Check 1's note**: the 441 strings in `/media/…` outside the JSON files, not sorted.
+- **Vercel's image optimization**, with limits and a price of its own, once the site runs there (builder 1).
+- **Review 3's L1**: the batch file's test forbids reading the token file only through `%BLOB_ENV%` (`tests/scripts/media/upload-bat.test.ts:24`), not through `%BLOB_FULL%`, its full path: extend the pattern to both.
+- **L2**: the store-wide refusal says «Nothing more was sent», exact when the first file is refused; if the store begins refusing in the second batch, up to `--concurrency` requests already sent may still finish: say «no further file was started».
+- **Builder 3's notes**: `tests/scripts/media/blob-answers.test.ts` imports `undici`, which is installed at the top of `node_modules` but is no direct devDependency; add it to make that explicit. The batch file's `findstr` line has not run on Windows.
+- **Round 25's list stands**, less M1's change, which this round makes.
+
+### `CLAUDE.md` lines this round made untrue
+
+The file is frozen and was not edited. Two sentences wait for his instruction:
+
+- its first paragraph, "The repository stays private (the owner's decision)": the GitHub repository is public, as round 19 found, and he keeps it so for now, by his word of 17:43;
+- section 7, the decision of 2026-11-20, "The repository stays private.": the same.
+
+Section 7 also gives D-05 in its own words, "each approved change also saved to the private repository", as do the launch list's R-44 and N-05 and the README; they are left as the decision's words, for the same maintenance. The first paragraph's "the site runs on his computer until his own server is ready" still holds (Open 4).
+
+### Corrections
+
+- **The README's flagged records.** «What is not finished» kept «nineteen records whose sources contradict themselves» after round 25's answers of 7 December brought them to seventeen (`5d52e1d`); that part's record keeper found only the test count and the launch list's rows behind. It now reads «seventeen», which the records give (ten products and seven collections), and the paragraph's «twenty-six empty technical cells» stands.
+- **`802226bd`'s body**, and history is not rewritten for it: it ends with a restore from git, «git restore --source=<this commit>~1 -- public/media», and says «The history keeps every earlier picture». After the rewrite neither holds for the pictures added after `00efd1ae`: the commit before it holds only the 2,343 pictures GitHub's `main` holds. The way back to the others is the copy in his folder, the bundle, the branch `backup/main-before-blob-2f65e9f6` or the store; the README, since `2a250625`, names no commit to restore from (review 1's H2).
+
+### The final gate and the hand-over
+
+The full gate (`npm run check`) took three runs, each in a clean worktree (`/home/claude/blobphase/gate-wt`) whose `node_modules` and 4,945 pictures under `public/media` were hard links (`cp -al`) of the main checkout's:
+
+- **Run 1**, on `2a250625`, from about 20:56: ended at about 21:20 by a restart of the session's cloud environment, in the browser tests, with no failure until then.
+- **Run 2**, on `2a250625`, from 21:39 (`gate-2.log`), **exit 1**, at its last step alone: everything before it passed (the unit suite with coverage, 440 files and 6,199 tests; the browser tests, 1,112 passed and 2 skipped, 51.0 minutes), and `verify` passed checks 1, 2 and 4 and failed check 3 on one line, `tests/scripts/media/manifest.test.ts:171 #ffffff`. Answered by `40745393`.
+- **Run 3**, on `54f92a04`, in one run from 22:53 to about 23:55 (`gate-3.log`), **exit 0**: `npm audit --audit-level=high` passed at its level, reporting the one low-severity advisory, GHSA-3924-r96c-gp9w on minimatch 11.0.6 to 11.0.9; lint and type check clean; the unit suite with coverage, 441 files and 6,208 tests (567 s), 94.85% of statements, 90% of branches, 95.97% of functions and 95.93% of lines, every threshold met; `content:check`, 1,252 files, no problems, the picture list (4,945 files) matching `public/media` and the records' rights; `ds:verify`, the vendored package matches its manifest; the build compiles, generating 2,660 pages, with no warning; the browser tests in Chromium and the controls project, 1,112 passed and 2 skipped, as designed (49.4 minutes); `verify`, all 4 checks: 2,558 pages served, 2,490 record pages (1,245 records in two languages, 18 of them permanent redirects), 109,302 links on 2,558 served pages, 2,556 source files with no colour or font family written out, 25,864 spec values, all in sourced records.
+
+After run 3 only these documents changed (`docs/` and the README), checked as above and not gated again, as in rounds 22, 24 and 25.
+
+**Not merged / handed over.** His `main` stood at `2f65e9f6` when the branch was started from it, and stands now at `7e1e83d4`, the rewritten `2a250625`. The branch holds, after `2f65e9f6`, 23 commits in his name, and these documents add two, `docs(decisions)` and `docs(readme)`, in his name, with no co-author line or other trailer. What follows this entry: the orchestrator rewrites the branch again by the same method, which gives the same hashes for its first 302 commits, and fast-forwards his folder's `main` to the rewritten tip; then he pushes. Nothing is pushed by anyone but him. `CLAUDE.md` is frozen and was not edited.
