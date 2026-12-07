@@ -893,7 +893,7 @@ field's path from the collected file to the page.
   field the record leaves out without a reason.
 - **Unknown and contradicted facts.** A value no source gives is `null`, with a sentence in `unknown`. Where two sources
   disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: ten
-  products and nine collections are flagged today.
+  products and seven collections are flagged today.
 - **Rights to pictures.** Each brand file states who cleared the maker's pictures and when (the owner's statement); a
   picture without that statement stays `review`. Downloaded photographs and documents are never committed; only the
   pictures the digest writes for the site are.

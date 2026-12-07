@@ -102,8 +102,8 @@ Today every record is `review`; `content/` holds no placeholder record (those ar
 
 `npm run content:check` runs the schemas and these checks without a build, prints the problems by file and field, and
 exits 1 on any; it also refuses a placeholder record. Today it passes (1,253 files). With `-- --stage=production` it stops
-at the unpublished site record; with every record marked published, it finds 49 problems: the 19 the launch list names,
-and the Florim import's seven flagged collections and 23 null technical cells.
+at the unpublished site record; with every record marked published, it finds 47 problems: the 19 the launch list names,
+and the Florim import's five flagged collections and 23 null technical cells.
 
 ### What the templates receive
 
