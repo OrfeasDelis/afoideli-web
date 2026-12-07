@@ -42,7 +42,8 @@ no API.
 | `AGENT_API_KEY_SHA256` | the digest of the agent key | the agent key opens nothing |
 | `OWNER_API_KEY_SHA256` | the digest of the owner key (must differ from the agent's) | the owner key opens nothing |
 | `AGENT_DATA_DIR` | where changesets, backups, the audit log and the publish marker live; outside `content/`, `public/` and the media folder | `.agent-data/` in the project (git-ignored) |
-| `SITE_ACCESS_PASSWORD_SHA256` | the digest of the site password (see "The site password") | the site is open |
+| `SITE_ACCESS_PASSWORD_SHA256` | the digest of the site password the browser asks for itself (see "The site password") | the site is open |
+| `SITE_PASSWORD` | the password of the site's own password page, as typed (see "The site password"); never beside `SITE_ACCESS_PASSWORD_SHA256` | no password page |
 | `SITE_ACCESS_SUPERVISOR_SHA256` | set by `npm run serve` for its own checks; never set it yourself | |
 
 A variable that is not a 64-digit hexadecimal digest fails closed: the server stays up, and every request it answers
@@ -379,17 +380,28 @@ For the API to publish pictures again, a later change would need, at least:
 
 ## The site password
 
+The site can ask for a password in two ways, one at a time: the browser's own prompt, for the owner's server, and the
+site's own password page, for a copy on Vercel. With neither, the site is open. Setting both is an error: the server
+stays up and answers every request, `/healthz` included, `500`, and its log names `SITE_PASSWORD` and never a value.
+`/api` is behind neither: it has its own keys. Both cover the site's pages and files alike: photographs, logos, the
+image optimizer, the sitemap. With `MEDIA_BASE_URL` set, though, the records' pictures are the public picture store's,
+not the site's files, and no password covers them: their addresses are predictable, and the committed picture list
+names every one. Next.js itself answers a few addresses before either password is asked: a doubled or trailing slash or
+a backslash (`//x`, `/x/`, `\x`) gets a `308` redirect to the cleaned address, which carries no content and leads to the
+password like any other.
+
+While either password is on, the site may not be indexed (`lib/indexing.ts`): `robots.txt` disallows everything, the
+sitemap lists nothing, every page says `noindex, nofollow`, and every answer, files, redirects, refusals and the API's
+included, carries `X-Robots-Tag: noindex, nofollow`. The review stage does the same with no password.
+
+### The browser's own prompt: `SITE_ACCESS_PASSWORD_SHA256`
+
 One setting turns it on: `SITE_ACCESS_PASSWORD_SHA256`, the SHA-256 of a password that
 `npm run agent:keygen -- --site-password` makes (18 random bytes) and prints with its digest. **Make it no other way**:
 the site holds only the digest and cannot tell a strong password from a weak one, and nothing limits how many passwords
-someone may try (see below), so a password chosen by hand is not protected against guessing. Unset, the site is open.
-Set, the site shows nothing without it, pages and files alike: photographs, logos, the image optimizer, scripts,
-`robots.txt`. With `MEDIA_BASE_URL` set, though, the records' pictures are the public picture store's, not the site's
-files, and the password does not cover them: their addresses are predictable, and the committed picture list names every
-one. The browser asks once (HTTP Basic: any user name, the password) and remembers it; there is no login page, cookie or
-session. `/api` is not behind it: it has its own keys. Next.js itself answers a few addresses before the password is
-asked: a doubled or trailing slash or a backslash (`//x`, `/x/`, `\x`) gets a `308` redirect to the cleaned address,
-which carries no content and leads to the password like any other.
+someone may try (see below), so a password chosen by hand is not protected against guessing. Set, the site shows nothing
+without it: the browser asks once (HTTP Basic: any user name, the password) and remembers it; there is no page of the
+site's own, no cookie and no session.
 
 **A right password always passes**, from any address and whatever anyone else did. A wrong one counts against its
 address: after 10 in 15 minutes, that address's wrong passwords are answered `429` instead of `401`, for a minute that
@@ -400,15 +412,67 @@ counted. So this guard slows no one who has the password, and it limits no guess
 and the answer says whether it was right. Failed site passwords are not written to the audit log, which holds the API's
 requests only.
 
-The image optimizer fetches the photograph it shrinks with a request of its own that carries no headers, so no password.
-Such a request (no `Host` header) is let through for a photograph only once per authenticated optimizer request for it,
-within 5 seconds. `npm run serve`'s front proxy refuses every request without `Host`, so this cannot be used from
-outside; on a bare `npm start`, an HTTP/1.0 client could fetch a photograph in those seconds, but only by its exact
-address, just after someone with the password asked for it. This cannot be narrowed further there: Next.js gives the
-optimizer's own request the visitor's connection, so the one thing that tells it apart from an outside request is the
-address in its `X-Forwarded-For`, and on a bare `npm start` any client can name any address there
-(`next/dist/server/base-server.js` keeps one a client sends). The optimizer refuses, `400`, every address that is not a
-photograph of the site's image folders, before it reads or logs it.
+### The password page: `SITE_PASSWORD`
+
+One setting turns it on: `SITE_PASSWORD`, the password itself, which the owner chooses and types **only** into the
+host's environment settings (on Vercel: the project's Settings, Environment Variables), never into a file of the
+repository. It is one line of 12 to 256 characters; the spaces and line breaks around it are dropped, as around every
+setting. A shorter, longer or multi-line value fails closed: every request answers `500` and the log names the setting,
+never its value. Set, every page asks for it on the site's own page, `/login` in Greek and `/en/login` in English
+(`lib/security/password-gate.ts`, `components/pages/LoginView.tsx`):
+
+- **Without a session**, a page (`GET` or `HEAD`) answers `303`, never cached, to the password page of its language,
+  carrying where to come back to (`?next=`); anything else (a photograph, the image optimizer, the sitemap, another
+  method) answers `401` in plain text. Only what the password page itself needs passes without one: its two addresses,
+  Next.js's own build files under `/_next/static/` and `robots.txt`. The build's files are the same for every visitor:
+  the scripts, styles and fonts of every page, and the logo lockups; they are public, and hold no record of the
+  catalogue.
+- **The page** is the site's own, in its design and in the page's language, with no header, menu or footer: the logo,
+  a line of what to do, the password field and its button, and `EL` and `EN`. Its form is a plain HTML post to the
+  page's own address, which `proxy.ts` reads before any page, so it works with scripts off. Only a form the browser says
+  was sent from the site itself is taken (`Sec-Fetch-Site: same-origin`, or an `Origin` of this host), as a form sends
+  it, at most 4,096 bytes.
+- **The right password** sets a cookie and goes on to where the visitor was going, a path of this site only (anything
+  else, another site's address among them, leads Home). The cookie holds a signed token: its version, its expiry and an
+  HMAC-SHA256 over them, keyed by a key derived from the password (`lib/security/session-token.ts`). Nothing is kept on
+  the server, so it holds across Vercel's short-lived instances and restarts alike, for **30 days**; **changing the
+  password ends every session at once**. Over HTTPS it is `__Host-site-session` and `Secure`; over plain http (the
+  owner's computer, `review-site.bat`) `site-session`; always `HttpOnly`, `SameSite=Lax`, `Path=/`. HTTPS is what the
+  address Next.js gives the proxy says: Vercel's edge ends TLS and says so; on the owner's server, a reverse proxy that
+  ends TLS sets `X-Forwarded-Proto` (nginx: `proxy_set_header X-Forwarded-Proto $scheme;`, Caddy by default), which
+  `npm run serve -- --tunnel` passes on from this machine alone.
+- **A wrong password** comes back to the page, which says so, with the error summary in focus. It counts against its
+  address under the same policy as the browser's prompt (above): after 10 in 15 minutes the page says, while the
+  address is locked out, for how long. A right password always passes. **Every refused submission waits a second**
+  before its answer.
+
+**What slows guessing, honestly.** On one server process (the owner's server, `review-site.bat`), the lock-out limits
+guessing per address, and the second's wait slows guessing in sequence. On Vercel, each of many short-lived instances
+keeps its own count in memory, and a new instance starts from zero, so the lock-out limits nothing there: **what
+protects the site on Vercel is the password's length**, 12 characters at least, and more is better. A password of
+several unrelated words, or 16 random characters, is out of reach of guessing at any rate a host allows.
+
+**On Vercel**, the proxy needs the request's body to read the form: leave Vercel's `skipMiddlewareRequestBody` (in
+`vercel.json`) and `VERCEL_SUPPORT_LARGE_REQUEST_BODY` unset. With either, every submission answers `400`, and the
+function's log says once why. Vercel's image optimization fetches the site's own photographs (`/categories/`,
+`/showrooms/`, `/floor-bath/`, `/brands/`) for itself; whether that fetch passes through the proxy, which would refuse
+it, is not known from here: after the first deployment, check that a category page's photographs show once signed in
+(the records' pictures come from the picture store, which the optimizer fetches directly).
+
+### Both: the optimizer's own fetch, and `npm run serve`
+
+The image optimizer fetches the photograph it shrinks with a request of its own that carries no headers, so no password
+and no cookie. Such a request (no `Host` header) is let through for a photograph only once per optimizer request for it
+that passed, within 5 seconds (`lib/security/optimizer-grants.ts`). `npm run serve`'s front proxy refuses every request
+without `Host`, so this cannot be used from outside; on a bare `npm start`, an HTTP/1.0 client could fetch a photograph
+in those seconds, but only by its exact address, just after someone with the password asked for it. This cannot be
+narrowed further there: Next.js gives the optimizer's own request the visitor's connection, so the one thing that tells
+it apart from an outside request is the address in its `X-Forwarded-For`, and on a bare `npm start` any client can name
+any address there (`next/dist/server/base-server.js` keeps one a client sends). The optimizer refuses, `400`, every
+address that is not a photograph of the site's image folders, before it reads or logs it.
+
+`npm run serve` checks a new server process with a one-time password of its own (`SITE_ACCESS_SUPERVISOR_SHA256`, 32
+random bytes, over Basic) whenever either password is on; both gates take it.
 
 ## Limits
 
@@ -428,15 +492,18 @@ photograph of the site's image folders, before it reads or logs it.
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
-| Wrong API keys and wrong site passwords (two guards, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are answered `429` and not counted; an IPv6 address counts by its /64. A right key or password always passes |
+| Wrong API keys and wrong site passwords (a guard each, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` (the password page: sent back saying how long) for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are refused and not counted; an IPv6 address counts by its /64. A right key or password always passes |
+| The password page's form | 4,096 bytes; every refused submission waits 1 second |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
 | The audit log | 16 MB a file, then renamed (past 16 MB only while the rename is refused); the newest 32 renamed files kept (about 528 MB in all) |
 | A page of `GET /changesets` or `GET /publishes` | 50 |
 
-The two guards, one for the site password (in `proxy.ts`) and one for the API (in its handler), are separate, with the
-same policy. Neither refuses a right key or password, so neither can be used to keep anyone out; and neither limits
-guessing. What protects the keys and the site password is their length, 32 and 18 random bytes from `npm run
-agent:keygen`; `npm run serve`'s own checks of a new server process use a one-time password of 32 random bytes. A wrong
+The guards, one for the site password (in `proxy.ts`, whichever of the two is on) and one for the API (in its handler),
+are separate, with the same policy. Neither refuses a right key or password, so neither can be used to keep anyone out;
+and neither limits guessing beyond one server process. What protects the keys and the browser's prompt's password is
+their length, 32 and 18 random bytes from `npm run agent:keygen`, and the password page's, the length its owner gives it
+(12 characters at least, "The site password"); `npm run serve`'s own checks of a new server process use a one-time
+password of 32 random bytes. A wrong
 API key that is counted goes to the audit log; one answered `429` is written nowhere, so a flood adds at most the
 ceiling's lines. A right key's requests refused for its rate limits (`429 rate_limited`) are written once a minute at
 most, one line for all of them, so that a key looping past its limits adds a line a minute, not one per request.
@@ -454,8 +521,10 @@ address…` once when it sees this). **Behind a reverse proxy on this machine**,
 `npm run serve -- --tunnel --host=127.0.0.1` (the front's port then answers this machine only) and have the proxy pass
 the visitor's `Host` on and append the client's address to `X-Forwarded-For`. With nginx:
 `proxy_set_header Host $host;` and `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;` (nginx's default
-`Host` is the upstream's address, and then every enquiry form fails Next.js's check of the request's origin). Caddy's
-`reverse_proxy` passes `Host` on and sets `X-Forwarded-For` by default; confirm both in staging. **`--tunnel` needs a
+`Host` is the upstream's address, and then every enquiry form fails Next.js's check of the request's origin), and, for
+the password page's `Secure` cookie, `proxy_set_header X-Forwarded-Proto $scheme;`, whose last entry `--tunnel` passes
+on. Caddy's `reverse_proxy` passes `Host` on and sets `X-Forwarded-For` and `X-Forwarded-Proto` by default; confirm them
+in staging. **`--tunnel` needs a
 proxy or tunnel that appends the address**: a TCP tunnel (`ngrok tcp`, `ssh -R`) adds no header, so with `--tunnel` any
 visitor could name any address. On a bare `npm start` a client can name any address in `X-Forwarded-For`: it can spread
 its wrong attempts over invented addresses, or charge them to someone else's address so that that address's wrong
@@ -534,10 +603,12 @@ which no guard limits anyway.
   it rather than open it (`Content-Disposition: attachment`) under a policy that runs nothing (`sandbox`); but a PDF can
   carry scripts or actions that some desktop readers run. The owner should open the documents of a changeset in a
   reader that runs no scripts, or in the browser, before publishing.
-- No shared cache in front of a copy with the site password. Next.js marks static files and optimized photographs
+- No shared cache in front of a copy with a site password. Next.js marks static files and optimized photographs
   `Cache-Control: public`, which allows a shared cache (a CDN, a company proxy) to keep a response to a visitor who gave
   the password and hand it to someone who did not. Put no such cache in front of a password-protected copy, or set it to
-  cache nothing there.
+  cache nothing there. Vercel's own network runs the proxy before its cache, so every request meets the password there.
+- No way to sign out of the password page but to clear the cookie or wait its 30 days; changing `SITE_PASSWORD` signs
+  everyone out.
 - One store only, on this machine's disk (`lib/agent-api/store/fs-store.ts`). For a host that keeps no files written at
   run time (Vercel), a Git-backed store would implement the same interface (`lib/agent-api/store/types.ts`) over a
   repository: read `content/` and the picture list from the deployed commit, upload a publish's pictures to the picture
