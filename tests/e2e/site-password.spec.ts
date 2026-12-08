@@ -300,13 +300,18 @@ test("without SITE_PASSWORD the password page answers the site's own Not found p
   // The site's Not found page, inside its frame and in the address's language, as at any address the site does not serve.
   const context = await browser.newContext({ baseURL: "http://localhost:3100" });
   const page = await context.newPage();
-  for (const [path, words, lang] of [["/login", EL, "el"], ["/en/login", EN, "en"]] as const) {
+  for (const [path, unknown, words, lang] of [["/login", "/no-such-page", EL, "el"], ["/en/login", "/en/no-such-page", EN, "en"]] as const) {
+    await page.goto(unknown);
+    await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
+    const title = await page.title();
+    expect(title).toMatch(new RegExp(`^${words.site.notFound.title} · `, "u"));
     await page.goto(path);
+    await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
     await expect(page.locator("h1"), path).toHaveText(words.site.notFound.title);
     await expect(page.locator("html")).toHaveAttribute("lang", lang);
     await expect(page.locator("header")).not.toHaveCount(0);
     await expect(page.locator("footer")).not.toHaveCount(0);
-    await expect(page).toHaveTitle(new RegExp(`^${words.site.notFound.title} · `, "u"));
+    await expect(page).toHaveTitle(title);
   }
   await context.close();
 });

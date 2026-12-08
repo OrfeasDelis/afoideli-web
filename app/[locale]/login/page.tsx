@@ -5,7 +5,7 @@ import type { ReactElement } from "react";
 import { LoginView } from "@/components/pages/LoginView";
 import { siteTranslator } from "@/components/pages/messages";
 import { pageLocale } from "@/components/pages/page-locale";
-import { siteTitle, titleMeta } from "@/components/pages/page-titles";
+import { siteTitle } from "@/components/pages/page-titles";
 import { getSite } from "@/lib/content";
 import { parseSiteAccessEnv } from "@/lib/env";
 import { acceptedNext, loginProblem } from "@/lib/security/login-address";
@@ -33,12 +33,16 @@ function passwordPageOn(): boolean {
   return parseSiteAccessEnv(process.env).SITE_PASSWORD !== null;
 }
 
+/**
+ * The tab's title, written whole («page · company»): the layout beside the page shares its segment, so no layout's title
+ * template reaches it. Without SITE_PASSWORD, Not found's, as at any address the site does not serve.
+ */
 export async function generateMetadata({ params }: LoginPageProps): Promise<Metadata> {
   const locale = pageLocale((await params).locale);
-  if (!passwordPageOn()) return titleMeta(siteTranslator(locale, "site.notFound")("title"));
   const site = await getSite(locale);
-  const name = siteTranslator(locale, "site.login")("title");
-  return { title: { absolute: siteTitle(site.company.name, site.seo.titleTemplate).template.replace("%s", name) }, robots: { index: false, follow: false } };
+  const { template } = siteTitle(site.company.name, site.seo.titleTemplate);
+  if (!passwordPageOn()) return { title: { absolute: template.replace("%s", siteTranslator(locale, "site.notFound")("title")) } };
+  return { title: { absolute: template.replace("%s", siteTranslator(locale, "site.login")("title")) }, robots: { index: false, follow: false } };
 }
 
 export default async function LoginPage({ params, searchParams }: LoginPageProps): Promise<ReactElement> {

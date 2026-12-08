@@ -80,7 +80,9 @@ describe("the password page's metadata", () => {
   it.each(["el", "en"] as const)("is Not found's without SITE_PASSWORD, as at any address the site does not serve (%s)", async (locale) => {
     vi.stubEnv("SITE_PASSWORD", "");
     const metadata = await generateMetadata(props(locale));
-    expect(metadata).toEqual({ title: locale === "el" ? "Η σελίδα δεν βρέθηκε" : "Page not found" });
+    const name = locale === "el" ? "Η σελίδα δεν βρέθηκε" : "Page not found";
+    // Written whole: the layout's title template applies to child segments only, and the page shares its segment.
+    expect(metadata).toEqual({ title: { absolute: `${name} · ${(await getSite(locale)).company.name}` } });
   });
 
   it.each(["el", "en"] as const)("names the page and the company in %s, and is never indexed or followed", async (locale) => {
