@@ -63,9 +63,11 @@ const DAY = 24 * 60 * MINUTE;
 /**
  * Failed authentication, for the site password and the agent API alike: 10 failures from one address in 15 minutes lock
  * it out for a minute, each further lock-out doubles (to a day at most, forgotten after a day without one); after 100
- * failures across all addresses in 15 minutes, for the next 15 minutes only an address that authenticated in the last
- * day may try. A request that brings no credentials is not a failure for the site password: a browser asks for the
- * password that way.
+ * failures across all addresses in 15 minutes, for the next 15 minutes every address that did not authenticate in the
+ * last day counts as locked out. A request that brings no credentials is not a failure for the site password: a browser
+ * asks for the password that way. Every gate checks the credential before it asks this guard, so a right one always
+ * passes, at once: the guard decides only how a wrong one is answered, and whether it is counted, and so limits no
+ * guessing. What protects each gate is a key or password nobody can guess (npm run agent:keygen).
  */
 export const FAILED_AUTHENTICATION: Omit<FailureGuardOptions, "now" | "maxKeys"> = {
   perKey: { limit: 10, windowMs: 15 * MINUTE },
