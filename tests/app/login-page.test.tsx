@@ -62,6 +62,14 @@ describe("the password page's route", () => {
     expect(await viewProps("el", { next: "//evil.example", error: "locked" })).toEqual({ locale: "el", next: null, problem: null });
   });
 
+  it.each(["/.//evil.example", "/..//evil.example", "/%2e//evil.example", "/%2E%2E//evil.example", "/a/../..//evil.example"])(
+    "drops a next whose dot segments would parse to another site's address, %s, so neither its form nor its language links carry it",
+    async (next) => {
+      vi.stubEnv("SITE_PASSWORD", "fake-password-of-this-test");
+      expect((await viewProps("en", { next })).next).toBeNull();
+    },
+  );
+
   it("fails closed when the password's setting cannot be read", async () => {
     vi.stubEnv("SITE_PASSWORD", "fake");
     await expect(LoginPage(props("el"))).rejects.toThrow(/SITE_PASSWORD: must be at least 12 characters/u);

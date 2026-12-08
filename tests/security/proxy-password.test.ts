@@ -135,7 +135,7 @@ describe("a submission of the password page's form", () => {
   });
 
   it("never sends the visitor to another site, whatever next names", async () => {
-    for (const next of ["https://evil.example/", "//evil.example/x", "/\\evil.example", "/login"]) {
+    for (const next of ["https://evil.example/", "//evil.example/x", "/\\evil.example", "/login", "/.//evil.example", "/%2E%2E//evil.example", "/a/../..//evil.example"]) {
       const response = await submit(`/login?next=${encodeURIComponent(next)}`, `password=${encodeURIComponent(PASSWORD)}`);
       expect(response.headers.get("location"), next).toBe(`${ORIGIN}/`);
     }

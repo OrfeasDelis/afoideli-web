@@ -145,10 +145,19 @@ test("a next that names another site leads home instead, whatever its form", asy
   await expect(page).toHaveURL(`${server.baseURL}/`);
   await context.close();
   const api = await requests(playwright);
-  for (const next of ["//evil.example/x", "/\\evil.example", "https://evil.example", "/\t/evil.example"]) {
+  const elsewhere = ["//evil.example/x", "/\\evil.example", "https://evil.example", "/\t/evil.example", "/.//evil.example", "/..//evil.example", "/%2e//evil.example", "/%2E%2E//evil.example", "/a/../..//evil.example"];
+  for (const next of elsewhere) {
     const answer = await submit(api, `/login?next=${encodeURIComponent(next)}`, PASSWORD);
     expect(answer.status(), next).toBe(303);
     expect(answer.headers().location, next).toBe("/");
+  }
+  // With a session, on either password page (where the language links lead): Home, on the site.
+  for (const next of elsewhere) {
+    for (const [path, home] of [["/login", "/"], ["/en/login", "/en"]] as const) {
+      const answer = await api.get(`${path}?next=${encodeURIComponent(next)}`);
+      expect(answer.status(), `${path} ${next}`).toBe(303);
+      expect(answer.headers().location, `${path} ${next}`).toBe(home);
+    }
   }
   await api.dispose();
 });

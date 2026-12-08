@@ -1,8 +1,9 @@
 // lib/security/login-address.ts: the password page's addresses. /login in Greek and /en/login in English; where to come
 // back to (next), carried as a same-site path and never anywhere else: it begins with one "/", holds printable ASCII
-// only, no backslash, at most 1,024 characters, and is no password page; anything else gives way to Home in the page's
-// language. A refused password comes back with what went wrong (error) and, while its address is locked out, how long
-// to wait (wait), never with the password.
+// only, no backslash, at most 1,024 characters, is what the address parser leaves as it is (no dot segment, which a
+// redirect resolves: "/.//evil.example" would leave as "//evil.example", another site), and is no password page;
+// anything else gives way to Home in the page's language. A refused password comes back with what went wrong (error)
+// and, while its address is locked out, how long to wait (wait), never with the password.
 import { describe, expect, it } from "vitest";
 import { acceptedNext, loginAddress, loginLocale, loginPath, loginProblem, MAX_NEXT_LENGTH, pathLocale, returnPath, safeNext } from "@/lib/security/login-address";
 
@@ -23,7 +24,7 @@ describe("the password page's addresses", () => {
 });
 
 describe("where the password page sends a visitor once in", () => {
-  it.each(["/", "/en", "/collections/kronos-kore", "/en/search?q=%CE%B1+b&x=1", "/x%25y", "/a/../b", "/~a!$&'()*+,;=:@-._b"])("is %s, a same-site path", (path) => {
+  it.each(["/", "/en", "/collections/kronos-kore", "/en/search?q=%CE%B1+b&x=1", "/x%25y", "/a%2Fb", "/~a!$&'()*+,;=:@-._b", "/en/brands/kronos?x=1#y"])("is %s, a same-site path", (path) => {
     expect(acceptedNext(path)).toBe(path);
     expect(safeNext(path, "en")).toBe(path);
   });
@@ -45,6 +46,17 @@ describe("where the password page sends a visitor once in", () => {
     ["a DEL", "/a\u007fb"],
     ["the password page itself", "/login"],
     ["the English password page with a query", "/en/login?next=%2Fx"],
+    ["a dot segment before a second slash", "/.//evil.example"],
+    ["two dots before a second slash", "/..//evil.example"],
+    ["an escaped dot before a second slash", "/%2e//evil.example"],
+    ["escaped dots in capitals before a second slash", "/%2E%2E//evil.example"],
+    ["a segment and two dots before a second slash", "/a/../..//evil.example"],
+    ["two dots inside the path", "/a/../b"],
+    ["a dot inside the path", "/x/./y"],
+    ["escaped dots that lead to the password page", "/a/%2e%2e/login"],
+    ["a character the address parser escapes", '/a"b'],
+    ["a query character the address parser escapes", "/x?q=it's"],
+    ["an empty query", "/x?"],
     ["a path one character too long", `/${"a".repeat(MAX_NEXT_LENGTH)}`],
   ])("gives way to Home for %s", (_label, value) => {
     expect(acceptedNext(value)).toBeNull();
