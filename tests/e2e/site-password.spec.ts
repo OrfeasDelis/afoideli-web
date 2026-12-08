@@ -2,14 +2,15 @@
 // against the build. A page without a session leads to the password page of its language, carrying where to come back
 // to; a wrong password comes back to it with the error summary in focus, with scripts and without; the right one sets
 // the session's cookie and leads on, never to another site; a file without a session answers 401; ten wrong passwords
-// from an address lock it out, and the page says for how long; every answer carries X-Robots-Tag, and the browser loads
-// nothing from another host. Beside it, the browser's own prompt (SITE_ACCESS_PASSWORD_SHA256) works as before, and
+// from an address lock it out, and the page says for how long; without a session the build's media answer 401 but the
+// page's fonts and logo, and the page loads with nothing failing; every answer carries X-Robots-Tag, and the browser
+// loads nothing from another host. Beside it, the browser's own prompt (SITE_ACCESS_PASSWORD_SHA256) works as before, and
 // without SITE_PASSWORD the password page answers Not found. Each test comes from an address of its own (X-Forwarded-For,
 // which a bare next start believes), so that no test's wrong passwords count against another's. The passwords are
 // obviously fake ones of this spec's own. Ports 3110 and 3111, or E2E_PASSWORD_PORT and the one after it.
 import { expect, test, type APIRequestContext, type Browser, type BrowserContext, type Page } from "@playwright/test";
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { ROUTE_ANNOUNCER } from "./hydration.ts";
 import { startServer, type TestServer } from "./next-server.ts";
@@ -180,6 +181,41 @@ test("a file without a session answers 401 in plain text; the build's files and 
   expect(await robots.text()).toContain("Disallow: /");
   expect((await api.post("/contact", { data: "x=1", headers: { "content-type": "application/x-www-form-urlencoded" } })).status()).toBe(401);
   await api.dispose();
+});
+
+/** The build's media the password page loads without a session: the fonts, and the logo lockups on its light ground. */
+const PAGE_MEDIA = (name: string): boolean => /^[^/]+\.woff2$/u.test(name) || /^afoideli-logo-(?:gr|en)-ink\.[\w-]+\.svg$/u.test(name);
+
+test("without a session, every file of the build's media folder answers 401 but the page's fonts and logo", async ({ playwright }) => {
+  const media = readdirSync(fileURLToPath(new URL("../../.next/static/media/", import.meta.url)));
+  expect(media.filter(PAGE_MEDIA).length).toBeGreaterThanOrEqual(3);
+  expect(media.filter((name) => !PAGE_MEDIA(name)).length).toBeGreaterThan(0);
+  const api = await requests(playwright);
+  for (const name of media) {
+    const answer = await api.get(`/_next/static/media/${name}`);
+    expect(answer.status(), name).toBe(PAGE_MEDIA(name) ? 200 : 401);
+  }
+  await api.dispose();
+});
+
+test("the password page loads, styled, with its logo and font, and no request of it fails", async ({ browser }) => {
+  for (const path of ["/login", "/en/login"]) {
+    const { context, page } = await visitor(browser);
+    const failed: string[] = [];
+    page.on("requestfailed", (request) => failed.push(`${request.url()}: ${request.failure()?.errorText ?? "failed"}`));
+    page.on("response", (response) => {
+      if (response.status() >= 400) failed.push(`${response.url()}: ${response.status()}`);
+    });
+    await page.goto(path);
+    await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
+    await page.waitForLoadState("networkidle");
+    expect(failed, path).toEqual([]);
+    expect(await page.locator("img.ad-logo").evaluate((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0), path).toBe(true);
+    expect(await page.evaluate(async () => (await document.fonts.ready, [...document.fonts].some((face) => face.status === "loaded")))).toBe(true);
+    // The site's stylesheet is applied: the page's text is set in Manrope, which no browser default gives.
+    expect(await page.locator(".ad-page").evaluate((element) => getComputedStyle(element).fontFamily), path).toMatch(/manrope/iu);
+    await context.close();
+  }
 });
 
 test("every answer carries X-Robots-Tag: noindex, nofollow, before the password and after it", async ({ playwright }) => {

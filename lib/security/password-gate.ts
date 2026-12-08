@@ -6,10 +6,11 @@
 // Without a session, a page (lib/security/paths.ts, isPagePath) is answered with a redirect to the password page of its
 // language, carrying where to come back to (lib/security/login-address.ts); every other request (a file, the image
 // optimizer, any other method) is refused. Only what the password page itself needs passes without a session: its two
-// addresses, Next.js's own build files under /_next/static/ (its scripts, styles and fonts, and the logo lockups the page
-// shows; the same for every visitor, public, and holding no record of the catalogue) and robots.txt. A session is a
-// cookie that holds a signed token (lib/security/session-token.ts, session-cookie.ts): stateless, so it holds across
-// Vercel's instances and restarts alike, thirty days long, and ended for everyone by a change of the password.
+// addresses, Next.js's scripts and styles (BUILD_CODE), the fonts and the logo lockups the page shows (PAGE_MEDIA), and
+// robots.txt. The build's other media need a session like any file: the catalogue's photographs and documents that
+// components import are served from the build's media folder too. A session is a cookie that holds a signed token
+// (lib/security/session-token.ts, session-cookie.ts): stateless, so it holds across Vercel's instances and restarts
+// alike, thirty days long, and ended for everyone by a change of the password.
 //
 // A submission (a POST to a password page, which proxy.ts reads, lib/security/login-form.ts) with the right password
 // always opens a session, from any address and during any lock-out, as with the browser's own prompt. The password is
@@ -38,8 +39,14 @@ import { basicPassword } from "./site-gate.ts";
 /** How long every refused submission waits before its answer: a second, which a visitor who mistyped hardly notices. */
 export const REFUSAL_DELAY_MS = 1000;
 
-/** The build's own files, which pass without a session: public, the same for everyone, no record of the catalogue. */
-const BUILD_FILES = "/_next/static/";
+/** Next.js's scripts and styles, which pass without a session: Turbopack's chunks folder, and webpack's styles folder. */
+const BUILD_CODE: readonly string[] = ["/_next/static/chunks/", "/_next/static/css/"];
+/**
+ * The password page's own files in the build's media folder, which pass without a session: the fonts (app/fonts.ts), by
+ * their extension, and the logo lockups the page shows on its light ground (components/ui/Logo), by their name and
+ * extension, which no photograph or document can have. A file there gets its name and a content hash.
+ */
+const PAGE_MEDIA = /^\/_next\/static\/media\/(?:[^/]+\.woff2|afoideli-logo-(?:gr|en)-ink\.[\w-]+\.svg)$/u;
 /** robots.txt, which passes too, so that a crawler reads that it may index nothing. */
 const ROBOTS = "/robots.txt";
 const READS: ReadonlySet<string> = new Set(["GET", "HEAD"]);
@@ -108,7 +115,7 @@ const pause = (ms: number): Promise<void> => new Promise((done) => setTimeout(do
 
 /** Whether the path is one of the few the password page needs, which pass without a session. */
 function isOpen(pathname: string): boolean {
-  return pathname.startsWith(BUILD_FILES) || pathname === ROBOTS;
+  return BUILD_CODE.some((folder) => pathname.startsWith(folder)) || PAGE_MEDIA.test(pathname) || pathname === ROBOTS;
 }
 
 export function createPasswordGate(options: PasswordGateOptions): PasswordGate {

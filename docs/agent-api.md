@@ -426,9 +426,12 @@ never its value. Set, every page asks for it on the site's own page, `/login` in
 - **Without a session**, a page (`GET` or `HEAD`) answers `303`, never cached, to the password page of its language,
   carrying where to come back to (`?next=`); anything else (a photograph, the image optimizer, the sitemap, another
   method) answers `401` in plain text. Only what the password page itself needs passes without one: its two addresses,
-  Next.js's own build files under `/_next/static/` and `robots.txt`. The build's files are the same for every visitor:
-  the scripts, styles and fonts of every page, and the logo lockups; they are public, and hold no record of the
-  catalogue.
+  Next.js's scripts and styles (`/_next/static/chunks/`, and `/_next/static/css/` in a webpack build), the fonts
+  (`/_next/static/media/*.woff2`) and the logo lockups the page shows on its light ground (`afoideli-logo-gr-ink.*.svg`
+  and `afoideli-logo-en-ink.*.svg` there), and `robots.txt`. They are the same for every visitor, and no record of the
+  catalogue is among them. Every other file of the build's media folder needs a session like any file: the catalogue's
+  photographs and documents that components import are served from it too (`/_next/static/media/<name>.<hash>.webp`, a
+  maker's journal as `.pdf`).
 - **The page** is the site's own, in its design and in the page's language, with no header, menu or footer: the logo,
   a line of what to do, the password field and its button, and `EL` and `EN`. Its form is a plain HTML post to the
   page's own address, which `proxy.ts` reads before any page, so it works with scripts off. Only a form the browser says

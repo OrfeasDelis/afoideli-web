@@ -1,7 +1,9 @@
 // lib/security/password-gate.ts: the site's own password page (SITE_PASSWORD). Without a session a page sends the visitor
 // to the password page of its language, carrying where to come back to; every other request (files, the image
 // optimizer, other methods) is refused. Only what the password page itself needs passes without one: its two addresses,
-// Next.js's build files under /_next/static/ and robots.txt. A right password always opens a session of thirty days in a
+// Next.js's scripts and styles, the fonts and the page's logo lockups, and robots.txt; the build's other media, the
+// catalogue's photographs and documents that components import among them, need a session like any file. A right
+// password always opens a session of thirty days in a
 // cookie; a wrong one counts towards the lock-out, and every refused submission waits a moment before its answer. npm
 // run serve's one-time credentials pass as with the browser's own prompt, and the image optimizer's own fetch of a
 // photograph passes once after a request for it that passed. Every password here is an obviously fake one of the
@@ -98,16 +100,44 @@ describe("a visitor without a session", () => {
     expect(gated().gate.check(request("/contact", {}, method))).toEqual(REFUSE);
   });
 
-  it.each(["/_next/static/chunks/a.js", "/_next/static/css/b.css", "/_next/static/media/afoideli-logo-gr-ink.0a1b2c.svg", "/robots.txt"])(
-    "may fetch %s, which the password page needs or which holds no record",
-    (path) => {
-      expect(gated().gate.check(request(path))).toEqual(PASS);
-    },
-  );
+  it.each([
+    "/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "/_next/static/chunks/0-vhryfk-97q2.css",
+    "/_next/static/css/b.css",
+    "/_next/static/media/Manrope_400-s.p.0vhn1v_kruahw.woff2",
+    "/_next/static/media/afoideli-logo-gr-ink.165p7_cnc_2b2.svg",
+    "/_next/static/media/afoideli-logo-en-ink.11frwe-jontiz.svg",
+    "/_next/static/media/afoideli-logo-gr-ink.0a1b2c3d.svg",
+    "/robots.txt",
+  ])("may fetch %s, which the password page needs", (path) => {
+    expect(gated().gate.check(request(path))).toEqual(PASS);
+  });
+
+  it.each([
+    ["a catalogue photograph a component imports", "/_next/static/media/kore-colours.1a_shjaioivje.webp"],
+    ["a maker's document a component imports", "/_next/static/media/kronos-kore-and-more-journal-2026.2574fq51l0u_5.pdf"],
+    ["a logo lockup the page does not show", "/_next/static/media/afoideli-logo-gr-paper.2-ahargnxpwhb.svg"],
+    ["another drawing", "/_next/static/media/plan.0a1b2c.svg"],
+    ["a photograph named like the logo", "/_next/static/media/afoideli-logo-gr-ink.0a1b2c.webp"],
+    ["a photograph named like a font", "/_next/static/media/kore.woff2.webp"],
+    ["a font's name in a folder below", "/_next/static/media/x/a.woff2"],
+    ["the build's manifests", "/_next/static/8BVDroS5mUtovkjeBgwlb/_buildManifest.js"],
+    ["the media folder itself", "/_next/static/media/"],
+  ])("may not fetch %s without a session", (_label, path) => {
+    expect(gated().gate.check(request(path))).toEqual(REFUSE);
+  });
 
   it("may not fetch anything else of the build's own folder, or robots.txt by another path", () => {
     const { gate } = gated();
-    for (const path of ["/_next/data/x.json", "/_next/staticx/a.js", "/robots.txt/x", "/en/robots.txt"]) expect(gate.check(request(path)), path).toEqual(REFUSE);
+    for (const path of ["/_next/data/x.json", "/_next/staticx/a.js", "/_next/static/chunksx/a.js", "/robots.txt/x", "/en/robots.txt"]) expect(gate.check(request(path)), path).toEqual(REFUSE);
+  });
+
+  it("lets a session fetch every file of the build", async () => {
+    const { gate } = gated();
+    const cookie = await signIn(gate);
+    for (const path of ["/_next/static/media/kore-colours.1a_shjaioivje.webp", "/_next/static/media/kronos-kore-and-more-journal-2026.2574fq51l0u_5.pdf"]) {
+      expect(gate.check(request(path, cookie)), path).toEqual(PASS);
+    }
   });
 });
 

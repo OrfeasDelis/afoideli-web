@@ -14,8 +14,10 @@ is `/((?!api(?:/|$)).*)`. In order, it:
    `SITE_ACCESS_PASSWORD_SHA256`, `401` with a Basic challenge, or `429` for an address locked out
    (`lib/security/site-gate.ts`); with `SITE_PASSWORD`, the password page's gate (`lib/security/password-gate.ts`):
    without a session, a page answers `303` to `/login` or `/en/login` with where to come back to, anything else `401`,
-   while the password page, `/_next/static/` and `robots.txt` go on; a `POST` to the password page is read here, its
-   password checked, and answered `303`, on with the session's cookie or back to the page;
+   while the password page, Next.js's scripts and styles (`/_next/static/chunks/`), the fonts and the logo lockups it
+   shows, and `robots.txt` go on (the build's other media, the catalogue's imported photographs among them, need a
+   session); a `POST` to the password page is read here, its password checked, and answered `303`, on with the
+   session's cookie or back to the page;
 3. sends an old address to its new page with a `308`, from `content/site/redirects.json` (`lib/content/redirects.ts`);
 4. passes a file of `public/` or of the build (`/_next/…`) on untouched, but answers `400` to a file path written with
    escapes and to an optimizer request for anything but the site's own images, and the picture store's when

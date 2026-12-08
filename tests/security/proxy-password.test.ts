@@ -1,6 +1,6 @@
 // proxy.ts with SITE_PASSWORD set (lib/security/password-gate.ts): the site's own password page. Without a session a
 // page answers 303 to the password page of its language, a file or anything else 401 in plain text; the password page,
-// Next.js's build files and robots.txt go on. The page's form is posted to the proxy itself, which reads it, checks the
+// Next.js's scripts and styles, the page's fonts and logo, and robots.txt go on. The page's form is posted to the proxy itself, which reads it, checks the
 // password and answers 303: on, with the session's cookie, or back to the page with what went wrong. Every answer
 // carries X-Robots-Tag, since the site may not be indexed. The password is an obviously fake one of this test's own; the
 // one wrong attempt waits the gate's real second.
@@ -66,7 +66,7 @@ describe("a visitor without a session", () => {
     expect((await send("/contact", { method: "HEAD" })).status).toBe(303);
   });
 
-  it.each(["/media/kronos/kore/kore-p4-1.webp", "/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75", "/sitemap.xml", "/favicon.ico"])(
+  it.each(["/media/kronos/kore/kore-p4-1.webp", "/_next/image?url=%2Fmedia%2Fkronos%2Fkore%2Fkore-p4-1.webp&w=640&q=75", "/sitemap.xml", "/favicon.ico", "/_next/static/media/kore-colours.1a_shjaioivje.webp"])(
     "is answered 401 for %s, in plain text, with no challenge a browser would prompt for",
     async (path) => {
       const response = await send(path);
@@ -84,8 +84,8 @@ describe("a visitor without a session", () => {
     expect((await send("/contact", { method: "POST", body: "x=1" })).status).toBe(401);
   });
 
-  it("may fetch the build's own files and robots.txt, which go on untouched", async () => {
-    for (const path of ["/_next/static/chunks/a.js", "/_next/static/media/afoideli-logo-gr-ink.0a1b2c.svg", "/robots.txt"]) {
+  it("may fetch the page's scripts, styles, fonts and logo, and robots.txt, which go on untouched", async () => {
+    for (const path of ["/_next/static/chunks/a.js", "/_next/static/chunks/b.css", "/_next/static/media/Manrope_400-s.p.0vhn1v_kruahw.woff2", "/_next/static/media/afoideli-logo-gr-ink.0a1b2c.svg", "/robots.txt"]) {
       const response = await send(path);
       expect(response.headers.get("x-middleware-next"), path).toBe("1");
       expect(response.headers.get("x-robots-tag")).toBe("noindex, nofollow");
