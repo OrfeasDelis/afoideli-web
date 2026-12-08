@@ -1,11 +1,14 @@
 // The password page (app/[locale]/login/page.tsx; lib/security/password-gate.ts), drawn as the site's error page without
 // its frame is (components/site/FramelessError.tsx): inside .ad-page, in the page's margin, from the site's own classes
-// and components alone. No header, menu, footer or search, whose links would all lead back here; no fact about the
-// business. In order: the supplied logo of the page's language at the header's width (.ad-logo), an image named by its
-// lockup's text since it links nowhere; the page's one h1; one line of what to do; the form, a plain HTML post to the page's own address (the proxy
-// reads it, so it works with scripts off), holding the error summary after a refused password, the password field with
-// its visible label and the one filled button; and the language switch, «EL» and «EN», between the two password pages,
-// each carrying where the visitor was going. The page's words are in messages (site.login).
+// and components alone. No header, menu, footer or search, whose links would all lead back here, and no record of the
+// catalogue. It is not free of facts about the business, though: like every page, its payload carries the showrooms'
+// names and phones and the company's email, which the locale layout gives the error page (app/[locale]/layout.tsx,
+// getErrorContact), as afoideli.gr shows them. In order: the supplied logo of the page's language at the header's width
+// (.ad-logo), an image named by its lockup's text since it links nowhere; the page's one h1; one line of what to do; the
+// form, a plain HTML post to the page's own address (the proxy reads it, so it works with scripts off), holding the
+// error summary after a refused password, the password field with its visible label and the one filled button; and the
+// language switch, «EL» and «EN», between the two password pages, each carrying where the visitor was going. The
+// page's words are in messages (site.login).
 import { useTranslations } from "next-intl";
 import type { CSSProperties, ReactElement } from "react";
 import { Button } from "@/components/ui/Button";
