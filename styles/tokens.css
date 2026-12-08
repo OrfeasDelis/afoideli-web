@@ -201,8 +201,9 @@
   /* ---------- Marks ---------- */
 
   /* The site's one mark for "leads elsewhere": every navigating link's mark reads it, so it is changed here for the
-     whole site. «+» stays the mark of what opens in place. */
-  --fb-go-mark: "↗";
+     whole site. «+» stays the mark of what opens in place. Manrope has no «↗», so the browser borrows one; U+FE0E asks
+     for the plain text arrow, which Safari on iPhone otherwise draws as a blue emoji. */
+  --fb-go-mark: "\2197\FE0E";
 
   /* ---------- Roles ---------- */
 
