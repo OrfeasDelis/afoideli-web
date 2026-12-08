@@ -120,16 +120,21 @@ describe("what the password page says", () => {
     expect(loginMessage(say("en"), { kind: "password" })).toBe(en.site.login.errorPassword);
   });
 
-  it("says plainly what a lock-out means: the password was wrong, many have been, and the right one is accepted", () => {
+  it("says plainly what a lock-out means: the password was wrong, many have been tried lately, and the right one is accepted", () => {
     expect(loginMessage(say("en"), { kind: "locked" })).toBe(en.site.login.errorLocked);
     const greek = served({ locale: "el", next: null, problem: { kind: "locked" } });
     expect(greek.querySelector("#login-password-error")?.textContent).toBe(
-      "Ο κωδικός δεν είναι σωστός, και από αυτή τη σύνδεση έχουν δοθεί πολλοί λανθασμένοι κωδικοί. Ελέγξτε τον κωδικό και πληκτρολογήστε τον ξανά: ο σωστός γίνεται δεκτός.",
+      "Ο κωδικός δεν είναι σωστός, και τελευταία έχουν δοκιμαστεί πολλοί λανθασμένοι κωδικοί. Ελέγξτε τον κωδικό και πληκτρολογήστε τον ξανά: ο σωστός γίνεται δεκτός.",
     );
     const english = served({ locale: "en", next: null, problem: { kind: "locked" } });
     expect(english.querySelector("#login-password-error")?.textContent).toBe(
-      "The password is not right, and many wrong passwords have come from this connection. Check the password and type it again: the right one is accepted.",
+      "The password is not right, and many wrong passwords have been tried lately. Check the password and type it again: the right one is accepted.",
     );
+  });
+
+  it("names nobody's attempts in a lock-out: during the guard's alert a visitor's first wrong password reads it too", () => {
+    expect(el.site.login.errorLocked).not.toMatch(/σύνδεση|διεύθυνση|σας/u);
+    expect(en.site.login.errorLocked).not.toMatch(/connection|address|your/iu);
   });
 
   it("names no time to wait, in either language", () => {

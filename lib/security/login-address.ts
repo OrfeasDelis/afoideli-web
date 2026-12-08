@@ -14,8 +14,8 @@
 // "/_next/data///host.json" is written "//host". So a plain path also holds no empty segment ("//") and no _next
 // segment, where no page lives and which Next.js rewrites; a value that breaks any rule is refused whole rather than
 // mended. proxy.ts checks every redirect of the gate once more as it writes it (redirectLocation). A refused password
-// comes back to the page with what went wrong (error: empty,
-// password, or locked while its address is locked out), never with the password, and with no time to wait: the right
+// comes back to the page with what went wrong (error: empty, password, or locked while its address counts as locked
+// out, by its own lock-out or the guard's alert), never with the password, and with no time to wait: the right
 // password passes at once, locked out or not.
 import { LOCALES } from "../content/constants.ts";
 import type { Locale } from "../content/constants.ts";

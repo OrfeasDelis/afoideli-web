@@ -458,9 +458,10 @@ site's own page, `/login` in Greek and `/en/login` in English (`lib/security/pas
   `npm run serve -- --tunnel` passes on from this machine alone.
 - **A wrong password** comes back to the page, which says so, with the error summary in focus. It counts against its
   address under the same policy as the browser's prompt (above): after 10 in 15 minutes, while the address is locked
-  out, the page says that many wrong passwords have come from this connection and that the right one is accepted, and
-  names no time to wait, since a right password always passes, at once. **Every refused submission waits a second**
-  before its answer.
+  out, and for every address that has not signed in lately while the guard's alert lasts (100 wrong passwords from
+  anywhere in 15 minutes), the page says that many wrong passwords have been tried lately, naming nobody's, and that
+  the right one is accepted, and names no time to wait, since a right password always passes, at once. **Every refused
+  submission waits a second** before its answer.
 
 **What protects the password page, honestly.** Nothing in the site slows guessing, on one server process or on
 Vercel's many. Every password is checked, the right one first and answered at once: the lock-out changes only the

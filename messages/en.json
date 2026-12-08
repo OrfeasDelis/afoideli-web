@@ -671,7 +671,7 @@
       "submit": "Continue",
       "errorEmpty": "Enter the password.",
       "errorPassword": "The password is not right. Check it and type it again.",
-      "errorLocked": "The password is not right, and many wrong passwords have come from this connection. Check the password and type it again: the right one is accepted."
+      "errorLocked": "The password is not right, and many wrong passwords have been tried lately. Check the password and type it again: the right one is accepted."
     }
   }
 }

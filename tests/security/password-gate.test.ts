@@ -239,6 +239,16 @@ describe("a submission", () => {
     expect((await gate.submit({ password: PASSWORD, address: ADDRESS, https: false, locale: "el", next: "/" })).kind).toBe("signed-in");
   });
 
+  it("answers a fresh address's first wrong password as locked during the guard's alert, and still takes the right one", async () => {
+    const { gate } = gated();
+    for (let i = 0; i < 100; i += 1) {
+      await gate.submit({ password: "fake-but-wrong-password", address: `198.51.100.${i % 50}`, https: false, locale: "el", next: "/" });
+    }
+    const fresh = { address: "192.0.2.77", https: false, locale: "el", next: "/" } as const;
+    expect((await gate.submit({ ...fresh, password: "fake-but-wrong-password" })).location).toBe("/login?error=locked");
+    expect((await gate.submit({ ...fresh, password: PASSWORD })).kind).toBe("signed-in");
+  });
+
   it("waits the real time when no wait is given", async () => {
     const gate = createPasswordGate({ password: PASSWORD, delayMs: 20 });
     const started = Date.now();
