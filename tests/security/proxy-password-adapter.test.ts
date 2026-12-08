@@ -15,7 +15,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const SITE = "https://site.example.test";
 const PASSWORD = "fake-password-of-this-test";
 
-/** Values of next that would lead elsewhere: dot segments, escaped dots, a second slash, a backslash, another origin. */
+/**
+ * Values of next that would lead elsewhere: dot segments, escaped dots, a data address of Next.js (which its proxy
+ * adapter rewrites, dropping /_next/data/<build> and .json), a second slash, a backslash, another origin.
+ */
 const ELSEWHERE = [
   "/.//evil.example",
   "/..//evil.example",
@@ -23,6 +26,10 @@ const ELSEWHERE = [
   "/%2E%2E//evil.example",
   "/a/../..//evil.example",
   "/.//evil.example/x?y=1",
+  "/_next/data///evil.example.json",
+  "/_next/data///evil.example/x.json",
+  "/_next/data/abc//evil.example.json",
+  "/en/_next/data///evil.example.json",
   "//evil.example",
   "/\\evil.example",
   "https://evil.example/",
@@ -107,6 +114,27 @@ describe("through Next.js's own proxy adapter", () => {
       const response = await run(path);
       expect(response.status, path).toBe(303);
       expect(staysOnSite(response), path).toMatch(/^\/(?:en\/)?login(?:\?|$)/u);
+    }
+  });
+
+  it("the proxy checks every redirect of the gate once more: a location the gate should never decide goes Home", async () => {
+    const elsewhere = "/_next/data///evil.example.json";
+    vi.resetModules();
+    vi.doMock("@/lib/security/password-gate", async (importOriginal) => {
+      const original = await importOriginal<typeof import("@/lib/security/password-gate")>();
+      const gate = {
+        check: (request: { readonly method: string }) => (request.method === "POST" ? { kind: "submit", locale: "en", next: elsewhere } : { kind: "see-other", location: elsewhere }),
+        submit: async () => ({ kind: "signed-in", location: elsewhere, cookie: "site-session=v1.0.x; Path=/" }),
+      };
+      return { ...original, passwordGateFromEnv: () => gate };
+    });
+    try {
+      proxy = (await import("../../proxy.ts")).default;
+      expect(staysOnSite(await run("/en/contact"))).toBe("/en");
+      expect(staysOnSite(await run("/collections/kronos-kore"))).toBe("/");
+      expect(staysOnSite(await submit("/en/login"))).toBe("/en");
+    } finally {
+      vi.doUnmock("@/lib/security/password-gate");
     }
   });
 

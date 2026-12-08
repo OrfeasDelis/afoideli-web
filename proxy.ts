@@ -3,6 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
 import { redirectTable, redirectsIn, type RedirectTable } from "./lib/content/redirects";
+import { localeOfPath } from "./lib/content/routes";
 import { parseSiteAccessEnv } from "./lib/env";
 import { answersClosed, closedNow, NO_INDEX, ROBOTS_TAG } from "./lib/indexing";
 import { switchStage } from "./lib/preview";
@@ -11,6 +12,7 @@ import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPo
 import { createHealthCheck, HEALTH_PATH, healthAnswer, healthDepsAt, healthRefusal, type HealthAnswer, type HealthCheck } from "./lib/security/health";
 import { builtMediaBase } from "./lib/media-base";
 import { isOptimizableImageAddress } from "./lib/security/images";
+import { redirectLocation } from "./lib/security/login-address";
 import { readLoginForm } from "./lib/security/login-form";
 import { passwordGateFromEnv, type PasswordDecision, type PasswordGate } from "./lib/security/password-gate";
 import { decodedOrSame, holdsRefusedEscape, isApiPath, isDottedPath, isFilePath, isReadablePath } from "./lib/security/paths";
@@ -148,9 +150,15 @@ function plainAnswer(status: PlainStatus): NextResponse {
   return new NextResponse(PLAIN_ANSWERS[status], { status, headers: { ...ABOUT_A_FILE, "Cache-Control": "no-store", ...allow } });
 }
 
-/** 303 to a path of this site (the gate writes no other), never cached, loading nothing; Next.js makes it relative. */
+/**
+ * 303 to a path of this site, never cached, loading nothing. Every redirect of the password page is written here, and
+ * its location is checked once more as it is written (lib/security/login-address.ts, redirectLocation): a plain path of
+ * the site, which Next.js's proxy adapter writes back as it is (its path alone), or Home in the language of the address
+ * asked for. The gate decides no other, so this never changes a redirect it makes.
+ */
 function seeOther(request: NextRequest, location: string): NextResponse {
-  const response = NextResponse.redirect(new URL(location, request.url), 303);
+  const target = redirectLocation(location, localeOfPath(request.nextUrl.pathname));
+  const response = NextResponse.redirect(new URL(target, request.url), 303);
   response.headers.set("Cache-Control", "no-store");
   response.headers.set(CONTENT_SECURITY_POLICY, FILE_CONTENT_SECURITY_POLICY);
   return response;
