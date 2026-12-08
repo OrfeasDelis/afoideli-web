@@ -357,3 +357,11 @@ export function parseSiteAccessEnv(source: Readonly<Record<string, string | unde
     SITE_PASSWORD: result.data.SITE_PASSWORD ?? null,
   };
 }
+
+/**
+ * Whether the site's own password page is on: SITE_PASSWORD set in `source`, the process's environment by default, read
+ * as the proxy reads it (parseSiteAccessEnv), so an invalid value fails closed here too.
+ */
+export function passwordPageOn(source: Readonly<Record<string, string | undefined>> = process.env): boolean {
+  return parseSiteAccessEnv(source).SITE_PASSWORD !== null;
+}

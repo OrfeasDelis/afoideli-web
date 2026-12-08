@@ -1,8 +1,10 @@
 // The password page's addresses without SITE_PASSWORD (app/[locale]/login/layout.tsx and not-found.tsx): /login and
 // /en/login are then addresses the site does not serve, and answer as every such address does, with the site's own Not
-// found page inside the site's frame and with the site's metadata, as they did before the password page existed; with
-// SITE_PASSWORD set, the layout adds nothing and the password page stands alone. setRequestLocale and getLocale need a
-// Next.js request and are mocked. The password is an obviously fake one of this test's own.
+// found page inside the site's frame and with the site's metadata, as they did before the password page existed. With
+// SITE_PASSWORD set, neither adds anything: the layout gives the page alone, and the Not found, which Next.js renders
+// into every answer of the segment though the page never throws notFound() then, renders nothing, so the password
+// page carries no part of the site's Not found view. setRequestLocale and getLocale need a Next.js request and are
+// mocked. The password is an obviously fake one of this test's own.
 import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
@@ -40,8 +42,17 @@ describe("the password page's layout", () => {
 });
 
 describe("the password page's Not found", () => {
-  it("is the site's own, in the frame the layout gives it", async () => {
-    expect(LoginNotFound).toBe(SiteNotFound);
-    expect(loginNotFoundMetadata).toBe(siteNotFoundMetadata);
+  it("renders nothing while SITE_PASSWORD is set, and has no metadata of its own", async () => {
+    vi.stubEnv("SITE_PASSWORD", "fake-password-of-this-test");
+    expect(await LoginNotFound()).toBeNull();
+    expect(await loginNotFoundMetadata()).toEqual({});
+  });
+
+  it("is the site's own without SITE_PASSWORD, in the frame the layout gives it", async () => {
+    vi.stubEnv("SITE_PASSWORD", "");
+    const element = (await LoginNotFound()) as ReactElement;
+    expect(isValidElement(element)).toBe(true);
+    expect(element.type).toBe(SiteNotFound);
+    expect(await loginNotFoundMetadata()).toEqual(await siteNotFoundMetadata());
   });
 });

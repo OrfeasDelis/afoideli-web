@@ -202,7 +202,7 @@ test("without a session, every file of the build's media folder answers 401 but 
   await api.dispose();
 });
 
-test("the password page loads, styled, with its logo and font, and no request of it fails", async ({ browser }) => {
+test("the password page loads, styled, with its logo and font, no part of the Not found view, and no request of it fails", async ({ browser }) => {
   for (const path of ["/login", "/en/login"]) {
     const { context, page } = await visitor(browser);
     const failed: string[] = [];
@@ -218,6 +218,9 @@ test("the password page loads, styled, with its logo and font, and no request of
     expect(await page.evaluate(async () => (await document.fonts.ready, [...document.fonts].some((face) => face.status === "loaded")))).toBe(true);
     // The site's stylesheet is applied: the page's text is set in Manrope, which no browser default gives.
     expect(await page.locator(".ad-page").evaluate((element) => getComputedStyle(element).fontFamily), path).toMatch(/manrope/iu);
+    // No part of the site's Not found view rides in the page or its payload: no page head, no assist block.
+    const html = await (await context.request.get(path)).text();
+    expect(html, path).not.toMatch(/fb-page-hero|ad-assist/u);
     await context.close();
   }
 });

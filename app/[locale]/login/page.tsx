@@ -7,12 +7,12 @@ import { siteTranslator } from "@/components/pages/messages";
 import { pageLocale } from "@/components/pages/page-locale";
 import { siteTitle } from "@/components/pages/page-titles";
 import { getSite } from "@/lib/content";
-import { parseSiteAccessEnv } from "@/lib/env";
+import { passwordPageOn } from "@/lib/env";
 import { acceptedNext, loginProblem } from "@/lib/security/login-address";
 
 // The password page, /login and /en/login (lib/security/password-gate.ts): the site's own page that asks for
 // SITE_PASSWORD, outside the site's frame (components/pages/LoginView.tsx). It exists only while SITE_PASSWORD is set,
-// read from the server's environment as the proxy reads it (parseSiteAccessEnv); otherwise it answers Not found, as
+// read from the server's environment as the proxy reads it (passwordPageOn); otherwise it answers Not found, as
 // every address the site does not serve, with Not found's title, inside the site's frame (layout.tsx and not-found.tsx
 // beside this file). The proxy sends a visitor who has a session on before this page renders, and
 // reads the form's post itself. Its address carries where the visitor was going (next) and, after a refused password,
@@ -26,11 +26,6 @@ type LoginPageProps = {
 /** One value of a query parameter: the first when the address repeats it. */
 function first(value: string | string[] | undefined): string | undefined {
   return Array.isArray(value) ? value[0] : value;
-}
-
-/** Whether the password page is on: SITE_PASSWORD is set. */
-function passwordPageOn(): boolean {
-  return parseSiteAccessEnv(process.env).SITE_PASSWORD !== null;
 }
 
 /**

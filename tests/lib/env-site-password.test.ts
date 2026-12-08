@@ -7,8 +7,8 @@
 // never repeating the value; and SITE_PASSWORD with SITE_ACCESS_PASSWORD_SHA256 is invalid: one password at a time. Every
 // password here is an obviously fake one of the test's own.
 import { createHash } from "node:crypto";
-import { describe, expect, it } from "vitest";
-import { EnvError, parseEnv, parseSiteAccessEnv, SITE_PASSWORD_MAX, SITE_PASSWORD_MIN, sitePasswordProblem } from "@/lib/env";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { EnvError, parseEnv, parseSiteAccessEnv, passwordPageOn, SITE_PASSWORD_MAX, SITE_PASSWORD_MIN, sitePasswordProblem } from "@/lib/env";
 
 const FAKE = "fake-password-of-this-test";
 const DIGEST = createHash("sha256").update("a password made by agent:keygen, fake").digest("hex");
@@ -101,6 +101,26 @@ describe("SITE_PASSWORD among the other settings", () => {
       SITE_ACCESS_SUPERVISOR_SHA256: null,
       SITE_PASSWORD: FAKE,
     });
+  });
+});
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+});
+
+describe("passwordPageOn", () => {
+  it("says whether the password page is on: SITE_PASSWORD set, blank counting as unset", () => {
+    expect(passwordPageOn({ SITE_PASSWORD: FAKE })).toBe(true);
+    expect(passwordPageOn({ SITE_PASSWORD: "  " })).toBe(false);
+    expect(passwordPageOn({})).toBe(false);
+  });
+
+  it("reads the process's environment when given none, and fails closed on an invalid one", () => {
+    vi.stubEnv("SITE_PASSWORD", FAKE);
+    expect(passwordPageOn()).toBe(true);
+    vi.stubEnv("SITE_PASSWORD", "");
+    expect(passwordPageOn()).toBe(false);
+    expect(() => passwordPageOn({ SITE_PASSWORD: "fake" })).toThrow(EnvError);
   });
 });
 
