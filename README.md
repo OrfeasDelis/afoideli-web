@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 6,471 unit tests in 453 files, 29 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 6,484 unit tests in 453 files, 29 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -1104,7 +1104,7 @@ than turn into cards. Manual passes with a screen reader, at 400% zoom and in Fi
 | Behaviour tests | `tests/behaviour/` | interactive components driven by user events: dialogs, focus, keys, the saved list |
 | Parity tests | `tests/parity/` | each ported component's markup against the original design package's own templates, in both languages |
 | Guards | `tests/lint/`, `tests/site/` | the content boundary; widths from one module; no new literal type value; every animation with its keyframes; both languages' messages alike |
-| Browser tests | `tests/e2e/` (28 files) | pages, families, search, enquiries, English, phones and the gallery, in Chromium against the production build |
+| Browser tests | `tests/e2e/` (29 files) | pages, families, search, enquiries, English, phones and the gallery, in Chromium against the production build |
 | Content check | `npm run content:check` | every record against its schema and the integrity rules, naming the file and the field |
 | Site check | `npm run verify` | a crawl of the build: every record has a page, every link leads somewhere, no stray colour or font, every spec value has a source |
 
