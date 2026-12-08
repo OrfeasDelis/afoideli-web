@@ -419,7 +419,7 @@ requests only.
 One setting turns it on: `SITE_PASSWORD`, the password itself, which the owner chooses and types **only** into the
 host's environment settings (on Vercel: the project's Settings, Environment Variables), never into a file of the
 repository. It is one line of 12 to 256 characters; the spaces and line breaks around it are dropped, as around every
-setting. A shorter, longer or multi-line value fails closed: every request answers `500` and the log names the setting,
+setting, and so are those around the password a visitor types, so that one pasted with a space after it opens. A shorter, longer or multi-line value fails closed: every request answers `500` and the log names the setting,
 never its value. Set, every page asks for it on the site's own page, `/login` in Greek and `/en/login` in English
 (`lib/security/password-gate.ts`, `components/pages/LoginView.tsx`):
 

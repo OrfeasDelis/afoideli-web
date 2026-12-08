@@ -193,6 +193,21 @@ describe("a submission", () => {
     expect(verdict.kind).toBe("signed-in");
   });
 
+  it("takes the password with spaces, a tab or a line break around it, as the setting drops them; inside it they count", async () => {
+    const { gate } = gated();
+    for (const typed of [`${PASSWORD} `, ` ${PASSWORD}`, `\t${PASSWORD}\n`, `\u00a0${PASSWORD}\u00a0`]) {
+      expect((await gate.submit({ password: typed, address: ADDRESS, https: false, locale: "el", next: "/" })).kind, JSON.stringify(typed)).toBe("signed-in");
+    }
+    const spaced = createPasswordGate({ password: "fake password of this test", sleep: async () => undefined });
+    expect((await spaced.submit({ password: " fake password of this test ", address: ADDRESS, https: false, locale: "el", next: "/" })).kind).toBe("signed-in");
+    expect((await spaced.submit({ password: "fake  password of this test", address: ADDRESS, https: false, locale: "el", next: "/" })).kind).toBe("refused");
+  });
+
+  it("reads spaces alone as no password", async () => {
+    const { gate } = gated();
+    expect(await gate.submit({ password: "   ", address: ADDRESS, https: false, locale: "el", next: "/" })).toEqual({ kind: "refused", location: "/login?error=empty" });
+  });
+
   it("with a wrong password goes back to the password page, saying so, after the wait, and never carries the password", async () => {
     const { gate, waits } = gated();
     const verdict = await gate.submit({ password: "fake-but-wrong-password", address: ADDRESS, https: false, locale: "el", next: "/contact" });

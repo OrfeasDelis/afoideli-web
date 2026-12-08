@@ -15,7 +15,8 @@
 // A submission (a POST to a password page, which proxy.ts reads, lib/security/login-form.ts) with the right password
 // always opens a session, from any address and during any lock-out, as with the browser's own prompt. The password is
 // compared by its SHA-256, in constant time, both sides in Unicode's composed form, so that accents typed either way
-// match. A wrong one counts towards the lock-out of its address (FAILED_AUTHENTICATION, a guard of its own): ten in
+// match, and the typed one without the spaces and line breaks around it, which the setting drops too (lib/env.ts), so
+// that a password pasted with a space after it still opens. A wrong one counts towards the lock-out of its address (FAILED_AUTHENTICATION, a guard of its own): ten in
 // fifteen minutes lock it out for a minute, doubling; while locked out its wrong passwords are not checked and the page
 // says how long to wait. Every refused submission waits REFUSAL_DELAY_MS first. On one server process this limits
 // guessing per address; on Vercel each short-lived instance keeps its own count, so what protects the site there is the
@@ -176,7 +177,7 @@ export function createPasswordGate(options: PasswordGateOptions): PasswordGate {
     },
 
     async submit(submission) {
-      const given = submission.password.normalize("NFC");
+      const given = submission.password.trim().normalize("NFC");
       if (given !== "" && sameDigest(sha256Hex(given), digest)) {
         guard.succeed(submission.address);
         return { kind: "signed-in", location: submission.next, cookie: sessionCookie(mintSession(key, now()), submission.https) };
