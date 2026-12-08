@@ -77,7 +77,14 @@ describe("the password page's route", () => {
 });
 
 describe("the password page's metadata", () => {
+  it.each(["el", "en"] as const)("is Not found's without SITE_PASSWORD, as at any address the site does not serve (%s)", async (locale) => {
+    vi.stubEnv("SITE_PASSWORD", "");
+    const metadata = await generateMetadata(props(locale));
+    expect(metadata).toEqual({ title: locale === "el" ? "Η σελίδα δεν βρέθηκε" : "Page not found" });
+  });
+
   it.each(["el", "en"] as const)("names the page and the company in %s, and is never indexed or followed", async (locale) => {
+    vi.stubEnv("SITE_PASSWORD", "fake-password-of-this-test");
     const metadata = await generateMetadata(props(locale));
     const name = locale === "el" ? "Είσοδος" : "Sign in";
     expect(metadata.title).toEqual({ absolute: `${name} · ${(await getSite(locale)).company.name}` });

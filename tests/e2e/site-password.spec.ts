@@ -4,10 +4,11 @@
 // the session's cookie and leads on, never to another site; a file without a session answers 401; ten wrong passwords
 // from an address lock it out, and the page says so plainly; without a session the build's media answer 401 but the
 // page's fonts and logo, and the page loads with nothing failing; every answer of the proxy and the API carries
-// X-Robots-Tag, and the browser loads nothing from another host. Beside it, the browser's own prompt (SITE_ACCESS_PASSWORD_SHA256) works as before, and
-// without SITE_PASSWORD the password page answers Not found. Each test comes from an address of its own (X-Forwarded-For,
-// which a bare next start believes), so that no test's wrong passwords count against another's. The passwords are
-// obviously fake ones of this spec's own. Ports 3110 and 3111, or E2E_PASSWORD_PORT and the one after it.
+// X-Robots-Tag, and the browser loads nothing from another host. Beside it, the browser's own prompt
+// (SITE_ACCESS_PASSWORD_SHA256) works as before, and without SITE_PASSWORD the password page's addresses answer the
+// site's own Not found page, in its frame. Each test comes from an address of its own (X-Forwarded-For, which a bare
+// next start believes), so that no test's wrong passwords count against another's. The passwords are obviously fake
+// ones of this spec's own. Ports 3110 and 3111, or E2E_PASSWORD_PORT and the one after it.
 import { expect, test, type APIRequestContext, type Browser, type BrowserContext, type Page } from "@playwright/test";
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
@@ -24,7 +25,10 @@ const PHOTO = "/floor-bath/logo-black.png";
 const OPTIMIZED = `/_next/image?url=${encodeURIComponent(PHOTO)}&w=640&q=75`;
 
 type LoginWords = Readonly<Record<"title" | "lead" | "password" | "submit" | "errorEmpty" | "errorPassword" | "errorLocked", string>>;
-type Messages = { readonly site: { readonly login: LoginWords }; readonly tpl: { readonly enquiryForm: { readonly errorSummaryTitle: string } } };
+type Messages = {
+  readonly site: { readonly login: LoginWords; readonly notFound: { readonly title: string } };
+  readonly tpl: { readonly enquiryForm: { readonly errorSummaryTitle: string } };
+};
 const read = (lang: string): Messages => JSON.parse(readFileSync(fileURLToPath(new URL(`../../messages/${lang}.json`, import.meta.url)), "utf8")) as Messages;
 const EL = read("el");
 const EN = read("en");
@@ -284,7 +288,7 @@ test("the browser loads nothing from another host, on the password page or behin
   await context.close();
 });
 
-test("without SITE_PASSWORD the password page answers Not found, and the review stage still tags every answer", async ({ playwright }) => {
+test("without SITE_PASSWORD the password page answers the site's own Not found page, and the review stage still tags every answer", async ({ browser, playwright }) => {
   const api = await playwright.request.newContext({ baseURL: "http://localhost:3100", maxRedirects: 0 });
   for (const path of ["/login", "/en/login"]) {
     const answer = await api.get(path);
@@ -293,6 +297,18 @@ test("without SITE_PASSWORD the password page answers Not found, and the review 
   }
   expect((await api.get("/collections/kronos-kore")).headers()["x-robots-tag"]).toBe(TAG);
   await api.dispose();
+  // The site's Not found page, inside its frame and in the address's language, as at any address the site does not serve.
+  const context = await browser.newContext({ baseURL: "http://localhost:3100" });
+  const page = await context.newPage();
+  for (const [path, words, lang] of [["/login", EL, "el"], ["/en/login", EN, "en"]] as const) {
+    await page.goto(path);
+    await expect(page.locator("h1"), path).toHaveText(words.site.notFound.title);
+    await expect(page.locator("html")).toHaveAttribute("lang", lang);
+    await expect(page.locator("header")).not.toHaveCount(0);
+    await expect(page.locator("footer")).not.toHaveCount(0);
+    await expect(page).toHaveTitle(new RegExp(`^${words.site.notFound.title} · `, "u"));
+  }
+  await context.close();
 });
 
 test("the browser's own prompt is as before: a Basic challenge, no password page, and the right password passes", async ({ playwright }) => {
