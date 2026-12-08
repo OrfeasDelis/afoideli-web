@@ -120,18 +120,19 @@ describe("what the password page says", () => {
     expect(loginMessage(say("en"), { kind: "password" })).toBe(en.site.login.errorPassword);
   });
 
-  it("says how long a lock-out lasts, in minutes up to an hour and a half, else in hours, never less than it is", () => {
-    expect(loginMessage(say("en"), { kind: "locked", waitSeconds: 1 })).toBe(`${en.site.login.errorLockedMinutes} {"minutes":1}`);
-    expect(loginMessage(say("en"), { kind: "locked", waitSeconds: 61 })).toBe(`${en.site.login.errorLockedMinutes} {"minutes":2}`);
-    expect(loginMessage(say("en"), { kind: "locked", waitSeconds: 5400 })).toBe(`${en.site.login.errorLockedMinutes} {"minutes":90}`);
-    expect(loginMessage(say("en"), { kind: "locked", waitSeconds: 5401 })).toBe(`${en.site.login.errorLockedHours} {"hours":2}`);
-    expect(loginMessage(say("en"), { kind: "locked", waitSeconds: 86_400 })).toBe(`${en.site.login.errorLockedHours} {"hours":24}`);
+  it("says plainly what a lock-out means: the password was wrong, many have been, and the right one is accepted", () => {
+    expect(loginMessage(say("en"), { kind: "locked" })).toBe(en.site.login.errorLocked);
+    const greek = served({ locale: "el", next: null, problem: { kind: "locked" } });
+    expect(greek.querySelector("#login-password-error")?.textContent).toBe(
+      "Ο κωδικός δεν είναι σωστός, και από αυτή τη σύνδεση έχουν δοθεί πολλοί λανθασμένοι κωδικοί. Ελέγξτε τον κωδικό και πληκτρολογήστε τον ξανά: ο σωστός γίνεται δεκτός.",
+    );
+    const english = served({ locale: "en", next: null, problem: { kind: "locked" } });
+    expect(english.querySelector("#login-password-error")?.textContent).toBe(
+      "The password is not right, and many wrong passwords have come from this connection. Check the password and type it again: the right one is accepted.",
+    );
   });
 
-  it("reads the lock-out in both languages, singular and plural", () => {
-    const greek = served({ locale: "el", next: null, problem: { kind: "locked", waitSeconds: 60 } });
-    expect(greek.querySelector("#login-password-error")?.textContent).toBe("Πολλές λανθασμένες προσπάθειες. Δοκιμάστε ξανά σε 1 λεπτό.");
-    const english = served({ locale: "en", next: null, problem: { kind: "locked", waitSeconds: 7200 } });
-    expect(english.querySelector("#login-password-error")?.textContent).toBe("Too many wrong attempts. Try again in 2 hours.");
+  it("names no time to wait, in either language", () => {
+    for (const words of [el, en]) expect(JSON.stringify(words.site.login)).not.toMatch(/\{(?:minutes|hours)\b/u);
   });
 });

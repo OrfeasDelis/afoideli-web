@@ -52,14 +52,14 @@ describe("the password page's route", () => {
   it("shows the password page with SITE_PASSWORD set, with where the visitor was going and what went wrong", async () => {
     vi.stubEnv("SITE_PASSWORD", "fake-password-of-this-test");
     expect(await viewProps("el")).toEqual({ locale: "el", next: null, problem: null });
-    expect(await viewProps("en", { next: "/en/contact", error: "locked", wait: "120" })).toEqual({ locale: "en", next: "/en/contact", problem: { kind: "locked", waitSeconds: 120 } });
+    expect(await viewProps("en", { next: "/en/contact", error: "locked" })).toEqual({ locale: "en", next: "/en/contact", problem: { kind: "locked" } });
     expect(await viewProps("el", { next: ["/contact", "/brands"], error: ["password", "empty"] })).toEqual({ locale: "el", next: "/contact", problem: { kind: "password" } });
   });
 
   it("drops a next that leads elsewhere, and a marker it does not know", async () => {
     vi.stubEnv("SITE_PASSWORD", "fake-password-of-this-test");
     expect(await viewProps("el", { next: "https://evil.example/", error: "other" })).toEqual({ locale: "el", next: null, problem: null });
-    expect(await viewProps("el", { next: "//evil.example", error: "locked" })).toEqual({ locale: "el", next: null, problem: null });
+    expect(await viewProps("el", { next: "//evil.example", error: "lock" })).toEqual({ locale: "el", next: null, problem: null });
   });
 
   it.each(["/.//evil.example", "/..//evil.example", "/%2e//evil.example", "/%2E%2E//evil.example", "/a/../..//evil.example"])(

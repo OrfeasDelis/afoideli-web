@@ -2,8 +2,8 @@
 // back to (next), carried as a same-site path and never anywhere else: it begins with one "/", holds printable ASCII
 // only, no backslash, at most 1,024 characters, is what the address parser leaves as it is (no dot segment, which a
 // redirect resolves: "/.//evil.example" would leave as "//evil.example", another site), and is no password page;
-// anything else gives way to Home in the page's language. A refused password comes back with what went wrong (error)
-// and, while its address is locked out, how long to wait (wait), never with the password.
+// anything else gives way to Home in the page's language. A refused password comes back with what went wrong (error:
+// empty, password, or locked while its address is locked out), never with the password.
 import { describe, expect, it } from "vitest";
 import { acceptedNext, loginAddress, loginLocale, loginPath, loginProblem, MAX_NEXT_LENGTH, pathLocale, returnPath, safeNext } from "@/lib/security/login-address";
 
@@ -89,30 +89,26 @@ describe("the password page's address with what it carries", () => {
     expect(loginAddress("el", null)).toBe("/login");
   });
 
-  it("carries what went wrong, and how long to wait while locked out, never a password", () => {
+  it("carries what went wrong, never a password, and no time to wait: the right password passes at once", () => {
     expect(loginAddress("el", "/x", { kind: "password" })).toBe("/login?next=%2Fx&error=password");
     expect(loginAddress("el", null, { kind: "empty" })).toBe("/login?error=empty");
-    expect(loginAddress("en", "/en/x", { kind: "locked", waitSeconds: 120 })).toBe("/en/login?next=%2Fen%2Fx&error=locked&wait=120");
+    expect(loginAddress("en", "/en/x", { kind: "locked" })).toBe("/en/login?next=%2Fen%2Fx&error=locked");
   });
 });
 
 describe("what the password page says, from its query", () => {
-  it("knows an empty password, a wrong one, and a lock-out with its time", () => {
-    expect(loginProblem("empty", null)).toEqual({ kind: "empty" });
-    expect(loginProblem("password", undefined)).toEqual({ kind: "password" });
-    expect(loginProblem("locked", "60")).toEqual({ kind: "locked", waitSeconds: 60 });
-    expect(loginProblem("locked", "86400")).toEqual({ kind: "locked", waitSeconds: 86_400 });
+  it("knows an empty password, a wrong one, and a wrong one from an address locked out", () => {
+    expect(loginProblem("empty")).toEqual({ kind: "empty" });
+    expect(loginProblem("password")).toEqual({ kind: "password" });
+    expect(loginProblem("locked")).toEqual({ kind: "locked" });
   });
 
   it.each([
-    ["no marker", null, null],
-    ["a marker it does not know", "other", null],
-    ["a lock-out without its time", "locked", null],
-    ["a lock-out of no time", "locked", "0"],
-    ["a lock-out longer than a day", "locked", "86401"],
-    ["a lock-out time that is no whole number", "locked", "1.5"],
-    ["a lock-out time written another way", "locked", "1e3"],
-  ])("says nothing for %s", (_label, error, wait) => {
-    expect(loginProblem(error, wait)).toBeNull();
+    ["no marker", null],
+    ["nothing", undefined],
+    ["a marker it does not know", "other"],
+    ["a marker in capitals", "LOCKED"],
+  ])("says nothing for %s", (_label, error) => {
+    expect(loginProblem(error)).toBeNull();
   });
 });

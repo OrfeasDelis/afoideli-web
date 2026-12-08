@@ -2,7 +2,7 @@
 // against the build. A page without a session leads to the password page of its language, carrying where to come back
 // to; a wrong password comes back to it with the error summary in focus, with scripts and without; the right one sets
 // the session's cookie and leads on, never to another site; a file without a session answers 401; ten wrong passwords
-// from an address lock it out, and the page says for how long; without a session the build's media answer 401 but the
+// from an address lock it out, and the page says so plainly; without a session the build's media answer 401 but the
 // page's fonts and logo, and the page loads with nothing failing; every answer carries X-Robots-Tag, and the browser
 // loads nothing from another host. Beside it, the browser's own prompt (SITE_ACCESS_PASSWORD_SHA256) works as before, and
 // without SITE_PASSWORD the password page answers Not found. Each test comes from an address of its own (X-Forwarded-For,
@@ -23,7 +23,7 @@ const TAG = "noindex, nofollow";
 const PHOTO = "/floor-bath/logo-black.png";
 const OPTIMIZED = `/_next/image?url=${encodeURIComponent(PHOTO)}&w=640&q=75`;
 
-type LoginWords = Readonly<Record<"title" | "lead" | "password" | "submit" | "errorEmpty" | "errorPassword", string>>;
+type LoginWords = Readonly<Record<"title" | "lead" | "password" | "submit" | "errorEmpty" | "errorPassword" | "errorLocked", string>>;
 type Messages = { readonly site: { readonly login: LoginWords }; readonly tpl: { readonly enquiryForm: { readonly errorSummaryTitle: string } } };
 const read = (lang: string): Messages => JSON.parse(readFileSync(fileURLToPath(new URL(`../../messages/${lang}.json`, import.meta.url)), "utf8")) as Messages;
 const EL = read("el");
@@ -247,19 +247,18 @@ test("a form posted from another site is refused, and its password never checked
   await api.dispose();
 });
 
-test("ten wrong passwords from an address lock it out, and the page says for how long; the right password still passes", async ({ browser, playwright }) => {
+test("ten wrong passwords from an address lock it out, and the page says so plainly; the right password still passes", async ({ browser, playwright }) => {
   // Every refused submission waits a second before its answer.
   test.setTimeout(60_000);
   const api = await requests(playwright);
   const from = { "x-forwarded-for": nextAddress() };
   for (let i = 0; i < 10; i += 1) expect((await submit(api, "/login", `fake-guess-${i}`, from)).headers().location).toBe("/login?error=password");
   const locked = await submit(api, "/login", "fake-guess-10", from);
-  // The lock-out began with the tenth, a second earlier: a minute, less the wait of that answer.
-  expect(locked.headers().location).toMatch(/^\/login\?error=locked&wait=(?:59|60)$/u);
+  expect(locked.headers().location).toBe("/login?error=locked");
   const context = await browser.newContext({ baseURL: server.baseURL, extraHTTPHeaders: from });
   const page = await context.newPage();
   await page.goto(locked.headers().location ?? "");
-  await expect(page.locator("#login-password-error")).toHaveText("Πολλές λανθασμένες προσπάθειες. Δοκιμάστε ξανά σε 1 λεπτό.");
+  await expect(page.locator("#login-password-error")).toHaveText(EL.site.login.errorLocked);
   await expect(page.locator(".ad-notice--error")).toBeFocused();
   await signIn(page, PASSWORD);
   await expect(page).toHaveURL(`${server.baseURL}/`);

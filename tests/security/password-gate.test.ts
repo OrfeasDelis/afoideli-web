@@ -223,14 +223,16 @@ describe("a submission", () => {
     expect((await gate.submit({ password: "fake-but-wrong-password", address: ADDRESS, https: false, locale: "en", next: "/en" })).location).toBe("/en/login?error=password");
   });
 
-  it("is locked out after ten wrong passwords from an address, says for how long, and the right one still passes", async () => {
+  it("is locked out after ten wrong passwords from an address, says so with no time to wait, and the right one still passes", async () => {
     const { gate, time, waits } = gated();
     const wrong = () => gate.submit({ password: "fake-but-wrong-password", address: ADDRESS, https: false, locale: "el", next: "/" });
     for (let i = 0; i < 10; i += 1) expect((await wrong()).location).toBe("/login?error=password");
-    expect((await wrong()).location).toBe("/login?error=locked&wait=60");
+    expect((await wrong()).location).toBe("/login?error=locked");
     time.advance(30_500);
-    expect((await wrong()).location).toBe("/login?error=locked&wait=30");
-    expect(waits).toHaveLength(12);
+    expect((await wrong()).location).toBe("/login?error=locked");
+    time.advance(30_000);
+    expect((await wrong()).location).toBe("/login?error=password");
+    expect(waits).toHaveLength(13);
     // Another address is not locked out by this one's attempts.
     expect((await gate.submit({ password: "fake-but-wrong-password", address: "198.51.100.7", https: false, locale: "el", next: "/" })).location).toBe("/login?error=password");
     // Whoever names the owner's address cannot keep the owner out: a right password is never refused.

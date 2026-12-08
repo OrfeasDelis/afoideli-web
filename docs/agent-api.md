@@ -447,8 +447,9 @@ never its value. Set, every page asks for it on the site's own page, `/login` in
   ends TLS sets `X-Forwarded-Proto` (nginx: `proxy_set_header X-Forwarded-Proto $scheme;`, Caddy by default), which
   `npm run serve -- --tunnel` passes on from this machine alone.
 - **A wrong password** comes back to the page, which says so, with the error summary in focus. It counts against its
-  address under the same policy as the browser's prompt (above): after 10 in 15 minutes the page says, while the
-  address is locked out, for how long. A right password always passes. **Every refused submission waits a second**
+  address under the same policy as the browser's prompt (above): after 10 in 15 minutes, while the address is locked
+  out, the page says that many wrong passwords have come from this connection and that the right one is accepted, and
+  names no time to wait, since a right password always passes, at once. **Every refused submission waits a second**
   before its answer.
 
 **What slows guessing, honestly.** On one server process (the owner's server, `review-site.bat`), the lock-out limits

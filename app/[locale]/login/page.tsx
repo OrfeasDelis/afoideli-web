@@ -15,7 +15,7 @@ import { acceptedNext, loginProblem } from "@/lib/security/login-address";
 // read from the server's environment as the proxy reads it (parseSiteAccessEnv); otherwise it answers Not found, as
 // every address the site does not serve. The proxy sends a visitor who has a session on before this page renders, and
 // reads the form's post itself. Its address carries where the visitor was going (next) and, after a refused password,
-// what went wrong (error, wait), each checked here as the gate checks it. Never indexed.
+// what went wrong (error), each checked here as the gate checks it. Never indexed.
 
 type LoginPageProps = {
   readonly params: Promise<{ readonly locale: string }>;
@@ -39,5 +39,5 @@ export default async function LoginPage({ params, searchParams }: LoginPageProps
   if (parseSiteAccessEnv(process.env).SITE_PASSWORD === null) notFound();
   setRequestLocale(locale);
   const query = await searchParams;
-  return <LoginView locale={locale} next={acceptedNext(first(query.next))} problem={loginProblem(first(query.error), first(query.wait))} />;
+  return <LoginView locale={locale} next={acceptedNext(first(query.next))} problem={loginProblem(first(query.error))} />;
 }

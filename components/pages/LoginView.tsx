@@ -22,8 +22,8 @@ const FIELD_ID = "login-password";
 const ERROR_ID = "login-password-error";
 /** The field holds any password SITE_PASSWORD takes: 256 characters, two UTF-16 units each at most. */
 const FIELD_MAX_LENGTH = 512;
-/** A lock-out up to an hour and a half is said in minutes, a longer one in hours. */
-const MINUTES_UP_TO_SECONDS = 90 * 60;
+/** The words of each problem, under site.login. */
+const PROBLEM_WORDS: Readonly<Record<LoginProblem["kind"], string>> = { empty: "errorEmpty", password: "errorPassword", locked: "errorLocked" };
 /**
  * The language switch's own class shows it from 1024px only, in the header's bar; the original mobile navigation shows it
  * in its own column by display (components/ui/MobileNav), and so does this page, at the column's edge.
@@ -38,12 +38,12 @@ export interface LoginViewProps {
   readonly problem: LoginProblem | null;
 }
 
-/** What went wrong, and how to put it right, in the page's language. */
+/**
+ * What went wrong, and how to put it right, in the page's language. A lock-out names no time to wait: the right password
+ * passes at once, locked out or not (lib/security/password-gate.ts).
+ */
 export function loginMessage(t: Translate, problem: LoginProblem): string {
-  if (problem.kind === "empty") return t("errorEmpty");
-  if (problem.kind === "password") return t("errorPassword");
-  const seconds = problem.waitSeconds;
-  return seconds <= MINUTES_UP_TO_SECONDS ? t("errorLockedMinutes", { minutes: Math.ceil(seconds / 60) }) : t("errorLockedHours", { hours: Math.ceil(seconds / 3600) });
+  return t(PROBLEM_WORDS[problem.kind]);
 }
 
 export function LoginView({ locale, next, problem }: LoginViewProps): ReactElement {

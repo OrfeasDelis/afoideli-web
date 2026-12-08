@@ -9,7 +9,8 @@
 // writes a Location on the site's own host as its path alone: "/.//host", "/%2e//host" or "/a/../..//host" parse to the
 // path "//host", which would leave the site, so a value with a dot segment, or with a character the parser escapes, is
 // refused whole rather than mended. A refused password comes back to the page with what went wrong (error: empty,
-// password or locked) and, while its address is locked out, how many seconds to wait (wait); never with the password.
+// password, or locked while its address is locked out), never with the password, and with no time to wait: the right
+// password passes at once, locked out or not.
 import { DEFAULT_LOCALE, LOCALES } from "../content/constants.ts";
 import type { Locale } from "../content/constants.ts";
 import { localizePath, pagePath } from "../content/routes.ts";
@@ -18,15 +19,15 @@ import { localizePath, pagePath } from "../content/routes.ts";
 const LOGIN = "/login";
 /** The longest next a password page carries. */
 export const MAX_NEXT_LENGTH = 1024;
-/** The longest lock-out, a day (lib/security/rate-limit.ts, FAILED_AUTHENTICATION): no wait the page shows is longer. */
-const MAX_WAIT_SECONDS = 86_400;
 /** Next.js's own query parameter of a page's payload request, never part of where to come back to. */
 const PAYLOAD_PARAMETER = "_rsc";
 /** An origin to parse a path against: a path of this site parses the same against any http or https origin. */
 const PARSE_BASE = "http://site.invalid";
 
-/** What went wrong with a refused password. */
-export type LoginProblem = { readonly kind: "empty" } | { readonly kind: "password" } | { readonly kind: "locked"; readonly waitSeconds: number };
+/** What went wrong with a refused password: none typed, a wrong one, or a wrong one from an address locked out. */
+export interface LoginProblem {
+  readonly kind: "empty" | "password" | "locked";
+}
 
 /** The password page in a language: /login, /en/login. */
 export function loginPath(locale: Locale): string {
@@ -81,15 +82,11 @@ export function loginAddress(locale: Locale, next: string | null, problem: Login
   const query = new URLSearchParams();
   if (next !== null && next !== pagePath("home", locale)) query.set("next", next);
   if (problem !== null) query.set("error", problem.kind);
-  if (problem?.kind === "locked") query.set("wait", String(problem.waitSeconds));
   const search = query.toString();
   return search === "" ? loginPath(locale) : `${loginPath(locale)}?${search}`;
 }
 
-/** What the password page says, from its error and wait: null for no marker, or one it does not know. */
-export function loginProblem(error: string | null | undefined, wait: string | null | undefined): LoginProblem | null {
-  if (error === "empty" || error === "password") return { kind: error };
-  if (error !== "locked" || !/^\d{1,5}$/u.test(wait ?? "")) return null;
-  const seconds = Number(wait);
-  return seconds >= 1 && seconds <= MAX_WAIT_SECONDS ? { kind: "locked", waitSeconds: seconds } : null;
+/** What the password page says, from its error: null for no marker, or one it does not know. */
+export function loginProblem(error: string | null | undefined): LoginProblem | null {
+  return error === "empty" || error === "password" || error === "locked" ? { kind: error } : null;
 }

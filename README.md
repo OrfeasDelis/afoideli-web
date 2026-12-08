@@ -637,7 +637,7 @@ build's refuses to start, so a review build is never served as the site. Today e
   `X-Robots-Tag: noindex, nofollow`. The agent API's keys are stored as digests too; without them, every `/api` address
   answers 404.
 - **Two languages.** next-intl serves Greek at the root and English under `/en`, with no language detection and no
-  cookie. The interface's words are in `messages/el.json` and `messages/en.json`, 512 entries each, with the same keys
+  cookie. The interface's words are in `messages/el.json` and `messages/en.json`, 511 entries each, with the same keys
   in the same order (a test fails otherwise). A record's copy is in both languages; a string that states a fact is
   content, never a message. A maker's figures stay as printed in both languages.
 - **Search.** One search list per language, fetched when a search field is first used and kept by the browser until it

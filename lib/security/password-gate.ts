@@ -111,6 +111,7 @@ const REFUSE: PasswordDecision = { kind: "refuse" };
 const METHOD: PasswordDecision = { kind: "method" };
 const EMPTY: LoginProblem = { kind: "empty" };
 const WRONG: LoginProblem = { kind: "password" };
+const LOCKED: LoginProblem = { kind: "locked" };
 
 const pause = (ms: number): Promise<void> => new Promise((done) => setTimeout(done, ms));
 
@@ -157,8 +158,7 @@ export function createPasswordGate(options: PasswordGateOptions): PasswordGate {
 
   /** A wrong password: the lock-out's answer while its address is locked out (not counted), else counted. */
   const wrongFrom = (address: string): LoginProblem => {
-    const locked = guard.lockedFor(address);
-    if (locked > 0) return { kind: "locked", waitSeconds: Math.ceil(locked / 1000) };
+    if (guard.lockedFor(address) > 0) return LOCKED;
     guard.fail(address);
     return WRONG;
   };
