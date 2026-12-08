@@ -3,8 +3,8 @@
 // to; a wrong password comes back to it with the error summary in focus, with scripts and without; the right one sets
 // the session's cookie and leads on, never to another site; a file without a session answers 401; ten wrong passwords
 // from an address lock it out, and the page says so plainly; without a session the build's media answer 401 but the
-// page's fonts and logo, and the page loads with nothing failing; every answer carries X-Robots-Tag, and the browser
-// loads nothing from another host. Beside it, the browser's own prompt (SITE_ACCESS_PASSWORD_SHA256) works as before, and
+// page's fonts and logo, and the page loads with nothing failing; every answer of the proxy and the API carries
+// X-Robots-Tag, and the browser loads nothing from another host. Beside it, the browser's own prompt (SITE_ACCESS_PASSWORD_SHA256) works as before, and
 // without SITE_PASSWORD the password page answers Not found. Each test comes from an address of its own (X-Forwarded-For,
 // which a bare next start believes), so that no test's wrong passwords count against another's. The passwords are
 // obviously fake ones of this spec's own. Ports 3110 and 3111, or E2E_PASSWORD_PORT and the one after it.
@@ -218,7 +218,7 @@ test("the password page loads, styled, with its logo and font, and no request of
   }
 });
 
-test("every answer carries X-Robots-Tag: noindex, nofollow, before the password and after it", async ({ playwright }) => {
+test("every answer of the proxy and the API carries X-Robots-Tag: noindex, nofollow, before the password and after it", async ({ playwright }) => {
   const api = await requests(playwright);
   const tagOf = async (path: string): Promise<string | undefined> => (await api.get(path)).headers()["x-robots-tag"];
   for (const path of ["/", "/collections/kronos-kore", "/login", "/en/login", PHOTO, OPTIMIZED, "/robots.txt", "/healthz", "/api/agent/v1/status", "/favicon.ico"]) {

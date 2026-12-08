@@ -383,8 +383,10 @@ For the API to publish pictures again, a later change would need, at least:
 ## The site password
 
 The site can ask for a password in two ways, one at a time: the browser's own prompt, for the owner's server, and the
-site's own password page, for a copy on Vercel. With neither, the site is open. Setting both is an error: the server
-stays up and answers every request, `/healthz` included, `500`, and its log names `SITE_PASSWORD` and never a value.
+site's own password page, for a copy on Vercel. With neither, the site is open. Setting both is an error: the server's
+start hook (`instrumentation.ts`) refuses the environment, so the server stays up and answers every request, `/healthz`
+included, `500`, with no `X-Robots-Tag`, and its log names `SITE_PASSWORD` and never a value (measured on
+`next start`; the proxy alone, where it runs, would answer `/healthz` `503` and every other request `500`).
 `/api` is behind neither: it has its own keys. Both cover the site's pages and files alike: photographs, logos, the
 image optimizer, the sitemap. With `MEDIA_BASE_URL` set, though, the records' pictures are the public picture store's,
 not the site's files, and no password covers them: their addresses are predictable, and the committed picture list
@@ -393,8 +395,12 @@ a backslash (`//x`, `/x/`, `\x`) gets a `308` redirect to the cleaned address, w
 password like any other.
 
 While either password is on, the site may not be indexed (`lib/indexing.ts`): `robots.txt` disallows everything, the
-sitemap lists nothing, every page says `noindex, nofollow`, and every answer, files, redirects, refusals and the API's
-included, carries `X-Robots-Tag: noindex, nofollow`. The review stage does the same with no password.
+sitemap lists nothing, every page says `noindex, nofollow`, and every answer of the proxy and of the API, files,
+redirects and refusals included, carries `X-Robots-Tag: noindex, nofollow`. The review stage does the same with no
+password. The answers that Next.js or Node.js give before either runs carry no `X-Robots-Tag`: Next.js's `308` for a
+trailing or doubled slash or a backslash (above), its `500` to `TRACE` and its `400` to a method outside its seven, the
+`500` of every request while the environment is invalid (above), and Node.js's own `400` or `431` to a request it
+cannot read (a header of more than 16 KB, say). None of them carries a page or a file.
 
 ### The browser's own prompt: `SITE_ACCESS_PASSWORD_SHA256`
 

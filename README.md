@@ -635,8 +635,10 @@ build's refuses to start, so a review build is never served as the site. Today e
   password opens a session of 30 days in a signed cookie. Either has a lock-out after wrong attempts, which limits no
   guessing, since every password is checked: what protects the site is a password nobody can guess. Either covers the
   site's own pages and files, not the picture store, which is public and whose addresses the committed picture list
-  names. While either is on, or at the review stage, every answer carries `X-Robots-Tag: noindex, nofollow`. The agent
-  API's keys are stored as digests too; without them, every `/api` address answers 404.
+  names. While either is on, or at the review stage, every answer of the proxy and the API carries
+  `X-Robots-Tag: noindex, nofollow`; what Next.js answers before them (its `308` for a trailing or doubled slash, its
+  `500`s) carries none. The agent API's keys are stored as digests too; without them, every `/api` address answers
+  404.
 - **Two languages.** next-intl serves Greek at the root and English under `/en`, with no language detection and no
   cookie. The interface's words are in `messages/el.json` and `messages/en.json`, 511 entries each, with the same keys
   in the same order (a test fails otherwise). A record's copy is in both languages; a string that states a fact is

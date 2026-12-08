@@ -1,9 +1,12 @@
 // Whether search engines may index the site: only at the production stage, and only while neither site password is on
 // (proxy.ts: the browser's own prompt, SITE_ACCESS_PASSWORD_SHA256, or the password page, SITE_PASSWORD). In the review
 // stage, or with a password on, robots.txt disallows everything, every page says noindex, nofollow and the sitemap lists
-// nothing; and every answer of the site, files, redirects and refusals included, carries X-Robots-Tag: noindex, nofollow
-// (proxy.ts for every path it runs for, lib/agent-api/index.ts for /api). The origin comes from SITE_URL, which the
-// production stage requires (lib/env.ts), so every address search engines are given is absolute.
+// nothing; and every answer of the proxy and the API, files, redirects and refusals included, carries X-Robots-Tag:
+// noindex, nofollow (proxy.ts for every path it runs for, lib/agent-api/index.ts for /api). What Next.js or Node.js
+// answers before either runs carries none: Next.js's 308 for a trailing or doubled slash, its 500 to TRACE, the 500 of
+// a server whose environment its start hook refuses, and Node.js's 400 or 431 to a request it cannot read; none holds a
+// page or a file. The origin comes from SITE_URL, which the production stage requires (lib/env.ts), so every address
+// search engines are given is absolute.
 import type { Stage } from "./content/constants.ts";
 import { getEnv, parseSiteAccessEnv } from "./env.ts";
 import type { Env } from "./env.ts";

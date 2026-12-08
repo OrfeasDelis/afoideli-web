@@ -29,7 +29,10 @@ is `/((?!api(?:/|$)).*)`. In order, it:
 
 While the site may not be indexed (the build's stage is review, or either password is on, `lib/indexing.ts`), every
 answer `proxy.ts` makes or lets through carries `X-Robots-Tag: noindex, nofollow`, and so does every answer of the agent
-API (`lib/agent-api/index.ts`), which the proxy does not see.
+API (`lib/agent-api/index.ts`), which the proxy does not see. What Next.js or Node.js answers before either runs carries
+none: Next.js's `308` for a trailing or doubled slash or a backslash, its `500` to `TRACE`, the `500` of every request
+while the server's environment is invalid (its start hook, `instrumentation.ts`, refuses it, `/healthz` included), and
+Node.js's `400` or `431` to a request it cannot read (`docs/agent-api.md`, "The site password").
 
 next-intl (`i18n/routing.ts`) serves Greek at the root and English under `/en`. It rewrites `/collections/x` to the
 `el` locale internally and redirects `/el/…` to the unprefixed address; it detects no language and sets no cookie.
