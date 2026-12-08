@@ -150,7 +150,19 @@ test("a next that names another site leads home instead, whatever its form", asy
   await expect(page).toHaveURL(`${server.baseURL}/`);
   await context.close();
   const api = await requests(playwright);
-  const elsewhere = ["//evil.example/x", "/\\evil.example", "https://evil.example", "/\t/evil.example", "/.//evil.example", "/..//evil.example", "/%2e//evil.example", "/%2E%2E//evil.example", "/a/../..//evil.example"];
+  const elsewhere = [
+    "//evil.example/x",
+    "/\\evil.example",
+    "https://evil.example",
+    "/\t/evil.example",
+    "/.//evil.example",
+    "/..//evil.example",
+    "/%2e//evil.example",
+    "/%2E%2E//evil.example",
+    "/a/../..//evil.example",
+    "/_next/data///evil.example.json",
+    "/_next/data///evil.example/x.json",
+  ];
   for (const next of elsewhere) {
     const answer = await submit(api, `/login?next=${encodeURIComponent(next)}`, PASSWORD);
     expect(answer.status(), next).toBe(303);
