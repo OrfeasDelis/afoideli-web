@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 6,546 unit tests in 455 files, 29 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 6,585 unit tests in 456 files, 29 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -1173,7 +1173,7 @@ fetch them into `public/media/` with `MEDIA_BASE_URL=<the store's address> npm r
 | `npm run start` | Serves the build on `localhost`, port 3000, for this machine only. |
 | `npm run lint` | ESLint, with the content boundary, and Stylelint on `styles/**/*.css`. |
 | `npm run typecheck` | Next.js's route types (`next typegen`), then `tsc --noEmit`. |
-| `npm test` | The unit suite: about 6,500 Vitest tests in 455 files, about six minutes on an idle machine. |
+| `npm test` | The unit suite: about 6,600 Vitest tests in 456 files, about six minutes on an idle machine. |
 | `npm run e2e` | Playwright on Chromium against the build. Run `npm run build` first, and `npx playwright install chromium` once; it starts its own server on port 3100. |
 | `npm run content:check` | Every file in `content/` against its schema and the integrity rules, and the picture list against `public/media/` where the folder is there, in about three seconds. `-- --stage=production` adds the publish gates. |
 | `npm run media:manifest` | Writes the picture list, `generated/media-manifest.json`, from `public/media/`: every picture's path, bytes, pixel size, SHA-256 and rights, in a fixed order. It writes no list that lacks a file the records name. `-- --check` only compares. Run it after an import and commit the list with the records. |
