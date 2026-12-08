@@ -10,7 +10,9 @@
 // and the content passes the check the pages' loader runs at that stage (lib/content/sources: the same files, read the
 // same way, as npm run content:check reads them). The verdict is reached once per server process, on the first request
 // for it, as the pages read their content once: a fault found or fixed afterwards on disk shows with the next process,
-// as it does on the pages. Its one line in the log names what failed; the answer names no file, value or setting.
+// as it does on the pages. A read that failed (the folder or the list could not be read at all, too many open files say)
+// is no verdict on the content: it is answered, and the next request checks again, as the pages read again. Its one
+// line in the log names what failed; the answer names no file, value or setting.
 import { join } from "node:path";
 import type { Stage } from "../content/constants.ts";
 import { summarize, type Problem } from "../content/problems.ts";
@@ -58,20 +60,27 @@ const NEXT_STEP: Readonly<Record<HealthReason, string>> = {
 
 const messageOf = (error: unknown): string => (error instanceof Error ? error.message : String(error));
 
-async function reach(deps: HealthDeps): Promise<{ readonly verdict: HealthVerdict; readonly detail: string }> {
+/** A verdict, why, and whether it holds for the process (false for a read that failed, which the next request tries again). */
+interface Reached {
+  readonly verdict: HealthVerdict;
+  readonly detail: string;
+  readonly kept: boolean;
+}
+
+async function reach(deps: HealthDeps): Promise<Reached> {
   let env: Env;
   try {
     env = deps.env();
   } catch (error) {
-    return { verdict: { ok: false, reason: "environment" }, detail: messageOf(error) };
+    return { verdict: { ok: false, reason: "environment" }, detail: messageOf(error), kept: true };
   }
   const mismatch = stageMismatch(deps.built(), env);
-  if (mismatch !== null) return { verdict: { ok: false, reason: "stage" }, detail: mismatch };
+  if (mismatch !== null) return { verdict: { ok: false, reason: "stage" }, detail: mismatch, kept: true };
   try {
     const problems = await deps.contentProblems(env.SITE_STAGE);
-    return problems.length === 0 ? { verdict: OK, detail: "" } : { verdict: { ok: false, reason: "content" }, detail: summarize(problems) };
+    return problems.length === 0 ? { verdict: OK, detail: "", kept: true } : { verdict: { ok: false, reason: "content" }, detail: summarize(problems), kept: true };
   } catch (error) {
-    return { verdict: { ok: false, reason: "content" }, detail: messageOf(error) };
+    return { verdict: { ok: false, reason: "content" }, detail: messageOf(error), kept: false };
   }
 }
 
@@ -79,11 +88,14 @@ export function createHealthCheck(deps: HealthDeps): HealthCheck {
   let reached: Promise<HealthVerdict> | null = null;
   return {
     verdict() {
-      reached ??= reach(deps).then(({ verdict, detail }) => {
+      if (reached !== null) return reached;
+      const attempt = reach(deps).then(({ verdict, detail, kept }) => {
         if (!verdict.ok) deps.log(`health: the server answers no page: ${WORDS[verdict.reason]} (${detail}); ${NEXT_STEP[verdict.reason]}`);
+        if (!kept && reached === attempt) reached = null;
         return verdict;
       });
-      return reached;
+      reached = attempt;
+      return attempt;
     },
   };
 }

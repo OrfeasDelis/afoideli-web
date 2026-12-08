@@ -3209,3 +3209,32 @@ The full gate (`npm run check`) ran on `fe08277`, in a clean worktree (`/home/cl
 After the gate's commit only documents change (`docs/` and, where a count requires it, the README), checked as above and not gated again, as in rounds 22, 24, 25 and 26.
 
 **Not merged / handed over.** GitHub's `main` stands at `b73c063`, from which the branch was started. The branch holds, after it, 39 commits in his name, and these documents add their own, in his name, with no co-author line or other trailer. The hand-over is a pull request to `main`, which he merges (the guide's first step). `CLAUDE.md` is frozen and was not edited.
+
+### After the round: the first deployment failed, and its fix (2026-12-08)
+
+**What happened.** He merged pull request #4 at 08:49 (`main` = `4e2c774`) and imported the project in Vercel with the three settings of the guide. The deployment built and was Ready; every page, the password page included, showed the site's error page («Η σελίδα δεν φορτώθηκε») and answered 500. His words with the screenshots: "it shows this:" and the address, `https://afoideli-web.vercel.app/`. Nothing of the catalogue was shown: the error page carries the showrooms' public details only.
+
+**Two wrong guesses, both told to him and withdrawn.** From Vercel's thumbnail of the unstyled password page: Skew Protection's marker on the addresses of the page's files; the browser's Network panel showed one failing request, the page itself, so it was not that. Then the forms' key (`NEXT_SERVER_ACTIONS_ENCRYPTION_KEY`); a malformed key stops the build itself, as the reproduction showed, so it was not that either. His settings were right.
+
+**The cause, from Vercel's log**, which he sent at 09:02: `Error: EMFILE: too many open files, open '/var/task/content/products/wow-design-3d-bars-3db-diamond.json'`, on `/` and on `/login`, from the first request at 08:55:18. `lib/content/sources/files.ts` read the whole content folder with one `Promise.all`: 1,252 files opened together, 1,273 descriptors held by one process (measured), over the about 1,024 a Vercel function may hold. Three caches then kept the rejected load for the life of the instance (`lib/content/sources/json.ts`, `lib/content/api.ts`, `lib/security/health.ts`), which is why reloading minutes later failed again.
+
+**Why the round did not find it.** The fit check ran Vercel's own build and served its packaged functions on a read-only disk, but with this machine's limit of open files, far above Vercel's. No check of the round ran under a function's limits other than its size and its disk. The entry's «Checked» above claimed no more than that; the gap is that the limit was not thought of.
+
+**The fix** (branch `fix/vercel-emfile`, from `4e2c774`; an Opus builder, tests first, 4 of the new tests failing on the old code):
+
+| Commit | What |
+| --- | --- |
+| `9a3525d` | `lib/content/sources/bounded.ts`: `mapBounded` and `READ_CONCURRENCY = 32`; `readContentDir` reads through it, 32 files at a time, with the same result. |
+| `230fede` | A catalogue load that failed is dropped, so the next request reads again; a `ContentError` (content that fails its check) is still kept, as before. |
+| `0b9513a` | The health check keeps a verdict that found problems, and checks again after a read that threw. |
+| `0dd7818` | `tests/content/open-files.test.ts`, 9 tests: never more than 32 reads in progress over 300 files; order kept; the source, the API and the health check retry after a failed read; concurrent questions share one load. |
+
+**Measured by the builder.** Reproduced first: each packaged function of `4e2c774` under `ulimit -n 1024`, and again at 256, gives the log's error; `curl` still saw 200 on `/login` (the failure lands in the streamed part) and headless Chromium showed his error page on `/`, `/login` and `/en/login`; `/healthz` 503. After the fix, on a `vercel build` of the fixed tree with every function under `ulimit -n 256`: 21 concurrent cold requests without a session and 21 with one, all correct, no EMFILE; peak open descriptors 61 to 75 (pages), 31 to 66 (proxy), 22 (routes); the password page, sign-in, Home, `/en`, a collection, a product and Contact render in Chromium. One read of `content/`: 1,273 descriptors before, 53 after; 128 ms all at once, 141 ms at 32 (median of 7). A cold pages instance still takes about 1.6 s, mostly validation.
+
+**Review 4** (Opus, `4e2c774..0dd7818`): «merge after the Lows are noted». Noted, not fixed, for the developer: **L1**, a lasting read fault (a missing or invalid picture list, a missing content folder) is now read again on every request, `/healthz` and the password page included, bounded to one read at a time per cache (keep those two errors cached as `ContentError` is, or retry only system errors); **L2**, `mapBounded` reports a failure while up to 31 of its reads are still open (wait for all with `Promise.allSettled`). Also from the builder: `lib/agent-api/digests.ts:19` and `record-index.ts:42` still read many files at once (unreachable on Vercel while the API's keys are unset there); ESLint does not ignore `.vercel/`, so a local `vercel build` makes `npm run lint` fail until the folder is moved.
+
+**Not checked.** The fix on Vercel itself: it is checked there when he merges and Vercel rebuilds. Vercel's real limit was not read from its documentation (the pages cannot be opened from the session); 1,024 is the usual figure and matches the failure at 1,273.
+
+**Gate on `0dd7818`, one run in a clean worktree, 09:29 to 10:37, exit 0.** `audit`: nothing at the gate's level; one of low severity, as before. `lint`, `typecheck`: clean. `test:coverage`: 457 files, 6,594 tests passed, thresholds met. `content:check`, `ds:verify`, `build`: passed. `e2e` (Chromium): 1,127 passed, 2 skipped by design, 54.9 minutes. `verify`: all 4 checks; 2,558 pages served, 109,302 links, 25,864 spec values. Only this entry changed after it.
+
+**Hand-over.** A second pull request to `main`, which he merges; Vercel then rebuilds by itself, which is also the first trial of «rebuilt on every push». The guide's step 4 holds the checks of the first working version.

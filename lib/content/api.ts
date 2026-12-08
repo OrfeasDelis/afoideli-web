@@ -150,7 +150,14 @@ function createStageApi(source: ContentSource, options: ContentApiOptions): Cont
   let catalog: Promise<Catalog> | null = null;
   const context = async (locale: Locale): Promise<Context> => {
     const checked = checkLocale(locale);
-    catalog ??= loadCatalog(source, options.stage);
+    if (catalog === null) {
+      // One load for the questions asked together; one that failed is dropped, so the next question loads again.
+      const attempt = loadCatalog(source, options.stage);
+      catalog = attempt;
+      attempt.catch(() => {
+        if (catalog === attempt) catalog = null;
+      });
+    }
     return { locale: checked, catalog: await catalog, media: options.mediaBase ?? null };
   };
   const servedBySlug = async <T extends RoutedType>(type: T, slug: string) => {
