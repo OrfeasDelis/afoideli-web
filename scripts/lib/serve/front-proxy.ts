@@ -1,9 +1,12 @@
 // npm run serve's front: the one listener the public reaches, which hands every request to the server process that is
 // serving now (a `next start` on the loopback address) and switches to a new one between two requests, so that a
-// publish is shown with no moment in which nothing answers (scripts/lib/serve/supervisor.ts). It also does five things
+// publish is shown with no moment in which nothing answers (scripts/lib/serve/supervisor.ts). It also does six things
 // the site relies on:
 //   - X-Forwarded-For is replaced by the connection's own address, so that the site password's and the API's
 //     per-address limits count real addresses (lib/security/client-address.ts reads its last entry);
+//   - X-Forwarded-Proto is http, the front's own scheme, but behind a tunnel or a reverse proxy on this machine (--tunnel)
+//     the scheme its last entry names, so that the password page's session cookie is Secure where the visitor came over
+//     HTTPS (lib/security/session-cookie.ts);
 //   - a request without a Host header is refused (Node.js already refuses one over HTTP/1.1; this is for HTTP/1.0), so
 //     that no outside request can pass for the image optimizer's own fetch (lib/security/site-gate.ts);
 //   - every request goes on framed as one: a body on a method that takes none, or a transfer coding other than chunked,
@@ -111,6 +114,16 @@ function addressOf(request: IncomingMessage, tunnel: boolean): string {
   return last === "" ? own : last;
 }
 
+/**
+ * The scheme the visitor used: the front's own, http, but behind a tunnel or a reverse proxy on this machine the one the
+ * last X-Forwarded-Proto entry names, which that proxy sets (nginx: proxy_set_header X-Forwarded-Proto $scheme;).
+ */
+function protoOf(request: IncomingMessage, tunnel: boolean): string {
+  if (!tunnel || !LOOPBACK.has(socketAddress(request))) return "http";
+  const last = String(request.headers["x-forwarded-proto"] ?? "").split(",").at(-1)?.trim().toLowerCase() ?? "";
+  return last === "https" ? "https" : "http";
+}
+
 export function forwardedHeaders(request: IncomingMessage, frontPort: number, tunnel = false): OutgoingHttpHeaders {
   const chunked = request.headers["transfer-encoding"] !== undefined;
   const kept = Object.entries(withoutHopByHop(request.headers)).filter(([name]) => !(chunked && name === "content-length"));
@@ -121,7 +134,7 @@ export function forwardedHeaders(request: IncomingMessage, frontPort: number, tu
     ...(chunked ? { "transfer-encoding": "chunked" } : {}),
     "x-forwarded-for": addressOf(request, tunnel),
     "x-forwarded-host": request.headers.host ?? "",
-    "x-forwarded-proto": "http",
+    "x-forwarded-proto": protoOf(request, tunnel),
     "x-forwarded-port": String(frontPort),
   };
 }

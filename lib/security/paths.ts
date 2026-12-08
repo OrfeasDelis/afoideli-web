@@ -73,3 +73,22 @@ export function holdsRefusedEscape(mode: RuntimeMode, pathname: string): boolean
 export function isDottedPath(pathname: string): boolean {
   return pathname.includes(".");
 }
+
+/** The path decoded as Next.js would read it, or as it is when it cannot be decoded. */
+export function decodedOrSame(pathname: string): string {
+  try {
+    return decodeURIComponent(pathname);
+  } catch {
+    return pathname;
+  }
+}
+
+/**
+ * Whether a path is a page's: no file's (isFilePath) and no other dotted path, as written or decoded. proxy.ts gives such
+ * a path the language handling and the page policy, and the password page's gate sends a visitor without a session there
+ * to the password page (lib/security/password-gate.ts), where every other path is refused.
+ */
+export function isPagePath(pathname: string): boolean {
+  const decoded = decodedOrSame(pathname);
+  return !isFilePath(pathname) && !isFilePath(decoded) && !isDottedPath(pathname) && !isDottedPath(decoded);
+}

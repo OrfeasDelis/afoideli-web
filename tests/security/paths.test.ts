@@ -6,7 +6,7 @@
 // package. Every other escape stays refused there, and every escape anywhere else.
 import { describe, expect, it } from "vitest";
 import type { RuntimeMode } from "@/lib/security/headers";
-import { holdsRefusedEscape } from "@/lib/security/paths";
+import { decodedOrSame, holdsRefusedEscape, isPagePath } from "@/lib/security/paths";
 
 /** next dev's own chunk addresses, as Next.js 16.4.6 writes them in the pages of this site. */
 const DEV_CHUNKS = [
@@ -66,5 +66,35 @@ describe("an escape in a file's path", () => {
       expect(decoded.split(".").length).toBe(path.split(".").length);
       expect([...decoded.matchAll(/[^A-Za-z0-9._~/-]/gu)].map(([character]) => character).every((character) => "[]@".includes(character))).toBe(true);
     }
+  });
+});
+
+// A page's path, as proxy.ts and the password page's gate read it: neither a file's path (Next.js's own, an image folder's,
+// robots.txt, the sitemap) nor any other dotted one, written as it is or decoded. Only a page is sent to the password
+// page; a file is refused there.
+describe("isPagePath", () => {
+  it.each(["/", "/en", "/collections/kronos-kore", "/en/search", "/x%20y", "/x%25y", "/collections/%C0%AF", "/login"])("takes %s for a page", (path) => {
+    expect(isPagePath(path)).toBe(true);
+  });
+
+  it.each([
+    "/_next/static/chunks/a.js",
+    "/_next/image",
+    "/_vercel/insights",
+    "/media/kronos/kore/kore-p4-1.webp",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/favicon.ico",
+    "/%6Dedia/kronos/kore/kore-p4-1.webp",
+    "/favicon%2Eico",
+  ])("takes %s for no page", (path) => {
+    expect(isPagePath(path)).toBe(false);
+  });
+});
+
+describe("decodedOrSame", () => {
+  it("decodes a path, and leaves one that cannot be decoded as it is", () => {
+    expect(decodedOrSame("/x%20y")).toBe("/x y");
+    expect(decodedOrSame("/collections/%C0%AF")).toBe("/collections/%C0%AF");
   });
 });

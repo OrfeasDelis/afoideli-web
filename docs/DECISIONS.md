@@ -2992,3 +2992,220 @@ The full gate (`npm run check`) took three runs, each in a clean worktree (`/hom
 After run 3 only these documents changed (`docs/` and the README), checked as above and not gated again, as in rounds 22, 24 and 25.
 
 **Not merged / handed over.** His `main` stood at `2f65e9f6` when the branch was started from it, and stands now at `7e1e83d4`, the rewritten `2a250625`. The branch holds, after `2f65e9f6`, 23 commits in his name, and these documents add two, `docs(decisions)` and `docs(readme)`, in his name, with no co-author line or other trailer. What follows this entry: the orchestrator rewrites the branch again by the same method, which gives the same hashes for its first 302 commits, and fast-forwards his folder's `main` to the rewritten tip; then he pushes. Nothing is pushed by anyone but him. `CLAUDE.md` is frozen and was not edited.
+
+## Round 27: the site made ready for Vercel, a password page and no indexing (2026-12-08)
+
+This branch, `deploy/vercel-test-site`, starts from `main` at `b73c063`, round 26's last commit, which GitHub's `main` holds. It is step 3 of the phase round 26 prepared (`next-phase-blob-gallery.md`, a note of the Claude project, not of the repository); steps 4 and 5 are later rounds.
+
+**The owner's words.** 8 December, 00:17 (Athens), in this chat: "Read `claude/blob-step1-status.md` and `claude/next-phase-blob-gallery.md`, then run step 3: the site on Vercel behind a password, not indexed, rebuilt on every push. Same method as before." Step 3 as the plan states it, agreed with him on 7 December: a password page asking for `SITE_PASSWORD`, the site's own page in Greek and English in the site's design, a secure cookie for 30 days, attempts slowed down, working the same on his own server; not indexed, with `SITE_STAGE=test` (`X-Robots-Tag` on every answer, `robots.txt` disallowing everything, no sitemap, no tracking tag); fit for Vercel (Node pinned, the Vercel build reproduced, nothing read from `public/media` at request time, the publishing API failing politely on a read-only file system, the enquiry form saying plainly that it is not connected); measurements against Vercel's limits; a one-page guide; the password chosen by him in Vercel and never written anywhere.
+
+**Decided without his word, and why.** Each is the orchestrator's, told to him in the session or recorded here, and his to overturn.
+
+- **No `SITE_STAGE=test`.** The plan named a new stage value. The code already had one that does what the plan asks: `review`, the default (`lib/env.ts`), at which `robots.txt` disallows everything, every page says `noindex, nofollow` and the sitemap is an empty list (`lib/indexing.ts`, `app/robots.ts`, as at `b73c063`; launch list R-29). The test site runs at `review`; this round adds only the `X-Robots-Tag` header that was missing. Not asked of him beforehand; told to him in the session.
+- **The password is generated, not chosen.** The plan said he chooses it. Review 1 (M1) showed that nothing limits guessing: every submitted password is checked, the right one first and answered at once; only wrong answers wait a second, the lock-out changes only the words of a wrong answer, and guesses sent side by side never wait; on Vercel nothing is shared between instances. A password a person chooses is therefore not safe. `npm run agent:keygen -- --password-page` makes one on his computer, 18 random bytes as 24 characters (`1234afb`), and he types it only into Vercel's settings; it is written nowhere else, as the plan asked. **The plan's "attempts slowed down" is not met as a protection**: the lock-out and the second's wait remain (`800cee4`), and slow nothing that guesses in parallel. The one real limiter is a rate-limit rule of Vercel's Firewall on `POST /login` and `POST /en/login`, optional, in the guide.
+- **Two gates, one at a time.** The browser's own prompt over HTTP Basic (`SITE_ACCESS_PASSWORD_SHA256`) is unchanged, for his own server; the password page (`SITE_PASSWORD`) is for a copy on Vercel. Both set is refused: the server fails closed and answers every request `500` (`580d832`; the check's N2).
+- **Node: no pin added.** `engines.node` (`>=22.18.0 <23`) already makes Vercel use 22.x whatever the project's setting (the fit check, below, read in Vercel's builder and seen in `vercel build`); `.nvmrc` would not be read; `22.x` in `engines` would drop the 22.18 floor the scripts need. Vercel's default for a new project is now 26.x, by Vercel's documentation as search excerpts showed it, so the build will warn that the project setting does not apply. **Region: Frankfurt** (`fra1`) in `vercel.json` (`79b7e95`), the region nearest Athens, where a new project would default to Washington, D.C. (`iad1`, same source).
+- **The enquiry form's token key** is derived from `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` when that is set (`842b3b1`), by HKDF-SHA256. Not in the plan: the fit check found that on Vercel a form rendered by one instance and sent to another was answered «Η φόρμα ήταν ανοιχτή πολλή ώρα», since the key was random per process. Unset, each process keeps its own key, as before, on his own server too.
+- **Addresses under `app/` beyond `CLAUDE.md` section 5's list**: `app/[locale]/login/page.tsx`, `layout.tsx` and `not-found.tsx` (below, `CLAUDE.md` lines this round made untrue).
+- **No skip link on the password page** (review 1's L4, left open by reviews 2 and 3): an exception to `CLAUDE.md` section 6, recorded here and awaiting his word. Nothing repeated precedes `main` on that page, as on the frameless error page; WCAG 2.4.1 asks for a way past repeated blocks, and there are none.
+- **The password page is a change a visitor sees** (`CLAUDE.md` section 2), and a page the design rules do not name: its look and its Greek and English copy await his approval (The password page, below). Screenshots were sent to him in the session on 8 December.
+
+**How it was done.** On the branch `deploy/vercel-test-site`, in the workspace's copy of the repository. The orchestrator was Claude Fable 5.2 and the builders Claude Opus 5.5, as his standing instruction assigns; the three reviews were by Claude Opus 5.5 and the independent check by Claude Sonnet 5.5; the fit check's and the research notes' reports do not name their model. In order, by the workspace's clock (Athens):
+
+- **The research notes** on Vercel (`reports/vercel-research.md`, 00:34): Vercel's documentation as web-search excerpts showed it on 8 December. The pages themselves could not be opened (every fetch of vercel.com and nextjs.org was refused), so every Vercel fact this entry cites from them is an excerpt, not a page read whole.
+- **The fit check** (`reports/fit.md`, 00:25 to 01:05, report 01:07), in a worktree of its own on the branch `deploy/vercel-fit` from `b73c063`: a real `vercel build` without an account (Vercel CLI 68.7.0, its builder `@vercel/next` 36.0.0), the four packaged functions served read-only and without pictures, and the measurements below. Three commits, brought onto this branch at 01:46 as `4504eca`, `79b7e95` and `302b8bb`.
+- **The build**, from `580d832` (00:48) to `5af197a` (01:36): the setting, the gate, the page, the header, the tests and the documents, 14 commits.
+- **The forms' token key** (the fit check's item 4): `2ca012a` to `1a05ba1`, 01:57 to 02:09.
+- **The independent check** (Sonnet, `reports/check/report.md`, 01:58), of `302b8bb`: one build, then `next start` servers in eleven configurations driven from outside; 250 scripted checks, 238 passed. Of the 12 failures, 8 are its W1; 2 are expected differences, 1 a mis-set test redone and passed, 1 a note.
+- **Review 1** (Opus, `reports/review-1.md`, 02:12), of `b73c063..302b8bb`, 17 commits: «fix first».
+- **The answers to review 1 and the check**: `8fc3d85` to `89e891f`, 02:24 to 03:00.
+- **A gate run on `89e891f`**, from 03:16 (`reports/gate-89e891f-stopped.log`): the unit suite with coverage passed (455 files, 6,546 tests); the run was ended at 03:30 in the browser tests, with no failure until then, three minutes after review 2's verdict.
+- **Review 2** (Opus, `reports/review-2.md`, 03:27), of `302b8bb..89e891f`, 17 commits: «fix first».
+- **The answers to review 2**: `78326e8` to `fe08277`, 03:39 to 04:01.
+- **Review 3** (Opus, `reports/review-3.md`, 04:04), of `89e891f..fe08277`, 5 commits: «merge after the Lows are noted».
+- **The guide** for him (`reports/vercel-guide.md`, 04:03).
+- **The gate** on `fe08277`, from 04:03 (The final gate and the hand-over).
+
+39 commits, none a merge, all authored and committed in his name, `OrfeasDelis <orfeasdel@gmail.com>`, none with a co-author line or any other trailer. The reports, the reviewers' harnesses and the logs stay in the workspace (`/home/claude/reports/`), outside the repository. This entry is compiled from them, from the orchestrator's account and from the repository.
+
+**What limited it.**
+
+- **No Vercel account in the workspace.** Nothing is deployed. Vercel's build was run locally without an account, and its runtime imitated by serving the packaged functions read-only through a router written for the purpose; Vercel's edge, its image service and its merging of headers were not run.
+- **Vercel's documentation**, read only as search excerpts (above). Where two excerpts disagree (Spend Management's default, the image cache's default lifetime), the notes say so and this entry does not choose.
+- **The workspace's memory**, which every session's commands share: the reviewers kept their loads light and ran no build; the gate ran alone.
+
+### What changed
+
+**The setting and indexing** (`580d832`, `e52df29`, `03fea37`):
+
+- `SITE_PASSWORD`, read at the boundary (`lib/env.ts`): one line of 12 to 256 characters, the spaces around it dropped, never repeated in an error; set beside `SITE_ACCESS_PASSWORD_SHA256` it is invalid.
+- `lib/indexing.ts`: the site may not be indexed while the build's stage is `review` or either password is on. `answersClosed` and `closedNow` tell the proxy and the agent API when to tag their answers.
+- `/api`, outside the proxy, sets `X-Robots-Tag: noindex, nofollow` itself (`e52df29`); the search list is `private` behind either password, not only behind the browser's prompt (`03fea37`).
+
+**The gate** (`2623229`, `800cee4`, `4f518db`):
+
+- `lib/security/password-gate.ts`: without a session, a page answers `303`, never cached, to the password page of its language (`/login`, `/en/login`) with where to come back to; every other request answers `401` in plain text, with no challenge a browser would prompt for. Without a session only the password page, `robots.txt`, the health address (answered before either gate) and the build files the page itself needs pass (since `92d6bac`: Next.js's scripts and styles, the fonts and the two logo lockups the page shows).
+- A session is a cookie holding a signed token (`lib/security/session-token.ts`, `session-cookie.ts`): `v1.<expiry>.<HMAC-SHA256>`, thirty days, keyed by scrypt of the password, so that nothing is kept on the server and a change of password ends every session. Over HTTPS the cookie is `__Host-site-session` with `Secure`; over http, `site-session`; always `HttpOnly`, `SameSite=Lax`, `Path=/`.
+- The form (`lib/security/login-form.ts`), read by `proxy.ts` before any page: only from the site's own page (`Sec-Fetch-Site`, else `Origin` against the host), only as a form sends it, at most 4,096 bytes. The password is compared by its SHA-256 in constant time. A wrong one counts towards the lock-out of its address (ten in fifteen minutes lock it out for a minute, doubling), and every refused submission waits a second; the right one always passes. Neither limits guessing (above).
+- `next`, where to come back to (`lib/security/login-address.ts`): a plain path of the site, or Home.
+- The image optimizer's grants for its own fetch move, unchanged, to `lib/security/optimizer-grants.ts`, shared by both gates (`2623229`).
+- **`X-Robots-Tag: noindex, nofollow`** on every answer the proxy makes or lets through while the site may not be indexed (`4f518db`): pages, redirects, files, the optimizer, the health address, its own refusals. What Next.js or Node.js answers before the proxy carries none (the check's W1, `9d9cb84`): a `308` for a trailing or doubled slash or a backslash, a `500` to `TRACE`, a `400` to an unknown method, the `500` of every request while the environment is invalid, and a `400` or `431` to a request Node.js cannot read. None of them holds a page or a file. **The plan's "on every answer" is met for every answer of the proxy and the API, not for these.**
+
+**The page** (`7532335`, `ba09255`, `4575890`, `89e891f`, `ecd5351`): `/login` and `/en/login`, drawn as the error page without the site's frame (The password page, below). Without `SITE_PASSWORD` both addresses answer the site's own Not found, in the frame, with its title (`4575890`, `89e891f`; review 1's L1). With it, the segment's Not found renders nothing, so the site's Not found view no longer rides in the page's data (`ecd5351`; review 2's L9). `ErrorSummary` and `Notice` take `autoFocus`, and `Logo` a class (`ba09255`: the lockup had been drawn across the whole column).
+
+**Commands** (`b1629ba`, `1234afb`): `npm run serve`'s own checks pass either password, and `--tunnel` passes on the visitor's scheme, so that a visitor over HTTPS gets the `__Host-` cookie; `npm run agent:keygen -- --password-page` prints only a generated password and where to type it, and refuses `--site-password` beside it.
+
+**Vercel** (the fit check's three commits): `.gitignore` takes `.vercel/` (`4504eca`); `vercel.json` sets the region `fra1` and nothing else (`79b7e95`); `.vercelignore` holds `.gitignore`'s patterns, so that a deploy from the command line uploads what a deploy from git sees (`302b8bb`). It does not filter `vercel build`, which copies all of `public/` into its output: a prebuilt deploy is never made from a copy holding the 685 MB of `public/media`.
+
+**The forms' token key** (`2ca012a`, `842b3b1`): `serverActionsKey()` reads `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` as its 32 bytes, failing closed on another form; the enquiry forms' token key is HKDF-SHA256 of it (no salt, info `afoideli-web/enquiry-form-token/v1`, 32 bytes). The spent tokens and the enquiry limits stay per process, so on Vercel per instance.
+
+**Answers to review 1 and the check**, with the finding each answers:
+
+- `8fc3d85` (review 1's H1): a `next` with dot segments, such as `/.//evil.example`, parsed to `//evil.example`, which Next.js's proxy adapter wrote as `Location: //evil.example`, off the site, after the right password and at once with a session. The value must now be left unchanged by the URL parser.
+- `92d6bac` (the check's W2): everything under `/_next/static/` had passed without a session, including 74 catalogue photographs and a maker's 9.9 MB journal (`kronos-kore-and-more-journal-2026`) that components import. Now only the page's own files pass.
+- `8351eea` (the check's N7): the typed password is trimmed as the setting is.
+- `96b2b01` (review 1's L3): the lock-out message named a time to wait, though the right password passes at once; `wait=` is gone from the address.
+- `1234afb`, `344e609`, `23996b3` (review 1's M1 and L7): the generated password, and the documents and comments that said the lock-out limits guessing on one process or that the password's length protects the site; how Vercel applies a setting (a change reaches only a new deployment; an Instant Rollback brings back the earlier value; set it for Production and Preview).
+- `9d9cb84` (the check's W1, and review 1's L6, which review 2 withdrew): the answers without `X-Robots-Tag`, named in the documents and `lib/indexing.ts`.
+- `218a107` (review 1's L2): the page's data carries the showrooms' names and phones and the company's email, as every page's does (`getErrorContact`); the comment that said it holds no fact about the business is corrected, not the behaviour.
+- `ec90bbf` (review 1's L5): `loginPath` and `localeOfPath` in `lib/content/routes.ts`.
+- `4575890`, `89e891f` (review 1's L1): above.
+- `e600d1f`, `bdad964`, `5af197a`, `1a05ba1`, `caa6927`: documents and the README's test counts.
+
+**Answers to review 2**:
+
+- `78326e8` (review 2's H1): `next=/_next/data///evil.example.json` passed the check, and Next.js's adapter, reading it as a data address with an empty build id, wrote `Location: //evil.example`. A plain path now also holds no empty segment and no `_next` segment, and `proxy.ts` checks every redirect of the gate once more where it writes it. A seeded property test runs 4,000 generated values through Next.js's real adapter; without the fix it finds 32 locations off the site, with it none.
+- `4ab5eec` (review 2's L10): during the failure guard's alert (100 wrong passwords from anywhere in 15 minutes) the lock-out message told a fresh visitor that many wrong passwords had come "from this connection"; it now names nobody's.
+- `ecd5351` (review 2's L9): above. On a build, the page also loads the site frame's client script, one chunk of 23,114 bytes, never drawn or run (the builder's measurement); review 3 found it code only.
+- `27580a2`, `fe08277`: the README's test counts; the browser spec follows the data-address values on a real server.
+
+**Documents**: `docs/agent-api.md` ("The site password": the two ways, what passes without a session, the cookie, the lock-out and what it does not do, Vercel's settings), `docs/architecture.md`, `.env.example` and the README, written by the builders and read by the reviews. In all: 74 files, 29 added and 45 modified, 4,168 lines added and 272 removed. No file of `content/` or `configurator-data/` changed; `messages/` gained the page's seven keys in each language. The unit suite has 456 files and 6,585 tests (the builder's run with coverage at `27580a2`), where it had 441 and 6,208; the browser specs are 29, where they were 28. The record keeper's commits add a line «Round 27 (2026-12-08):» to the launch list's R-29, R-45 and L-05, in the Markdown and the JSON, and name them in its opening sentence; no status and no total changes. R-47 (rate limits at the edge) and R-48 (the site password on the server) are about his own server and are left as they are.
+
+### The password page
+
+What a visitor sees, in Greek and in English: the supplied logo of the page's language at the header's width, one `h1`, one line of what to do, one password field with a visible label, the one filled button, and EL and EN between the two pages; no header, menu, footer or search. With scripts off the form still works (a plain POST, which the proxy reads). After a refused password, the error summary takes focus and links to the field, which carries `aria-invalid`.
+
+Its words (`messages/el.json` and `messages/en.json`, `site.login`):
+
+| Key | Greek | English |
+| --- | --- | --- |
+| `title` | «Είσοδος» | "Sign in" |
+| `lead` | «Για να δείτε τον ιστότοπο, εισαγάγετε τον κωδικό πρόσβασης.» | "To view the site, enter the password." |
+| `password` | «Κωδικός πρόσβασης» | "Password" |
+| `submit` | «Συνέχεια» | "Continue" |
+| `errorEmpty` | «Συμπληρώστε τον κωδικό πρόσβασης.» | "Enter the password." |
+| `errorPassword` | «Ο κωδικός δεν είναι σωστός. Ελέγξτε τον και πληκτρολογήστε τον ξανά.» | "The password is not right. Check it and type it again." |
+| `errorLocked` | «Ο κωδικός δεν είναι σωστός, και τελευταία έχουν δοκιμαστεί πολλοί λανθασμένοι κωδικοί. Ελέγξτε τον κωδικό και πληκτρολογήστε τον ξανά: ο σωστός γίνεται δεκτός.» | "The password is not right, and many wrong passwords have been tried lately. Check the password and type it again: the right one is accepted." |
+
+Awaiting his approval: the look, these words, «Συνέχεια» as the button's label (a noun, as `CLAUDE.md` section 4 asks, but not one of the first design system's), and the session's thirty days. The six screenshots in the workspace (`/home/claude/shots/`, made at 01:18) predate both rewordings of `errorLocked` (`96b2b01`, `4ab5eec`); if those are the ones he was sent, the locked one shows the first wording, «Too many wrong attempts. Try again in …».
+
+### Measured against Vercel's limits
+
+By the fit check, on `deploy/vercel-fit` (`b73c063` and the three Vercel commits, before the password page's code), with `vercel build` locally; not measured again at `fe08277`. The limits are Pro's, from the research notes' excerpts.
+
+| Measure | Measured | Vercel's limit |
+| --- | --- | --- |
+| Largest function (`[locale]/search/index/[version]`: the search list, `robots.txt`, the sitemap, `/api`) | 76,449,866 bytes, 1,718 files | 250 MB uncompressed |
+| The pages' function (every page, the enquiry action) | 19,063,517 bytes, 1,702 files | 250 MB |
+| The proxy's function (`proxy.ts`, Node.js 22) | 15,393,435 bytes, 1,452 files | 250 MB (no separate limit found) |
+| `public/media` in any function or in the static output | 0 files | |
+| Static output | 158 files, 20,976,033 bytes, of which the journal PDF 9,894,907 | none documented for git deployments |
+| A build without cache (`vercel build`) | 48.3 s and 59.1 s; peak memory of the process tree 2,188 and 1,891 MiB | 45 minutes |
+| A pages instance's cold start (the catalogue loaded and checked) | 1.59 s; memory 60 to 201 MiB | 2 GB by default |
+| Largest page (`/collections`) | 1,062,625 bytes (106,757 gzipped), about 5.9 kB more a collection | 4.5 MB is the documented request limit; none found for answers |
+
+- **Growth**, at 8 collections a week (today 180 collections, 1,043 products, 2,558 served pages): each content function grows about 0.6 MB a week, so the 250 MB cap is about 5.6 years away for the largest and about 7.4 for the pages' function. What comes first is per instance: every new instance loads and checks the whole catalogue (1.6 s and about 140 MiB today, growing with it).
+- **Read-only, without pictures**: the packaged functions, each holding only its traced files on a read-only disk, served every page, file, redirect, the health address, the search list and the form, and attempted no write, not even in `/tmp`. Nothing is read from `public/media` at request time, as round 26 made it.
+- **The agent API** with a key set on a read-only disk answers every `/api` request `500` with a JSON error and no crash, but its message names the configuration where the cause is the read-only disk (fit note 11); keys unset, as the guide says, it answers `404`. **The plan's "failing politely" is met in that it neither crashes nor touches the pages, not in its message.**
+- **The enquiry form without `SMTP_HOST`**, sent through the packaged pages function: «Η αποστολή δεν έχει ρυθμιστεί σε αυτό το αντίγραφο του ιστότοπου: δεν αποστέλλεται τίποτα.» beside the button, and after sending «Το αίτημα δεν στάλθηκε.», as before this round.
+- **Cost**, as far as the excerpts go: Pro's $20 a month carries $20 of usage, then on-demand rates; image transformations from $0.05 a thousand; Firewall rate limiting about $0.50 a million allowed requests. No bill was seen.
+
+### The guide
+
+`vercel-guide.md`, written for him click by click, is a document of the Claude project (`claude/vercel-guide.md`), not of the repository; its draft is `reports/vercel-guide.md` in the workspace. Its steps: merge the pull request and pull; make the password (`npm run agent:keygen -- --password-page`) and the forms' key on his computer; import the project on Vercel with `MEDIA_BASE_URL`, `SITE_PASSWORD` and `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` for Production and Preview, and nothing else (no Blob token, no `SITE_STAGE`, no `SITE_ACCESS_PASSWORD_SHA256`, no agent API keys, no mail settings, the store not connected); check the first version; a spend alert with production's pause off; optionally the Firewall rule and `test.afoideli.gr`; and one practised rollback, with the promote that must follow it, since after a rollback a push no longer goes live. Its click paths come from the research notes' excerpts and may differ slightly on screen.
+
+### In his folder this session
+
+By the orchestrator's account; not seen by the record keeper.
+
+- The pictures were copied out of his folder into the workspace for the builds and checks through three archives, left in `scraping\_fetch\raw\imports-2026-12-08-vercel\`: about 690 MB, git-ignored (`scraping/**/raw/`), his to delete.
+- `push-to-github.bat` there is already corrected to send `main` alone, but the correction is not committed: the repository's copy still sends `master` as `main`, `round-17/finalize` and the round-17 tags. Left untouched, for his word.
+
+### Checked
+
+- **The fit check** (`reports/fit.md`): above, and Node's choice read in `@vercel/build-utils` 15.10.0 and seen in `vercel build` (every function `nodejs22.x`); the proxy packaged as a Node.js function placed before static files and the image optimizer; a build without `MEDIA_BASE_URL` stopping with its message, and a runtime whose value is not the build's failing every request; the site's current Basic gate working in the packaged proxy; the client's address as Vercel's CLI and `@vercel/functions` give it; the enquiry action's id changing with the Server Actions key (three keys, three ids), so that a form sent across deployments with different keys gets `409 Server Action unavailable.`, hence the key in the guide.
+- **The independent check** (Sonnet, of `302b8bb`): the gate's every path, with and without a session (60 addresses; none of the 56 protected ones gave a page without a session, the largest such answer 56 bytes); the cookie's attributes over http and HTTPS; forged, expired and foreign tokens refused; the form's origin, type and size checks; 1,101-character, encoded and foreign values of `next`; the lock-out and the right password passing during it; wrong answers after about 1,005 ms and right ones after 3 to 4; both settings set, and passwords of 11 and 300 characters, failing closed with a log line that names the setting, never the value; `X-Robots-Tag` on 58 and 2 addresses' every answer but W1's; `robots.txt` and an empty sitemap; the open site's headers equal to those behind the password with a session, on 15 addresses; the page's markup in both languages. Its two findings, W1 and W2, are answered above (W1 in the documents, the answers themselves unchanged).
+- **Review 1** (Opus, of `302b8bb`): «fix first». One High (H1), one Medium (M1), eight Lows (L1 to L8); the change's 12 test files and 240 tests, and 5 neighbouring files and 145 tests, passing; the session token, the cookie, the gate's order and exemptions, Next.js's internal headers, the form's checks, the headers, the Basic gate's unchanged decisions and the project's rules on messages, styles, accessibility and `app/` exports found sound.
+- **Review 2** (Opus, of `302b8bb..89e891f`): «fix first». H1 not closed (a new value); M1, L1, L2, L3, L5, L7, W1, W2 and N7 closed; L6 withdrawn; L4 and L8 open; two new Lows, L9 and L10. A fuzz of 200,000 values through Next.js's `NextURL`, then of 300,000 through a patched copy; the forms' token key's derivation against an independent RFC 5869 computation, its key separation and its failure modes; the delta's 13 test files and 282 tests passing.
+- **Review 3** (Opus, of `89e891f..fe08277`): «merge after the Lows are noted»; H1 closed as a class (300,000 fuzzed values, 155,571 accepted, none off the site or on another path; next-intl's own redirect through the real adapter; the property test found honest), L9 and L10 closed, nothing new; the adapter, address, gate and layout tests, 181, passing. L4 and L8 open: L4 is recorded above as an exception, L8 is this entry.
+- **By the builders**, before each commit, the tests the commit touched; with coverage, the unit suite at `27580a2`, 456 files and 6,585 tests (the README's count).
+- **The gate**: The final gate and the hand-over.
+- **By the record keeper.** Every figure of this entry against the reports and the repository; the 39 commits, their dates, their authors and the absence of trailers and merges (`git log`); the change's size (`git diff --stat b73c063..HEAD`); that no file of `content/` or `configurator-data/` changed; the page's words from `messages/`; the behaviour at `review` from `lib/indexing.ts` and `app/robots.ts` at `b73c063`; `vercel.json` and `.vercelignore`; the repository's `push-to-github.bat`; the launch list's JSON parsed, its 113 items and totals unchanged, and the rows it changed the same in the Markdown and the JSON (by a script of its own: no test holds the two to each other). No build, digest or content check was run by the record keeper.
+
+### Not checked
+
+- **Vercel itself**: nothing is deployed. In particular: whether Vercel's proxy receives the form's body (seen only on `next start` and in the packaged functions run locally; Vercel's changelog, as an excerpt, says that its 20 MiB request-body beta also covers Routing Middleware on Node.js); whether Vercel's image optimizer fetches the site's own photographs (`/floor-bath/`, `/brands/`, `/categories/`, `/showrooms/`, 34 files) from behind the password, which, if it does not, leaves the Greek header's wordmark, Home's photographs and the category tiles blank; whether Vercel's router normalizes `%2e%2e` and `//` as `next start` does (review 3: the redirect rules hold either way); whether Vercel's build cache keeps Next.js's own Server Actions key; the guess rate Vercel's own mitigation allows; the toolbar of previews against the page policy.
+- A production-stage build with either password: read from the code (the check's G1), not run.
+- A real browser over real HTTPS; a restart of a server holding a session; a password changed on one server (two servers with different passwords were used).
+- The guide's click paths against Vercel's screens.
+- The screenshots sent to him, and his folder (above).
+- The research notes' excerpts against the whole pages.
+
+### Open
+
+For him:
+
+1. **The first deploy**, by the guide, and its checks. The first that matters: Home's photograph, the header's logo and the category tiles shown behind the password. If they are blank, the fix (those 34 pictures drawn without Vercel's optimizer, the fit check's item 5) is known and not built.
+2. **Whether the form's body reaches the proxy on Vercel**: the guide's sign-in is the test. Without the body, the proxy answers the sign-in `400` and its log says once that a submission arrived without its password field (`4f518db`).
+3. **The password page's look, its words and the session's thirty days** (The password page), and the skip-link exception.
+4. **A sign-out link**: none is built; a session ends after thirty days or for everyone when the password changes and a redeploy goes live.
+5. **The frameless error page's logo** is drawn at the full column width, as the password page's was before `ba09255`: found this round, not fixed, and older than it.
+6. **The tracking** he decided on 2026-11-22: `tests/app/no-tracking.test.ts`, which this round adds, forbids any tracking tag, and must change with it when it is built.
+7. **The repository is public** (round 26, Open 6): the password protects the presentation only; `content/`, the photographs of `public/` and the picture store are public anyway (review 1).
+8. **`push-to-github.bat`**: commit his corrected copy, or say what it should send.
+9. **The three archives** in his folder, his to delete.
+10. **Steps 4 and 5** of the phase: the gallery, and the WOW Design tiles missing from sub-categories such as «Bricklane».
+11. **Where the public site runs** (round 26, Open 4), and with it the deployment kit for his own server (launch list R-45), unchanged.
+
+For the developer, the findings left open:
+
+- **Review 1's M1, its last point**: the second's wait ignores `request.signal` (`password-gate.ts`), so it cannot be cancelled; bounded and cheap, it can stay or go.
+- **Review 1's Not checked**: on the first deploy, probe `/en/x/%2e%2e/%2e%2e/_next/static/x`, which must give a plain 404, not the site's Not found page.
+- **The check's W1**, answered in the documents only: the answers Next.js and Node.js give before the proxy carry no `X-Robots-Tag`.
+- **N1**: on a bare `next start` reached directly, the client's own `X-Forwarded-For` starts a new lock-out count (documented).
+- **N3**: a `GET /?password=…` without a session is redirected to `/login?next=%2F%3Fpassword%3D…`: the visitor's own query, a password in it included, is repeated in the redirect, the form's `action` and any log in front of the site.
+- **N4**: `next=/%2F%2Fevil.example` and `/%5Cevil.example` are kept as paths of the site; no open redirect.
+- **N5**: the language switch on `/login?next=/brands` leads to `/en/login?next=%2Fbrands`, so a visitor who signs in on the English page lands on the Greek `/brands`.
+- **N8**: a session has no server-side revocation and no binding to a visitor; a stolen cookie works for thirty days from any address.
+- **G3** (the check): the error summary's focus without scripts rests on `autofocus` on a `div`; the browser spec asserts it in Chromium with scripts off, no other browser was tried.
+- **The fit check's notes**: item 6, every limit kept in memory (the enquiry's windows, the spent tokens, the lock-outs) holds per instance on Vercel, so a Firewall rule on `POST` to the pages before mail is switched on; note 8, the proxy runs for every request but `/api`, static files and the optimizer included (about 24 to 26 calls on a first visit), which at launch without a password could skip `/_next/static`; note 9, a `.next` made by `vercel build` cannot be served by `next start`; note 10, Turbopack's build cache broke once after interrupted builds (redeploy without the build cache); note 11, the agent API's message on a read-only disk names the wrong cause; note 13, dead weight in the routes' function (sharp's libraries, 17.83 and 18.04 MiB, its wasm, 8.73 MiB, and the journal PDF, 9.44 MiB); note 14, HSTS of two years reaches a custom domain once attached, and `/ds-preview` and the journal PDF are deployed at the review stage, behind the password; note 15, no publish through the agent API on Vercel.
+- **Round 26's list stands**, R2-L1 among it (`vercel env pull` and `VERCEL="1"`).
+
+### `CLAUDE.md` lines this round made untrue
+
+The file is frozen and was not edited. These wait for his instruction:
+
+- its first paragraph, "with an agent API for uploads and a site password for a hosted copy": there are now two ways to close the site, the browser's prompt (`SITE_ACCESS_PASSWORD_SHA256`) and the site's own password page (`SITE_PASSWORD`), one at a time;
+- its first paragraph, "the site runs on his computer until his own server is ready": round 26 found it still true (its Open 4); it becomes untrue when he deploys to Vercel by the guide;
+- its first paragraph and section 7, "The repository stays private": already listed by round 26, and not repeated here;
+- section 4, "Every form sends one email when the mail settings are present (`lib/mail`); without `SMTP_HOST` it says that nothing was sent.": the password page's form sends no mail and says nothing of it;
+- section 5, "`proxy.ts` sets that policy and checks the site password, and answers `/healthz` … before any page": it now checks either password, reads the password page's form, and sets `X-Robots-Tag` on its answers while the site may not be indexed;
+- section 5, what files under `app/` export: `app/[locale]/login/layout.tsx` (a layout and its `generateMetadata`) and `app/[locale]/login/not-found.tsx` (a Not found file with `generateMetadata`) are not among the exceptions it names, and the list of error and Not found files lacks the second;
+- section 6, "A skip link is the first focusable element": not on the password page (above, an exception awaiting his word).
+
+Section 3 names no password page among its pages; that is a gap, not an untruth, and his approval of the page (Open 3) would fill it.
+
+### Corrections
+
+- **Commit messages, not rewritten.** `580d832`'s body says that the owner chooses the password and that "its length is what protects the site"; `bdad964`'s says the same of Vercel; `7532335`'s says that the page holds "no fact about the business" and that a lock-out says how long to wait; `c076183`'s that "the page says for how long". Each was made untrue by a later commit of this round (`1234afb` and `344e609`; `218a107`; `96b2b01` and `4ab5eec`), and the code and the documents say what holds.
+- **The plan's step 3** named `SITE_STAGE=test`, a password he chooses and attempts slowed down; what holds is above (Decided without his word).
+
+### The final gate and the hand-over
+
+The full gate (`npm run check`) ran on `fe08277`, in a clean worktree (`/home/claude/afw-gate`). A run started at 04:03 was stopped in its build step when the session's cloud environment restarted (no failure until then: unit suite 456 files, 6,585 tests passed); the run that counts started at 04:22. A first run, on `89e891f`, was ended at 03:30 in the browser tests with no failure until then (How it was done).
+
+**Gate on `fe08277`, one run, 04:22 to 05:35, exit 0.** `audit`: no vulnerability at the gate's level (high); one of low severity reported (minimatch, under `@typescript-eslint/typescript-estree`). `lint` and `typecheck`: clean. `test:coverage`: 456 files, 6,585 tests passed, every threshold met. `content:check`: 1,252 files, no problems, and the picture list (4,945 files) matches `public/media`, which had been copied from his folder and held to the list by SHA-256. `ds:verify`: passed. `build`: passed. `e2e` (the Chromium projects): 1,127 passed, 2 skipped (`ds-preview-off`'s two, by design while the build has the preview route on), 58.6 minutes. `verify`: all 4 checks: 1,245 records × 2 languages = 2,490 pages, 18 of them permanent redirects; 109,302 links on 2,558 served pages; 2,584 source files scanned for colours and font families; 25,864 spec values, all in sourced records. The log is the session's (`/home/claude/reports/gate-fe08277.log`) and is not in the repository.
+
+After the gate's commit only documents change (`docs/` and, where a count requires it, the README), checked as above and not gated again, as in rounds 22, 24, 25 and 26.
+
+**Not merged / handed over.** GitHub's `main` stands at `b73c063`, from which the branch was started. The branch holds, after it, 39 commits in his name, and these documents add their own, in his name, with no co-author line or other trailer. The hand-over is a pull request to `main`, which he merges (the guide's first step). `CLAUDE.md` is frozen and was not edited.

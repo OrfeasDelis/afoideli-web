@@ -113,7 +113,7 @@ test("an upload published through the agent API and npm run serve on the server'
   const ownerKey = randomBytes(32).toString("base64url");
   const digest = (key: string): string => createHash("sha256").update(key).digest("hex");
   const environment: NodeJS.ProcessEnv = { ...process.env };
-  for (const key of ["SITE_STAGE", "DS_PREVIEW", "MEDIA_BASE_URL", "SITE_ACCESS_PASSWORD_SHA256", "AGENT_DATA_DIR"]) delete environment[key];
+  for (const key of ["SITE_STAGE", "DS_PREVIEW", "MEDIA_BASE_URL", "SITE_ACCESS_PASSWORD_SHA256", "SITE_PASSWORD", "AGENT_DATA_DIR"]) delete environment[key];
   Object.assign(environment, buildEnv(), { AGENT_API_KEY_SHA256: digest(agentKey), OWNER_API_KEY_SHA256: digest(ownerKey), AGENT_DATA_DIR: join(layout.shared, "agent-data") });
   let output = "";
   const serve: ChildProcess = spawn(process.execPath, [join(layout.release, "scripts", "serve.ts"), `--port=${FRONT}`, `--backends=${FRONT + 1},${FRONT + 2}`, "--poll=200"], {

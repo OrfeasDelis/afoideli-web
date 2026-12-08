@@ -3,7 +3,7 @@
 // the site would for what npm run serve asks: a file of public/ (directly, or through the image optimizer's address) is
 // there or not as it is on disk, read from the folder it runs in; an address naming "broken" answers 500; any other
 // answers 200 with the port and the X-Forwarded-For it was given. With SITE_ACCESS_SUPERVISOR_SHA256 set, as npm run
-// serve sets it when the site password is on, it answers nothing but 401 without npm run serve's own credentials.
+// serve sets it when either site password is on, it answers nothing but 401 without npm run serve's own credentials.
 import { createHash } from "node:crypto";
 import { existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";

@@ -9,14 +9,14 @@ const PORT = 3100;
 const BASE_URL = `http://localhost:${PORT}`;
 
 /**
- * The run's servers ignore the site password and the agent API's keys that .env.local may hold, as npm run verify's
+ * The run's servers ignore the site passwords and the agent API's keys that .env.local may hold, as npm run verify's
  * server does (scripts/lib/verify/site.ts): with a password there, every page would answer with the password's
- * challenge and every spec would fail. Given empty, a setting counts as unset (lib/env.ts), and Next.js leaves it so
+ * challenge, or send the browser to the password page, and every spec would fail. Given empty, a setting counts as unset (lib/env.ts), and Next.js leaves it so
  * instead of taking .env.local's (@next/env sets only what the environment lacks). Set on the run's environment too,
  * they reach every server a spec starts with that environment (tests/e2e/next-server.ts); a spec that wants a password
  * or keys gives its own.
  */
-const IGNORED_LOCAL_SETTINGS = { SITE_ACCESS_PASSWORD_SHA256: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" } as const;
+const IGNORED_LOCAL_SETTINGS = { SITE_ACCESS_PASSWORD_SHA256: "", SITE_PASSWORD: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" } as const;
 Object.assign(process.env, IGNORED_LOCAL_SETTINGS);
 
 /**

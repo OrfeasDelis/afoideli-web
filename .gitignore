@@ -4,6 +4,9 @@ node_modules/
 out/
 next-env.d.ts
 *.tsbuildinfo
+# Vercel's local folder (vercel link, vercel pull, vercel build): the project's ids, the environment files vercel pull
+# writes, which hold the project's settings and secrets, and the build output (.vercel/output). Nothing of it is committed.
+.vercel/
 
 # Test and review output
 coverage/

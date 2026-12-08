@@ -15,6 +15,8 @@ const ACCESS_UNSET = {
   OWNER_API_KEY_SHA256: null,
   SITE_ACCESS_PASSWORD_SHA256: null,
   SITE_ACCESS_SUPERVISOR_SHA256: null,
+  // The password page's setting (tests/lib/env-site-password.test.ts): none, so the site has no password page.
+  SITE_PASSWORD: null,
   AGENT_DATA_DIR: null,
   // The picture store (lib/media-base.ts): none, so the site serves its pictures from public/media.
   MEDIA_BASE_URL: null,
@@ -139,8 +141,8 @@ describe("parseSiteAccessEnv", () => {
   const digest = createHash("sha256").update("a password made by agent:keygen").digest("hex");
 
   it("reads the site password's two settings alone, whatever else of the environment is wrong", () => {
-    expect(parseSiteAccessEnv({ SITE_STAGE: "production", SITE_ACCESS_PASSWORD_SHA256: digest.toUpperCase() })).toEqual({ SITE_ACCESS_PASSWORD_SHA256: digest, SITE_ACCESS_SUPERVISOR_SHA256: null });
-    expect(parseSiteAccessEnv({ SITE_STAGE: "production", SITE_URL: "not a url" })).toEqual({ SITE_ACCESS_PASSWORD_SHA256: null, SITE_ACCESS_SUPERVISOR_SHA256: null });
+    expect(parseSiteAccessEnv({ SITE_STAGE: "production", SITE_ACCESS_PASSWORD_SHA256: digest.toUpperCase() })).toEqual({ SITE_ACCESS_PASSWORD_SHA256: digest, SITE_ACCESS_SUPERVISOR_SHA256: null, SITE_PASSWORD: null });
+    expect(parseSiteAccessEnv({ SITE_STAGE: "production", SITE_URL: "not a url" })).toEqual({ SITE_ACCESS_PASSWORD_SHA256: null, SITE_ACCESS_SUPERVISOR_SHA256: null, SITE_PASSWORD: null });
   });
 
   it("fails closed on a password setting that is not a digest, naming it but never its value", () => {

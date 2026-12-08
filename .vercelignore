@@ -1,0 +1,57 @@
+# What `vercel deploy` from a working copy must not upload: the same local folders and files .gitignore keeps out of the
+# repository, so that a deploy from the command line sees what a deploy from git sees. Vercel builds from git, where
+# none of these exist; uploaded from the owner's computer they would be the pictures of public/media (685 MB, which
+# the picture store serves: MEDIA_BASE_URL), environment and token files, the agent API's data and review material.
+# It does not filter `vercel build`: the build copies all of public/ into .vercel/output/static, public/media included,
+# so a prebuilt deploy is made only from a copy without public/media.
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Test and review output
+coverage/
+test-results/
+playwright-report/
+blob-report/
+screenshots/
+
+# Environment and token files: the settings live in the Vercel project, never in an upload
+.env
+.env.*
+!.env.example
+blob.env*
+*.env.txt
+.DS_Store
+
+# The agent API's data folder and the picture upload's journal
+.agent-data/
+.media-upload/
+
+# The records' pictures, which the picture store serves
+public/media/
+
+# Reference and supplier material: evidence and review material, publication rights unknown
+reference/
+product-pages-drafts/
+.playwright-mcp/
+.firecrawl/
+scraping/**/raw/
+scraping/**/images/
+scraping/**/documents/
+scraping/_logos/
+scraping/_fetch/results.jsonl
+scraping/KRONOS/_scripts/
+product configurators/
+
+# Agent tooling on the owner's computer
+.agents/
+.claude/skills/
+.claude/settings.local.json
+
+# Python bytecode
+__pycache__/

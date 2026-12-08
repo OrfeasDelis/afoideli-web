@@ -10,8 +10,14 @@ is `/((?!api(?:/|$)).*)`. In order, it:
 
 1. answers `/healthz` before the password, so that an uptime check needs none: `200 ok` when this server process can
    serve its pages, else `503` and one line of why (`lib/security/health.ts`);
-2. checks the site password when `SITE_ACCESS_PASSWORD_SHA256` is set: `401` with a Basic challenge, or `429` for an
-   address locked out (`lib/security/site-gate.ts`);
+2. checks the site password, the one of the two that is set (`docs/agent-api.md`, "The site password"): with
+   `SITE_ACCESS_PASSWORD_SHA256`, `401` with a Basic challenge, or `429` for an address locked out
+   (`lib/security/site-gate.ts`); with `SITE_PASSWORD`, the password page's gate (`lib/security/password-gate.ts`):
+   without a session, a page answers `303` to `/login` or `/en/login` with where to come back to, anything else `401`,
+   while the password page, Next.js's scripts and styles (`/_next/static/chunks/`), the fonts and the logo lockups it
+   shows, and `robots.txt` go on (the build's other media, the catalogue's imported photographs among them, need a
+   session); a `POST` to the password page is read here, its password checked, and answered `303`, on with the
+   session's cookie or back to the page;
 3. sends an old address to its new page with a `308`, from `content/site/redirects.json` (`lib/content/redirects.ts`);
 4. passes a file of `public/` or of the build (`/_next/…`) on untouched, but answers `400` to a file path written with
    escapes and to an optimizer request for anything but the site's own images, and the picture store's when
@@ -20,6 +26,13 @@ is `/((?!api(?:/|$)).*)`. In order, it:
 6. makes a nonce and the page's Content-Security-Policy (`lib/security/headers.ts`), answers `400` to a path next-intl
    could not decode, sets the policy on the request (Next.js reads the nonce there and puts it on every script it
    renders), hands the request to next-intl's middleware, and sets the policy on the response.
+
+While the site may not be indexed (the build's stage is review, or either password is on, `lib/indexing.ts`), every
+answer `proxy.ts` makes or lets through carries `X-Robots-Tag: noindex, nofollow`, and so does every answer of the agent
+API (`lib/agent-api/index.ts`), which the proxy does not see. What Next.js or Node.js answers before either runs carries
+none: Next.js's `308` for a trailing or doubled slash or a backslash, its `500` to `TRACE`, the `500` of every request
+while the server's environment is invalid (its start hook, `instrumentation.ts`, refuses it, `/healthz` included), and
+Node.js's `400` or `431` to a request it cannot read (`docs/agent-api.md`, "The site password").
 
 next-intl (`i18n/routing.ts`) serves Greek at the root and English under `/en`. It rewrites `/collections/x` to the
 `el` locale internally and redirects `/el/…` to the unprefixed address; it detects no language and sets no cookie.
@@ -82,7 +95,7 @@ A record is `placeholder`, `review` or `published`; `SITE_STAGE` decides what is
 - **review** (the default): every record, `[PLACEHOLDER]` copy shown as such, the demo products and the gallery.
   `robots.txt` disallows everything and the sitemap is empty (`lib/indexing.ts`).
 - **production**: `published` records only. Copy that begins with `[PLACEHOLDER]` renders nothing and an emptied block
-  is left out (`lib/content/placeholder-copy.ts`). `SITE_URL` is required; pages are indexable with the password off.
+  is left out (`lib/content/placeholder-copy.ts`). `SITE_URL` is required; pages are indexable with both passwords off.
 
 Today every record is `review`; `content/` holds no placeholder record (those are fixtures, `tests/fixtures/seed/`).
 
@@ -324,7 +337,7 @@ language and whether this server can send. Its action goes through `useActionSta
 `sendEnquiry` (`components/pages/enquiry-action.ts`, `"use server"`) hands the request to `handleEnquiry` in
 `lib/mail/enquiry.ts`, which in order: counts it against its address's limits; reads it with the form's rules
 (`lib/mail/request.ts`); checks the honeypot, the token and every field; refuses a form sent under 3 seconds after the
-page was written, and gives a new token to one over a day old or from another server process; looks the page and each
+page was written, and gives a new token to one over a day old or signed with another key; looks the page and each
 attached item up in the content, so the email holds only the records' words; says that nothing was sent when no mail
 is set; checks the network's and the site's limits; and sends one email.
 
@@ -336,9 +349,16 @@ is set; checks the network's and the site's limits; and sends one email.
 - **Limits** (`lib/mail/limits.ts`): per client address, 5 requests in 10 minutes and 20 a day; per network, 10 emails
   an hour and 30 a day; for the site, 30 an hour and 150 a day. They live in memory, per server process. The address
   is the last `X-Forwarded-For` entry (`lib/security/client-address.ts`), which `npm run serve` sets.
+- **Token** (`lib/mail/form-token.ts`): the time the form was written, signed with HMAC-SHA256, and nothing about the
+  visitor. With `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` set, the key is derived from it by HKDF-SHA256 under a label of its
+  own, never that key itself, so every server process, every Vercel instance and every release that shares the setting
+  takes the others' forms; unset, each process makes a random key of its own, and a form written by another one is
+  answered as open too long. A token sends one message per server process: the spent tokens live in memory, like the
+  limits, and a fresh token is one page load away, so the limits are what bound sending.
 - **Kept:** nothing about a request is stored on the server, and the only line logged about one is a failed send's
   stage and reply code. The saved list stays in the visitor's browser. An action's body is capped at 256 kB
-  (`next.config.ts`); `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` keeps the action's id across builds.
+  (`next.config.ts`); `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` keeps the action's id across builds, and the token's key
+  across processes and releases.
 
 ## Search
 
@@ -375,12 +395,21 @@ holds every group to a word the records hold and every word to one group.
   styles and images from the site itself, and images from the picture store's `/media/` folder when `MEDIA_BASE_URL` is
   set; no frames, objects or workers; forms post only to the site. No other host is admitted: a third-party tag needs
   its host added here. `tests/security/headers.test.ts` holds the policy.
-- **Site password** (`lib/security/site-gate.ts`): the SHA-256 of a password made with
-  `npm run agent:keygen -- --site-password`, checked over HTTP Basic in constant time (`lib/security/secrets.ts`), over
-  the site's pages and files alike; `/api` and `/healthz` are outside it. With `MEDIA_BASE_URL` set, the records'
-  pictures are not the site's files but the public picture store's, outside the password: their addresses are
-  predictable, and the committed picture list names every one (Pictures). Wrong passwords and wrong API keys meet a
-  lock-out (`lib/security/rate-limit.ts`), kept in memory like every limit.
+- **Site password**, one of two, never both (`docs/agent-api.md`, "The site password"), over the site's pages and files
+  alike; `/api` and `/healthz` are outside it. The browser's own prompt (`lib/security/site-gate.ts`), for the owner's
+  server: the SHA-256 of a password made with `npm run agent:keygen -- --site-password`, checked over HTTP Basic in
+  constant time (`lib/security/secrets.ts`). The password page (`lib/security/password-gate.ts`), for a copy on Vercel:
+  `SITE_PASSWORD`, a password made with `npm run agent:keygen -- --password-page`, asked for on `/login` and
+  `/en/login` (`app/[locale]/login/page.tsx`), whose plain form the proxy reads (`login-form.ts`); a right password
+  opens a session of 30 days in a cookie holding a signed, stateless token (`session-token.ts`, `session-cookie.ts`),
+  ended for everyone by a change of the password. With `MEDIA_BASE_URL` set, the records' pictures are not the site's
+  files but the public picture store's, outside either password: their addresses are predictable, and the committed
+  picture list names every one (Pictures). Wrong passwords and wrong API keys meet a lock-out
+  (`lib/security/rate-limit.ts`), kept in memory like every limit, and a wrong site password waits a second; neither
+  limits guessing, on one server process or on many, since every password and key is checked and a right one always
+  passes, at once. What protects them is that nobody can guess them: each is random, made by `npm run agent:keygen`.
+  On Vercel, a rate-limit rule of its Firewall on `POST /login` and `POST /en/login` is the one thing that can slow
+  guessing.
 - **Paths** (`lib/security/paths.ts`): escapes in a file's path, dotted paths that name no file and paths next-intl
   would decode badly are answered before Next.js reads them. The image optimizer serves only the site's image folders,
   and the picture store's `/media/` when `MEDIA_BASE_URL` is set, never an SVG, at the widths the pages ask for
@@ -414,18 +443,20 @@ the old one. A publish the new process cannot serve is rolled back from its back
 | `SITE_STAGE`, `CONTENT_SOURCE` | `review` (default) or `production`; `json`, the one adapter |
 | `DS_PREVIEW` | the gallery: on by default at the review stage, never at the production stage |
 | `MEDIA_BASE_URL` | the picture store's origin, from which every picture's address is written; unset, the site serves `public/media/` itself (Pictures) |
-| `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` | Next.js's key for the Server Action's id: the same for every build |
+| `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` | Next.js's key for the Server Action's id: the same for every build; the enquiry form's token key is derived from it (Enquiries) |
 | `AGENT_API_KEY_SHA256`, `OWNER_API_KEY_SHA256`; `AGENT_DATA_DIR` | the agent API's key digests (`npm run agent:keygen`), without which the API is off; its data folder, by default `.agent-data/` |
-| `SITE_ACCESS_PASSWORD_SHA256` | the site password's digest; unset, the site is open |
+| `SITE_ACCESS_PASSWORD_SHA256` | the digest of the password the browser asks for itself (HTTP Basic); unset, no such prompt |
+| `SITE_PASSWORD` | the password page's password, as typed into the host's settings (12 to 256 characters); unset, no password page; never with the one above |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURITY`, `SMTP_USER`, `SMTP_PASSWORD` | the mail account; with no `SMTP_HOST` nothing is sent |
 | `ENQUIRY_FROM`, `ENQUIRY_TO` | the sending address and the receiving ones, required with `SMTP_HOST` |
 
 The owner's server needs Node.js 22.18 or later (below 23) and the project folder with its packages and a build;
 `content/` and `public/media/` writable by the server, since a publish writes them; the data folder backed up with the
 project, since without it no publish can be reverted; HTTPS at a reverse proxy on the same machine, with
-`npm run serve -- --tunnel --host=127.0.0.1` behind it and the proxy passing the visitor's `Host` and appending their
+`npm run serve -- --tunnel --host=127.0.0.1` behind it and the proxy passing the visitor's `Host`, appending their
 address to `X-Forwarded-For` (otherwise every visitor counts as one address, and five enquiries close the form to
-everyone for ten minutes); rate limits at that edge; an uptime check on `/healthz`. None of it is set up, and the
+everyone for ten minutes) and setting `X-Forwarded-Proto` (otherwise the password page's cookie is not `Secure`); rate
+limits at that edge; an uptime check on `/healthz`. None of it is set up, and the
 deployment kit (service unit, proxy template, release script, runbook) is not written: `docs/launch-list.md`, Hosting.
 
 The build's file traces (its `.nft.json` files) name, for every page and for the proxy, all of `content/` and the
@@ -444,6 +475,17 @@ disk it can write (`docs/agent-api.md`, Pictures): on Vercel it stays off. A sta
 (Next.js asks for it to be copied beside it), and the brands' logos and the photographs of the other folders of
 `public/` are served from there.
 
+On Vercel, also set `NEXT_SERVER_ACTIONS_ENCRYPTION_KEY` among the project's environment variables. Without it each
+deployment makes its own action ids, so a form opened before a deployment cannot be sent after it, and each instance
+signs the forms' tokens with a key of its own, so a form sent to an instance other than the one that wrote it is
+answered «Η φόρμα ήταν ανοιχτή πολλή ώρα.» ("The form was open for a long time."); with it, every instance of every
+deployment takes them (Enquiries, Token). Two more things hold there. What the site keeps in memory holds per
+instance: the enquiry limits, the spent tokens and the lock-outs of the password and the API's keys, which each
+instance counts alone and a new one starts from zero. And the agent API, with either key digest set, answers `500` on
+every `/api` request, since its store makes its data folder and `public/media/` before it answers anything and a
+function's disk is read-only: keep `AGENT_API_KEY_SHA256` and `OWNER_API_KEY_SHA256` unset there, and it answers
+`404`.
+
 ## Testing
 
 | Folder | What it covers |
@@ -453,13 +495,13 @@ disk it can write (`docs/agent-api.md`, Pictures): on Vercel it stays off. A sta
 | `tests/behaviour/` | interactive components in jsdom, driven by user events: dialogs, focus, keys, the saved list, toasts |
 | `tests/components/` | logic inside single components: the enquiry form's validation, the filter bar, the search index |
 | `tests/content/` | the schemas, the integrity checks, the content API and views, and rules held on given records |
-| `tests/e2e/` | 28 Playwright specs on the production build: pages, families, search, enquiry, English, phones, the gallery |
+| `tests/e2e/` | 29 Playwright specs on the production build: pages, families, search, enquiry, English, phones, the gallery, the password page |
 | `tests/lib/`, `tests/mail/` | the environment, formatter, stage guard and gallery switch; the enquiry pipeline, SMTP client and limits |
 | `tests/lint/` | the ESLint content boundary, and the literal type values the stylesheets may hold |
 | `tests/pages/`, `tests/templates/`, `tests/shell/` | the code of `components/pages/`, `components/templates/` and `components/shell/` |
 | `tests/parity/` | the ported components' markup against the first design package's own templates, and its dictionary |
 | `tests/scripts/` | the command-line scripts: digest, serve, verify, content check, the owner's commands, key generation |
-| `tests/search/`, `tests/security/` | search matching; the proxy, headers, password, rate limits, paths, health |
+| `tests/search/`, `tests/security/` | search matching; the proxy, headers, both passwords and the session, rate limits, paths, health, X-Robots-Tag |
 | `tests/site/` | rules across the site: both languages' messages, widths, contact links, page language |
 | `tests/fixtures/`, `tests/vitest/` | seed content, a fake SMTP server, the design package's loader; the suite's own setup |
 
@@ -472,7 +514,7 @@ npm run build && npx playwright test tests/e2e/home.spec.ts --project=chromium
 ```
 
 Vitest's global setup reads and checks `content/` once per run, for every test file (`tests/vitest/content-snapshot*`).
-Playwright starts `next start` on port 3100, ignoring the password and API keys of `.env.local`.
+Playwright starts `next start` on port 3100, ignoring the passwords and API keys of `.env.local`.
 
 `npm run check` is the gate: `audit`, `lint`, `typecheck`, `test:coverage`, `content:check`, `ds:verify` (the vendored
 package against its manifest), `build`, `e2e` and `verify`. `test:coverage` holds each folder of server-side code (the

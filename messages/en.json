@@ -663,6 +663,15 @@
       "title": "The page did not load",
       "deck": "An error occurred while loading the page. Try again, or go back to the home page.",
       "retry": "Try again"
+    },
+    "login": {
+      "title": "Sign in",
+      "lead": "To view the site, enter the password.",
+      "password": "Password",
+      "submit": "Continue",
+      "errorEmpty": "Enter the password.",
+      "errorPassword": "The password is not right. Check it and type it again.",
+      "errorLocked": "The password is not right, and many wrong passwords have been tried lately. Check the password and type it again: the right one is accepted."
     }
   }
 }

@@ -3,12 +3,18 @@
 // (json is the only one); DS_PREVIEW turns the preview route on, by default in the review stage only, and never in
 // production, where the route would show review-only supplier imagery.
 //
-// The agent API (lib/agent-api, docs/agent-api.md) and the site password (proxy.ts) are set by SHA-256 digests only, never
-// by a key or a password: AGENT_API_KEY_SHA256 and OWNER_API_KEY_SHA256 (with neither, the API answers 404),
-// SITE_ACCESS_PASSWORD_SHA256 (unset, the site is open) and SITE_ACCESS_SUPERVISOR_SHA256, which npm run serve sets for its
-// own checks of a new server process and nobody else should. AGENT_DATA_DIR moves the API's data folder (by default
-// <project>/.agent-data). An invalid digest is reported without the value it was given: the usual mistake is to paste
-// the key or the password itself, which must not reach a log.
+// The agent API (lib/agent-api, docs/agent-api.md) and the site password of the browser's own prompt (proxy.ts) are set
+// by SHA-256 digests only, never by a key or a password: AGENT_API_KEY_SHA256 and OWNER_API_KEY_SHA256 (with neither,
+// the API answers 404), SITE_ACCESS_PASSWORD_SHA256 (unset, the site is open) and SITE_ACCESS_SUPERVISOR_SHA256, which npm
+// run serve sets for its own checks of a new server process and nobody else should. AGENT_DATA_DIR moves the API's data
+// folder (by default <project>/.agent-data). An invalid digest is reported without the value it was given: the usual
+// mistake is to paste the key or the password itself, which must not reach a log.
+//
+// SITE_PASSWORD is the other way to close the site: the password of its own password page (lib/security/password-gate.ts),
+// which the owner makes with npm run agent:keygen -- --password-page and types into the host's settings (Vercel's), so
+// the server holds it as it is. It is one line of 12 to 256 characters (sitePasswordProblem), never repeated in an
+// error, and never set beside SITE_ACCESS_PASSWORD_SHA256: the site takes one password at a time. Nothing slows guessing
+// it, so what protects the site is that it is generated: the 12 characters are a floor only.
 //
 // The mail account that sends enquiries (lib/mail): SMTP_HOST turns sending on, and then ENQUIRY_FROM (the address
 // the account sends from) and ENQUIRY_TO (one to five addresses that receive every enquiry) are required; SMTP_PORT and
@@ -26,8 +32,10 @@
 // the server encrypts an action's bound values with it. Unset, each build makes a key of its own, so the enquiry form's
 // action changes its id with every release in a new folder and a form opened before the release cannot be sent after it.
 // Set once in the environment file that every build and every server reads, the ids stay the same. It is checked here
-// for the form Next.js needs (32 bytes in base64, an AES-256 key, as Next.js makes its own), never repeated in an error,
-// and not part of Env: the site's own code never reads it.
+// for the form Next.js needs (32 bytes in base64, an AES-256 key, as Next.js makes its own) and never repeated in an
+// error. It is not part of Env, so that no Env the site passes around holds it: the site's own code reads it only
+// through serverActionsKey, to derive from it the key that signs the enquiry forms' tokens (lib/mail/form-token.ts),
+// never to use it as it is.
 import { isIP } from "node:net";
 import { z } from "zod";
 import { STAGES } from "./content/constants.ts";
@@ -49,6 +57,8 @@ export interface Env {
   readonly OWNER_API_KEY_SHA256: string | null;
   readonly SITE_ACCESS_PASSWORD_SHA256: string | null;
   readonly SITE_ACCESS_SUPERVISOR_SHA256: string | null;
+  /** The password page's password, as the owner typed it (lib/security/password-gate.ts), or null: no password page. */
+  readonly SITE_PASSWORD: string | null;
   readonly AGENT_DATA_DIR: string | null;
   /** The picture store's origin (lib/media-base.ts), or null: the site serves its pictures from public/media. */
   readonly MEDIA_BASE_URL: string | null;
@@ -73,10 +83,13 @@ const MAIL_SETTINGS = ["SMTP_HOST", "SMTP_PORT", "SMTP_SECURITY", "SMTP_USER", "
 const ACTIONS_KEY = "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY";
 /** The picture store's origin: an error never repeats it, since a wrong value may hold a user and a password. */
 const MEDIA_BASE = "MEDIA_BASE_URL";
-const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS, ACTIONS_KEY, MEDIA_BASE]);
+/** The password page's password: a secret, never repeated. */
+const SITE_PASSWORD = "SITE_PASSWORD";
+const UNECHOED: ReadonlySet<string> = new Set([...DIGESTS, ...MAIL_SETTINGS, ACTIONS_KEY, MEDIA_BASE, SITE_PASSWORD]);
 /** 32 bytes in base64 with its padding: 43 characters of the standard alphabet and "=", which atob reads as 32 bytes. */
 const ACTIONS_KEY_PATTERN = /^[A-Za-z0-9+/]{43}=$/u;
 const ACTIONS_KEY_HOWTO = `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`;
+const ACTIONS_KEY_PROBLEM = `must be 32 random bytes in base64 (44 characters, the last one =), the same for every build: make it once with ${ACTIONS_KEY_HOWTO}`;
 
 /** The most addresses ENQUIRY_TO names: every enquiry goes to each of them. */
 export const MAX_ENQUIRY_RECIPIENTS = 5;
@@ -147,6 +160,51 @@ const digest = () =>
     z.string().regex(SHA256_HEX_PATTERN, { error: "must be a SHA-256 digest: 64 hexadecimal digits, as npm run agent:keygen prints them" }).optional(),
   );
 
+/**
+ * The password page's bounds, in characters: 12 at least, a floor, and 256 at most, which the page's field and the size
+ * of its form are made to hold. Neither protects the site: nothing slows guessing (lib/security/password-gate.ts), so
+ * only a password nobody can guess does, as npm run agent:keygen -- --password-page makes one.
+ */
+export const SITE_PASSWORD_MIN = 12;
+export const SITE_PASSWORD_MAX = 256;
+/** A control character, or a line or paragraph separator: none can be typed into the page's one-line field. */
+const NOT_ONE_LINE = /[\p{Cc}\u2028\u2029]/u;
+
+/** What is wrong with a password page's password, in words that never repeat it, or null when nothing is. */
+export function sitePasswordProblem(value: string): string | null {
+  if (NOT_ONE_LINE.test(value)) return "must be one line, with no line break, tab or other control character inside it";
+  const length = [...value].length;
+  if (length < SITE_PASSWORD_MIN) {
+    return `must be at least ${SITE_PASSWORD_MIN} characters: make it with npm run agent:keygen -- --password-page, since nothing slows guessing and only a password nobody can guess protects the site`;
+  }
+  return length > SITE_PASSWORD_MAX ? `must be at most ${SITE_PASSWORD_MAX} characters` : null;
+}
+
+/** SITE_PASSWORD: blank is unset; the spaces and line breaks around it are dropped, as around every setting. */
+const sitePassword = () =>
+  z.preprocess(
+    trimmed,
+    z
+      .string()
+      .check((ctx) => {
+        const problem = sitePasswordProblem(ctx.value);
+        if (problem !== null) ctx.issues.push({ code: "custom", message: problem, input: ctx.value });
+      })
+      .optional(),
+  );
+
+type PasswordSettings = { readonly SITE_PASSWORD?: string | undefined; readonly SITE_ACCESS_PASSWORD_SHA256?: string | undefined };
+
+/** One password at a time: the page's (SITE_PASSWORD) or the browser's own prompt's (SITE_ACCESS_PASSWORD_SHA256). */
+function onePassword(env: PasswordSettings, ctx: z.core.$RefinementCtx<PasswordSettings>): void {
+  if (env.SITE_PASSWORD === undefined || env.SITE_ACCESS_PASSWORD_SHA256 === undefined) return;
+  ctx.addIssue({
+    code: "custom",
+    path: [SITE_PASSWORD],
+    message: "is set together with SITE_ACCESS_PASSWORD_SHA256: the site takes one password at a time, so remove one of the two (SITE_PASSWORD for the password page, SITE_ACCESS_PASSWORD_SHA256 for the browser's own prompt)",
+  });
+}
+
 const FLAGS: Readonly<Record<string, boolean>> = { on: true, true: true, "1": true, off: false, false: false, "0": false };
 
 const blankToUndefined = (value: unknown): unknown => (typeof value === "string" && value.trim() === "" ? undefined : value);
@@ -180,6 +238,7 @@ const EnvSchema = z
     OWNER_API_KEY_SHA256: digest(),
     SITE_ACCESS_PASSWORD_SHA256: digest(),
     SITE_ACCESS_SUPERVISOR_SHA256: digest(),
+    [SITE_PASSWORD]: sitePassword(),
     AGENT_DATA_DIR: z.preprocess((value) => (typeof value === "string" && value.trim() !== "" ? value.trim() : undefined), z.string().optional()),
     [MEDIA_BASE]: z.preprocess(
       trimmed,
@@ -196,11 +255,12 @@ const EnvSchema = z
       trimmed,
       z
         .string()
-        .regex(ACTIONS_KEY_PATTERN, { error: `must be 32 random bytes in base64 (44 characters, the last one =), the same for every build: make it once with ${ACTIONS_KEY_HOWTO}` })
+        .regex(ACTIONS_KEY_PATTERN, { error: ACTIONS_KEY_PROBLEM })
         .optional(),
     ),
   })
   .superRefine(checkMail)
+  .superRefine(onePassword)
   .superRefine((env, ctx) => {
     if (env.AGENT_API_KEY_SHA256 !== undefined && env.AGENT_API_KEY_SHA256 === env.OWNER_API_KEY_SHA256) {
       ctx.addIssue({ code: "custom", path: ["OWNER_API_KEY_SHA256"], message: "must differ from AGENT_API_KEY_SHA256: one key cannot hold both roles" });
@@ -252,6 +312,7 @@ export function parseEnv(source: Readonly<Record<string, string | undefined>>): 
     OWNER_API_KEY_SHA256: result.data.OWNER_API_KEY_SHA256 ?? null,
     SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null,
     SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null,
+    SITE_PASSWORD: result.data.SITE_PASSWORD ?? null,
     AGENT_DATA_DIR: AGENT_DATA_DIR ?? null,
     MEDIA_BASE_URL: MEDIA_BASE_URL ?? null,
     MAIL: mailEnv(result.data),
@@ -263,17 +324,44 @@ export function getEnv(): Env {
   return parseEnv(process.env);
 }
 
-export type SiteAccessEnv = Pick<Env, "SITE_ACCESS_PASSWORD_SHA256" | "SITE_ACCESS_SUPERVISOR_SHA256">;
+/**
+ * Next.js's Server Actions key (NEXT_SERVER_ACTIONS_ENCRYPTION_KEY) as its 32 bytes, or null while it is not set: what
+ * the enquiry forms derive the key of their tokens from (lib/mail/form-token.ts), read alone from `source`, the
+ * process's environment by default. A value of another form fails closed (EnvError), naming the setting, never the value.
+ */
+export function serverActionsKey(source: Readonly<Record<string, string | undefined>> = process.env): Buffer | null {
+  const value = source[ACTIONS_KEY]?.trim() ?? "";
+  if (value === "") return null;
+  if (!ACTIONS_KEY_PATTERN.test(value)) throw new EnvError([`${ACTIONS_KEY}: ${ACTIONS_KEY_PROBLEM}`]);
+  return Buffer.from(value, "base64");
+}
 
-const SiteAccessSchema = z.object({ SITE_ACCESS_PASSWORD_SHA256: digest(), SITE_ACCESS_SUPERVISOR_SHA256: digest() });
+export type SiteAccessEnv = Pick<Env, "SITE_ACCESS_PASSWORD_SHA256" | "SITE_ACCESS_SUPERVISOR_SHA256" | "SITE_PASSWORD">;
+
+const SiteAccessSchema = z
+  .object({ SITE_ACCESS_PASSWORD_SHA256: digest(), SITE_ACCESS_SUPERVISOR_SHA256: digest(), [SITE_PASSWORD]: sitePassword() })
+  .superRefine(onePassword);
 
 /**
- * The site password's two settings alone, for proxy.ts, which runs for every request: a setting of them that is not a
- * digest fails closed (EnvError, every request answers 500), but a wrong setting the password does not use (SITE_URL in
- * the production stage, say) does not take every page down with it, as it would through parseEnv.
+ * The site passwords' settings alone, for proxy.ts, which runs for every request, and for the password page: a setting of
+ * them that is invalid fails closed (EnvError, every request answers 500), but a wrong setting the passwords do not use
+ * (SITE_URL in the production stage, say) does not take every page down with it, as it would through parseEnv. No error
+ * repeats a value.
  */
 export function parseSiteAccessEnv(source: Readonly<Record<string, string | undefined>>): SiteAccessEnv {
   const result = SiteAccessSchema.safeParse(source);
   if (!result.success) throw new EnvError(result.error.issues.map((issue) => `${String(issue.path[0] ?? "environment")}: ${issue.message}`));
-  return { SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null, SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null };
+  return {
+    SITE_ACCESS_PASSWORD_SHA256: result.data.SITE_ACCESS_PASSWORD_SHA256 ?? null,
+    SITE_ACCESS_SUPERVISOR_SHA256: result.data.SITE_ACCESS_SUPERVISOR_SHA256 ?? null,
+    SITE_PASSWORD: result.data.SITE_PASSWORD ?? null,
+  };
+}
+
+/**
+ * Whether the site's own password page is on: SITE_PASSWORD set in `source`, the process's environment by default, read
+ * as the proxy reads it (parseSiteAccessEnv), so an invalid value fails closed here too.
+ */
+export function passwordPageOn(source: Readonly<Record<string, string | undefined>> = process.env): boolean {
+  return parseSiteAccessEnv(source).SITE_PASSWORD !== null;
 }

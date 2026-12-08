@@ -70,8 +70,11 @@ describe("the search document's route", () => {
     expect((await ask("el", document.version, { "if-none-match": '"older"' })).status).toBe(200);
   });
 
-  it("is the visitor's own browser's to keep while the site password is set", async () => {
-    vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", "a".repeat(64));
+  it.each([
+    ["SITE_ACCESS_PASSWORD_SHA256", "a".repeat(64)],
+    ["SITE_PASSWORD", "fake-password-of-this-test"],
+  ])("is the visitor's own browser's to keep while %s is set", async (name, value) => {
+    vi.stubEnv(name, value);
     const document = await siteSearchDocument("el");
     expect((await ask("el", document.version)).headers.get("cache-control")).toBe("private, max-age=31536000, immutable");
     expect((await ask("el", "0000000000000000")).headers.get("cache-control")).toBe("private, no-cache");

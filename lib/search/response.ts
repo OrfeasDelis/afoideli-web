@@ -14,7 +14,7 @@ export interface IndexRequest {
   readonly version: string;
   /** The request's If-None-Match header, or null. */
   readonly ifNoneMatch: string | null;
-  /** Whether the site password is set: the answer is then the visitor's browser's alone to keep. */
+  /** Whether a site password is set, either of the two: the answer is then the visitor's browser's alone to keep. */
   readonly gated: boolean;
 }
 

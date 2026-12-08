@@ -2,8 +2,9 @@
 // handful of records are published (tests/fixtures/production-content.ts): robots.txt allows the pages, keeps crawlers
 // off the agent API and names the sitemap; the sitemap lists every page the site serves, in Greek and in English, each
 // with both versions and x-default at absolute addresses, and nothing it does not serve; every page says index, follow
-// and is described by the site record's description unless it has its own. With the password on, all of it closes
-// again. No record of the real content/ is published by this test.
+// and is described by the site record's description unless it has its own. With either site password on (the browser's
+// own prompt, SITE_ACCESS_PASSWORD_SHA256, or the password page, SITE_PASSWORD), all of it closes again. No record of
+// the real content/ is published by this test.
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -27,6 +28,13 @@ import { publishedCopy } from "../fixtures/production-content";
 const ROOT = join(import.meta.dirname, "..", "..");
 const ORIGIN = "https://www.example.test";
 const DIGEST = "b".repeat(64);
+/** An obviously fake password page's password, of this test's own. */
+const PASSWORD = "fake-password-of-this-test";
+/** Each password on its own: the browser's own prompt's digest, and the password page's password. */
+const PASSWORDS = [
+  ["SITE_ACCESS_PASSWORD_SHA256", DIGEST],
+  ["SITE_PASSWORD", PASSWORD],
+] as const;
 let site: string;
 
 beforeAll(() => {
@@ -38,6 +46,7 @@ beforeAll(() => {
 });
 afterEach(() => {
   vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", "");
+  vi.stubEnv("SITE_PASSWORD", "");
 });
 afterAll(() => {
   vi.restoreAllMocks();
@@ -52,8 +61,8 @@ describe("robots.txt at the production stage", () => {
     expect(robots()).toEqual({ rules: { userAgent: "*", allow: "/", disallow: "/api" }, sitemap: `${ORIGIN}/sitemap.xml` });
   });
 
-  it("disallows everything while the site password is on", () => {
-    vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", DIGEST);
+  it.each(PASSWORDS)("disallows everything while %s is set", (name, value) => {
+    vi.stubEnv(name, value);
     expect(robots()).toEqual({ rules: { userAgent: "*", disallow: "/" } });
   });
 });
@@ -115,8 +124,8 @@ describe("the sitemap at the production stage", () => {
     }
   });
 
-  it("lists nothing while the site password is on", async () => {
-    vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", DIGEST);
+  it.each(PASSWORDS)("lists nothing while %s is set", async (name, value) => {
+    vi.stubEnv(name, value);
     expect(await sitemap()).toEqual([]);
   });
 });
@@ -132,8 +141,8 @@ describe("the pages' metadata at the production stage", () => {
     }
   });
 
-  it("says noindex, nofollow while the site password is on", async () => {
-    vi.stubEnv("SITE_ACCESS_PASSWORD_SHA256", DIGEST);
+  it.each(PASSWORDS)("says noindex, nofollow while %s is set", async (name, value) => {
+    vi.stubEnv(name, value);
     expect((await siteLayout.generateMetadata(params({ locale: "el" }))).robots).toEqual({ index: false, follow: false });
   });
 

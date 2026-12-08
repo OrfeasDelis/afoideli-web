@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 22 brands, 180 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 2,558 pages, 1,279 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 6,208 unit tests in 441 files, 28 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 6,585 unit tests in 456 files, 29 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -104,8 +104,8 @@ Screens of a production build of this repository, in Greek, at the review stage.
   saved list, kept in the visitor's browser and attached to a request on Contact; the search, from the header and the
   menu, with a results page; Credits.
 - **Behind the pages**: the agent API through which an agent drafts catalogue changes for the owner to publish; the
-  site password; the health address for an uptime check; robots and the sitemap; error and Not found pages in both
-  languages.
+  site password, asked by the browser's own prompt or on the site's own password page; the health address for an
+  uptime check; robots and the sitemap; error and Not found pages in both languages.
 - **For review only**: three demonstration products from the first design package (Highline, Backwall and Flow), and the
   component gallery at `/ds-preview`. Neither is served at the production stage.
 
@@ -269,6 +269,7 @@ languages, with the same slug:
 | Search results | `/search?q=…` | `/en/search?q=…` |
 | Credits | `/credits` | `/en/credits` |
 | Privacy: Not found until the owner's notice exists | `/privacy` | `/en/privacy` |
+| The password page: Not found unless `SITE_PASSWORD` is set | `/login`, `/login?next=…` | `/en/login`, `/en/login?next=…` |
 | A kitchen composition: redirects to its place on its collection page | `/kitchens/<slug>`, `/products/<slug>` | `/en/kitchens/<slug>`, `/en/products/<slug>` |
 | The component gallery, at the review stage only | `/ds-preview`, `/ds-preview/<component>` | `/en/ds-preview`, `/en/ds-preview/<component>` |
 
@@ -461,8 +462,8 @@ sequenceDiagram
   B->>P: GET /collections/kronos-kore
   alt the health address
     P-->>B: 200 or 503
-  else a password is set
-    P-->>B: 401 until given
+  else a password is set, and not given
+    P-->>B: 401, or 303 to the password page
   else an old address
     P-->>B: 308 to its page
   else a file
@@ -627,12 +628,19 @@ build's refuses to start, so a review build is never served as the site. Today e
 - **Security.** Each page carries a Content-Security-Policy with a nonce of its own; scripts run only with it; styles,
   images and fonts come from the site itself, and with `MEDIA_BASE_URL` set the records' pictures from the picture
   store's `/media/` folder; no frames, objects or workers. Every response also takes HSTS in production, `nosniff`,
-  `X-Frame-Options: DENY`, a Permissions-Policy and a strict policy for files. The site password is stored as its digest
-  and checked over HTTP Basic, with a lock-out after wrong attempts; it covers the site's own pages and files, not the
-  picture store, which is public and whose addresses the committed picture list names. The agent API's keys are stored
-  as digests too; without them, every `/api` address answers 404.
+  `X-Frame-Options: DENY`, a Permissions-Policy and a strict policy for files. The site password is one of two, never
+  both: the browser's own prompt (`SITE_ACCESS_PASSWORD_SHA256`, stored as its digest, checked over HTTP Basic), for the
+  owner's server; or the site's own password page (`SITE_PASSWORD`, made with
+  `npm run agent:keygen -- --password-page` and typed into the host's settings), for a copy on Vercel, whose right
+  password opens a session of 30 days in a signed cookie. Either has a lock-out after wrong attempts, which limits no
+  guessing, since every password is checked: what protects the site is a password nobody can guess. Either covers the
+  site's own pages and files, not the picture store, which is public and whose addresses the committed picture list
+  names. While either is on, or at the review stage, every answer of the proxy and the API carries
+  `X-Robots-Tag: noindex, nofollow`; what Next.js answers before them (its `308` for a trailing or doubled slash, its
+  `500`s) carries none. The agent API's keys are stored as digests too; without them, every `/api` address answers
+  404.
 - **Two languages.** next-intl serves Greek at the root and English under `/en`, with no language detection and no
-  cookie. The interface's words are in `messages/el.json` and `messages/en.json`, 504 entries each, with the same keys
+  cookie. The interface's words are in `messages/el.json` and `messages/en.json`, 511 entries each, with the same keys
   in the same order (a test fails otherwise). A record's copy is in both languages; a string that states a fact is
   content, never a message. A maker's figures stay as printed in both languages.
 - **Search.** One search list per language, fetched when a search field is first used and kept by the browser until it
@@ -1078,7 +1086,8 @@ exception. [`CLAUDE.md`, section 3](CLAUDE.md#3-design-rules) and [`docs/styling
   records.
 - Small, focused files; most open by saying what they guarantee and why.
 - No secrets in code: settings live in the environment (`.env.example` names them, without values), and the site keeps
-  only digests of its API keys and of the site password.
+  only digests of its API keys and of the browser's prompt's password; the password page's password is typed into the
+  host's settings alone, never into a file.
 - Code review and security review before a commit; conventional commit messages, with no attribution line.
 
 [`CLAUDE.md`, section 2](CLAUDE.md#2-working-rules) and [section 5](CLAUDE.md#5-architecture-rules).
@@ -1098,7 +1107,7 @@ than turn into cards. Manual passes with a screen reader, at 400% zoom and in Fi
 | Behaviour tests | `tests/behaviour/` | interactive components driven by user events: dialogs, focus, keys, the saved list |
 | Parity tests | `tests/parity/` | each ported component's markup against the original design package's own templates, in both languages |
 | Guards | `tests/lint/`, `tests/site/` | the content boundary; widths from one module; no new literal type value; every animation with its keyframes; both languages' messages alike |
-| Browser tests | `tests/e2e/` (28 files) | pages, families, search, enquiries, English, phones and the gallery, in Chromium against the production build |
+| Browser tests | `tests/e2e/` (29 files) | pages, families, search, enquiries, English, phones and the gallery, in Chromium against the production build |
 | Content check | `npm run content:check` | every record against its schema and the integrity rules, naming the file and the field |
 | Site check | `npm run verify` | a crawl of the build: every record has a page, every link leads somewhere, no stray colour or font, every spec value has a source |
 
@@ -1164,7 +1173,7 @@ fetch them into `public/media/` with `MEDIA_BASE_URL=<the store's address> npm r
 | `npm run start` | Serves the build on `localhost`, port 3000, for this machine only. |
 | `npm run lint` | ESLint, with the content boundary, and Stylelint on `styles/**/*.css`. |
 | `npm run typecheck` | Next.js's route types (`next typegen`), then `tsc --noEmit`. |
-| `npm test` | The unit suite: about 6,200 Vitest tests in 441 files, about six minutes on an idle machine. |
+| `npm test` | The unit suite: about 6,600 Vitest tests in 456 files, about six minutes on an idle machine. |
 | `npm run e2e` | Playwright on Chromium against the build. Run `npm run build` first, and `npx playwright install chromium` once; it starts its own server on port 3100. |
 | `npm run content:check` | Every file in `content/` against its schema and the integrity rules, and the picture list against `public/media/` where the folder is there, in about three seconds. `-- --stage=production` adds the publish gates. |
 | `npm run media:manifest` | Writes the picture list, `generated/media-manifest.json`, from `public/media/`: every picture's path, bytes, pixel size, SHA-256 and rights, in a fixed order. It writes no list that lacks a file the records name. `-- --check` only compares. Run it after an import and commit the list with the records. |
@@ -1200,7 +1209,7 @@ lib/
   agent-api/          the API an agent drafts content through, and the owner's publish
   mail/               enquiries: the form's rules, limits, the email and a small SMTP client
   search/             the site search's matching, run in the browser and on the server alike
-  security/           page policy and headers, site password, rate limits, path checks, health check
+  security/           page policy and headers, both site passwords and the session, rate limits, path checks, health
   *.ts                env.ts (the environment), format.ts (numbers), the stage guard, the gallery switch, indexing
 messages/             the interface's words: el.json and en.json, with the same keys
 public/               files served as they are: photographs and logos; media/, the records' pictures, is not in git
@@ -1304,7 +1313,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
   design's own unprefixed classes (`shell`, `kicker`, `hbtn`). Each has one stylesheet (`docs/styling.md`).
 - **A large test suite, of several kinds.** Unit tests; behaviour tests (`tests/behaviour/`: components in jsdom, driven
   by user events); parity tests (`tests/parity/`: each ported component's markup against the original design package's
-  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 28 Playwright specs on the production build);
+  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 29 Playwright specs on the production build);
   and the site check, `npm run verify`, which crawls a running build. `docs/architecture.md` maps the folders.
 - **Scripts are TypeScript run by Node itself**, `node scripts/<name>.ts` with no build step: Node strips the types from
   22.18 on. Hence the `engines` range, and the `.ts` extension on the relative imports of `lib/` and `scripts/`.

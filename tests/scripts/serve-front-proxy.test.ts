@@ -171,6 +171,24 @@ describe("the front proxy", () => {
     expect(upstreamServer.seen.map((one) => one.xff)).toEqual(["203.0.113.9", "127.0.0.1", "127.0.0.1"]);
   });
 
+  it("behind a tunnel or a reverse proxy on this machine, passes on the scheme its last X-Forwarded-Proto names, and only then", async () => {
+    const target = { port: await upstream("a") };
+    const tunnelled = await front(target, true);
+    const plainFront = await front(target);
+    const seen = async (port: number, proto?: string): Promise<string> => {
+      const reply = await call(port, "/", { headers: proto === undefined ? {} : { "x-forwarded-proto": proto } });
+      return (JSON.parse(reply.body) as { headers: Record<string, string> }).headers["x-forwarded-proto"] ?? "";
+    };
+    expect(await seen(tunnelled.port, "https")).toBe("https");
+    expect(await seen(tunnelled.port, "http, https")).toBe("https");
+    expect(await seen(tunnelled.port, "HTTPS")).toBe("https");
+    expect(await seen(tunnelled.port, "https, http")).toBe("http");
+    expect(await seen(tunnelled.port, "gopher")).toBe("http");
+    expect(await seen(tunnelled.port)).toBe("http");
+    // Reached directly, the front speaks plain http, whatever the request names.
+    expect(await seen(plainFront.port, "https")).toBe("http");
+  });
+
   it("passes a chunked body on without any Content-Length beside it", async () => {
     const lengths: (string | undefined)[] = [];
     const port = await listen(

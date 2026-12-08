@@ -2,8 +2,8 @@
 // and a fixed sample of pages, and every address the new publishes touched: each record's page, each photograph or
 // document they added (directly, and through the image optimizer for a photograph), and each one they took away. A page
 // passes with any answer below 500 (a record hidden by the stage answers 404, which is not a fault); a file added must be
-// served (200), a file taken away must not be (404). With the site password on, the checks carry npm run serve's own
-// one-time credentials (SITE_ACCESS_SUPERVISOR_SHA256).
+// served (200), a file taken away must not be (404). With either site password on, the checks carry npm run serve's own
+// one-time credentials (SITE_ACCESS_SUPERVISOR_SHA256), which both passwords' gates take.
 import { ROUTED_TYPES } from "../../../lib/content/constants.ts";
 import type { RoutedType } from "../../../lib/content/constants.ts";
 import { pagePath, pathFor } from "../../../lib/content/routes.ts";

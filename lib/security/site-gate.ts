@@ -10,19 +10,20 @@
 // password must be one npm run agent:keygen made. A request without credentials is always a challenge, never a failure,
 // since a browser asks for the password that way.
 //
-// The image optimizer fetches the photograph it optimizes through the server's own router with a request of no headers at
-// all (next/dist/server/image-optimizer.js, fetchInternalImage), which cannot carry the visitor's password. So a GET with
-// no Host header passes for a photograph the optimizer serves only once per authenticated /_next/image request for that
-// same photograph, within GRANT_MS. Node.js refuses an HTTP/1.1 request without Host, so from outside only an HTTP/1.0
-// client can send one, and it gets a photograph only in the moment after someone with the password asked for it; the
-// front proxy of npm run serve refuses every request without Host (scripts/lib/serve/front-proxy.ts), which closes even
-// that.
+// The image optimizer fetches the photograph it optimizes with a request of no headers at all, which cannot carry the
+// visitor's password: such a request passes for a photograph only once per authenticated /_next/image request for that
+// same photograph, for a moment (lib/security/optimizer-grants.ts, which the password page's gate shares).
+//
+// This is the site password of the owner's own server. The other, SITE_PASSWORD, asks on the site's own page and keeps a
+// session in a cookie (lib/security/password-gate.ts); the two are never set together (lib/env.ts).
 import type { Env } from "../env.ts";
 import { clientAddress, limitKeyOf } from "./client-address.ts";
-import { isOptimizableImagePath } from "./images.ts";
+import { createOptimizerGrants } from "./optimizer-grants.ts";
 import { createFailureGuard, FAILED_AUTHENTICATION } from "./rate-limit.ts";
 import type { Clock } from "./rate-limit.ts";
 import { matchDigest, sameDigest, sha256Hex } from "./secrets.ts";
+
+export { GRANT_MS } from "./optimizer-grants.ts";
 
 export interface GateRequest {
   readonly method: string;
@@ -50,25 +51,11 @@ export interface SiteGate {
   check(request: GateRequest): GateDecision;
 }
 
-/**
- * How long after an authenticated /_next/image request the optimizer's own fetch of that photograph may pass. The fetch
- * follows within milliseconds, before any resizing; when the optimizer answers from its cache it makes no fetch, and the
- * pass lapses unused after this time (on a bare next start an HTTP/1.0 client without Host could take it meanwhile).
- */
-export const GRANT_MS = 5000;
-/** Photographs with a pass waiting, at most; the oldest is dropped beyond. */
-const MAX_GRANTS = 1000;
-
 const PASS: GateDecision = { kind: "pass" };
 const CHALLENGE: GateDecision = { kind: "challenge" };
 
-interface Grant {
-  readonly count: number;
-  readonly until: number;
-}
-
 /** The password of a Basic header: null for no credentials (or another scheme); "" for Basic credentials it cannot read. */
-function basicPassword(header: string | null): string | null {
+export function basicPassword(header: string | null): string | null {
   const value = header?.trim() ?? "";
   if (!/^Basic\b/iu.test(value)) return null;
   try {
@@ -88,33 +75,12 @@ function lockedOut(ms: number): GateDecision {
 export function createSiteGate(options: SiteGateOptions): SiteGate {
   const digests = options.digests;
   const now = options.now ?? Date.now;
-  const grantMs = options.grantMs ?? GRANT_MS;
   const guard = createFailureGuard({ ...FAILED_AUTHENTICATION, now });
-  const grants = new Map<string, Grant>();
-
-  const grant = (path: string | null): void => {
-    if (path === null || !isOptimizableImagePath(path)) return;
-    const time = now();
-    const held = grants.get(path);
-    grants.delete(path);
-    grants.set(path, { count: (held !== undefined && held.until > time ? held.count : 0) + 1, until: time + grantMs });
-    if (grants.size > MAX_GRANTS) grants.delete(grants.keys().next().value ?? path);
-  };
-
-  const take = (path: string): boolean => {
-    const held = grants.get(path);
-    if (held === undefined || held.until <= now()) {
-      grants.delete(path);
-      return false;
-    }
-    if (held.count <= 1) grants.delete(path);
-    else grants.set(path, { ...held, count: held.count - 1 });
-    return true;
-  };
+  const grants = createOptimizerGrants({ now, grantMs: options.grantMs });
 
   /** An authenticated request passes; an optimizer request also lets the optimizer's own fetch of its photograph through. */
   const passed = (request: GateRequest): GateDecision => {
-    if (request.pathname === "/_next/image") grant(request.searchParams.get("url"));
+    if (request.pathname === "/_next/image") grants.grant(request.searchParams.get("url"));
     return PASS;
   };
 
@@ -122,7 +88,7 @@ export function createSiteGate(options: SiteGateOptions): SiteGate {
     enabled: digests.length > 0,
     check(request) {
       if (digests.length === 0) return PASS;
-      if (request.headers.get("host") === null) return request.method === "GET" && take(request.pathname) ? PASS : CHALLENGE;
+      if (request.headers.get("host") === null) return request.method === "GET" && grants.take(request.pathname) ? PASS : CHALLENGE;
       const password = basicPassword(request.headers.get("authorization"));
       const address = limitKeyOf(clientAddress(request.headers));
       // A right password always passes, from any address and during any lock-out or alert: no one else's wrong attempts,
