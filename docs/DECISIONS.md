@@ -3202,9 +3202,9 @@ Section 3 names no password page among its pages; that is a gap, not an untruth,
 
 ### The final gate and the hand-over
 
-The full gate (`npm run check`) runs on `fe08277`, in a clean worktree (`/home/claude/afw-gate`), from 04:03. A first run, on `89e891f`, was ended at 03:30 in the browser tests with no failure until then (How it was done).
+The full gate (`npm run check`) ran on `fe08277`, in a clean worktree (`/home/claude/afw-gate`). A run started at 04:03 was stopped in its build step when the session's cloud environment restarted (no failure until then: unit suite 456 files, 6,585 tests passed); the run that counts started at 04:22. A first run, on `89e891f`, was ended at 03:30 in the browser tests with no failure until then (How it was done).
 
-GATE: <to be filled by the orchestrator>
+**Gate on `fe08277`, one run, 04:22 to 05:35, exit 0.** `audit`: no vulnerability at the gate's level (high); one of low severity reported (minimatch, under `@typescript-eslint/typescript-estree`). `lint` and `typecheck`: clean. `test:coverage`: 456 files, 6,585 tests passed, every threshold met. `content:check`: 1,252 files, no problems, and the picture list (4,945 files) matches `public/media`, which had been copied from his folder and held to the list by SHA-256. `ds:verify`: passed. `build`: passed. `e2e` (the Chromium projects): 1,127 passed, 2 skipped (`ds-preview-off`'s two, by design while the build has the preview route on), 58.6 minutes. `verify`: all 4 checks: 1,245 records × 2 languages = 2,490 pages, 18 of them permanent redirects; 109,302 links on 2,558 served pages; 2,584 source files scanned for colours and font families; 25,864 spec values, all in sourced records. The log is the session's (`/home/claude/reports/gate-fe08277.log`) and is not in the repository.
 
 After the gate's commit only documents change (`docs/` and, where a count requires it, the README), checked as above and not gated again, as in rounds 22, 24, 25 and 26.
 
