@@ -3238,3 +3238,15 @@ After the gate's commit only documents change (`docs/` and, where a count requir
 **Gate on `0dd7818`, one run in a clean worktree, 09:29 to 10:37, exit 0.** `audit`: nothing at the gate's level; one of low severity, as before. `lint`, `typecheck`: clean. `test:coverage`: 457 files, 6,594 tests passed, thresholds met. `content:check`, `ds:verify`, `build`: passed. `e2e` (Chromium): 1,127 passed, 2 skipped by design, 54.9 minutes. `verify`: all 4 checks; 2,558 pages served, 109,302 links, 25,864 spec values. Only this entry changed after it.
 
 **Hand-over.** A second pull request to `main`, which he merges; Vercel then rebuilds by itself, which is also the first trial of «rebuilt on every push». The guide's step 4 holds the checks of the first working version.
+
+### After the round: the «↗» mark on iPhone (2026-12-08)
+
+**Request**, 16:00: "In the phone version, the arrows for selections are generic. Switch them to the same as in the web version." Asked which arrows, he answered: "the selection arrow is the one bluish diagonal generic one", on an iPhone in Safari.
+
+**Cause.** The site's mark for "leads elsewhere", `--fb-go-mark` in `styles/tokens.css`, is U+2197 «↗». Manrope has no glyph for it (checked in `Manrope-500.woff2`: U+2197 absent), so every browser borrows one: desktop browsers a plain text arrow, Safari on iPhone its blue emoji. Every mark of the site reads the token (`.fb-go`, `a.ad-btn::after`, `.ad-arrowlink::after`, `.button::after`), and the labels that write «↗» are drawn as `<Go />` by `withGo`, so the one token fixes all of them: «ΑΙΤΗΜΑ ↗», «ΔΕΙΤΕ ΤΗΝ ΕΠΙΛΟΓΗ ↗» and the menu's and footer's links.
+
+**Fix** (branch `fix/ios-go-mark`): the token is `"\2197\FE0E"`, the arrow followed by U+FE0E, which asks for its text form. Desktop browsers draw it as before.
+
+**Checked.** `lint` clean; 457 files, 6,594 unit tests passed; build; the compiled stylesheet carries the arrow with U+FE0E; no page's text carries a raw «↗» (Home, Tiles, Contact, Octo X, Showrooms, `/en`); Chromium at desktop and iPhone sizes draws the same thin arrow as before.
+
+**Not checked.** Safari on a real iPhone: the session has none. He checks it on the Vercel preview of the branch, or on the test site after the merge. If iPhone still shows a box, the next step is to draw the mark as an inline icon, which needs his approval since it changes the desktop arrow too.
