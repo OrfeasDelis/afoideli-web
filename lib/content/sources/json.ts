@@ -2,9 +2,12 @@
 // schema, runs the integrity pass and the gates of the stage against content/ and the list, and deep-freezes the result.
 // It never reads public/: integrity rule 4 sees public/media through the list, so a server without the pictures on its
 // disk (Vercel, where they are in the Blob store) checks the same records the same way. Nothing is read until the first
-// question; a broken content folder, or a missing or broken list, fails every call with the same error, naming each
-// file and field.
+// question; questions asked together share one load. Content that fails its check fails every call with the same
+// error, naming each file and field (ContentError, kept: the files do not change under a process). A folder or a list
+// that could not be read fails the call, and the next question reads again: such a failure is not kept, so a passing
+// fault (too many open files, EMFILE) does not break the process for good.
 import type { Stage } from "../constants.ts";
+import { ContentError } from "../problems.ts";
 import type { ContentSource } from "../source.ts";
 import { readContentDir } from "./files.ts";
 import { loadContent } from "./load.ts";
@@ -26,7 +29,13 @@ async function load(options: JsonSourceOptions): Promise<ContentSource> {
 export function createJsonSource(options: JsonSourceOptions): ContentSource {
   let loaded: Promise<ContentSource> | null = null;
   const store = (): Promise<ContentSource> => {
-    loaded ??= load(options);
+    if (loaded === null) {
+      const attempt = load(options);
+      loaded = attempt;
+      attempt.catch((error: unknown) => {
+        if (!(error instanceof ContentError) && loaded === attempt) loaded = null;
+      });
+    }
     return loaded;
   };
   return {
