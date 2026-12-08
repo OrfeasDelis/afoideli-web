@@ -396,13 +396,17 @@ holds every group to a word the records hold and every word to one group.
   alike; `/api` and `/healthz` are outside it. The browser's own prompt (`lib/security/site-gate.ts`), for the owner's
   server: the SHA-256 of a password made with `npm run agent:keygen -- --site-password`, checked over HTTP Basic in
   constant time (`lib/security/secrets.ts`). The password page (`lib/security/password-gate.ts`), for a copy on Vercel:
-  `SITE_PASSWORD`, at least 12 characters, asked for on `/login` and `/en/login` (`app/[locale]/login/page.tsx`), whose
-  plain form the proxy reads (`login-form.ts`); a right password opens a session of 30 days in a cookie holding a signed,
-  stateless token (`session-token.ts`, `session-cookie.ts`), ended for everyone by a change of the password. With
-  `MEDIA_BASE_URL` set, the records' pictures are not the site's files but the public picture store's, outside either
-  password: their addresses are predictable, and the committed picture list names every one (Pictures). Wrong
-  passwords and wrong API keys meet a lock-out (`lib/security/rate-limit.ts`), kept in memory like every limit, which
-  on Vercel's many instances limits nothing: there the password page's length is what protects it.
+  `SITE_PASSWORD`, a password made with `npm run agent:keygen -- --password-page`, asked for on `/login` and
+  `/en/login` (`app/[locale]/login/page.tsx`), whose plain form the proxy reads (`login-form.ts`); a right password
+  opens a session of 30 days in a cookie holding a signed, stateless token (`session-token.ts`, `session-cookie.ts`),
+  ended for everyone by a change of the password. With `MEDIA_BASE_URL` set, the records' pictures are not the site's
+  files but the public picture store's, outside either password: their addresses are predictable, and the committed
+  picture list names every one (Pictures). Wrong passwords and wrong API keys meet a lock-out
+  (`lib/security/rate-limit.ts`), kept in memory like every limit, and a wrong site password waits a second; neither
+  limits guessing, on one server process or on many, since every password and key is checked and a right one always
+  passes, at once. What protects them is that nobody can guess them: each is random, made by `npm run agent:keygen`.
+  On Vercel, a rate-limit rule of its Firewall on `POST /login` and `POST /en/login` is the one thing that can slow
+  guessing.
 - **Paths** (`lib/security/paths.ts`): escapes in a file's path, dotted paths that name no file and paths next-intl
   would decode badly are answered before Next.js reads them. The image optimizer serves only the site's image folders,
   and the picture store's `/media/` when `MEDIA_BASE_URL` is set, never an SVG, at the widths the pages ask for

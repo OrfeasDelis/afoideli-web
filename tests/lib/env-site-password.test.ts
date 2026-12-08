@@ -1,7 +1,8 @@
-// lib/env.ts: SITE_PASSWORD, the password of the site's own password page (lib/security/password-gate.ts), typed by the
-// owner into the host's settings and held by the server as it is. Unset or blank, there is no password page. Set, it is
-// one line of 12 to 256 characters, the spaces and line breaks around it dropped as around every setting: on a host of
-// many short-lived instances (Vercel) nothing in memory can slow guessing, so its length is what protects the site. An
+// lib/env.ts: SITE_PASSWORD, the password of the site's own password page (lib/security/password-gate.ts), made by
+// npm run agent:keygen -- --password-page, typed by the owner into the host's settings and held by the server as it is.
+// Unset or blank, there is no password page. Set, it is one line of 12 to 256 characters, the spaces and line breaks
+// around it dropped as around every setting: 12 is a floor only, since nothing slows guessing and only a password nobody
+// can guess protects the site, which a too short one is told. An
 // invalid value fails closed, in parseEnv and in the proxy's narrow parseSiteAccessEnv alike, naming the variable and
 // never repeating the value; and SITE_PASSWORD with SITE_ACCESS_PASSWORD_SHA256 is invalid: one password at a time. Every
 // password here is an obviously fake one of the test's own.
@@ -106,7 +107,8 @@ describe("SITE_PASSWORD among the other settings", () => {
 describe("sitePasswordProblem", () => {
   it("says what is wrong in words that never hold the value, or null", () => {
     expect(sitePasswordProblem(FAKE)).toBeNull();
-    expect(sitePasswordProblem("fake")).toMatch(/^must be at least 12 characters: /u);
-    expect(sitePasswordProblem("fake")).not.toContain("fake");
+    expect(sitePasswordProblem("fake")).toMatch(/^must be at least 12 characters: make it with npm run agent:keygen -- --password-page, /u);
+    expect(sitePasswordProblem("fake")).toContain("only a password nobody can guess protects the site");
+    expect(sitePasswordProblem("fake")).not.toMatch(/fake|length is what protects/u);
   });
 });

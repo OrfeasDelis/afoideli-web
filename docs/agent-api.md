@@ -416,12 +416,16 @@ requests only.
 
 ### The password page: `SITE_PASSWORD`
 
-One setting turns it on: `SITE_PASSWORD`, the password itself, which the owner chooses and types **only** into the
-host's environment settings (on Vercel: the project's Settings, Environment Variables), never into a file of the
-repository. It is one line of 12 to 256 characters; the spaces and line breaks around it are dropped, as around every
-setting, and so are those around the password a visitor types, so that one pasted with a space after it opens. A shorter, longer or multi-line value fails closed: every request answers `500` and the log names the setting,
-never its value. Set, every page asks for it on the site's own page, `/login` in Greek and `/en/login` in English
-(`lib/security/password-gate.ts`, `components/pages/LoginView.tsx`):
+One setting turns it on: `SITE_PASSWORD`, the password itself. **Make it with
+`npm run agent:keygen -- --password-page`**, which prints 18 random bytes as 24 characters, and no other way: nothing
+limits guessing (below), so a password a person chooses is not protected, however long. The owner types it **only**
+into the host's environment settings (on Vercel: the project's Settings, Environment Variables, for Production and
+Preview), never into a file of the repository. It is one line of 12 to 256 characters, 12 being a floor and no
+protection; the spaces and line breaks around it are dropped, as around every setting, and so are those around the
+password a visitor types, so that one pasted with a space after it opens. A shorter, longer or multi-line value fails
+closed: every request answers `500` and the log names the setting, never its value. Set, every page asks for it on the
+site's own page, `/login` in Greek and `/en/login` in English (`lib/security/password-gate.ts`,
+`components/pages/LoginView.tsx`):
 
 - **Without a session**, a page (`GET` or `HEAD`) answers `303`, never cached, to the password page of its language,
   carrying where to come back to (`?next=`); anything else (a photograph, the image optimizer, the sitemap, another
@@ -441,7 +445,7 @@ never its value. Set, every page asks for it on the site's own page, `/login` in
   else, another site's address among them, leads Home). The cookie holds a signed token: its version, its expiry and an
   HMAC-SHA256 over them, keyed by a key derived from the password (`lib/security/session-token.ts`). Nothing is kept on
   the server, so it holds across Vercel's short-lived instances and restarts alike, for **30 days**; **changing the
-  password ends every session at once**. Over HTTPS it is `__Host-site-session` and `Secure`; over plain http (the
+  password ends every session** (on Vercel, once a redeploy brings the new value in, below). Over HTTPS it is `__Host-site-session` and `Secure`; over plain http (the
   owner's computer, `review-site.bat`) `site-session`; always `HttpOnly`, `SameSite=Lax`, `Path=/`. HTTPS is what the
   address Next.js gives the proxy says: Vercel's edge ends TLS and says so; on the owner's server, a reverse proxy that
   ends TLS sets `X-Forwarded-Proto` (nginx: `proxy_set_header X-Forwarded-Proto $scheme;`, Caddy by default), which
@@ -452,18 +456,26 @@ never its value. Set, every page asks for it on the site's own page, `/login` in
   names no time to wait, since a right password always passes, at once. **Every refused submission waits a second**
   before its answer.
 
-**What slows guessing, honestly.** On one server process (the owner's server, `review-site.bat`), the lock-out limits
-guessing per address, and the second's wait slows guessing in sequence. On Vercel, each of many short-lived instances
-keeps its own count in memory, and a new instance starts from zero, so the lock-out limits nothing there: **what
-protects the site on Vercel is the password's length**, 12 characters at least, and more is better. A password of
-several unrelated words, or 16 random characters, is out of reach of guessing at any rate a host allows.
+**What protects the password page, honestly.** Nothing in the site slows guessing, on one server process or on
+Vercel's many. Every password is checked, the right one first and answered at once: the lock-out changes only the
+words of a wrong answer, the second's wait delays only wrong answers, and guesses sent side by side never wait for one
+another, so a guesser goes as fast as the host lets requests through. **What protects the site is a password nobody
+can guess**: the one `npm run agent:keygen -- --password-page` makes is out of reach of guessing at any rate a host
+allows; one a person chooses (a name, a year, a few common words) is not, whatever its length. On Vercel, a rate-limit
+rule of its Firewall on `POST` requests to `/login` and `/en/login` (a fixed window per address, on the Pro plan,
+shared by every instance) is the one thing that can slow guessing, and it caps what a flood of guesses costs; it is
+optional once the password is generated.
 
 **On Vercel**, the proxy needs the request's body to read the form: leave Vercel's `skipMiddlewareRequestBody` (in
 `vercel.json`) and `VERCEL_SUPPORT_LARGE_REQUEST_BODY` unset. With either, every submission answers `400`, and the
 function's log says once why. Vercel's image optimization fetches the site's own photographs (`/categories/`,
 `/showrooms/`, `/floor-bath/`, `/brands/`) for itself; whether that fetch passes through the proxy, which would refuse
 it, is not known from here: after the first deployment, check that a category page's photographs show once signed in
-(the records' pictures come from the picture store, which the optimizer fetches directly).
+(the records' pictures come from the picture store, which the optimizer fetches directly). A setting reaches only the
+deployments made after it is saved: a changed `SITE_PASSWORD` applies, and ends every session, once a redeploy goes
+live, and an Instant Rollback brings back the value of the deployment it returns to (no password at all, for one made
+before the setting existed). Set it for Production and Preview alike; Vercel's Deployment Protection, on by default,
+also keeps preview deployments behind Vercel's own login.
 
 ### Both: the optimizer's own fetch, and `npm run serve`
 
@@ -498,21 +510,21 @@ random bytes, over Basic) whenever either password is on; both gates take it.
 | Requests | 600 a minute per key, 1,200 per address |
 | Uploads (every `PUT`) | 120 a minute per key, 240 per address |
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
-| Wrong API keys and wrong site passwords (a guard each, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` (the password page: sent back saying how long) for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are refused and not counted; an IPv6 address counts by its /64. A right key or password always passes |
+| Wrong API keys and wrong site passwords (a guard each, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` (the password page: sent back saying so, with no time to wait) for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are refused and not counted; an IPv6 address counts by its /64. A right key or password always passes |
 | The password page's form | 4,096 bytes; every refused submission waits 1 second |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
 | The audit log | 16 MB a file, then renamed (past 16 MB only while the rename is refused); the newest 32 renamed files kept (about 528 MB in all) |
 | A page of `GET /changesets` or `GET /publishes` | 50 |
 
 The guards, one for the site password (in `proxy.ts`, whichever of the two is on) and one for the API (in its handler),
-are separate, with the same policy. Neither refuses a right key or password, so neither can be used to keep anyone out;
-and neither limits guessing beyond one server process. What protects the keys and the browser's prompt's password is
-their length, 32 and 18 random bytes from `npm run agent:keygen`, and the password page's, the length its owner gives it
-(12 characters at least, "The site password"); `npm run serve`'s own checks of a new server process use a one-time
-password of 32 random bytes. A wrong
-API key that is counted goes to the audit log; one answered `429` is written nowhere, so a flood adds at most the
-ceiling's lines. A right key's requests refused for its rate limits (`429 rate_limited`) are written once a minute at
-most, one line for all of them, so that a key looping past its limits adds a line a minute, not one per request.
+are separate, with the same policy. Neither refuses a right key or password, so neither can be used to keep anyone
+out, and so neither limits guessing either: every key and password is checked, and the answer says whether it was
+right. What protects them is that nobody can guess them: 32 random bytes for each API key and 18 for either site
+password, all made by `npm run agent:keygen` (`-- --site-password`, `-- --password-page`); `npm run serve`'s own checks
+of a new server process use a one-time password of 32 random bytes. A wrong API key that is counted goes to the audit
+log; one answered `429` is written nowhere, so a flood adds at most the ceiling's lines. A right key's requests refused
+for its rate limits (`429 rate_limited`) are written once a minute at most, one line for all of them, so that a key
+looping past its limits adds a line a minute, not one per request.
 
 These limits are kept in memory: they cover one server process, and a restart, or a switch to a new server process,
 starts them from zero; on Vercel each instance keeps its own, as it keeps the enquiry form's. A copy hosted on the

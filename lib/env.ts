@@ -11,9 +11,10 @@
 // mistake is to paste the key or the password itself, which must not reach a log.
 //
 // SITE_PASSWORD is the other way to close the site: the password of its own password page (lib/security/password-gate.ts),
-// which the owner chooses and types into the host's settings (Vercel's), so the server holds it as it is. It is one line
-// of 12 to 256 characters (sitePasswordProblem), never repeated in an error, and never set beside
-// SITE_ACCESS_PASSWORD_SHA256: the site takes one password at a time.
+// which the owner makes with npm run agent:keygen -- --password-page and types into the host's settings (Vercel's), so
+// the server holds it as it is. It is one line of 12 to 256 characters (sitePasswordProblem), never repeated in an
+// error, and never set beside SITE_ACCESS_PASSWORD_SHA256: the site takes one password at a time. Nothing slows guessing
+// it, so what protects the site is that it is generated: the 12 characters are a floor only.
 //
 // The mail account that sends enquiries (lib/mail): SMTP_HOST turns sending on, and then ENQUIRY_FROM (the address
 // the account sends from) and ENQUIRY_TO (one to five addresses that receive every enquiry) are required; SMTP_PORT and
@@ -160,9 +161,9 @@ const digest = () =>
   );
 
 /**
- * The password page's bounds, in characters. Nothing in a server's memory can slow guessing across a host's many
- * short-lived instances (Vercel), so the password's length is what protects the site: 12 at least. 256 at most, which
- * the page's field and the size of its form are made to hold.
+ * The password page's bounds, in characters: 12 at least, a floor, and 256 at most, which the page's field and the size
+ * of its form are made to hold. Neither protects the site: nothing slows guessing (lib/security/password-gate.ts), so
+ * only a password nobody can guess does, as npm run agent:keygen -- --password-page makes one.
  */
 export const SITE_PASSWORD_MIN = 12;
 export const SITE_PASSWORD_MAX = 256;
@@ -174,7 +175,7 @@ export function sitePasswordProblem(value: string): string | null {
   if (NOT_ONE_LINE.test(value)) return "must be one line, with no line break, tab or other control character inside it";
   const length = [...value].length;
   if (length < SITE_PASSWORD_MIN) {
-    return `must be at least ${SITE_PASSWORD_MIN} characters: nothing can slow guessing on a host of many short-lived instances, so the password's length is what protects the site`;
+    return `must be at least ${SITE_PASSWORD_MIN} characters: make it with npm run agent:keygen -- --password-page, since nothing slows guessing and only a password nobody can guess protects the site`;
   }
   return length > SITE_PASSWORD_MAX ? `must be at most ${SITE_PASSWORD_MAX} characters` : null;
 }

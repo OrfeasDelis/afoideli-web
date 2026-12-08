@@ -1,7 +1,8 @@
 // The site's own password page (docs/agent-api.md, "The site password"): SITE_PASSWORD, the password itself, which the
-// owner chooses and types into the host's settings (lib/env.ts). proxy.ts runs this for every path but /api, before any
-// page, as the other site password's gate (lib/security/site-gate.ts, the browser's own prompt), which is never set with
-// it. Pure decisions with an injected clock and wait; proxy.ts makes them answers.
+// owner makes with npm run agent:keygen -- --password-page and types into the host's settings (lib/env.ts). proxy.ts
+// runs this for every path but /api, before any page, as the other site password's gate (lib/security/site-gate.ts, the
+// browser's own prompt), which is never set with it. Pure decisions with an injected clock and wait; proxy.ts makes
+// them answers.
 //
 // Without a session, a page (lib/security/paths.ts, isPagePath) is answered with a redirect to the password page of its
 // language, carrying where to come back to (lib/security/login-address.ts); every other request (a file, the image
@@ -16,11 +17,17 @@
 // always opens a session, from any address and during any lock-out, as with the browser's own prompt. The password is
 // compared by its SHA-256, in constant time, both sides in Unicode's composed form, so that accents typed either way
 // match, and the typed one without the spaces and line breaks around it, which the setting drops too (lib/env.ts), so
-// that a password pasted with a space after it still opens. A wrong one counts towards the lock-out of its address (FAILED_AUTHENTICATION, a guard of its own): ten in
-// fifteen minutes lock it out for a minute, doubling; while locked out its wrong passwords are not checked and the page
-// says how long to wait. Every refused submission waits REFUSAL_DELAY_MS first. On one server process this limits
-// guessing per address; on Vercel each short-lived instance keeps its own count, so what protects the site there is the
-// password's length (at least 12 characters, lib/env.ts).
+// that a password pasted with a space after it still opens. A wrong one counts towards the lock-out of its address
+// (FAILED_AUTHENTICATION, a guard of its own): ten in fifteen minutes lock it out for a minute, doubling, and while it
+// is locked out the page says so, and its wrong passwords are counted no more. Every refused submission waits
+// REFUSAL_DELAY_MS before its answer.
+//
+// Neither limits guessing, on one server process or on Vercel's many: every password is checked, the right one first
+// and answered at once, so the lock-out changes only the words of a wrong answer, the wait delays only wrong answers,
+// and guesses sent side by side never wait for one another. What protects the site is a password nobody can guess: a
+// generated one, never one a person chooses, however long; the 12 characters lib/env.ts asks for are a floor only. The
+// one thing that can slow guessing is a rate limit at the host's edge (on Vercel, a Firewall rule on POST /login and
+// POST /en/login), shared by every instance.
 //
 // npm run serve's one-time credentials (SITE_ACCESS_SUPERVISOR_SHA256, over HTTP Basic) pass, for its checks of a new
 // server process; and the image optimizer's own fetch of a photograph, which carries no cookie, passes once after an
