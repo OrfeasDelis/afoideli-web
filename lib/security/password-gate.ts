@@ -33,8 +33,9 @@
 // server process; and the image optimizer's own fetch of a photograph, which carries no cookie, passes once after an
 // optimizer request for it that passed (lib/security/optimizer-grants.ts).
 import type { Locale } from "../content/constants.ts";
+import { localeOfPath } from "../content/routes.ts";
 import type { Env } from "../env.ts";
-import { acceptedNext, loginAddress, loginLocale, pathLocale, returnPath, safeNext, type LoginProblem } from "./login-address.ts";
+import { acceptedNext, loginAddress, loginLocale, returnPath, safeNext, type LoginProblem } from "./login-address.ts";
 import { createOptimizerGrants } from "./optimizer-grants.ts";
 import { isPagePath } from "./paths.ts";
 import { createFailureGuard, FAILED_AUTHENTICATION } from "./rate-limit.ts";
@@ -180,7 +181,7 @@ export function createPasswordGate(options: PasswordGateOptions): PasswordGate {
       if (isOpen(request.pathname)) return PASS;
       if (!READS.has(request.method.toUpperCase()) || !isPagePath(request.pathname)) return REFUSE;
       const { pathname, searchParams } = request;
-      return { kind: "see-other", location: loginAddress(pathLocale(pathname), acceptedNext(returnPath(pathname, searchParams))) };
+      return { kind: "see-other", location: loginAddress(localeOfPath(pathname), acceptedNext(returnPath(pathname, searchParams))) };
     },
 
     async submit(submission) {

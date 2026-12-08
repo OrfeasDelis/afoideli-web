@@ -1,6 +1,7 @@
 // lib/content/routes.ts builds the addresses of the pages and the records: Greek unprefixed, English under /en, no
 // trailing slash; one function switches language (query and hash dropped); enquiry links carry the type and showroom
-// as a query and end at #enquiry. routes.ts is pure, so client components may import it.
+// as a query and end at #enquiry; the password page is /login and /en/login, and a path's language is read back from
+// its prefix. routes.ts is pure, so client components and the proxy may import it.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -11,8 +12,10 @@ import {
   alternatesFor,
   contactPath,
   languageHrefs,
+  localeOfPath,
   localizeHref,
   localizePath,
+  loginPath,
   pagePath,
   pathFor,
   storyPath,
@@ -162,6 +165,19 @@ describe("alternates", () => {
       en: "/en/products/brand-a-product-1",
       "x-default": "/products/brand-a-product-1",
     });
+  });
+});
+
+describe("the password page", () => {
+  it("is /login in Greek and /en/login in English", () => {
+    expect([loginPath("el"), loginPath("en")]).toEqual(["/login", "/en/login"]);
+  });
+});
+
+describe("localeOfPath", () => {
+  it("reads a page's language from its path: English under /en, Greek elsewhere", () => {
+    expect(["/", "/collections/kronos-kore", "/el/contact", "/enx", "/x/en"].map(localeOfPath)).toEqual(["el", "el", "el", "el", "el"]);
+    expect(["/en", "/en/", "/en/collections/kronos-kore", "/en/login"].map(localeOfPath)).toEqual(["en", "en", "en", "en"]);
   });
 });
 

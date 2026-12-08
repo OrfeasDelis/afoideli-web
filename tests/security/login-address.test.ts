@@ -5,21 +5,15 @@
 // anything else gives way to Home in the page's language. A refused password comes back with what went wrong (error:
 // empty, password, or locked while its address is locked out), never with the password.
 import { describe, expect, it } from "vitest";
-import { acceptedNext, loginAddress, loginLocale, loginPath, loginProblem, MAX_NEXT_LENGTH, pathLocale, returnPath, safeNext } from "@/lib/security/login-address";
+import { acceptedNext, loginAddress, loginLocale, loginProblem, MAX_NEXT_LENGTH, returnPath, safeNext } from "@/lib/security/login-address";
 
 describe("the password page's addresses", () => {
-  it("are /login in Greek and /en/login in English", () => {
-    expect([loginPath("el"), loginPath("en")]).toEqual(["/login", "/en/login"]);
+  it("are read back as /login in Greek and /en/login in English", () => {
     expect([loginLocale("/login"), loginLocale("/en/login")]).toEqual(["el", "en"]);
   });
 
   it.each(["/", "/en", "/el/login", "/login/x", "/en/login/x", "/loginx", "/LOGIN", "/en/en/login"])("are not %s", (path) => {
     expect(loginLocale(path)).toBeNull();
-  });
-
-  it("put a page in the language of its address: English under /en, Greek elsewhere", () => {
-    expect(["/", "/collections/kronos-kore", "/el/contact", "/enx", "/x/en"].map(pathLocale)).toEqual(["el", "el", "el", "el", "el"]);
-    expect(["/en", "/en/", "/en/collections/kronos-kore"].map(pathLocale)).toEqual(["en", "en", "en"]);
   });
 });
 

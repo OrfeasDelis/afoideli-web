@@ -1,5 +1,6 @@
-// The password page's addresses (lib/security/password-gate.ts, app/[locale]/login/page.tsx): /login in Greek and
-// /en/login in English, written by lib/content/routes.ts as every address of the site is. A visitor sent there carries
+// What the password page's addresses carry (lib/security/password-gate.ts, app/[locale]/login/page.tsx). The addresses
+// themselves, /login in Greek and /en/login in English, are built by lib/content/routes.ts (loginPath), as every address
+// of the site is; this module reads them back (loginLocale) and writes their query. A visitor sent there carries
 // where to come back to (next), which the page puts in its form and its language links, and the gate follows once the
 // password is right: always a path of this site, never anywhere else. It must begin with one "/" (a second would make
 // "//host" another site's address), hold printable ASCII alone (an address is sent percent-encoded; a tab or a line
@@ -11,12 +12,10 @@
 // refused whole rather than mended. A refused password comes back to the page with what went wrong (error: empty,
 // password, or locked while its address is locked out), never with the password, and with no time to wait: the right
 // password passes at once, locked out or not.
-import { DEFAULT_LOCALE, LOCALES } from "../content/constants.ts";
+import { LOCALES } from "../content/constants.ts";
 import type { Locale } from "../content/constants.ts";
-import { localizePath, pagePath } from "../content/routes.ts";
+import { loginPath, pagePath } from "../content/routes.ts";
 
-/** The password page's address without language prefix. */
-const LOGIN = "/login";
 /** The longest next a password page carries. */
 export const MAX_NEXT_LENGTH = 1024;
 /** Next.js's own query parameter of a page's payload request, never part of where to come back to. */
@@ -29,19 +28,9 @@ export interface LoginProblem {
   readonly kind: "empty" | "password" | "locked";
 }
 
-/** The password page in a language: /login, /en/login. */
-export function loginPath(locale: Locale): string {
-  return localizePath(LOGIN, locale);
-}
-
 /** The language of a password page's address, or null for every other path. */
 export function loginLocale(pathname: string): Locale | null {
   return LOCALES.find((locale) => loginPath(locale) === pathname) ?? null;
-}
-
-/** The language of the page at a path: a prefixed language's under its prefix, Greek elsewhere. */
-export function pathLocale(pathname: string): Locale {
-  return LOCALES.find((locale) => locale !== DEFAULT_LOCALE && (pathname === `/${locale}` || pathname.startsWith(`/${locale}/`))) ?? DEFAULT_LOCALE;
 }
 
 /**

@@ -1,7 +1,7 @@
 // The addresses of the records and pages, built here and nowhere else; the navigation's own addresses
 // (components/pages/nav.ts) are written in their Greek form and put in the page's language by localizeHref. Pure, with
-// no Node built-ins and no Zod, so client components may import it: Greek unprefixed, English under /en, lowercase, no
-// trailing slash. Views carry the final hrefs this module builds; components pass them to next/link.
+// no Node built-ins and no Zod, so client components and the proxy may import it: Greek unprefixed, English under /en,
+// lowercase, no trailing slash. Views carry the final hrefs this module builds; components pass them to next/link.
 import { DEFAULT_LOCALE, ENQUIRY_TYPES, LOCALES, SLUG_MAX_LENGTH, SLUG_PATTERN } from "./constants.ts";
 import type { EnquiryType, Locale, PageKey, RoutedType } from "./constants.ts";
 
@@ -21,6 +21,9 @@ const SEGMENTS: Readonly<Record<RoutedType, string>> = {
   product: "products",
   showroom: "showrooms",
 };
+
+/** The site's own password page (lib/security/password-gate.ts), which no record and no navigation leads to. */
+const LOGIN_PATH = "/login";
 
 const PAGE_PATHS: Readonly<Record<PageKey, string>> = {
   home: "/",
@@ -64,6 +67,16 @@ export function localizePath(path: string, locale: Locale): string {
 
 export function pagePath(key: PageKey, locale: Locale): string {
   return localizePath(PAGE_PATHS[key], locale);
+}
+
+/** The password page in a language: /login, /en/login. */
+export function loginPath(locale: Locale): string {
+  return localizePath(LOGIN_PATH, locale);
+}
+
+/** The language of the page at a path: a prefixed language's under its prefix, the default language elsewhere. */
+export function localeOfPath(pathname: string): Locale {
+  return LOCALES.find((locale) => locale !== DEFAULT_LOCALE && (pathname === `/${locale}` || pathname.startsWith(`/${locale}/`))) ?? DEFAULT_LOCALE;
 }
 
 export function pathFor(type: RoutedType, slug: string, locale: Locale): string {
