@@ -1,0 +1,198 @@
+/* DRAFT (branch experiment/quadro-grid): the listing in quadrodesign.it's manner. A large name beside one line, a
+   quiet control row with «+» and «−» drawn as thin rules, then tall pictures named underneath. Dense: two, four and
+   six across; large: one, two and three, at the shell's widths (phones to 760px, wide from 1051px). */
+
+.draft-grid {
+  padding-block: var(--s-block) var(--s-section);
+}
+
+.draft-grid__head {
+  display: grid;
+  gap: var(--space-4);
+  margin-bottom: var(--s-block);
+}
+@media (min-width: 761px) {
+  .draft-grid__head {
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    gap: var(--gap);
+  }
+}
+.draft-grid__title {
+  margin: 0;
+  font-size: var(--t-page);
+  font-weight: var(--weight-regular);
+  line-height: 1;
+  letter-spacing: var(--display-tracking);
+  color: var(--color-text-primary);
+}
+.draft-grid__lead {
+  margin: 0;
+  max-width: var(--layout-measure);
+  font-size: var(--t-lead);
+  color: var(--color-text-primary);
+}
+
+/* The control row: text links on the left, the two rules on the right, one hairline under it all. */
+.draft-grid__bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-6);
+  border-bottom: var(--border-hairline) solid var(--color-border-subtle);
+}
+.draft-grid__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-8);
+}
+.draft-grid__group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-4);
+}
+/* On phones each group is one line that scrolls sideways, so the pictures start sooner. */
+@media (max-width: 760px) {
+  .draft-grid__controls {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+  .draft-grid__group {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .draft-grid__bar {
+    gap: var(--space-2);
+  }
+}
+.draft-grid__label {
+  color: var(--color-text-secondary);
+}
+.draft-grid__link {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--easing-standard);
+}
+.draft-grid__link:hover,
+.draft-grid__link[aria-current] {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.draft-grid__link:focus-visible,
+.draft-grid__card:focus-visible,
+.draft-grid__btn:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.draft-grid__zoom {
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+}
+.draft-grid__btn {
+  position: relative;
+  width: var(--size-touch);
+  height: var(--size-touch);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--color-text-primary);
+  transition: opacity var(--duration-fast) var(--easing-standard);
+}
+.draft-grid__btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.draft-grid__btn::before,
+.draft-grid__btn--plus::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 15%;
+  width: 70%;
+  height: var(--border-hairline);
+  background: currentColor;
+}
+.draft-grid__btn--plus::after {
+  transform: rotate(90deg);
+}
+
+/* The grid. */
+.draft-grid__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-row) var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.draft-grid__list[data-density="large"] {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 761px) {
+  .draft-grid__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--space-3);
+  }
+  .draft-grid__list[data-density="large"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1051px) {
+  .draft-grid__list {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .draft-grid__list[data-density="large"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.draft-grid__card {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text-primary);
+  text-decoration: none;
+}
+.draft-grid__media {
+  display: block;
+  margin-bottom: var(--space-2);
+  overflow: hidden;
+}
+.draft-grid__media .ad-media > img {
+  transition: transform var(--hover-scale-duration) var(--ease-image);
+}
+.draft-grid__card:hover .ad-media > img {
+  transform: scale(var(--hover-scale));
+}
+.draft-grid__name {
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  line-height: 1.2;
+}
+.draft-grid__card:hover .draft-grid__name {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.draft-grid__line {
+  margin-top: var(--space-1);
+  font-size: var(--label-size);
+  color: var(--color-text-secondary);
+}
+.draft-grid__list[data-density="large"] .draft-grid__name {
+  font-size: var(--t-lead);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .draft-grid__card:hover .ad-media > img {
+    transform: none;
+  }
+}
